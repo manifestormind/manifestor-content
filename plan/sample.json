@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-01",
+  "slot": "am",
+  "posts": [
+    {
+      "id": "sample-01",
+      "channel": "none",
+      "type": "none",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/brand-avatar-1000.png",
+      "cover_url": "",
+      "title": "Sample title",
+      "caption": "Sample caption",
+      "tags": "manifestation, intention",
+      "link": "https://manifestormind.com",
+      "board_id": ""
+    }
+  ]
+}
