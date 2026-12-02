@@ -1,0 +1,14 @@
+name: plan-check
+on:
+  schedule: [{cron: "7 13 * * *"}]
+  workflow_dispatch: {}
+permissions: {contents: read}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/tg.py check
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
