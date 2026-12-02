@@ -20,10 +20,15 @@ A missing file = nothing to publish in that slot (scenario stops, ~1 credit).
       "caption": "",                   // instagram/facebook caption, youtube description, pinterest description
       "tags": "",                      // youtube tags, comma separated
       "link": "https://manifestormind.com/products/...?utm_source=pinterest&utm_medium=social&utm_campaign=...&utm_content=2026-12-05-am-01",
-      "board_id": ""                   // pinterest board id
+      "board_id": "",                  // pinterest board id
+      "alt_text": "",                  // pinterest alt text (<=500), describe the image
+      "synthetic": "false"             // "true" only if realistic AI people/voices (YouTube disclosure)
     }
   ]
 }
 ```
+Limits (enforced in Make too): YouTube title <=100, Pinterest title <=100, description <=800. Tags: comma separated.
+Videos: 9:16 MP4 H.264/AAC, 3–90 s, <5 MB. Pins: 2:3 (1000x1500) PNG/JPG.
+Media hosting: published from a history-less branch (force-pushed per batch) to keep the repo small; old media removed after publishing.
 Rules: media must be public HTTPS (GitHub Pages), video < 5 MB (Make Free file limit), US English, content-rules.md in manifestor-ops.
 Accounts: ONLY Facebook Page "Manifestor Mind", Instagram @manifestor_mind, YouTube Manifestor Mind, Pinterest manifestormind. Never personal profiles.
