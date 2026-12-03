@@ -1,48 +1,62 @@
 {
-  "date": "2026-12-10",
-  "slot": "pm",
-  "posts": [
-    {
-      "id": "2026-12-10-pm-02",
-      "channel": "pinterest",
-      "type": "pin",
-      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-10-pm-02.jpg",
-      "cover_url": "",
-      "title": "Gratitude Affirmation Cards: 32 Printable Cards to Draw Each Morning",
-      "caption": "Draw one gratitude card each morning and let it set the tone for your day. Thank You, Already is a 90-day guided gratitude journal: three thank-yous, one \"thank you, already,\" and a new prompt every day (90 different prompts). Bonus: 32 printable gratitude cards and 6 phone wallpapers. Printable (US Letter and A4) and tablet PDF, Goodnotes-friendly. Instant digital download. A reflection tool, not therapy. If you are in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).",
-      "tags": "",
-      "link": "https://manifestormind.com/products/gratitude-journal-thank-you-already-90-day-guided-gratitude-journal-with-daily-prompts-gratitude-in-advance-printable-digital-pdf?utm_source=pinterest&utm_medium=social&utm_campaign=mm012_gratitude&utm_content=2026-12-10-pm-02",
-      "board_id": "232005886993362337",
-      "alt_text": "Six cream gratitude affirmation cards on an espresso background with lines like Thank you for this moment and Gratitude is my natural state.",
-      "synthetic": "false"
-    },
-    {
-      "id": "2026-12-10-pm-03",
-      "channel": "pinterest",
-      "type": "pin",
-      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-10-pm-03.jpg",
-      "cover_url": "",
-      "title": "Abundance Affirmations in Six Money Themes: Worth, Receiving, Spending and More",
-      "caption": "Six themes to draw from at random or choose by need: worth, receiving, intentional spending, saving and security, gratitude and generosity. 36 printable money affirmation cards, each with a 30-second TODAY action, plus a 3-6-9 Money Script, a 30-day tracker and 12 phone wallpapers. Light and dark editions in US Letter and A4, plus a tablet edition. A mindset practice, not financial advice or a promise of results.",
-      "tags": "",
-      "link": "https://manifestormind.com/products/money-affirmation-cards-printable-abundance-cards-369-money-script-phone-wallpapers-pdf?utm_source=pinterest&utm_medium=social&utm_campaign=mm005_money&utm_content=2026-12-10-pm-03",
-      "board_id": "232005886993362340",
-      "alt_text": "Six money affirmation cards labeled Worth, Receiving, Intentional Spending, Saving and Security, Gratitude and Generosity.",
-      "synthetic": "false"
-    },
-    {
-      "id": "2026-12-10-pm-04",
-      "channel": "pinterest",
-      "type": "pin",
-      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-10-pm-04.jpg",
-      "cover_url": "",
-      "title": "No-Spend and Savings Trackers: 6 Undated Printable Money Trackers",
-      "caption": "Six undated trackers for no-spend days, savings, payoff and your year at a glance. Money With Intention is a 64-page budget workbook and money mindset journal: money snapshot, spending tracker, simple monthly plan and a 30-day practice. Bonus: 24 Money Scripts, 6 undated trackers and 6 phone wallpapers. Print it (US Letter or A4) or use it on your tablet. A planning tool, not financial advice. A reflection tool, not therapy. If you are in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).",
-      "tags": "",
-      "link": "https://manifestormind.com/products/money-with-intention-budget-planner-workbook-money-mindset-journal-30-day-spending-tracker-pdf?utm_source=pinterest&utm_medium=social&utm_campaign=mm009_mwi&utm_content=2026-12-10-pm-04",
-      "board_id": "232005886993362350",
-      "alt_text": "Six printable money trackers on an espresso background, including no-spend days, savings and payoff trackers.",
-      "synthetic": "false"
-    }
-  ]
+ "date": "2026-12-10",
+ "slot": "pm",
+ "posts": [
+  {
+   "id": "2026-12-11-pm-01",
+   "channel": "youtube",
+   "type": "short",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-11-am-01.mp4",
+   "cover_url": "",
+   "title": "3 journal prompts from your future self (present tense) #shorts",
+   "caption": "01 What does my morning look like now?\n02 What am I no longer worried about?\n03 Who did I become to live this?\nWrite in the present tense, feel it, then let it go.\n\nWant more? Law of Assumption Workbook (60-prompt scripting bank, 21-day plan):\nhttps://manifestormind.com/products/law-of-assumption-workbook-scripting-journal-5-methods-21-day-manifestation-plan-pdf?utm_source=youtube&utm_medium=social&utm_campaign=mm006_loa&utm_content=2026-12-11-pm-01\n\nA reflection practice, not a promise of results.\nMusic: \"Emotional Piano\" by AtlasAudio (Pixabay Content License).",
+   "tags": "journal prompts, manifestation journal, scripting prompts, law of assumption, future self journaling, journaling for beginners, night journaling, manifestation, self improvement",
+   "link": "https://manifestormind.com/products/law-of-assumption-workbook-scripting-journal-5-methods-21-day-manifestation-plan-pdf?utm_source=youtube&utm_medium=social&utm_campaign=mm006_loa&utm_content=2026-12-11-pm-01",
+   "board_id": "",
+   "alt_text": "",
+   "synthetic": "false"
+  },
+  {
+   "id": "2026-12-11-pm-02",
+   "channel": "pinterest",
+   "type": "pin",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-11-pm-02.jpg",
+   "cover_url": "",
+   "title": "5 Scripting Methods for the Law of Assumption (With Templates)",
+   "caption": "Present-tense scripting, the end scene, I am statements and 3-6-9, the evidence log and the doubt reset. A 40-page law of assumption workbook with 5 methods (each with a guide, a worked example and a blank template) and a 21-day plan. Bonus: 12 printable assumption cards, a 60-prompt scripting bank and 10 extra script pages. Printable and tablet PDF, US Letter and A4. A mindset and reflection tool, not a promise of results.",
+   "tags": "",
+   "link": "https://manifestormind.com/products/law-of-assumption-workbook-scripting-journal-5-methods-21-day-manifestation-plan-pdf?utm_source=pinterest&utm_medium=social&utm_campaign=mm006_loa&utm_content=2026-12-11-pm-02",
+   "board_id": "232005886993362335",
+   "alt_text": "A list of five scripting methods, from Present-Tense Scripting to The Doubt Reset, with a guide, a worked example and a blank template below.",
+   "synthetic": "false"
+  },
+  {
+   "id": "2026-12-11-pm-03",
+   "channel": "pinterest",
+   "type": "pin",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-11-pm-03.jpg",
+   "cover_url": "",
+   "title": "Belonging Affirmations: The Replay Is Not the Truth (24 Printable Cards)",
+   "caption": "One card for each day of your practice, for the nights you replay every conversation. Belonging is a 64-page social confidence workbook with calm-in-the-moment tools, conversation starters and a 30-day practice. Bonus: 24 printable Belonging cards, 24 Connection Scripts and 6 phone wallpapers. Print it (US Letter or A4) or use it on your tablet. A reflection tool, not therapy. If you are in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).",
+   "tags": "",
+   "link": "https://manifestormind.com/products/belonging-social-confidence-workbook-loneliness-journal-friendship-worksheets-for-social-anxiety-pdf?utm_source=pinterest&utm_medium=social&utm_campaign=mm010_belonging&utm_content=2026-12-11-pm-03",
+   "board_id": "232005886993362339",
+   "alt_text": "Six cream belonging cards on an espresso background with lines like I belong here and The replay is not the truth.",
+   "synthetic": "false"
+  },
+  {
+   "id": "2026-12-11-pm-04",
+   "channel": "pinterest",
+   "type": "pin",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-11-pm-04.jpg",
+   "cover_url": "",
+   "title": "Human Design Affirmations: I Inform, and I Move Freely (Manifestor)",
+   "caption": "One card for each day of a 30-day experiment with your design. Your Design is a 71-page Human Design workbook: read your own free chart in plain language, with all 5 types, 7 authorities, 12 profiles and a 30-day experiment. Bonus: 24 printable Design cards, 24 Design Scripts and 6 phone wallpapers. Printable and tablet PDF, US Letter and A4. Bring your own free chart. A reflection tool, not therapy. If you are in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).",
+   "tags": "",
+   "link": "https://manifestormind.com/products/human-design-workbook-read-your-human-design-chart-all-5-types-authority-profile-30-day-journal-pdf?utm_source=pinterest&utm_medium=social&utm_campaign=mm011_humandesign&utm_content=2026-12-11-pm-04",
+   "board_id": "232005886993362354",
+   "alt_text": "Six cream Human Design cards on an espresso background with lines like My design is a lens, not a label and I inform, and I move freely.",
+   "synthetic": "false"
+  }
+ ]
 }
