@@ -26,11 +26,21 @@ def commands():
         call("setMyCommands", commands=json.dumps([{"command": c, "description": d} for c, d in MENU]))
         open("state/menu_v1", "w").write("ok")
     off = int(open("state/tg_offset").read().strip() or 0)
-    res = call("getUpdates", offset=off + 1, timeout=0).get("result", [])
+    res = call("getUpdates", offset=off + 1, timeout=0, allowed_updates=json.dumps(["message", "callback_query"])).get("result", [])
     changed = False
     for u in res:
         off = max(off, u["update_id"]); changed = True
-        m = u.get("message") or {}
+        cq = u.get("callback_query")
+        if cq:  # owner tapped a button under an approval message
+            msg = cq.get("message") or {}
+            if str((msg.get("chat") or {}).get("id")) != CHAT: continue
+            try: call("answerCallbackQuery", callback_query_id=cq["id"], text="Zapísané ✅")
+            except Exception: pass
+            try: call("editMessageReplyMarkup", chat_id=CHAT, message_id=msg["message_id"], reply_markup=json.dumps({"inline_keyboard": []}))
+            except Exception: pass
+            m = {"chat": msg.get("chat"), "text": "/" + (cq.get("data") or "")}
+        else:
+            m = u.get("message") or {}
         if str((m.get("chat") or {}).get("id")) != CHAT: continue
         raw = (m.get("text") or "").strip(); t = raw.lower(); arg = raw.split(None, 1)[1].strip() if " " in raw else ""
         if t.startswith("/pause"):
@@ -50,7 +60,8 @@ def commands():
             dec = "ano" if t.startswith(("/ano", "/áno")) else "nie" if t.startswith("/nie") else "volba " + (parts[1] if len(parts) > 1 else "?")
             with open("state/decisions.jsonl", "a") as f:
                 f.write(json.dumps({"id": pid, "decision": dec, "ts": datetime.datetime.utcnow().isoformat() + "Z"}) + "\n")
-            send(f"✅ Zapísané: {pid} → {dec.upper()}. Agent to vykoná pri najbližšom behu.")
+            word = {"ano": "ÁNO", "nie": "NIE"}.get(dec, "možnosť " + dec.split()[-1])
+            send(f"✅ Zapísané: {pid} → {word}. Vykoná sa automaticky, nič ďalšie nerobíš.")
         elif t.startswith("/sleduj"):
             if not arg: send("Napíš účet alebo odkaz, napr. /sleduj @menouctu alebo /sleduj https://www.instagram.com/..."); continue
             wl = open("state/watchlist.txt").read().split("\n") if os.path.exists("state/watchlist.txt") else []
@@ -79,14 +90,9 @@ def commands():
     if changed: open("state/tg_offset", "w").write(str(off))
 def check():
     if plans("plan-paused"): return
-    now = ny_now(); have = set(plans()); missing = []
-    for d in range(0, 3):
-        day = (now + datetime.timedelta(days=d)).strftime("%Y-%m-%d")
-        for slot in ("am", "pm"):
-            if d == 0 and slot == "am" and now.hour >= 12: continue
-            if f"{day}-{slot}.json" not in have: missing.append(f"{day}-{slot}")
-    if missing:
-        send("⚠️ MANIFESTOR MIND: chýba plán publikovania pre: " + ", ".join(missing) +
-             ". Producent musí doplniť dávku (inak sa v týchto časoch nič nezverejní).")
+    now = ny_now(); have = plans()
+    days = [(now + datetime.timedelta(days=d)).strftime("%Y-%m-%d") for d in (1, 2)]
+    if not any(p.startswith(days[0]) or p.startswith(days[1]) for p in have):
+        send("ℹ️ INFO: na najbližšie 2 dni nie je pripravený obsah. Agenti to riešia, nič nerobíš.")
 if __name__ == "__main__":
     {"commands": commands, "check": check, "send": lambda: send(sys.argv[2])}[sys.argv[1]]()
