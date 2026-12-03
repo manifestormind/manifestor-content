@@ -19,7 +19,12 @@ def ny_now():
     return u + datetime.timedelta(hours=-4 if start <= u < end else -5)
 def plans(folder="plan"):
     return sorted(os.path.basename(p) for p in glob.glob(f"{folder}/20*-*.json"))
+MENU = [("status", "stav a najbližšie príspevky"), ("pause", "STOP publikovania"), ("resume", "znova spustiť publikovanie"),
+        ("pomoc", "všetky príkazy"), ("zoznam", "čo sleduje Scout")]
 def commands():
+    if not os.path.exists("state/menu_v1"):
+        call("setMyCommands", commands=json.dumps([{"command": c, "description": d} for c, d in MENU]))
+        open("state/menu_v1", "w").write("ok")
     off = int(open("state/tg_offset").read().strip() or 0)
     res = call("getUpdates", offset=off + 1, timeout=0).get("result", [])
     changed = False
@@ -27,7 +32,7 @@ def commands():
         off = max(off, u["update_id"]); changed = True
         m = u.get("message") or {}
         if str((m.get("chat") or {}).get("id")) != CHAT: continue
-        t = (m.get("text") or "").strip().lower()
+        raw = (m.get("text") or "").strip(); t = raw.lower(); arg = raw.split(None, 1)[1].strip() if " " in raw else ""
         if t.startswith("/pause"):
             for p in plans("plan"): shutil.move(f"plan/{p}", f"plan-paused/{p}")
             send("⏸ Publikovanie POZASTAVENÉ. Naplánované príspevky čakajú. Spustíš ho príkazom /resume.")
@@ -37,7 +42,40 @@ def commands():
         elif t.startswith("/status") or t.startswith("/start"):
             nxt = plans()[:4]; paused = plans("plan-paused")
             send("📊 MANIFESTOR MIND – stav\n" + ("⏸ POZASTAVENÉ\n" if paused else "▶️ beží\n") +
-                 "Najbližšie sloty: " + (", ".join(nxt) if nxt else "žiadne") + "\nPríkazy: /pause /resume /status")
+                 "Najbližšie sloty: " + (", ".join(nxt) if nxt else "žiadne") + "\nVšetky príkazy: /pomoc")
+        elif t.startswith(("/ano", "/áno", "/nie", "/volba", "/voľba")):
+            parts = arg.split()
+            if not parts: send("Napíš aj číslo, napr. /ano A-0001"); continue
+            pid = parts[0].upper()
+            dec = "ano" if t.startswith(("/ano", "/áno")) else "nie" if t.startswith("/nie") else "volba " + (parts[1] if len(parts) > 1 else "?")
+            with open("state/decisions.jsonl", "a") as f:
+                f.write(json.dumps({"id": pid, "decision": dec, "ts": datetime.datetime.utcnow().isoformat() + "Z"}) + "\n")
+            send(f"✅ Zapísané: {pid} → {dec.upper()}. Agent to vykoná pri najbližšom behu.")
+        elif t.startswith("/sleduj"):
+            if not arg: send("Napíš účet alebo odkaz, napr. /sleduj @menouctu alebo /sleduj https://www.instagram.com/..."); continue
+            wl = open("state/watchlist.txt").read().split("\n") if os.path.exists("state/watchlist.txt") else []
+            if arg not in wl: wl.append(arg)
+            open("state/watchlist.txt", "w").write("\n".join(x for x in wl if x.strip()) + "\n")
+            send(f"👁 Scout bude sledovať: {arg}\nZoznam: /zoznam")
+        elif t.startswith("/nesleduj"):
+            wl = [x for x in (open("state/watchlist.txt").read().split("\n") if os.path.exists("state/watchlist.txt") else []) if x.strip() and x != arg]
+            open("state/watchlist.txt", "w").write("\n".join(wl) + ("\n" if wl else ""))
+            send(f"Odstránené zo sledovania: {arg}")
+        elif t.startswith("/zoznam"):
+            wl = [x for x in (open("state/watchlist.txt").read().split("\n") if os.path.exists("state/watchlist.txt") else []) if x.strip()]
+            send("👁 Scout sleduje:\n" + ("\n".join("• " + x for x in wl) if wl else "zatiaľ nič – pridaj /sleduj @ucet"))
+        elif t.startswith("/pomoc") or t.startswith("/help"):
+            send("🤖 MANIFESTOR MIND – príkazy\n"
+                 "/status – stav a najbližšie príspevky\n"
+                 "/pause – STOP: nič sa nezverejní, kým nedáš /resume\n"
+                 "/resume – znova spustí publikovanie\n"
+                 "/ano A-0001 – schváliš návrh\n"
+                 "/nie A-0001 – zamietneš návrh\n"
+                 "/volba Q-0001 2 – vyberieš možnosť 2\n"
+                 "/sleduj @ucet – Scout začne sledovať účet alebo odkaz\n"
+                 "/nesleduj @ucet · /zoznam")
+        else:
+            send("Rozumiem len príkazom. Zoznam: /pomoc")
     if changed: open("state/tg_offset", "w").write(str(off))
 def check():
     if plans("plan-paused"): return
