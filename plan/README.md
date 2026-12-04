@@ -32,3 +32,8 @@ Videos: 9:16 MP4 H.264/AAC, 3–90 s, <5 MB. Pins: 2:3 (1000x1500) PNG/JPG.
 Media hosting: published from a history-less branch (force-pushed per batch) to keep the repo small; old media removed after publishing.
 Rules: media must be public HTTPS (GitHub Pages), video < 5 MB (Make Free file limit), US English, content-rules.md in manifestor-ops.
 Accounts: ONLY Facebook Page "Manifestor Mind", Instagram @manifestor_mind, YouTube Manifestor Mind, Pinterest manifestormind. Never personal profiles.
+
+
+## Classic posts (added 12/04/2026)
+- instagram `image` and facebook `image`: media_url = public JPEG, 1080x1350 (4:5), max 8 MB. caption = full caption.
+- No carousel route yet.
