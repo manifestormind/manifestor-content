@@ -13,7 +13,7 @@ A missing file = nothing to publish in that slot (scenario stops, ~1 credit).
     {
       "id": "2026-12-05-am-01",
       "channel": "instagram",          // instagram | facebook | youtube | pinterest
-      "type": "reel",                  // instagram: reel ; facebook: reel ; youtube: short ; pinterest: pin (only types with a route in Make scenario A)
+      "type": "reel",                  // instagram: reel | image ; facebook: reel | image ; youtube: short ; pinterest: pin (only types with a route in Make scenario A; image = JPEG 1080x1350, routes live since 12/04/2026)
       "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-05-am-01.mp4",
       "cover_url": "",                 // optional (reel cover / video thumbnail)
       "title": "",                     // youtube + pinterest
