@@ -1,3 +1,4 @@
+import re
 """Telegram helper + commands for MANIFESTOR MIND automation (runs in GitHub Actions)."""
 import json, os, sys, glob, shutil, datetime, urllib.request, urllib.parse
 TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]; CHAT = str(os.environ["TELEGRAM_CHAT_ID"]).strip()
@@ -84,9 +85,17 @@ def commands():
                  "/nie A-0001 – zamietneš návrh\n"
                  "/volba Q-0001 2 – vyberieš možnosť 2\n"
                  "/sleduj @ucet – Scout začne sledovať účet alebo odkaz\n"
-                 "/nesleduj @ucet · /zoznam")
+                 "/nesleduj @ucet · /zoznam\n"
+                 "Alebo len pošli odkaz (YouTube, Instagram, GitHub) – Scout ho preskúma a zapojí, čo pomôže")
+        elif re.search(r"https?://", raw):
+            urls = re.findall(r"https?://\S+", raw)
+            note = re.sub(r"https?://\S+", "", raw).strip()
+            with open("state/inbox-links.txt", "a") as f:
+                for u_ in urls:
+                    f.write(f"{datetime.datetime.utcnow().isoformat()}Z\t{u_}\t{note}\n")
+            send(f"📥 Prijaté ({len(urls)}). Scout to dnes preskúma: nástroje, skilly, postupy. Čo nám pomôže, zapojí sám; čo sa týka e-shopu, peňazí alebo účtov, pošle na schválenie.")
         else:
-            send("Rozumiem len príkazom. Zoznam: /pomoc")
+            send("Rozumiem príkazom (/pomoc) alebo mi pošli odkaz z YouTube, Instagramu či GitHubu – Scout ho preskúma.")
     if changed: open("state/tg_offset", "w").write(str(off))
 def check():
     if plans("plan-paused"): return
