@@ -1,23 +1,62 @@
-# Watchlist feed (2026-12-05 20:02 UTC)
+# Watchlist feed (2026-12-05 20:21 UTC)
 
 ## NEW items (not processed yet)
-- [YouTube] Veľká novinka v Claude! A nielen to... 🔥 (AI novinky) | https://www.youtube.com/watch?v=ZihlAvdxz3c | 2026-11-28 | source: https://youtube.com/@zaujalo-ma
-- [YouTube] AI agent od ChatGPT ti sám sleduje byty | https://www.youtube.com/shorts/CJPXSOERF7g | 2026-12-04 | source: https://youtube.com/@kamilaujesky
-- [YouTube] Top AI vychytávka týždňa | https://www.youtube.com/shorts/2ROFlRXJXCE | 2026-12-03 | source: https://youtube.com/@kamilaujesky
-- [YouTube] Informácie od AI nemusia byť fakty | https://www.youtube.com/shorts/pFdyn5tnYwc | 2026-12-01 | source: https://youtube.com/@kamilaujesky
-- [YouTube] Google DeepMind predstavil Genie 4. AI | https://www.youtube.com/shorts/QH2JWFeyPAE | 2026-11-28 | source: https://youtube.com/@kamilaujesky
-- [YouTube] AI novinky: Nvidia, Claude, Neuralink, Google | https://www.youtube.com/watch?v=fwriZTJdB18 | 2026-11-28 | source: https://youtube.com/@kamilaujesky
-- [YouTube] SpaceX Engineer Explains: The New Rules of Building With AI | https://www.youtube.com/watch?v=M7DZS0WnrGA | 2026-12-05 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] Scared to Let AI Make Decisions? Watch This. | https://www.youtube.com/shorts/IexHFMKgfKE | 2026-12-04 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] 39 Essential Claude Code Tricks in Just 17 Minutes | https://www.youtube.com/watch?v=hdFfDdPXRVk | 2026-12-04 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] AI Just Changed the Rules of the Internet. | https://www.youtube.com/watch?v=csuqL67z0iE | 2026-12-03 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] Unfortunately, Never HItting Your Claude Limit is Too Easy | https://www.youtube.com/shorts/sljH_6ptzrI | 2026-12-03 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] My 2027 PLAN to Become KING of AGENTIC Engineering | https://www.youtube.com/watch?v=qZ2tkItN5Us | 2026-11-30 | source: https://www.youtube.com/@indydevdan
-- [YouTube] Agentic RAG runs up a token bill on every question | https://www.youtube.com/shorts/f2s7AwqAd3Y | 2026-12-04 | source: https://www.youtube.com/@ColeMedin
-- [YouTube] Best platform for production RAG across documents, tables, and images | https://www.youtube.com/watch?v=JyM5PgNwF2o | 2026-12-04 | source: https://www.youtube.com/@ColeMedin
-- [YouTube] Your AI Prompts Should Feel a Little Delusional (Apparently) | https://www.youtube.com/watch?v=KNaiEGPfzhc | 2026-12-03 | source: https://www.youtube.com/@ColeMedin
-- [YouTube] How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This) | https://www.youtube.com/watch?v=I2uKGtp57r8 | 2026-11-30 | source: https://www.youtube.com/@ColeMedin
-- [YouTube] Watch My AI Software Factory Ship Your Ideas LIVE | https://www.youtube.com/watch?v=IsWEWB-Ownk | 2026-11-29 | source: https://www.youtube.com/@ColeMedin
+- [YouTube] Get ChatGPT and Codex on your desktophttps://chatgpt.com/download/@ChatGPT #ChatGPT_Partner | https://www.youtube.com/shorts/_gnKuGCk850 | 2026-12-02 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] Unfortunately, Never Hitting Your Claude Limit is Too Easy | https://www.youtube.com/watch?v=H2nWsau3ItE | 2026-12-02 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] How to Get Your Claude Wrapped 2026 | https://www.youtube.com/shorts/A_bVS6B_Ll8 | 2026-12-02 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] An entire outbound campaign with one prompt | https://www.youtube.com/shorts/NtYOoa4MypA | 2026-12-01 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] Higgsfield Co-Founder: Anyone Can Make Money With AI Video | https://www.youtube.com/watch?v=2PfpYZjPAxM | 2026-12-01 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] The Best Defense Against This Wave of AI Attacks: Hack Yourself First (Try This Now) | https://www.youtube.com/watch?v=f1gAilgILeI | 2026-11-26 | source: https://www.youtube.com/@ColeMedin
+- [YouTube] Everything I know about making money with AI (in 30 miutes) | https://www.youtube.com/watch?v=zSJabQaNnK0 | 2026-12-04 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] Everything I know about making money with AI (in 30 miutes) | https://www.youtube.com/watch?v=JOAg9F8bu40 | 2026-12-04 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] 7 Types of AI Agents You Can Build in Claude | https://www.youtube.com/shorts/EvE-V_hPsa8 | 2026-11-30 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] Claude Now Joins Your Google Meet Calls | https://www.youtube.com/shorts/sN8vHTaUYos | 2026-11-30 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] The Most Valuable Claude Code Training You'll Ever Watch | https://www.youtube.com/watch?v=7fQU-3e7zh0 | 2026-11-29 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] Stop paying hundreds of dollars for AI API keys #shorts | https://www.youtube.com/shorts/XLQqi-a0j0c | 2026-12-05 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+- [YouTube] The NEW Claude Apps is Unreal for Custom Software (Master it in 13 mins) | https://www.youtube.com/watch?v=at053oNEsgc | 2026-12-04 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+- [YouTube] This free plugin reverse engineers any viral video #shorts | https://www.youtube.com/shorts/DDYFlad8JG8 | 2026-12-04 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+- [YouTube] This free Claude Code add-on audits your website for you #shorts | https://www.youtube.com/shorts/a-OJvMuEqN8 | 2026-12-03 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+- [YouTube] How to delete what ChatGPT has saved about you #shorts | https://www.youtube.com/shorts/dVDVV5Em_kM | 2026-12-02 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+- [YouTube] This Free Website Replaces 540+ Tools You Pay For | https://www.youtube.com/shorts/NWegUCpgqeA | 2026-12-05 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
+- [YouTube] Amazon just dropped a free 1.1 trillion parameter AI model. | https://www.youtube.com/shorts/YsS06ThiJv0 | 2026-12-03 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
+- [YouTube] Sam Altman’s AGI test just got real | https://www.youtube.com/shorts/8g8HQoS0rRs | 2026-12-03 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
+- [YouTube] Google's new AI tests cancer treatments before they ever reach a lab. | https://www.youtube.com/shorts/zurOo119Gg0 | 2026-12-03 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
+- [YouTube] 7 GitHub Repos That Make Claude INSANE at Motion Graphics & Animations | https://www.youtube.com/watch?v=7Y656bMpANs | 2026-12-02 | source: https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A
+- [YouTube] How to Make Viral Voggle-Style Animations With Claude AI | https://www.youtube.com/watch?v=0TJuMmBFu-g | 2026-11-30 | source: https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A
+- [YouTube] How to Make Your First AI Video Ad with Higgsfield AI (MAGI-2 Tutorial) | https://www.youtube.com/watch?v=e5-t0wzlGfE | 2026-11-28 | source: https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A
+- [YouTube] Claude AI + MAGI-2 Has Changed AI UGC Forever (Full Tutorial) | https://www.youtube.com/watch?v=d25uswjTLis | 2026-11-28 | source: https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A
+- [YouTube] Claude Opus 5.6 Just Got Leaked and It's INSANE | https://www.youtube.com/watch?v=dlKlSKQJOGo | 2026-11-26 | source: https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A
+- [YouTube] 13 Insane GitHub Repos Blowing Up Right Now (i wish someone showed me these sooner) | https://www.youtube.com/watch?v=CFK0hSnvfag | 2026-12-05 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
+- [YouTube] 12 Claude Artifacts You Need To Look At RIGHT NOW (these are INSANE) | https://www.youtube.com/watch?v=KvQvQwjhZUE | 2026-12-04 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
+- [YouTube] 12 Insane GitHub Repos Blowing Up Right Now (i wish someone showed me these sooner) | https://www.youtube.com/watch?v=YgP3sAhxAvE | 2026-12-03 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
+- [YouTube] I Made 100 Claude Agents Build One Website (HOLY SH*T) | https://www.youtube.com/watch?v=F3XY7tqajlM | 2026-12-02 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
+- [YouTube] I Finally Fixed AI Slop (i wish someone showed me this before) | https://www.youtube.com/watch?v=Tm0m4xuVVtc | 2026-12-01 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
+- [YouTube] Best AI Presentation Makers: Turning a PDF into Slides | https://www.youtube.com/watch?v=5ZnBLrxJ45k | 2026-12-01 | source: https://www.youtube.com/channel/UCO66zvpQorlNfs_7hFCfmaw
+- [YouTube] How to Use Google Antigravity Step by Step (It Builds More Than Apps) | https://www.youtube.com/watch?v=stp5ht7GHac | 2026-11-30 | source: https://www.youtube.com/channel/UCO66zvpQorlNfs_7hFCfmaw
+- [YouTube] Super Agent vs 1,000 AI Agents for Marketing Outreach | https://www.youtube.com/watch?v=reasSdkWUuc | 2026-12-03 | source: https://www.youtube.com/channel/UCy2Yg5xKLCqXEIyD1vTRW0w
+- [YouTube] My 55-year-old finance director got an AI shadow | https://www.youtube.com/shorts/lTY0vSh7N-I | 2026-12-01 | source: https://www.youtube.com/channel/UCy2Yg5xKLCqXEIyD1vTRW0w
+- [YouTube] Our AI agent found 360 kg of missing ice cream | https://www.youtube.com/shorts/lMi35NX4_3E | 2026-11-30 | source: https://www.youtube.com/channel/UCy2Yg5xKLCqXEIyD1vTRW0w
+- [YouTube] An AI agent caught the Saturday bug our engineers missed | https://www.youtube.com/shorts/tZDYOTipcig | 2026-11-29 | source: https://www.youtube.com/channel/UCy2Yg5xKLCqXEIyD1vTRW0w
+- [YouTube] $2,000 of SEO writers vs $30 of AI agents | https://www.youtube.com/shorts/YV5ZqKjY4zg | 2026-11-28 | source: https://www.youtube.com/channel/UCy2Yg5xKLCqXEIyD1vTRW0w
+- [YouTube] Inside an 83-year-old submarine | https://www.youtube.com/watch?v=uw9atnMi6oE | 2026-12-03 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
+- [YouTube] A season on the farm with AI | https://www.youtube.com/shorts/v7nvfb1sAMA | 2026-12-01 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
+- [YouTube] How AI is being used in medical research | https://www.youtube.com/watch?v=WPWZ8tqrd3Y | 2026-12-01 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
+- [YouTube] The Claude founders playbook | https://www.youtube.com/shorts/K2IxihMHFZ8 | 2026-11-30 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
+- [YouTube] Why Play Matters More Than Productivity | https://www.youtube.com/shorts/XXQ0UUxUV90 | 2026-12-04 | source: https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ
+- [YouTube] The year AI broke math: 2026 in review | https://www.youtube.com/watch?v=nPVx2GXAG4Y | 2026-12-04 | source: https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ
+- [YouTube] 7 AI Skills You Actually Need | https://www.youtube.com/watch?v=q90cWKfItQU | 2026-12-03 | source: https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ
+- [YouTube] Agent Capability vs Permission | https://www.youtube.com/shorts/z154n4aT5bw | 2026-12-02 | source: https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ
+- [YouTube] Anthropic tests AI's self-control, plus the cyberattacks that weren't | https://www.youtube.com/watch?v=RftbME3RVM4 | 2026-12-02 | source: https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ
+- [YouTube] If You Wasted 2026, Learn This to Make 2027 Epic | https://www.youtube.com/watch?v=VX0TN9d6PnY | 2026-12-05 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] Why Anthropic Is Coming to India? | https://www.youtube.com/shorts/vfr967bsdr0 | 2026-12-04 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] URGENT Warning From US Government 🚨 | https://www.youtube.com/shorts/vss6Q3zRO0g | 2026-12-03 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] Will AI Make Us Less Human? | https://www.youtube.com/shorts/hkcq8o0_3pQ | 2026-12-01 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] Vibecode a TV into a Marketing Dashboard for your Team | https://www.youtube.com/shorts/D9Nk2DD72Do | 2026-12-01 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] AI News: One of the Wildest Weeks of the Year | https://www.youtube.com/watch?v=nWHyXioJVzQ | 2026-12-05 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] This AI Tried to Say the Letter A 100 Times | https://www.youtube.com/shorts/7qbCM2pCfy0 | 2026-12-04 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] We Need to Talk About the AI “Emergency” | https://www.youtube.com/watch?v=yetJtXkN96M | 2026-12-04 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] Google’s AI might change how EVERY company runs | https://www.youtube.com/shorts/2xWJLszSXc0 | 2026-12-03 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] Fans Are Trying to Port GTA 6 to PC With AI | https://www.youtube.com/shorts/7M8ugrWxm2A | 2026-12-03 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
 
 ## Instagram profiles (no free feed – owner sends concrete reel links)
 - https://www.instagram.com/hayderdotdev
@@ -31,3 +70,5 @@
 - https://www.instagram.com/auraguy.ai
 - https://www.instagram.com/nocode.joshua
 - https://www.instagram.com/simplydigital.gr
+- https://www.instagram.com/david_knowsai
+- https://www.instagram.com/aiboostlab
