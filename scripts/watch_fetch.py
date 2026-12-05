@@ -18,8 +18,14 @@ def yt_channel_id(url):
     m = re.search(r"youtube\.com/channel/(UC[\w-]{20,})", url)
     if m: return m.group(1)
     html = get(url.split("?")[0])
-    m = re.search(r'"(?:channelId|externalId)":"(UC[\w-]{20,})"', html) or re.search(r'channel_id=(UC[\w-]{20,})', html)
-    return m.group(1) if m else None
+    # exact owner id first: RSS alternate link / canonical link of the page itself
+    for pat in (r'rel="alternate"[^>]*videos\.xml\?channel_id=(UC[\w-]{20,})',
+                r'rel="canonical"[^>]*youtube\.com/channel/(UC[\w-]{20,})',
+                r'<meta itemprop="(?:identifier|channelId)" content="(UC[\w-]{20,})"',
+                r'"externalId":"(UC[\w-]{20,})"'):
+        m = re.search(pat, html)
+        if m: return m.group(1)
+    return None
 
 def feed_items(xml, ns_entry="{http://www.w3.org/2005/Atom}"):
     root = ET.fromstring(xml)
