@@ -1,0 +1,9 @@
+https://www.youtube.com/watch?v=fwriZTJdB18 | ADOPT | Tidal bans wholly AI music from 12/09/2026 (verified tidal.com) -> music_curator.py now rejects AI-generated tracks; Anthropic study tip (AI repeats a proven process, human checks only final) already = Korektor; Meta Muse/Neuralink/Photoshop news: no fit
+https://www.youtube.com/shorts/2ROFlRXJXCE | SKIP | Claude desktop installable/shareable apps (beta, desktop only) - no use for our cloud pipeline
+https://www.youtube.com/shorts/pFdyn5tnYwc | SKIP | "AI info is not fact" - already our rule (verify every fact against sources)
+https://www.youtube.com/shorts/QH2JWFeyPAE | SKIP | Google Genie 4 world model for gaming - no fit
+https://www.youtube.com/watch?v=rSdl-hvpg_A | SKIP | crypto/market news (zaujalo-ma) - off-brand, no tools; financial content is banned for us
+https://www.youtube.com/watch?v=crKTiO30qLU | SKIP | market news (zaujalo-ma) - off-brand, no tools
+https://www.youtube.com/watch?v=a7o8yX7oFkQ | SKIP | crypto news (zaujalo-ma) - off-brand, no tools
+https://www.youtube.com/watch?v=fsWmrGkBKK4 | SKIP | market news (zaujalo-ma) - off-brand, no tools
+https://www.youtube.com/watch?v=KLCkfjhfZpw | SKIP | crypto news (zaujalo-ma) - off-brand, no tools
