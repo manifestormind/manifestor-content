@@ -11,9 +11,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/watch_fetch.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit feed
         run: |
           git config user.name "manifestor-bot"
           git config user.email "bot@manifestormind.com"
-          git add state/feed-new.md state/feed-seen.txt
-          git diff --cached --quiet || (git commit -m "watch feed" && git push)
+          git add state/
+          git diff --cached --quiet || (git commit -m "watch feed" && git pull --rebase -q && git push)
