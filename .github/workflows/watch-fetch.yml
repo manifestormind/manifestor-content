@@ -13,6 +13,13 @@ jobs:
       - run: python3 scripts/watch_fetch.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Back catalogue (best effort)
+        continue-on-error: true
+        run: |
+          pip install -q yt-dlp
+          python3 scripts/backlog_scan.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit feed
         run: |
           git config user.name "manifestor-bot"
