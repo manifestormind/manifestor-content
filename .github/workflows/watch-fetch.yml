@@ -1,0 +1,19 @@
+name: watch-fetch
+on:
+  schedule:
+    - cron: "11 16 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/watch_fetch.py
+      - name: Commit feed
+        run: |
+          git config user.name "manifestor-bot"
+          git config user.email "bot@manifestormind.com"
+          git add state/feed-new.md state/feed-seen.txt
+          git diff --cached --quiet || (git commit -m "watch feed" && git push)
