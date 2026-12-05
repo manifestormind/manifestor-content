@@ -23,14 +23,21 @@ def main():
         if r.returncode != 0:
             blocked += 1; print("list failed", ch, r.stderr[-200:].replace("\n", " ")); continue
         for line in r.stdout.splitlines():
-            if processed >= MAX_VIDEOS: break
+            if processed + blocked >= MAX_VIDEOS * 2: break
             try: vid, title = line.split("\t", 1)
             except ValueError: continue
             if vid in done or not wf.KEYWORDS.search(title): continue
-            j = run(["yt-dlp", "--skip-download", "--no-warnings", "--print", "%(description)s", f"https://www.youtube.com/watch?v={vid}"], 90)
+            desc = None
+            try:
+                html = wf.get(f"https://www.youtube.com/watch?v={vid}")
+                m = re.search(r'"shortDescription":"((?:[^"\\]|\\.)*)"', html)
+                if m: desc = json.loads('"' + m.group(1) + '"')
+            except Exception:
+                desc = None
+            if desc is None:
+                blocked += 1; continue
             done.add(vid); processed += 1
-            if j.returncode != 0: blocked += 1; continue
-            for o, rp in wf.GH_RE.findall(j.stdout):
+            for o, rp in wf.GH_RE.findall(desc):
                 if o.lower() not in wf.SKIP_OWNERS:
                     gh_links.setdefault(f"{o}/{rp.rstrip('.')}", set()).add(f"https://www.youtube.com/watch?v={vid}")
     open("state/backlog-done.txt", "w").write("\n".join(sorted(done)) + "\n")
