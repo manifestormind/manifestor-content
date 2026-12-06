@@ -7,3 +7,22 @@ https://www.youtube.com/watch?v=crKTiO30qLU | SKIP | market news (zaujalo-ma) - 
 https://www.youtube.com/watch?v=a7o8yX7oFkQ | SKIP | crypto news (zaujalo-ma) - off-brand, no tools
 https://www.youtube.com/watch?v=fsWmrGkBKK4 | SKIP | market news (zaujalo-ma) - off-brand, no tools
 https://www.youtube.com/watch?v=KLCkfjhfZpw | SKIP | crypto news (zaujalo-ma) - off-brand, no tools
+Leonxlnx/earshot | ADOPT | MIT, 6.6k stars, tag v1.0.0, CPU-only SFX rendered in code (output ours, no Content ID) -> producer/assets/sfx whoosh+chime, reel_engine opt-in spec["sfx"], tested on R1 (-13.6 LUFS, TP -1.5, 0 clips)
+blader/humanizer | ADOPT (know-how) | MIT skill on AI-writing tells (from Nate Herk 100+ repos video) -> own producer/caption_lint.py in Korektor step; 8/8 unit cases OK; 58 live plan files 0 HIT
+AgriciDaniel/claude-seo | SKIP | MIT, 35k stars, but runs as Claude Code plugin + headless browser against the site; our cloud shell cannot reach manifestormind.com (proxy allowlist) and site changes need approval anyway; revisit if a site audit is requested
+heygen-com/hyperframes | SKIP (for now) | Apache-2.0, free HTML->MP4 for agents (Node 22 + Chrome); overlaps our working reel_engine; heavy switch with no proven gain; share/Studio features need a HeyGen account
+Nutlope/hallmark | SKIP | MIT web-page design skill; we build no web pages (shop/site untouchable)
+JuneYaooo/rea-video | SKIP | Apache, breaks down downloaded video files; we do not download others' reels (copyright), Scout studies captions/structure only
+Vincentwei1021/video-shotcraft | SKIP | Remotion-based (Remotion licence is not permissive); our ffmpeg/PIL engine covers it
+opencode, pi, tau, Archon, ai-software-factory, magpie, Strata, photocraft, cpython, Filee, manim, pixelfx, lemo-opuscar, openfilm, Wan2.2, LTX-2, pipecat, livekit, moshi, csm, gemini-skills, security-audit-skill, blender-mcp, TV/Mac utilities | SKIP | general coding agents, GPU video models, voice-agent or device tools: no fit for our cloud reels/pins pipeline or non-permissive/needs keys
+https://www.youtube.com/watch?v=HhZdNYI4pJs | ADOPT | Nate Herk "100+ repos": humanizer adopted (above); Scrollcraft = email opt-in lead magnet (account) -> SKIP; hyperframes/apify/playwright/openseo judged above or already have
+https://www.youtube.com/watch?v=7jHXoPGnA4c | SKIP | Hyperframes video skills are behind a Skool sign-up (account); the open repo itself judged above
+https://www.youtube.com/watch?v=HowL0CSxExY | SKIP | "loop engineering" (intent, checker, memory, task, trigger) = exactly our setup (schedules + Korektor + state files); template behind opt-in
+https://www.youtube.com/shorts/sz__v3sr0fs | SKIP | Claude app updates (master session, context card, talk-to artifacts, modes): desktop/app features, no gain for scheduled cloud runs
+https://www.youtube.com/shorts/2ByAPWTfFIQ | SKIP | agency "sell a consumable service" math; income-claim content, not our model
+https://www.youtube.com/shorts/RFMSIrqu9zc | SKIP (title) | ChatGPT Dot toy test, no tool for us
+https://www.youtube.com/shorts/Vx8NdXPGOvo | SKIP (title) | brain-chip news, no tool
+https://www.youtube.com/shorts/zXMKrbXx77U | SKIP (title) | vibe-coded app security; we run no app
+https://www.youtube.com/shorts/ZlUt8FD-G9I | SKIP (title) | voice agents (also spxFUe6mCTw, -cYYlhQEg8Q, MOhOTv1oG6o, yB_OegSxL2Q): we have no voice product
+https://www.youtube.com/watch?v=qwEm1MXpD2Q | SKIP (title) | creator Q&A on monetization, no tool
+https://www.youtube.com/watch?v=ErQldv6Ppoo | SKIP (title) | "$1,000 with Claude" income-claim content (also iIhD4juX2VA, tng6Yq0Y2Ig, xs46hQ4d7SA): off-brand, no tool
