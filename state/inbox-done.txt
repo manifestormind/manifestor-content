@@ -26,3 +26,20 @@ https://www.youtube.com/shorts/zXMKrbXx77U | SKIP (title) | vibe-coded app secur
 https://www.youtube.com/shorts/ZlUt8FD-G9I | SKIP (title) | voice agents (also spxFUe6mCTw, -cYYlhQEg8Q, MOhOTv1oG6o, yB_OegSxL2Q): we have no voice product
 https://www.youtube.com/watch?v=qwEm1MXpD2Q | SKIP (title) | creator Q&A on monetization, no tool
 https://www.youtube.com/watch?v=ErQldv6Ppoo | SKIP (title) | "$1,000 with Claude" income-claim content (also iIhD4juX2VA, tng6Yq0Y2Ig, xs46hQ4d7SA): off-brand, no tool
+4evy/pared, ARahim3/DigUp, Droid-Deck/DroidDeck, Gathin23/cleanyourtv, Louis-CFM/coucou, omlahore/RemoveMacAI, simbasjungles/free-my-tv | SKIP | Mac/TV/Android/desktop utilities, nothing for a cloud reels/pins pipeline
+ahujasid/mcp-for-blender, pmndrs/react-three-rapier | SKIP | 3D tooling (Blender is GPL, needs desktop app); our reels are 2D brand motion
+disler/durable-pi, disler/fusion-harness, disler/pi-durable-news-agent, disler/self-compact-pi-agent, disler/ten-levels-of-jev, dynamous-community/archon-software-factory, alejandro-ao/duobench, vadymhimself/superagent-vs-multiagent-benchmark- | SKIP | coding-agent harnesses/benchmarks; our scheduled Claude sessions + GitHub Actions already cover this
+google-gemini/gemini-live-api-examples, pipecat-ai/pipecat-examples | SKIP | voice-agent examples (no licence / needs Gemini key); no voice product
+librosa/librosa | SKIP (already used) | ISC, already in producer music checks
+https://www.youtube.com/watch?v=XUzUf_HCgvk | ADOPT | skill-eval method (should-trigger + negative controls, grow cases with every miss) -> producer/test_caption_lint.py + 16 cases, 16/16 pass
+https://www.youtube.com/watch?v=_EoL9DN3Bx8 | ADOPT | outlier method (posts >=3x account median, copy the format not the words; formats expire) -> RUNBOOK Scout step 2c
+https://www.youtube.com/shorts/LG2SBYv3iD8 | APPROVAL A-0007 | Search Console now shows AI-search clicks (from 12/01/2026); free, needs owner's Google login + domain verification
+https://www.youtube.com/watch?v=Gzwe5lgFwMw | SKIP | Duncan Rogoff "Anthropic engineers": method (loop in code, agent only judges) already how our scripts + Korektor work; resources behind paid Skool
+https://www.youtube.com/watch?v=cSZlKTpLZWw | SKIP | AI filmmaker/agency podcast, opt-in funnels, no tool
+https://www.youtube.com/watch?v=UpgjdQJShWg | SKIP | RoboNuggets daily skills (calibrate, onboard) behind Skool; same as our runbook self-healing + state files
+https://www.youtube.com/watch?v=Dy70TSGnQz8 | SKIP | 9 repos: anthropics/skills, playwright, firecrawl already have; remotion non-permissive; figma/blender/context7/superpowers/wshobson-agents add nothing to reels/pins
+https://www.youtube.com/watch?v=GwtsgiUnoek | SKIP (title) | "Black Falcon" AI video model ranking; paid AI footage, against our licensed-media rule
+https://www.youtube.com/shorts/j1heRPzCqW0 | SKIP (title) | Claude desktop app feature, no gain for cloud runs
+https://www.youtube.com/shorts/NxhqTNo_nc8 | SKIP (title) | Gemini live translation, US-only English content
+https://www.youtube.com/shorts/hB5sq4QV6NA, https://www.youtube.com/shorts/-JvzhXYqjaY, https://www.youtube.com/watch?v=NiFJ-ooQJIo, https://www.youtube.com/watch?v=3dJmsVhBd28, https://www.youtube.com/shorts/9HhUKEDurlc | SKIP (title) | AI news/hardware/games, no tool
+https://www.youtube.com/shorts/4YY7JWKwFzc, https://www.youtube.com/shorts/L-vMIFI-GyI, https://www.youtube.com/shorts/bjdJ51vWMR0, https://www.youtube.com/watch?v=fEq_UxAnMVg, https://www.youtube.com/shorts/b49XLlqNyhE | SKIP (title) | startup ideas/jobs/voice AI/selling AI, no tool
