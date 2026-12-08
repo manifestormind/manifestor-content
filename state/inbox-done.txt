@@ -43,3 +43,17 @@ https://www.youtube.com/shorts/j1heRPzCqW0 | SKIP (title) | Claude desktop app f
 https://www.youtube.com/shorts/NxhqTNo_nc8 | SKIP (title) | Gemini live translation, US-only English content
 https://www.youtube.com/shorts/hB5sq4QV6NA, https://www.youtube.com/shorts/-JvzhXYqjaY, https://www.youtube.com/watch?v=NiFJ-ooQJIo, https://www.youtube.com/watch?v=3dJmsVhBd28, https://www.youtube.com/shorts/9HhUKEDurlc | SKIP (title) | AI news/hardware/games, no tool
 https://www.youtube.com/shorts/4YY7JWKwFzc, https://www.youtube.com/shorts/L-vMIFI-GyI, https://www.youtube.com/shorts/bjdJ51vWMR0, https://www.youtube.com/watch?v=fEq_UxAnMVg, https://www.youtube.com/shorts/b49XLlqNyhE | SKIP (title) | startup ideas/jobs/voice AI/selling AI, no tool
+DannyMac180/skills | SKIP | MIT; slop-editor/cold-read/-10% cut already covered by Korektor + independent audit + caption_lint; rest is coding/Codex meta-skills
+coleam00/skills | SKIP | MIT; PIV coding loop, worktrees, ablate-ai-layer: software-dev skills, our pipeline is scripts + runbook; edit-video is for talking-head footage (we have none)
+matt-j-penny/motion-graphics, matt-j-penny/free-b-roll, matt-j-penny/storyboard, matt-j-penny/rough-cut | SKIP | no licence (all rights reserved); free-b-roll needs Pexels/Unsplash keys; Pixabay + code motion already cover it
+getopenscreen/openscreen, bilawalsidhu/gods-eye-view, ben-z/findphone, WangWilly/gaze-correction-cam, alejandro-ao/skills | SKIP | desktop screen recorder / satellite sim / macOS BT / webcam tool / no licence: no fit
+https://www.youtube.com/watch?v=nbNDYisQz1s | SKIP | UI design skills (taste-skill, Skills UI, awwwards) for websites; we may not touch the website and pins use our brandkit
+https://www.youtube.com/watch?v=2umZuQyJSLA | SKIP | Matt Penny "Videro" editor + interview skill behind paid Mastermind
+https://www.youtube.com/watch?v=-K91f75tYjU | SKIP | Claude Code harness audit + coleam00 ablate skill: coding-agent setup; SonarQube needs account
+https://www.youtube.com/shorts/9odJdKDb1d8 | SKIP | ECC (affaan-m/ECC, MIT, 72 agents/328 skills) coding dev-team harness; heavy, no gain for reels/pins
+https://www.youtube.com/watch?v=kilkq8btxh8 | SKIP | Higgsfield MCP "Editing Room": paid AI footage + account, against licensed-media rule
+https://www.youtube.com/watch?v=rL5tw6h78zo | SKIP | REA (morluto/rea, MIT) binary/app reverse engineering; no use, legal risk
+https://www.youtube.com/watch?v=9hetShMMp2s | SKIP | Claude Code desktop mods; resources behind Skool, no gain for cloud runs
+https://www.youtube.com/watch?v=nRXHWckVxoM | SKIP | "Roast Room" advisors skill behind Skool; independent audit already does this
+https://www.youtube.com/shorts/No8_3LLhmrw, https://www.youtube.com/shorts/zU1Jj4CXuoA, https://www.youtube.com/shorts/3C2Rcd8ZNd0, https://www.youtube.com/watch?v=BNBex2O6hG4, https://www.youtube.com/shorts/0QkfjHzTGRc, https://www.youtube.com/watch?v=M9Yy1dAZEOY | SKIP (title) | robots/AI TV/encryption/AI-skills hype/CV credentials/uncensored models: no tool
+method: Parallel web_fetch on YouTube URLs | ADOPT | returns description links + transcript excerpts free (0 Firecrawl credits); tested on 8 videos today -> RUNBOOK 4b step 1
