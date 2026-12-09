@@ -1,37 +1,38 @@
-# Watchlist feed (2026-12-08 17:17 UTC)
+# Watchlist feed (2026-12-09 17:37 UTC)
 
 ## NEW items (not processed yet)
-- [YouTube] Natočil som reálne video: AI mi k nemu vytvorila ďalšie uhly! 🔥 | https://www.youtube.com/watch?v=kilkq8btxh8 | 2026-12-08 | source: https://youtube.com/@zaujalo-ma
-- [YouTube] AI používaj zámerne, nie čo najviac: štúdia na 2 000 ľuďoch | https://www.youtube.com/shorts/us7xC-opH9c | 2026-12-08 | source: https://youtube.com/@kamilaujesky
-- [YouTube] AI televízia len pre teba: Google chcel tvoj avatar a hlas | https://www.youtube.com/shorts/zU1Jj4CXuoA | 2026-12-08 | source: https://youtube.com/@kamilaujesky
-- [YouTube] The 10 AI Skills That Will Create Millionaires in 2027 | https://www.youtube.com/watch?v=BNBex2O6hG4 | 2026-12-08 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] Claude Has Outgrown Your Claude Code Setup (Fix This Now) | https://www.youtube.com/watch?v=-K91f75tYjU | 2026-12-07 | source: https://www.youtube.com/@ColeMedin
-- [YouTube] 12 Claude Projects You Need to See to Believe (with prompts) | https://www.youtube.com/watch?v=XGyc4Q7wAVE | 2026-12-08 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
-- [YouTube] An Anthropic hackathon winner just gave away his Claude Code setup. | https://www.youtube.com/shorts/9odJdKDb1d8 | 2026-12-08 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
-- [YouTube] 7 Claude Skills That Fix AI Slop in UI Designs Forever (i wish someone showed me this before) | https://www.youtube.com/watch?v=nbNDYisQz1s | 2026-12-07 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
-- [YouTube] New AI Video Model Happy Wan (The Test Seedance 2.5 Can't Run) | https://www.youtube.com/watch?v=GU2fVpoCTKQ | 2026-12-08 | source: https://www.youtube.com/channel/UCO66zvpQorlNfs_7hFCfmaw
-- [YouTube] How Scarlet Edited My Video From Spoken Notes | https://www.youtube.com/shorts/gv5jE511B9o | 2026-12-08 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] XPENG Wants to Build a Humanoid Robot Every 2.5 Minutes | https://www.youtube.com/shorts/No8_3LLhmrw | 2026-12-07 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] Dominate Content through Scale | https://www.youtube.com/shorts/b-KMSH-P6RM | 2026-12-08 | source: https://youtube.com/@gregisenberg
-- [YouTube] Open Source + AI is Creating Millionaires | https://www.youtube.com/watch?v=MVUWsJIktdA | 2026-11-30 | source: https://youtube.com/@gregisenberg
-- [YouTube] AI Made This ENTIRE Video (Full Breakdown) | https://www.youtube.com/watch?v=O0isszWPBqM | 2026-12-06 | source: https://www.youtube.com/channel/UCZ2UamYbfBiUJN6zABwOQtg
-- [YouTube] 10 Github Repos To 10x Your AI Video Editing | https://www.youtube.com/watch?v=zFlbP6Joh2k | 2026-12-03 | source: https://www.youtube.com/channel/UCZ2UamYbfBiUJN6zABwOQtg
-- [YouTube] This AI Workflow Got Me 30,000 YouTube Subscribers | https://www.youtube.com/watch?v=2umZuQyJSLA | 2026-12-01 | source: https://www.youtube.com/channel/UCZ2UamYbfBiUJN6zABwOQtg
-- [YouTube] Cohere Transcribe 2: Free Speech-to-Text You Can Run Yourself | https://www.youtube.com/shorts/nbetX6oSHc8 | 2026-12-08 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] This Free Skill Turns a Messy Folder Into an AI Agent Workspace | https://www.youtube.com/shorts/gr6_JIpAD_o | 2026-12-08 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Encryption Weak Spots: How Your Browser's Second Lock Works | https://www.youtube.com/shorts/3C2Rcd8ZNd0 | 2026-12-07 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] 7,983 Stars in One Week: The GitHub Repos Blowing Up | https://www.youtube.com/watch?v=SRDkKg_Lneo | 2026-12-07 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Can Your ChatGPT Dot Pay For Itself? | https://www.youtube.com/shorts/IY5k4MkjRpA | 2026-12-07 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Google's New Way Of Designing With AI Is Actually Insane | https://www.youtube.com/watch?v=X1M1ceOcGjs | 2026-12-08 | source: https://www.youtube.com/channel/UCelfWQr9sXVMTvBzviPGlFw
-- [YouTube] Cursor Engineer's Fastest Growing Repo Is The Best Claude Code System | https://www.youtube.com/watch?v=NAcXnV03r_w | 2026-12-06 | source: https://www.youtube.com/channel/UCelfWQr9sXVMTvBzviPGlFw
-- [YouTube] This Is The Only Claude Code Tutorial You Ever Need | https://www.youtube.com/watch?v=Cm-aOd5qSyY | 2026-12-04 | source: https://www.youtube.com/channel/UCelfWQr9sXVMTvBzviPGlFw
-- [YouTube] Stripe’s Designer Revealed How To Actually Design Using Claude Code | https://www.youtube.com/watch?v=lF2SJeaDHFI | 2026-12-02 | source: https://www.youtube.com/channel/UCelfWQr9sXVMTvBzviPGlFw
-- [YouTube] Anthropic Says You Don't Need Agents Anymore (Do This Now) | https://www.youtube.com/watch?v=c23zV72oegc | 2026-11-29 | source: https://www.youtube.com/channel/UCelfWQr9sXVMTvBzviPGlFw
-- [YouTube] Uncensored Al Is More Powerful Than You Think... (Run It Now) | https://www.youtube.com/watch?v=M9Yy1dAZEOY | 2026-12-07 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] Turn Any Instagram into a Website with Codex | https://www.youtube.com/shorts/Gnik3EDweWs | 2026-12-06 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] How to Use Claude AI in 8 Hours (One Project Guide) | https://www.youtube.com/shorts/cwUZ5OxP_lY | 2026-12-05 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] 3 Claude Skills Nobody Uses | https://www.youtube.com/shorts/8EKnp02E-LU | 2026-12-05 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] 3 AI Credentials for your CV | https://www.youtube.com/shorts/0QkfjHzTGRc | 2026-12-04 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] Testoval som HappyWan: Nový kráľ AI videí zničil Seedance 2.5! | https://www.youtube.com/watch?v=wRyvNElHuT8 | 2026-12-09 | source: https://youtube.com/@zaujalo-ma
+- [YouTube] AI od Anthropicu počká: tréning nového modelu až v januári | https://www.youtube.com/shorts/oZ42aRnIyGk | 2026-12-09 | source: https://youtube.com/@kamilaujesky
+- [YouTube] AI v Photoshope: New York Times varuje fotografov | https://www.youtube.com/shorts/-zA89TW-BCQ | 2026-12-09 | source: https://youtube.com/@kamilaujesky
+- [YouTube] AI agent v ChatGPT nakúpi za teba, ty len schváliš | https://www.youtube.com/shorts/xMfLRea62Ps | 2026-12-08 | source: https://youtube.com/@kamilaujesky
+- [YouTube] Claude's New Rules of How to ACTUALLY Prompt it | https://www.youtube.com/shorts/epWzsTTrEBQ | 2026-12-09 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] Claude Just Released the New Rules of How to Prompt it | https://www.youtube.com/watch?v=QvQciQvf9Zo | 2026-12-09 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] Nano Banana 3 Just Changed Claude Web Design Forever | https://www.youtube.com/watch?v=7DuqiSJj5kA | 2026-12-09 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] Nano Banana 3 is a Huge Upgrade | https://www.youtube.com/shorts/P9YaRyvQHt0 | 2026-12-08 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] Build Agents That Work On Their Own | https://www.youtube.com/shorts/AWKnQEPqkmk | 2026-12-08 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] Claude is now on Apple Watch #shorts | https://www.youtube.com/shorts/OmLGzzb2PAE | 2026-12-09 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+- [YouTube] Gemini Tasks keeps working for you while you sleep #shorts | https://www.youtube.com/shorts/jV9oaFie0J4 | 2026-12-09 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+- [YouTube] 13 free Claude skills that script your Instagram reels #shorts | https://www.youtube.com/shorts/VbAJFIyf81Y | 2026-12-08 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+- [YouTube] Nano Banana 3 is insane 🤯 | https://www.youtube.com/shorts/gKb4mZVGmoY | 2026-12-09 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
+- [YouTube] Claude + Fish Audio = INSANE Educational Videos (Full Tutorial) | https://www.youtube.com/watch?v=vmFQHofxNIY | 2026-12-09 | source: https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A
+- [YouTube] So AI just BROKE Video Editing... Let's talk about it. | https://www.youtube.com/watch?v=FKAAgghZliI | 2026-12-09 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] How to find viral formats before anyone else | https://www.youtube.com/shorts/nlhoFF8JOZQ | 2026-12-09 | source: https://youtube.com/@gregisenberg
+- [YouTube] The secret to going viral in any niche | https://www.youtube.com/shorts/QW-r_A0oss4 | 2026-12-09 | source: https://youtube.com/@gregisenberg
+- [YouTube] Organic Media vs Paid Ads | https://www.youtube.com/shorts/lHL3yc7liNQ | 2026-12-09 | source: https://youtube.com/@gregisenberg
+- [YouTube] How to scale creator programs | https://www.youtube.com/shorts/Xiz47XgrRCU | 2026-12-08 | source: https://youtube.com/@gregisenberg
+- [YouTube] Take a proven format to a new niche | https://www.youtube.com/shorts/VdBshOWDRFc | 2026-12-08 | source: https://youtube.com/@gregisenberg
+- [YouTube] 4 New Claude AI Side Hustles That Can Pay a Full-Time Income (Start Before 2027) | https://www.youtube.com/watch?v=VhfwLAu_FWM | 2026-12-09 | source: https://youtube.com/@patrickdang
+- [YouTube] AI Filmmaking Just Changed Forever! | https://www.youtube.com/watch?v=_5810CwwMfg | 2026-12-09 | source: https://www.youtube.com/channel/UCZ2UamYbfBiUJN6zABwOQtg
+- [YouTube] Google's Nano Banana 3 Splits Any Image Into Layers | https://www.youtube.com/shorts/daNwuB6GtIE | 2026-12-09 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Sculta: The 3D Engine for AI Agents That Says No | https://www.youtube.com/shorts/onar7_X5CP0 | 2026-12-09 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Claude's Auto Setting: How It Picks Haiku, Sonnet or Opus | https://www.youtube.com/shorts/Mubb0VrUb_k | 2026-12-08 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Did Claude Just Prove the Riemann Hypothesis? | https://www.youtube.com/watch?v=egusCjDobCU | 2026-12-08 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] This GitHub Repo Checks Your App Before App Review | https://www.youtube.com/shorts/c1iQGILrEYw | 2026-12-07 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Turn Any Website into Your Own with AI | https://www.youtube.com/shorts/Y2Fb90BjyoQ | 2026-12-09 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] Claude Video Just Got 10X Better (HappyWan) | https://www.youtube.com/watch?v=F1Ou8TWfa_8 | 2026-12-08 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] Codex Can Actually See & Test Your App | https://www.youtube.com/shorts/JbXXA7Fv22w | 2026-12-03 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] APInex is now offering an AI API Key for Completely Free with generous limits | https://www.youtube.com/shorts/WQ9OW38-5p4 | 2026-12-01 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] Claude Code is now UNCENSORED: Here’s how… | https://www.youtube.com/shorts/Oz-9ogIyOYI | 2026-12-01 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
 
 ## Instagram profiles (no free feed – owner sends concrete reel links)
 - https://www.instagram.com/hayderdotdev
