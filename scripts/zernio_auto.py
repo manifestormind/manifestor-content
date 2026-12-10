@@ -59,8 +59,9 @@ def pick(acc, caption, used):
         random.shuffle(top); cands += top
     return cands, heavy
 
-def caption(p):
-    return p["caption"] + ("\n\n" + p["link"] if p.get("link") else "")
+def caption(p, ch):
+    # Instagram: no raw link (not clickable there; "link in bio" lives in the caption text). Facebook: link appended.
+    return p["caption"] + ("\n\n" + p["link"] if p.get("link") and ch == "facebook" else "")
 
 def media(p):
     if p.get("type") == "reel": return [{"type": "video", "url": p["media_url"]}]
@@ -107,11 +108,15 @@ def schedule():
                         aid = str(c.get("audioId") or c.get("audio_id") or c.get("id"))
                         title = f'{c.get("title")} - {c.get("displayArtist") or c.get("display_artist")}'
                         d2["audioConfiguration"] = {"audioId": aid, "audioVolume": 70 if heavy else 85, "videoVolume": 0}
-                    res = call("POST", "/posts", {"content": caption(p), "mediaItems": media(p),
+                    res = call("POST", "/posts", {"content": caption(p, ch), "mediaItems": media(p),
                         "platforms": [{"platform": ch, "accountId": acc[ch], **({"platformSpecificData": d2} if d2 else {})}],
                         "scheduledFor": at, "timezone": TZ})
                     if "_error" not in res: break
+                    if res["_error"] >= 500: break   # unclear: the post may exist already – never retry (double post)
                     print("retry", p["id"], res["_error"], res["_body"][:160])
+                if "_error" in res and res["_error"] >= 500:
+                    done[p["id"]] = {"zernio": None, "unsure": res["_error"]}; save("state/zernio-done.json", done)
+                    print("unsure, not retried:", p["id"]); continue
                 if "_error" in res:
                     tg(f"⚠️ {ch} {p['id']} sa nepodarilo naplánovať (skúsim pri ďalšom behu)."); continue
                 done[p["id"]] = {"zernio": (res.get("post") or res).get("_id"), "at": at, **({"audio": aid} if aid else {})}
