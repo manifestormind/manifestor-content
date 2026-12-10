@@ -69,6 +69,7 @@ def unsure(done, p, res):
 def publish():
     if glob.glob("plan-paused/20*.json"): print("paused"); return
     done = load("state/zernio-done.json", {}); used = load("state/used-audio.json", {}); acc = accounts()
+    sent = set()  # one post per channel and run, so posts are spread over the 6 daily runs
     for f in due_files():
         for p in json.load(open(f))["posts"]:
             if p["id"] in done or p.get("channel") in sent: continue
