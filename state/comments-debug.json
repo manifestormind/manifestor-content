@@ -1,0 +1,34 @@
+{
+ "row_keys": [
+  "id",
+  "accountId",
+  "accountUsername",
+  "platform",
+  "content",
+  "createdTime",
+  "permalink",
+  "picture",
+  "commentCount",
+  "likeCount"
+ ],
+ "row_sample": {
+  "id": "1388556527676541_122121377247512983",
+  "accountId": "6b1adadc81ce892bad3342fc",
+  "accountUsername": "Manifestor Mind",
+  "platform": "facebook",
+  "content": "A line for the moments you feel behind.\n\nBreathe out slowly, read it twice and get back to your own day.\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools:\nhttps://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-10-am-classic-01-fb\n\n#affirmations #lawofattraction #trusttheprocess #manifestation #manifestormind",
+  "createdTime": "2026-12-10T16:31:58.000Z",
+  "permalink": "https://www.facebook.com/122121381483512983/posts/122121377247512983",
+  "picture": "https://scontent-lhr6-2.xx.fbcdn.net/v/t39.30808-6/936173486_122121377211512983_1429207207588747518_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5fkbsM96VLEQ7kNvwHh0oKW&_nc_oc=Adq2wYfFuO1YqS3YI2oq6CFPBoWmCbsk8dj_XuOY8XHleO4hKjC5svgyf-HkiDcUzIA&_nc_zt=23&_nc_ht=scontent-lhr6-2.xx&edm=AKK4YLsEAAAA&_nc_gid=I8lkx414UvkBQuIvUuURgw&_nc_tpa=Q5bMBQKLmGy7uTxeDK89OrK83cF19c2diO5WQ-ZQUv-Ra16ZkVEpmGbeLvmzqq2-TNs4_MmhHXjq4UJ3&oh=00_AQVaTB2KQyleA0Pa9You_MA8pQK_v9E8vvyVpEQE9LUYzQ&oe=6B20BBCC",
+  "commentCount": 0,
+  "likeCount": 0
+ },
+ "c_keys": [
+  "status",
+  "comments",
+  "pagination",
+  "post",
+  "meta"
+ ],
+ "comment_keys": "{'status': 'success', 'comments': [], 'pagination': {'hasMore': False}, 'post': {'id': '1388556527676541_122121377247512983', 'permalink': 'https://www.facebook.com/122121381483512983/posts/122121377247512983', 'text': 'A line for the moments you feel behind.\\n\\nBreathe out slowly, read it twice and"
+}
