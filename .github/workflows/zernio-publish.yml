@@ -1,0 +1,15 @@
+name: zernio-publish
+on:
+  workflow_dispatch:
+    inputs:
+      plan: {default: "plan/2026-12-13-pm.json"}
+      post_id: {default: "2026-12-13-pm-t1-ig"}
+      audio_id: {default: "1020993105834965"}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/zernio_publish_reel.py "${{ inputs.plan }}" "${{ inputs.post_id }}" "${{ inputs.audio_id }}"
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
