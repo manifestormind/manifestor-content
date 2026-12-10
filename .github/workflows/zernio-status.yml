@@ -1,0 +1,13 @@
+name: zernio-status
+on:
+  workflow_dispatch:
+    inputs:
+      post: {default: "6b1ab6416b65b17d35ae9b90"}
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/zernio_status.py "${{ inputs.post }}"
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
