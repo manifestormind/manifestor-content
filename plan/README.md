@@ -37,3 +37,6 @@ Accounts: ONLY Facebook Page "Manifestor Mind", Instagram @manifestor_mind, YouT
 ## Classic posts (added 12/04/2026)
 - instagram `image` and facebook `image`: media_url = public JPEG, 1080x1350 (4:5), max 8 MB. caption = full caption.
 - No carousel route yet.
+
+
+CAROUSEL (12/10/2026, Instagram + Facebook via Zernio): `"type": "carousel"`, `"media_urls": [up to 10 image URLs in order]`, `"media_url"` = first slide (cover). 1080x1350 JPEG each.

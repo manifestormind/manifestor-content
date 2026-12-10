@@ -52,7 +52,7 @@ def accounts():
 def post_fb(acc, p):
     psd = {"contentType": "reel", "title": (p.get("title") or "")[:90]} if p.get("type") == "reel" else {}
     body = {"content": p["caption"] + ("\n\n" + p["link"] if p.get("link") and p["link"] not in p["caption"] else ""),
-            "mediaItems": [{"type": "video" if p.get("type") == "reel" else "image", "url": p["media_url"]}],
+            "mediaItems": ([{"type": "video", "url": p["media_url"]}] if p.get("type") == "reel" else [{"type": "image", "url": u} for u in (p.get("media_urls") or [p["media_url"]])][:10]),
             "platforms": [{"platform": "facebook", "accountId": acc, **({"platformSpecificData": psd} if psd else {})}], "publishNow": True}
     return call("POST", "/posts", body)
 SLOT_OPENS = {"am": 7, "pm": 17}  # earliest New York hour a slot may go out
@@ -81,7 +81,7 @@ def publish():
                 done[p["id"]] = {"zernio": (res.get("post") or res).get("_id")}; save("state/zernio-done.json", done); continue
             if p.get("type") != "reel":
                 res = call("POST", "/posts", {"content": p["caption"],  # no raw link: not clickable on Instagram
-                    "mediaItems": [{"type": "image", "url": p["media_url"]}],
+                    "mediaItems": [{"type": "image", "url": u} for u in (p.get("media_urls") or [p["media_url"]])][:10],
                     "platforms": [{"platform": "instagram", "accountId": acc["instagram"]}], "publishNow": True})
                 if unsure(done, p, res): continue
                 if "_error" in res: print("ig img fail", res["_error"], res["_body"][:200]); tg(f"⚠️ IG obrázok {p['id']} sa nepodarilo zverejniť (skúsim pri ďalšom behu)."); continue
