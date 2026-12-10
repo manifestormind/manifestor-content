@@ -1,0 +1,18 @@
+name: ig-metrics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "20 4 * * *"
+concurrency: zernio-auto
+jobs:
+  m:
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/zernio_metrics.py
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+      - run: |
+          git config user.name "manifestor-bot"; git config user.email "bot@users.noreply.github.com"
+          git add state; git diff --cached --quiet || (git commit -qm "ig-metrics" && git pull -q --rebase && git push -q)

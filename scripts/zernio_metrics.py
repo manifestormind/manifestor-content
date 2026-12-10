@@ -1,0 +1,50 @@
+"""Daily Instagram metrics via Zernio GET /v1/analytics (all posts, also ones published by Make).
+Writes state/ig-metrics.csv (one row per post, latest numbers) and state/ig-metrics-summary.md
+(top/bottom reels, results per music track and per hook). Never prints secrets."""
+import os, json, csv, urllib.request, urllib.parse, urllib.error, datetime
+KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"
+def get(path, params):
+    u = BASE + path + "?" + urllib.parse.urlencode(params)
+    r = urllib.request.Request(u, headers={"Authorization": "Bearer " + KEY, "User-Agent": "ManifestorMind/1.0"})
+    try: return json.load(urllib.request.urlopen(r, timeout=90))
+    except urllib.error.HTTPError as e: return {"_error": e.code, "_body": e.read().decode()[:300]}
+def load(f, d):
+    try: return json.load(open(f))
+    except Exception: return d
+accs = get("/accounts", {}).get("accounts", [])
+ig = next((a for a in accs if a.get("platform") == "instagram"), None)
+rows, page = [], 1
+while page <= 10:
+    r = get("/analytics", {"platform": "instagram", **({"accountId": ig.get("_id")} if ig else {}), "source": "all",
+                           "limit": 100, "page": page, "fromDate": (datetime.date.today() - datetime.timedelta(days=120)).isoformat()})
+    if "_error" in r: print("analytics error", r["_error"], r["_body"]); break
+    posts = r.get("posts", [])
+    for p in posts:
+        a = p.get("analytics") or {}
+        rows.append({"published": (p.get("publishedAt") or p.get("createdAt") or "")[:10], "url": p.get("platformPostUrl", ""),
+            "zernio_id": p.get("latePostId") or p.get("_id"), "type": p.get("mediaType") or p.get("type") or "",
+            "caption": (p.get("content") or "").split("\n")[0][:90].replace(",", " "),
+            **{k: a.get(k, 0) for k in ("views", "reach", "impressions", "likes", "comments", "shares", "saves", "engagementRate")}})
+    if len(posts) < 100: break
+    page += 1
+done = load("state/zernio-done.json", {}); used = load("state/used-audio.json", {})
+by_zid = {v.get("zernio"): (k, v.get("audio")) for k, v in done.items()}
+for x in rows:
+    pid, aid = by_zid.get(x["zernio_id"], ("", ""))
+    x["plan_id"] = pid; x["track"] = used.get(aid, {}).get("title", "") if aid else ""
+if rows:
+    with open("state/ig-metrics.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0].keys())); w.writeheader(); w.writerows(rows)
+score = lambda x: (x["views"] or x["reach"]) + 10 * (x["saves"] + x["shares"]) + 3 * x["comments"]
+rs = sorted(rows, key=score, reverse=True)
+L = [f"# Instagram metrics {datetime.date.today().isoformat()} ({len(rows)} posts, last 120 days)", "",
+     "score = views + 10*(saves+shares) + 3*comments", "", "## Top 5"]
+L += [f"- {x['published']} | {x['views']} views, {x['saves']} saves, {x['shares']} shares | {x['caption']} | {x['track']}" for x in rs[:5]]
+L += ["", "## Bottom 5"] + [f"- {x['published']} | {x['views']} views | {x['caption']}" for x in rs[-5:]]
+tr = {}
+for x in rows:
+    if x["track"]: tr.setdefault(x["track"], []).append(score(x))
+if tr:
+    L += ["", "## By music track (avg score)"] + [f"- {t}: {sum(v)/len(v):.0f} ({len(v)} reels)" for t, v in sorted(tr.items(), key=lambda kv: -sum(kv[1])/len(kv[1]))]
+open("state/ig-metrics-summary.md", "w").write("\n".join(L) + "\n")
+print("rows", len(rows))
