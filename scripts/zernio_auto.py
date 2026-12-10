@@ -28,7 +28,7 @@ def sweep():
         b = os.path.basename(f)
         if b[:10] < t: continue
         d = json.load(open(f)); keep, move = [], []
-        for p in d["posts"]: (move if (p.get("channel") == "instagram" and p.get("type") == "reel") or p.get("channel") == "facebook" else keep).append(p)
+        for p in d["posts"]: (move if p.get("channel") in ("instagram", "facebook") else keep).append(p)
         if not move: continue
         z = load("plan-zernio/" + b, {"posts": []}); ids = {p["id"] for p in z["posts"]}
         z["posts"] += [p for p in move if p["id"] not in ids]; save("plan-zernio/" + b, z)
@@ -77,6 +77,12 @@ def publish():
                 res = post_fb(acc["facebook"], p)
                 if unsure(done, p, res): continue
                 if "_error" in res: print("fb fail", res["_error"], res["_body"][:200]); tg(f"⚠️ FB {p['id']} sa nepodarilo zverejniť (skúsim pri ďalšom behu)."); continue
+                done[p["id"]] = {"zernio": (res.get("post") or res).get("_id")}; save("state/zernio-done.json", done); continue
+            if p.get("type") != "reel":
+                res = call("POST", "/posts", {"content": p["caption"] + ("\n\n" + p["link"] if p.get("link") else ""),
+                    "mediaItems": [{"type": "image", "url": p["media_url"]}],
+                    "platforms": [{"platform": "instagram", "accountId": acc["instagram"]}], "publishNow": True})
+                if "_error" in res: print("ig img fail", res["_error"], res["_body"][:200]); tg(f"⚠️ IG obrázok {p['id']} sa nepodarilo zverejniť (skúsim pri ďalšom behu)."); continue
                 done[p["id"]] = {"zernio": (res.get("post") or res).get("_id")}; save("state/zernio-done.json", done); continue
             cands, heavy = pick(acc["instagram"], p["caption"], used); ok = False
             for c in cands[:6]:
