@@ -1,4 +1,4 @@
-# Instagram metrics 2026-12-10 (56 posts, last 120 days)
+# Instagram metrics 2026-12-10 (58 posts, last 120 days)
 
 score = views + 10*(saves+shares) + 3*comments
 
