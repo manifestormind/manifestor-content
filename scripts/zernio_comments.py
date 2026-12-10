@@ -1,0 +1,58 @@
+"""Comments on our IG + FB posts via Zernio Comments API. Never prints secrets.
+1) keyword comments (MANIFEST / GUIDE / FREE / JOURNAL / YES PLEASE) -> private reply (DM) with the free guide + short public reply
+2) every other new comment -> state/comments-queue.json for the Community agent (Claude) to answer with a real, human reply
+3) replies the agent wrote to state/replies-out.json -> posted, then marked sent
+State: state/comments-seen.json. Only commenter text and ids are stored (public data), no other personal data."""
+import os, json, re, urllib.request, urllib.parse, urllib.error, uuid
+KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"
+GUIDE = "https://manifestormind.github.io/manifestor-content/free/?utm_source=instagram&utm_medium=dm&utm_campaign=leadmagnet_7day"
+KW = re.compile(r"\b(manifest|guide|free|journal|yes please|link)\b", re.I)
+def call(method, path, body=None, params=None):
+    u = BASE + path + ("?" + urllib.parse.urlencode(params) if params else "")
+    r = urllib.request.Request(u, method=method, data=json.dumps(body).encode() if body else None,
+        headers={"Authorization": "Bearer " + KEY, "Content-Type": "application/json", "User-Agent": "ManifestorMind/1.0",
+                 "Idempotency-Key": uuid.uuid4().hex})
+    try: return json.load(urllib.request.urlopen(r, timeout=90))
+    except urllib.error.HTTPError as e: return {"_error": e.code, "_body": e.read().decode()[:400]}
+def load(f, d):
+    try: return json.load(open(f))
+    except Exception: return d
+def save(f, o): json.dump(o, open(f, "w"), indent=1, ensure_ascii=False)
+accs = call("GET", "/accounts").get("accounts", [])
+ours = {a.get("_id") for a in accs}
+profile = next((a.get("profileId") for a in accs if a.get("profileId")), None)
+seen = load("state/comments-seen.json", {}); queue = load("state/comments-queue.json", [])
+r = call("GET", "/inbox/comments", params={"profileId": profile, "limit": 50})
+if "_error" in r:
+    print("comments list error", r["_error"], r["_body"]); open("state/comments-status.txt", "w").write(f"error {r['_error']}: {r['_body'][:200]}\n"); raise SystemExit
+rows = r.get("data") or r.get("posts") or r.get("items") or []
+open("state/comments-status.txt", "w").write(f"ok, {len(rows)} posts with comments\n")
+dm = pub = q = 0
+for row in rows:
+    pid = row.get("postId") or row.get("id") or row.get("_id"); aid = row.get("accountId")
+    if isinstance(aid, dict): aid = aid.get("_id")
+    plat = row.get("platform", "")
+    c = call("GET", f"/inbox/comments/{pid}", params={"accountId": aid})
+    for cm in (c.get("comments") or c.get("data") or []):
+        cid = cm.get("id") or cm.get("commentId") or cm.get("_id"); text = (cm.get("text") or cm.get("message") or "").strip()
+        author = cm.get("from") or cm.get("author") or {}
+        if not cid or cid in seen: continue
+        if (author.get("id") if isinstance(author, dict) else None) in ours or cm.get("isOwn") or cm.get("fromOwner"): seen[cid] = "own"; continue
+        if KW.search(text):
+            m = ("Here's your free 7-Day Gratitude Journal (print + tablet), instant download: " + GUIDE +
+                 "\n\nStart tonight with three small thank-yous. 🤍 – MANIFESTOR MIND")
+            x = call("POST", f"/inbox/comments/{pid}/{cid}/private-reply", {"accountId": aid, "message": m})
+            ok = "_error" not in x; dm += ok
+            call("POST", f"/inbox/comments/{pid}", {"accountId": aid, "commentId": cid,
+                 "message": "Sent it to your DMs 🤍" if ok else "It's linked in our bio 🤍"}); pub += 1
+            seen[cid] = "keyword-dm" if ok else "keyword-public"
+        else:
+            queue.append({"postId": pid, "accountId": aid, "commentId": cid, "platform": plat, "text": text[:400]}); seen[cid] = "queued"; q += 1
+out = load("state/replies-out.json", []); left = []
+for x in out:
+    if x.get("sent"): continue
+    res = call("POST", f"/inbox/comments/{x['postId']}", {"accountId": x["accountId"], "commentId": x["commentId"], "message": x["message"][:600]})
+    if "_error" in res: left.append(x); print("reply fail", res["_error"])
+    else: pub += 1
+save("state/replies-out.json", left); save("state/comments-seen.json", seen); save("state/comments-queue.json", queue[-200:])
+print(f"dm {dm}, public replies {pub}, queued {q}")
