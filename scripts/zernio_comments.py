@@ -20,7 +20,8 @@ def load(f, d):
 def save(f, o): json.dump(o, open(f, "w"), indent=1, ensure_ascii=False)
 accs = call("GET", "/accounts").get("accounts", [])
 ours = {a.get("_id") for a in accs}
-profile = next((a.get("profileId") for a in accs if a.get("profileId")), None)
+pr = next((a.get("profileId") for a in accs if a.get("profileId")), None)
+profile = pr.get("_id") if isinstance(pr, dict) else pr
 seen = load("state/comments-seen.json", {}); queue = load("state/comments-queue.json", [])
 r = call("GET", "/inbox/comments", params={"profileId": profile, "limit": 50})
 if "_error" in r:
