@@ -1,0 +1,16 @@
+name: audio-preview
+on:
+  workflow_dispatch:
+    inputs:
+      video: {description: "media path", default: "media/video/2026-12-13-pm-t1.mp4"}
+      wants: {description: "query::Title|query::Title", default: "handpan::Float|::SHINE YOUR LIGHT"}
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/zernio_audio_preview.py "${{ inputs.video }}" "${{ inputs.wants }}"
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
