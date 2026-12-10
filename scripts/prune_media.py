@@ -5,15 +5,14 @@ The posts on Instagram, Facebook, YouTube and Pinterest are NOT affected (they k
 import datetime, glob, json, os
 cut = (datetime.date.today() - datetime.timedelta(days=30)).isoformat()
 old, keep = set(), set()
-for f in glob.glob("plan/*.json") + glob.glob("plan-done/*.json"):
+for f in glob.glob("plan/*.json") + glob.glob("plan-done/*.json") + glob.glob("plan-zernio/*.json"):
     day = os.path.basename(f)[:10]
     try:
         posts = json.load(open(f)).get("posts", [])
     except Exception:
         continue
     for p in posts:
-        for k in ("media_url", "cover_url"):
-            u = p.get(k) or ""
+        for u in [p.get("media_url") or "", p.get("cover_url") or "", *(p.get("media_urls") or [])]:
             if "/manifestor-content/media/" in u:
                 path = "media/" + u.split("/manifestor-content/media/")[1]
                 (old if day < cut else keep).add(path)
