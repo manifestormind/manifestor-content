@@ -71,7 +71,8 @@ def publish():
     done = load("state/zernio-done.json", {}); used = load("state/used-audio.json", {}); acc = accounts()
     for f in due_files():
         for p in json.load(open(f))["posts"]:
-            if p["id"] in done: continue
+            if p["id"] in done or p.get("channel") in sent: continue
+            sent.add(p.get("channel"))
             if p.get("channel") == "facebook":
                 if not acc.get("facebook"): print("no facebook account"); continue
                 res = post_fb(acc["facebook"], p)
