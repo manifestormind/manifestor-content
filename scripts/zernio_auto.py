@@ -79,9 +79,10 @@ def publish():
                 if "_error" in res: print("fb fail", res["_error"], res["_body"][:200]); tg(f"⚠️ FB {p['id']} sa nepodarilo zverejniť (skúsim pri ďalšom behu)."); continue
                 done[p["id"]] = {"zernio": (res.get("post") or res).get("_id")}; save("state/zernio-done.json", done); continue
             if p.get("type") != "reel":
-                res = call("POST", "/posts", {"content": p["caption"] + ("\n\n" + p["link"] if p.get("link") else ""),
+                res = call("POST", "/posts", {"content": p["caption"],  # no raw link: not clickable on Instagram
                     "mediaItems": [{"type": "image", "url": p["media_url"]}],
                     "platforms": [{"platform": "instagram", "accountId": acc["instagram"]}], "publishNow": True})
+                if unsure(done, p, res): continue
                 if "_error" in res: print("ig img fail", res["_error"], res["_body"][:200]); tg(f"⚠️ IG obrázok {p['id']} sa nepodarilo zverejniť (skúsim pri ďalšom behu)."); continue
                 done[p["id"]] = {"zernio": (res.get("post") or res).get("_id")}; save("state/zernio-done.json", done); continue
             cands, heavy = pick(acc["instagram"], p["caption"], used); ok = False
