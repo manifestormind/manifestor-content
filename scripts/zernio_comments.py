@@ -29,11 +29,15 @@ if "_error" in r:
 rows = r.get("data") or r.get("posts") or r.get("items") or []
 open("state/comments-status.txt", "w").write(f"ok, {len(rows)} posts with comments\n")
 dm = pub = q = 0
+dbg = {"row_keys": list(rows[0].keys()) if rows else [], "row_sample": {k: (v if not isinstance(v, (dict, list)) else type(v).__name__) for k, v in (rows[0].items() if rows else [])}}
 for row in rows:
     pid = row.get("postId") or row.get("id") or row.get("_id"); aid = row.get("accountId")
     if isinstance(aid, dict): aid = aid.get("_id")
     plat = row.get("platform", "")
     c = call("GET", f"/inbox/comments/{pid}", params={"accountId": aid})
+    if "c_keys" not in dbg:
+        dbg["c_keys"] = list(c.keys()); lst0 = c.get("comments") or c.get("data") or []
+        dbg["comment_keys"] = list(lst0[0].keys()) if lst0 and isinstance(lst0[0], dict) else str(c)[:300]
     for cm in (c.get("comments") or c.get("data") or []):
         cid = cm.get("id") or cm.get("commentId") or cm.get("_id"); text = (cm.get("text") or cm.get("message") or "").strip()
         author = cm.get("from") or cm.get("author") or {}
@@ -55,5 +59,5 @@ for x in out:
     res = call("POST", f"/inbox/comments/{x['postId']}", {"accountId": x["accountId"], "commentId": x["commentId"], "message": x["message"][:600]})
     if "_error" in res: left.append(x); print("reply fail", res["_error"])
     else: pub += 1
-save("state/replies-out.json", left); save("state/comments-seen.json", seen); save("state/comments-queue.json", queue[-200:])
+save("state/comments-debug.json", dbg); save("state/replies-out.json", left); save("state/comments-seen.json", seen); save("state/comments-queue.json", queue[-200:])
 print(f"dm {dm}, public replies {pub}, queued {q}")
