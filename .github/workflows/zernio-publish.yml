@@ -2,7 +2,7 @@ name: zernio-publish
 on:
   workflow_dispatch:
     inputs:
-      plan: {default: "plan/2026-12-13-pm.json"}
+      plan: {default: "state/test-reel-plan.json"}
       post_id: {default: "2026-12-13-pm-t1-ig"}
       audio_id: {default: "1020993105834965"}
 jobs:
