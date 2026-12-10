@@ -2,16 +2,9 @@ name: zernio-auto
 on:
   workflow_dispatch:
     inputs:
-      mode: {default: "sweep"}
+      mode: {default: "publish"}
   schedule:
-    - cron: "40 5 * * *"    # sweep (before 8:00 ET Make run)
-    - cron: "5 13 * * *"    # am slot publish (8:05 ET winter)
-    - cron: "35 15 * * *"   # am 2nd post per channel
-    - cron: "5 18 * * *"    # am 3rd post per channel
-    - cron: "5 23 * * *"    # pm slot publish (18:05 ET winter)
-    - cron: "20 0 * * *"    # pm 2nd post per channel
-    - cron: "35 1 * * *"    # pm 3rd post per channel (20:35 ET winter, same New York day)
-    - cron: "40 2 * * *"    # spare run: catches up anything missed today (does nothing when everything is out)
+    - cron: "10 1,5,8,11,14,17,20,23 * * *"   # several tries a day; any one run schedules today + tomorrow at exact ET times in Zernio
 concurrency: zernio-auto
 jobs:
   run:
@@ -19,19 +12,13 @@ jobs:
     permissions: {contents: write}
     steps:
       - uses: actions/checkout@v4
-        with: {ref: main}   # newest state even when the run waited in the queue (no double posts)
       - name: run
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          # decide by the cron line, not by the clock: GitHub starts scheduled runs 1-2 h late
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then M="${{ inputs.mode }}"; elif [ "${{ github.event.schedule }}" = "40 5 * * *" ]; then M=sweep; else M=publish; fi
-          if [ "$M" = publish ]; then python3 scripts/zernio_auto.py sweep; fi
-          python3 scripts/zernio_auto.py "$M"
+        run: python3 scripts/zernio_auto.py "${{ inputs.mode || 'publish' }}"
       - name: commit
-        if: always()   # a published reel must be recorded even if a later one failed
         run: |
           git config user.name "manifestor-bot"; git config user.email "bot@users.noreply.github.com"
           git add -A plan plan-zernio state

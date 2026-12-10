@@ -1,29 +1,39 @@
-"""Automatic Instagram reels via Zernio with Meta-library music. Never prints secrets.
-  sweep   : move instagram reel entries from plan/*.json (today and later) to plan-zernio/ so Make no longer publishes them
-  publish : publish today's (ET) slot entries from plan-zernio/ with an auto-chosen, never-repeated track
-Music rule: heavy/988/sad captions -> calm instrumental only; others -> trending (top of Meta charts) mixed with calm handpan/ambient."""
-import os, sys, json, glob, random, shutil, datetime, urllib.request, urllib.parse, urllib.error
+"""MANIFESTOR MIND – Instagram + Facebook via Zernio (scheduled at exact US times). Never prints secrets.
+  sweep    : move IG + FB entries from plan/*.json (today and later) to plan-zernio/ so Make no longer publishes them
+  schedule : create Zernio posts with scheduledFor (America/New_York) for today and tomorrow; idempotent (state/zernio-done.json)
+Times (owner 12/10: people are on phones in the evening): 07:30, 11:30, 14:00, 18:30, 20:30, 22:00 ET; Stories 09:30 and 21:15 ET.
+Tomorrow is scheduled only after the Kritik approved it (state/critic/<date>.ok) or after 20:00 ET as a fallback.
+Music: IG reels get a Meta-library track (~60% trending, heavy/988 topics calm), never repeated (state/used-audio.json)."""
+import os, sys, json, glob, random, datetime, urllib.request, urllib.parse, urllib.error
 sys.path.insert(0, os.path.dirname(__file__))
-KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"
+KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"; TZ = "America/New_York"
+SLOTS = ["07:30", "11:30", "14:00", "18:30", "20:30", "22:00"]
+STORY_SLOTS = ["09:30", "21:15"]
+
 def call(method, path, body=None, params=None):
     u = BASE + path + ("?" + urllib.parse.urlencode(params) if params else "")
     r = urllib.request.Request(u, method=method, data=json.dumps(body).encode() if body else None,
         headers={"Authorization": "Bearer " + KEY, "Content-Type": "application/json", "User-Agent": "ManifestorMind/1.0"})
     try: return json.load(urllib.request.urlopen(r, timeout=120))
     except urllib.error.HTTPError as e: return {"_error": e.code, "_body": e.read().decode()[:500]}
-    except (urllib.error.URLError, TimeoutError) as e: return {"_error": 599, "_body": type(e).__name__}
+
 def tg(text):
     try:
         import tg as T; T.send(text)
     except Exception as e: print("tg failed", type(e).__name__)
+
 def load(f, d):
     try: return json.load(open(f))
     except Exception: return d
-def save(f, o): os.makedirs(os.path.dirname(f), exist_ok=True); json.dump(o, open(f, "w"), indent=1, ensure_ascii=False)
-def today_et():
-    import tg as T; return T.ny_now().strftime("%Y-%m-%d")
+
+def save(f, o):
+    os.makedirs(os.path.dirname(f) or ".", exist_ok=True); json.dump(o, open(f, "w"), indent=1, ensure_ascii=False)
+
+def now_et():
+    import tg as T; return T.ny_now()
+
 def sweep():
-    n = 0; t = today_et()
+    n = 0; t = now_et().strftime("%Y-%m-%d")
     for f in sorted(glob.glob("plan/20*-*.json")):
         b = os.path.basename(f)
         if b[:10] < t: continue
@@ -34,72 +44,96 @@ def sweep():
         z["posts"] += [p for p in move if p["id"] not in ids]; save("plan-zernio/" + b, z)
         d["posts"] = keep; save(f, d); n += len(move)
     print("swept", n)
+
 HEAVY = ("988", "suicide", "grief", "therapy", "sad", "pain", "trigger", "shadow", "anxiety", "lonely")
-CALM = ["handpan", "meditation", "calm piano", "ambient", "soft piano", "healing", "gratitude"]
+CALM = ["handpan", "meditation", "calm piano", "ambient", "soft piano", "healing", "gratitude", "cinematic"]
+
 def pick(acc, caption, used):
     heavy = any(w in caption.lower() for w in HEAVY)
-    cands = []
     qs = [random.choice(CALM)] if heavy else ([""] if random.random() < 0.6 else [random.choice(CALM)])
+    cands = []
     for q in qs + [random.choice(CALM)]:
         r = call("GET", f"/accounts/{acc}/instagram/audio", params={"audioType": "music", **({"q": q} if q else {})})
         lst = r.get("audio") or r.get("assets") or r.get("data") or []
         top = [x for x in lst if str(x.get("audioId") or x.get("audio_id") or x.get("id")) not in used][:8]
         random.shuffle(top); cands += top
     return cands, heavy
-def accounts():
-    a = {x.get("platform"): (x.get("_id") or x.get("id")) for x in call("GET", "/accounts").get("accounts", [])}
-    return a
-def post_fb(acc, p):
-    psd = {"contentType": "reel", "title": (p.get("title") or "")[:90]} if p.get("type") == "reel" else {}
-    body = {"content": p["caption"] + ("\n\n" + p["link"] if p.get("link") and p["link"] not in p["caption"] else ""),
-            "mediaItems": ([{"type": "video", "url": p["media_url"]}] if p.get("type") == "reel" else [{"type": "image", "url": u} for u in (p.get("media_urls") or [p["media_url"]])][:10]),
-            "platforms": [{"platform": "facebook", "accountId": acc, **({"platformSpecificData": psd} if psd else {})}], "publishNow": True}
-    return call("POST", "/posts", body)
-SLOT_OPENS = {"am": 7, "pm": 17}  # earliest New York hour a slot may go out
-def due_files():
-    """Today's slots that are already open, in New York time. GitHub starts cron jobs 1-2 h late, so the slot is
-    never guessed from the UTC hour; whatever was missed earlier today is caught up by the next run."""
-    import tg as T; now = T.ny_now(); day = now.strftime("%Y-%m-%d")
-    return [f for s, h in SLOT_OPENS.items() if now.hour >= h and os.path.exists(f := f"plan-zernio/{day}-{s}.json")]
-def unsure(done, p, res):
-    """5xx or timeout: the post may be live already. Never retry it (double post); ig-metrics shows if it is missing."""
-    if res.get("_error", 0) < 500: return False
-    done[p["id"]] = {"zernio": None, "unsure": res["_error"]}; save("state/zernio-done.json", done)
-    print("unsure, not retried:", p["id"], res["_error"]); return True
-def publish():
+
+def caption(p):
+    return p["caption"] + ("\n\n" + p["link"] if p.get("link") else "")
+
+def media(p):
+    if p.get("type") == "reel": return [{"type": "video", "url": p["media_url"]}]
+    return [{"type": "image", "url": u} for u in (p.get("media_urls") or [p["media_url"]])][:10]
+
+def when(day, hhmm, now, k):
+    """wall-clock string in ET; a slot already past today moves to now+15 min (+20 min per extra post)"""
+    t = datetime.datetime.strptime(f"{day} {hhmm}", "%Y-%m-%d %H:%M")
+    moved = t < now + datetime.timedelta(minutes=12)
+    if moved: t = now + datetime.timedelta(minutes=15 + 20 * k)
+    return t.strftime("%Y-%m-%dT%H:%M:00"), moved
+
+def schedule():
     if glob.glob("plan-paused/20*.json"): print("paused"); return
-    done = load("state/zernio-done.json", {}); used = load("state/used-audio.json", {}); acc = accounts()
-    sent = set()  # one post per channel and run, so posts are spread over the 6 daily runs
-    for f in due_files():
-        for p in json.load(open(f))["posts"]:
-            if p["id"] in done or p.get("channel") in sent: continue
-            sent.add(p.get("channel"))
-            if p.get("channel") == "facebook":
-                if not acc.get("facebook"): print("no facebook account"); continue
-                res = post_fb(acc["facebook"], p)
-                if unsure(done, p, res): continue
-                if "_error" in res: print("fb fail", res["_error"], res["_body"][:200]); tg(f"⚠️ FB {p['id']} sa nepodarilo zverejniť (skúsim pri ďalšom behu)."); continue
-                done[p["id"]] = {"zernio": (res.get("post") or res).get("_id")}; save("state/zernio-done.json", done); continue
-            if p.get("type") != "reel":
-                res = call("POST", "/posts", {"content": p["caption"],  # no raw link: not clickable on Instagram
-                    "mediaItems": [{"type": "image", "url": u} for u in (p.get("media_urls") or [p["media_url"]])][:10],
-                    "platforms": [{"platform": "instagram", "accountId": acc["instagram"]}], "publishNow": True})
-                if unsure(done, p, res): continue
-                if "_error" in res: print("ig img fail", res["_error"], res["_body"][:200]); tg(f"⚠️ IG obrázok {p['id']} sa nepodarilo zverejniť (skúsim pri ďalšom behu)."); continue
-                done[p["id"]] = {"zernio": (res.get("post") or res).get("_id")}; save("state/zernio-done.json", done); continue
-            cands, heavy = pick(acc["instagram"], p["caption"], used); ok = False
-            for c in cands[:6]:
-                aid = str(c.get("audioId") or c.get("audio_id") or c.get("id")); title = f'{c.get("title")} - {c.get("displayArtist") or c.get("display_artist")}'
-                res = call("POST", "/posts", {"content": p["caption"],  # no raw link: not clickable on Instagram
-                    "mediaItems": [{"type": "video", "url": p["media_url"]}],
-                    "platforms": [{"platform": "instagram", "accountId": acc["instagram"], "platformSpecificData":
-                        {"shareToFeed": True, "audioConfiguration": {"audioId": aid, "audioVolume": 85 if not heavy else 70, "videoVolume": 0}}}],
-                    "publishNow": True})
-                if unsure(done, p, res): ok = True; break
-                if "_error" in res: print("try next:", res["_error"], res["_body"][:150]); continue
-                used[aid] = {"title": title, "date": today_et(), "post": p["id"], "mode": "calm" if heavy else "mix"}
-                done[p["id"]] = {"zernio": (res.get("post") or res).get("_id"), "audio": aid}
-                save("state/used-audio.json", used); save("state/zernio-done.json", done)
-                tg(f"🎵 IG reel zverejnený: {p['id']}\nSkladba: {title}"); ok = True; break
-            if not ok: tg(f"⚠️ IG reel {p['id']} sa nepodarilo zverejniť cez Zernio (skúsim pri ďalšom behu).")
-if __name__ == "__main__": {"sweep": sweep, "publish": publish}[sys.argv[1]]()
+    now = now_et().replace(tzinfo=None); today = now.strftime("%Y-%m-%d")
+    tomorrow = (now + datetime.timedelta(days=1)).strftime("%Y-%m-%d")
+    done = load("state/zernio-done.json", {}); used = load("state/used-audio.json", {})
+    acc = {x.get("platform"): (x.get("_id") or x.get("id")) for x in call("GET", "/accounts").get("accounts", [])}
+    log = []
+    for day in (today, tomorrow):
+        if day == tomorrow and not os.path.exists(f"state/critic/{day}.ok") and now.hour < 20:
+            print("tomorrow waits for Kritik"); continue
+        posts = []
+        for slot in ("am", "pm"):
+            posts += load(f"plan-zernio/{day}-{slot}.json", {"posts": []})["posts"]
+        late = 0
+        for ch in ("instagram", "facebook"):
+            if not acc.get(ch): print("no account", ch); continue
+            mine = [p for p in posts if p.get("channel") == ch]
+            for i, p in enumerate(mine):
+                if p["id"] in done: continue
+                hhmm = SLOTS[i] if i < len(SLOTS) else SLOTS[-1]
+                at, moved = when(day, hhmm, now, late); late += moved
+                psd = {}
+                if ch == "facebook" and p.get("type") == "reel": psd = {"contentType": "reel", "title": (p.get("title") or "")[:90]}
+                if ch == "instagram" and p.get("type") == "reel": psd = {"shareToFeed": True}
+                tries = [None]
+                if ch == "instagram" and p.get("type") == "reel":
+                    cands, heavy = pick(acc["instagram"], p["caption"], used); tries = cands[:6] or [None]
+                res, title, aid = None, "", ""
+                for c in tries:
+                    d2 = dict(psd)
+                    if c is not None:
+                        aid = str(c.get("audioId") or c.get("audio_id") or c.get("id"))
+                        title = f'{c.get("title")} - {c.get("displayArtist") or c.get("display_artist")}'
+                        d2["audioConfiguration"] = {"audioId": aid, "audioVolume": 70 if heavy else 85, "videoVolume": 0}
+                    res = call("POST", "/posts", {"content": caption(p), "mediaItems": media(p),
+                        "platforms": [{"platform": ch, "accountId": acc[ch], **({"platformSpecificData": d2} if d2 else {})}],
+                        "scheduledFor": at, "timezone": TZ})
+                    if "_error" not in res: break
+                    print("retry", p["id"], res["_error"], res["_body"][:160])
+                if "_error" in res:
+                    tg(f"⚠️ {ch} {p['id']} sa nepodarilo naplánovať (skúsim pri ďalšom behu)."); continue
+                done[p["id"]] = {"zernio": (res.get("post") or res).get("_id"), "at": at, **({"audio": aid} if aid else {})}
+                if aid: used[aid] = {"title": title, "date": day, "post": p["id"]}
+                save("state/zernio-done.json", done); save("state/used-audio.json", used)
+                log.append(f"{at[11:16]} {'IG' if ch == 'instagram' else 'FB'} {p.get('type')}" + (f" 🎵 {title}" if title else ""))
+        # Stories: the day's first two IG reels, re-shared as Stories (no caption, no link sticker via API)
+        reels = [p for p in posts if p.get("channel") == "instagram" and p.get("type") == "reel"][:2]
+        for j, p in enumerate(reels):
+            sid = p["id"] + "-story"
+            if sid in done or not acc.get("instagram"): continue
+            at, moved = when(day, STORY_SLOTS[j], now, late); late += moved
+            res = call("POST", "/posts", {"content": "", "mediaItems": [{"type": "video", "url": p["media_url"]}],
+                "platforms": [{"platform": "instagram", "accountId": acc["instagram"], "platformSpecificData": {"contentType": "story"}}],
+                "scheduledFor": at, "timezone": TZ})
+            if "_error" in res: print("story fail", res["_error"], res["_body"][:160]); continue
+            done[sid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done)
+            log.append(f"{at[11:16]} IG story")
+    if log: tg("🗓 Naplánované v Zernio (čas USA ET):\n" + "\n".join(log[:20]))
+    print("\n".join(log) or "nothing new")
+
+def publish():   # backwards compatible name
+    sweep(); schedule()
+
+{"sweep": sweep, "schedule": schedule, "publish": publish}[sys.argv[1]]()
