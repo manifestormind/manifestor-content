@@ -6,7 +6,9 @@ on:
   schedule:
     - cron: "40 5 * * *"    # sweep (before 8:00 ET Make run)
     - cron: "5 13 * * *"    # am slot publish (8:05 ET winter)
+    - cron: "35 15 * * *"   # am catch-up (does nothing when the reel is already out)
     - cron: "5 23 * * *"    # pm slot publish (18:05 ET winter)
+    - cron: "35 1 * * *"    # pm catch-up (20:35 ET winter, same New York day)
 concurrency: zernio-auto
 jobs:
   run:
@@ -14,17 +16,19 @@ jobs:
     permissions: {contents: write}
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}   # newest state even when the run waited in the queue (no double posts)
       - name: run
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          H=$(date -u +%H)
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then M="${{ inputs.mode }}"; elif [ "$H" = "05" ]; then M=sweep; else M=publish; fi
-          [ "$M" = publish ] && python3 scripts/zernio_auto.py sweep
-          python3 scripts/zernio_auto.py $M
+          # decide by the cron line, not by the clock: GitHub starts scheduled runs 1-2 h late
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then M="${{ inputs.mode }}"; elif [ "${{ github.event.schedule }}" = "40 5 * * *" ]; then M=sweep; else M=publish; fi
+          if [ "$M" = publish ]; then python3 scripts/zernio_auto.py sweep; fi
+          python3 scripts/zernio_auto.py "$M"
       - name: commit
+        if: always()   # a published reel must be recorded even if a later one failed
         run: |
           git config user.name "manifestor-bot"; git config user.email "bot@users.noreply.github.com"
           git add -A plan plan-zernio state

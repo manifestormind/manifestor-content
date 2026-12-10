@@ -41,6 +41,15 @@ L = [f"# Instagram metrics {datetime.date.today().isoformat()} ({len(rows)} post
      "score = views + 10*(saves+shares) + 3*comments", "", "## Top 5"]
 L += [f"- {x['published']} | {x['views']} views, {x['saves']} saves, {x['shares']} shares | {x['caption']} | {x['track']}" for x in rs[:5]]
 L += ["", "## Bottom 5"] + [f"- {x['published']} | {x['views']} views | {x['caption']}" for x in rs[-5:]]
+# last 14 days, without posts younger than 2 days (they have no views yet)
+import statistics
+t = datetime.date.today(); lo, hi = (t - datetime.timedelta(days=16)).isoformat(), (t - datetime.timedelta(days=2)).isoformat()
+L += ["", f"## Last 14 days ({lo} to {hi}, posts at least 2 days old)"]
+for ty in ("video", "image", "carousel"):
+    rec = [x for x in rows if lo <= x["published"] <= hi and x["type"] == ty]
+    if rec:
+        best = max(rec, key=score)
+        L.append(f"- {ty}: {len(rec)} posts, median {statistics.median([x['views'] for x in rec]):g} views, saves+shares {sum(x['saves'] + x['shares'] for x in rec)}, best {best['views']} | {best['caption']}")
 tr = {}
 for x in rows:
     if x["track"]: tr.setdefault(x["track"], []).append(score(x))

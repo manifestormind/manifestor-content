@@ -11,6 +11,7 @@ def call(method, path, body=None, params=None):
         headers={"Authorization": "Bearer " + KEY, "Content-Type": "application/json", "User-Agent": "ManifestorMind/1.0"})
     try: return json.load(urllib.request.urlopen(r, timeout=120))
     except urllib.error.HTTPError as e: return {"_error": e.code, "_body": e.read().decode()[:500]}
+    except (urllib.error.URLError, TimeoutError) as e: return {"_error": 599, "_body": type(e).__name__}
 def tg(text):
     try:
         import tg as T; T.send(text)
@@ -50,36 +51,46 @@ def accounts():
     return a
 def post_fb(acc, p):
     psd = {"contentType": "reel", "title": (p.get("title") or "")[:90]} if p.get("type") == "reel" else {}
-    body = {"content": p["caption"] + ("\n\n" + p["link"] if p.get("link") else ""),
+    body = {"content": p["caption"] + ("\n\n" + p["link"] if p.get("link") and p["link"] not in p["caption"] else ""),
             "mediaItems": [{"type": "video" if p.get("type") == "reel" else "image", "url": p["media_url"]}],
             "platforms": [{"platform": "facebook", "accountId": acc, **({"platformSpecificData": psd} if psd else {})}], "publishNow": True}
     return call("POST", "/posts", body)
+SLOT_OPENS = {"am": 7, "pm": 17}  # earliest New York hour a slot may go out
+def due_files():
+    """Today's slots that are already open, in New York time. GitHub starts cron jobs 1-2 h late, so the slot is
+    never guessed from the UTC hour; whatever was missed earlier today is caught up by the next run."""
+    import tg as T; now = T.ny_now(); day = now.strftime("%Y-%m-%d")
+    return [f for s, h in SLOT_OPENS.items() if now.hour >= h and os.path.exists(f := f"plan-zernio/{day}-{s}.json")]
+def unsure(done, p, res):
+    """5xx or timeout: the post may be live already. Never retry it (double post); ig-metrics shows if it is missing."""
+    if res.get("_error", 0) < 500: return False
+    done[p["id"]] = {"zernio": None, "unsure": res["_error"]}; save("state/zernio-done.json", done)
+    print("unsure, not retried:", p["id"], res["_error"]); return True
 def publish():
     if glob.glob("plan-paused/20*.json"): print("paused"); return
-    slots = ["am"] if datetime.datetime.utcnow().hour < 18 else ["am", "pm"]   # pm run also catches up a missed am slot
     done = load("state/zernio-done.json", {}); used = load("state/used-audio.json", {}); acc = accounts()
-    for slot in slots:
-        f = f"plan-zernio/{today_et()}-{slot}.json"
-        if not os.path.exists(f): print("nothing for", f); continue
+    for f in due_files():
         for p in json.load(open(f))["posts"]:
             if p["id"] in done: continue
             if p.get("channel") == "facebook":
                 if not acc.get("facebook"): print("no facebook account"); continue
                 res = post_fb(acc["facebook"], p)
+                if unsure(done, p, res): continue
                 if "_error" in res: print("fb fail", res["_error"], res["_body"][:200]); tg(f"⚠️ FB {p['id']} sa nepodarilo zverejniť (skúsim pri ďalšom behu)."); continue
                 done[p["id"]] = {"zernio": (res.get("post") or res).get("_id")}; save("state/zernio-done.json", done); continue
             cands, heavy = pick(acc["instagram"], p["caption"], used); ok = False
             for c in cands[:6]:
                 aid = str(c.get("audioId") or c.get("audio_id") or c.get("id")); title = f'{c.get("title")} - {c.get("displayArtist") or c.get("display_artist")}'
-                res = call("POST", "/posts", {"content": p["caption"] + ("\n\n" + p["link"] if p.get("link") else ""),
+                res = call("POST", "/posts", {"content": p["caption"],  # no raw link: not clickable on Instagram
                     "mediaItems": [{"type": "video", "url": p["media_url"]}],
                     "platforms": [{"platform": "instagram", "accountId": acc["instagram"], "platformSpecificData":
                         {"shareToFeed": True, "audioConfiguration": {"audioId": aid, "audioVolume": 85 if not heavy else 70, "videoVolume": 0}}}],
                     "publishNow": True})
+                if unsure(done, p, res): ok = True; break
                 if "_error" in res: print("try next:", res["_error"], res["_body"][:150]); continue
                 used[aid] = {"title": title, "date": today_et(), "post": p["id"], "mode": "calm" if heavy else "mix"}
                 done[p["id"]] = {"zernio": (res.get("post") or res).get("_id"), "audio": aid}
                 save("state/used-audio.json", used); save("state/zernio-done.json", done)
                 tg(f"🎵 IG reel zverejnený: {p['id']}\nSkladba: {title}"); ok = True; break
             if not ok: tg(f"⚠️ IG reel {p['id']} sa nepodarilo zverejniť cez Zernio (skúsim pri ďalšom behu).")
-{"sweep": sweep, "publish": publish}[sys.argv[1]]()
+if __name__ == "__main__": {"sweep": sweep, "publish": publish}[sys.argv[1]]()
