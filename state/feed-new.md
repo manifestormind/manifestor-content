@@ -1,32 +1,34 @@
-# Watchlist feed (2026-12-10 17:42 UTC)
+# Watchlist feed (2026-12-11 17:38 UTC)
 
 ## NEW items (not processed yet)
-- [YouTube] Happywan - Nový kráľ AI videí (sleduj) #ai #shorts | https://www.youtube.com/shorts/gXY2uZP3MeU | 2026-12-10 | source: https://youtube.com/@zaujalo-ma
-- [YouTube] Top AI novinka od google - Nano Banana 3 na AI obrázky #shorts #ai | https://www.youtube.com/shorts/FbEhft2RDUM | 2026-12-09 | source: https://youtube.com/@zaujalo-ma
-- [YouTube] AI a kvantové počítače: 8 firiem chce rýchlo nové šifrovanie | https://www.youtube.com/shorts/IX4TpXYFNgo | 2026-12-10 | source: https://youtube.com/@kamilaujesky
-- [YouTube] AI vo firmách: čo reálne prinieslo 58 firmám | https://www.youtube.com/shorts/uI2cf8y0l18 | 2026-12-10 | source: https://youtube.com/@kamilaujesky
-- [YouTube] AI avatar, ktorého takmer nerozoznáš od človeka | https://www.youtube.com/shorts/VXJXuTzpAdk | 2026-12-09 | source: https://youtube.com/@kamilaujesky
-- [YouTube] Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now) | https://www.youtube.com/watch?v=pswPMk4qqr4 | 2026-12-10 | source: https://www.youtube.com/@ColeMedin
-- [YouTube] A free Spotify Wrapped for your year in Claude Code #shorts | https://www.youtube.com/shorts/-B6kj-wfrAg | 2026-12-10 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
-- [YouTube] Google's Pillowfort makes a playable game from a chat #shorts | https://www.youtube.com/shorts/EGQLh_NkCzo | 2026-12-10 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
-- [YouTube] Anthropic Just Launched Claude EXPLORE (All You Need to Know in 3 Mins) | https://www.youtube.com/watch?v=W3vSpFSgNcA | 2026-12-09 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
-- [YouTube] Google Translate turns any headphones into live translators #shorts | https://www.youtube.com/shorts/SVivHfAIzr8 | 2026-12-09 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
-- [YouTube] Claude Code Review, explained | https://www.youtube.com/watch?v=ghg9q7ptPtg | 2026-12-10 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] Introducing Explore | https://www.youtube.com/watch?v=fUFePz0A2bs | 2026-12-09 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] 7 Unfair Advantages to Become Dangerously Successful | https://www.youtube.com/watch?v=dpux9I0UBAc | 2026-12-10 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
-- [YouTube] Anthropic NUKED their Agent Instructions (You need to too) | https://www.youtube.com/watch?v=wxKtyHbCT1w | 2026-12-10 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] How to train your AI Agents | https://www.youtube.com/shorts/Ynh1oRoXXM8 | 2026-12-10 | source: https://youtube.com/@gregisenberg
-- [YouTube] Build a 1-Person Business with AI Agents | https://www.youtube.com/watch?v=oYPrhYiPaMY | 2026-12-09 | source: https://youtube.com/@gregisenberg
-- [YouTube] Claude's New Explore Page Lets You Copy Other People's Tools | https://www.youtube.com/shorts/yci6Dn_WxcQ | 2026-12-10 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Five Markets, Five Versions of Your Brand. You Need One Master. | https://www.youtube.com/shorts/qQXHaxg2Qds | 2026-12-10 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] One Text File Changed What Claude Built (DESIGN.md) | https://www.youtube.com/shorts/mxwWE0-b2yY | 2026-12-10 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] How Codex Films Its Own Pull Requests (Capture Plugin) | https://www.youtube.com/shorts/wZnRaFg8HrY | 2026-12-09 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Google's New Image Model Takes Pictures Apart | https://www.youtube.com/watch?v=W6md9btoEKI | 2026-12-09 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Anthropic Engineer Just Released A New Way Of Using Claude Code | https://www.youtube.com/watch?v=0niAU07t8cc | 2026-12-10 | source: https://www.youtube.com/channel/UCelfWQr9sXVMTvBzviPGlFw
-- [YouTube] Anthropic Just Dropped New Claude Code Rules: Everything You Need To Know | https://www.youtube.com/shorts/21swqnPJF3k | 2026-12-10 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] This New AI Tool Can TRAP AI Copycats | https://www.youtube.com/shorts/xrfGQD4OXrM | 2026-12-10 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] 3 Free Plugins That Will 10x Your Next Claude Code Project | https://www.youtube.com/shorts/umChh2f68yw | 2026-12-09 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] The AI Video Editor That Actually Does the Work for You | https://www.youtube.com/shorts/ktENhM-i1Y4 | 2026-12-09 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] Nabité AI Novinky: Gemini, Claude, ChatGPT, Nano Banana 3 aj Higgsfield! | https://www.youtube.com/watch?v=hx3CB8Nbq_M | 2026-12-11 | source: https://youtube.com/@zaujalo-ma
+- [YouTube] AI v Gboarde prepíše posunkový jazyk do textu | https://www.youtube.com/shorts/ZSxjOevaSGQ | 2026-12-11 | source: https://youtube.com/@kamilaujesky
+- [YouTube] AI Gemini už ovláda Mac za teba, zatiaľ len v USA | https://www.youtube.com/shorts/kZtQxXNLtDo | 2026-12-11 | source: https://youtube.com/@kamilaujesky
+- [YouTube] KONEČNE AI upraví len to, čo chceš. Testoval som | https://www.youtube.com/watch?v=5oGnXOxn440 | 2026-12-11 | source: https://youtube.com/@kamilaujesky
+- [YouTube] AI od Google generuje hrateľný svet v reálnom čase | https://www.youtube.com/shorts/Pm4hqJL2GCE | 2026-12-10 | source: https://youtube.com/@kamilaujesky
+- [YouTube] Master 97% of Claude Duet in Under 23 Minutes | https://www.youtube.com/watch?v=tDE2FVehUw4 | 2026-12-11 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] Riverside and Claude Edited This Whole Video for Me | https://www.youtube.com/shorts/9Sd5wPnPMHo | 2026-12-10 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] Google's free fix for AI agents writing outdated web code #shorts | https://www.youtube.com/shorts/Sz1AtMbexi8 | 2026-12-11 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+- [YouTube] Someone built a free OpusClip, and it runs on your computer #shorts | https://www.youtube.com/shorts/cMHUeBv60Rw | 2026-12-11 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+- [YouTube] Microsoft's free plugin cut coding agent costs up to 31% #shorts | https://www.youtube.com/shorts/biAcQfBqL6w | 2026-12-10 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+- [YouTube] You don't need a GPU to read PDFs anymore 🔥 | https://www.youtube.com/shorts/DTHmF4av8e8 | 2026-12-11 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
+- [YouTube] How to Make Premium Vox-Style Documentary Animations With Claude AI | https://www.youtube.com/watch?v=eVMJGInNYoA | 2026-12-11 | source: https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A
+- [YouTube] How To Build an INSANE 3D Animated Website Using Claude (i wish someone showed me this before) | https://www.youtube.com/watch?v=oFLlzdnjqpE | 2026-12-11 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
+- [YouTube] What could AI help us discover? | https://www.youtube.com/watch?v=eog15BLdmh4 | 2026-12-11 | source: https://www.youtube.com/channel/UCrDwWp7EBBv4NwvScIpBDOA
+- [YouTube] Welcome to Anthropic | https://www.youtube.com/watch?v=RgXOg5SzkWM | 2026-12-11 | source: https://www.youtube.com/channel/UCrDwWp7EBBv4NwvScIpBDOA
+- [YouTube] Inside Anthropic: Our new podcast | https://www.youtube.com/shorts/qLA1x2ytak8 | 2026-12-11 | source: https://www.youtube.com/channel/UCrDwWp7EBBv4NwvScIpBDOA
+- [YouTube] Claude Code Review, explained | https://www.youtube.com/shorts/FGnR--LaNJM | 2026-12-11 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
+- [YouTube] Claude Duet: Work has a new rhythm | https://www.youtube.com/shorts/Gydc63v6a5I | 2026-12-10 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
+- [YouTube] Claude Duet: Work has a new rhythm | https://www.youtube.com/watch?v=EGV79NQS7O0 | 2026-12-10 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
+- [YouTube] Claude Duet Agent Explained for Beginners #Claude #Duet #anthropic | https://www.youtube.com/shorts/ymkvleWFiVc | 2026-12-11 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] These AI vision models run on your phone | https://www.youtube.com/shorts/TGgGQ3T8jiI | 2026-12-10 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] Each Agent Department has 5 core parts | https://www.youtube.com/shorts/Rtw0icZqKrI | 2026-12-10 | source: https://youtube.com/@gregisenberg
+- [YouTube] Claude Duet Has No Waitlist Now: The Smart Part Is the Brake | https://www.youtube.com/shorts/cC_pAsHDrU8 | 2026-12-11 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] A 44 GB AI Model on a 4 GB Graphics Card: Magnitude Explained | https://www.youtube.com/shorts/8zH4YIV2DjU | 2026-12-11 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] How an OpenAI Model Thought About Its Own Training | https://www.youtube.com/shorts/r-tc8q5aCgQ | 2026-12-10 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] How AI Labs Copy Each Other's Models | https://www.youtube.com/watch?v=PMbEmwVR3m8 | 2026-12-10 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] MCP is officially COOKED | https://www.youtube.com/shorts/Woxk8HgOlkY | 2026-12-11 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] Build 3D Prints with Claude Code | https://www.youtube.com/shorts/GrmZsgAgD10 | 2026-12-10 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
 
 ## Instagram profiles (no free feed – owner sends concrete reel links)
 - https://www.instagram.com/hayderdotdev

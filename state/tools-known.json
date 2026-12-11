@@ -6,7 +6,7 @@
   "pushed": "2026-10-18",
   "archived": false,
   "desc": "A proactive pi-durable news agent that sweeps on a cron tick and ranks every story as Hype, Facts and Signal with jev. Runs on your Mac, an ",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=OLqP8jxJ0Wc"
   ]
@@ -18,7 +18,7 @@
   "pushed": "2026-10-11",
   "archived": false,
   "desc": "Durable Pi playground and agent network: persistent, multi-device durable agents with web and terminal clients",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=DNDYYHsypZg"
   ]
@@ -30,7 +30,7 @@
   "pushed": "2026-09-27",
   "archived": false,
   "desc": "Ten levels of Jev, from one smart if statement to a coding agent that reaches for Jev on its own",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=_U-O5lYhJ7Q"
   ]
@@ -42,7 +42,7 @@
   "pushed": "2026-09-20",
   "archived": false,
   "desc": "A Pi coding-agent extension that lets a long-running agent watch its own context and compact itself",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=3b0U4_02bAE"
   ]
@@ -61,60 +61,60 @@
  },
  "DannyMac180/skills": {
   "repo": "DannyMac180/skills",
-  "stars": 1076,
+  "stars": 1090,
   "license": "MIT",
   "pushed": "2026-12-09",
   "archived": false,
   "desc": "AI agent skills created by me: Dan McAteer",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=KNaiEGPfzhc"
   ]
  },
  "dynamous-community/archon-software-factory": {
   "repo": "dynamous-community/archon-software-factory",
-  "stars": 30,
+  "stars": 31,
   "license": "MIT",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "A software factory that runs on Archon: work items in, merged changes out, asks only when the decision is yours",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=IsWEWB-Ownk"
   ]
  },
  "coleam00/Archon": {
   "repo": "coleam00/Archon",
-  "stars": 24093,
+  "stars": 24099,
   "license": "MIT",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=IsWEWB-Ownk"
   ]
  },
  "cloudflare/security-audit-skill": {
   "repo": "cloudflare/security-audit-skill",
-  "stars": 84118,
+  "stars": 84822,
   "license": "MIT",
   "pushed": "2026-12-09",
   "archived": false,
   "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=f1gAilgILeI"
   ]
  },
  "coleam00/skills": {
   "repo": "coleam00/skills",
-  "stars": 818,
+  "stars": 819,
   "license": "MIT",
-  "pushed": "2026-12-08",
+  "pushed": "2026-12-10",
   "archived": false,
   "desc": "The agent skills I actually use to build software with coding agents. The PIV loop, planning, worktrees, and the meta-skills for building yo",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=-K91f75tYjU",
    "https://www.youtube.com/watch?v=0q0UbO4oqgQ",
@@ -123,24 +123,24 @@
  },
  "coleam00/ai-software-factory": {
   "repo": "coleam00/ai-software-factory",
-  "stars": 584,
+  "stars": 585,
   "license": "MIT",
   "pushed": "2026-11-13",
   "archived": false,
   "desc": "You plan the release, the factory builds it, you test it in staging. GitHub issues in, independently reviewed and merged pull requests out, ",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=r5iPi8RL7A8"
   ]
  },
  "JuneYaooo/rea-video": {
   "repo": "JuneYaooo/rea-video",
-  "stars": 17664,
+  "stars": 18125,
   "license": "Apache-2.0",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/shorts/DDYFlad8JG8",
    "https://www.youtube.com/shorts/umChh2f68yw"
@@ -148,24 +148,24 @@
  },
  "AgriciDaniel/claude-seo": {
   "repo": "AgriciDaniel/claude-seo",
-  "stars": 35352,
+  "stars": 35456,
   "license": "MIT",
   "pushed": "2026-12-01",
   "archived": false,
   "desc": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighth",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/shorts/a-OJvMuEqN8"
   ]
  },
  "Gathin23/cleanyourtv": {
   "repo": "Gathin23/cleanyourtv",
-  "stars": 64190,
+  "stars": 64296,
   "license": "NOASSERTION",
   "pushed": "2026-12-10",
   "archived": false,
   "desc": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=9rFnS0Z0B9M"
   ]
@@ -184,12 +184,12 @@
  },
  "lemomo-ai/lemo-opuscar": {
   "repo": "lemomo-ai/lemo-opuscar",
-  "stars": 27805,
+  "stars": 28353,
   "license": "NOASSERTION",
   "pushed": "2026-11-26",
   "archived": false,
   "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made ent",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=7Y656bMpANs",
    "https://www.youtube.com/watch?v=aD9X6Lc3dVk"
@@ -197,24 +197,24 @@
  },
  "ManimCommunity/manim": {
   "repo": "ManimCommunity/manim",
-  "stars": 43829,
+  "stars": 43898,
   "license": "MIT",
   "pushed": "2026-12-07",
   "archived": false,
   "desc": "A community-maintained Python framework for creating mathematical animations. ",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=7Y656bMpANs"
   ]
  },
  "patch-gg/pixelfx": {
   "repo": "patch-gg/pixelfx",
-  "stars": 12165,
+  "stars": 12293,
   "license": "MIT",
   "pushed": "2026-11-13",
   "archived": false,
   "desc": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=7Y656bMpANs",
    "https://www.youtube.com/watch?v=aD9X6Lc3dVk"
@@ -222,12 +222,12 @@
  },
  "librosa/librosa": {
   "repo": "librosa/librosa",
-  "stars": 9872,
+  "stars": 9956,
   "license": "ISC",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "Python library for audio and music analysis",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=7Y656bMpANs",
    "https://www.youtube.com/watch?v=aD9X6Lc3dVk"
@@ -235,12 +235,12 @@
  },
  "Vincentwei1021/video-shotcraft": {
   "repo": "Vincentwei1021/video-shotcraft",
-  "stars": 26281,
+  "stars": 26508,
   "license": "Apache-2.0",
   "pushed": "2026-12-09",
   "archived": false,
   "desc": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat ",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=7Y656bMpANs",
    "https://www.youtube.com/watch?v=aD9X6Lc3dVk"
@@ -248,12 +248,12 @@
  },
  "ahujasid/mcp-for-blender": {
   "repo": "ahujasid/mcp-for-blender",
-  "stars": 38208,
+  "stars": 38355,
   "license": "GPL-3.0",
   "pushed": "2026-12-08",
   "archived": false,
   "desc": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=7Y656bMpANs",
    "https://www.youtube.com/watch?v=aD9X6Lc3dVk"
@@ -261,12 +261,12 @@
  },
  "pmndrs/react-three-rapier": {
   "repo": "pmndrs/react-three-rapier",
-  "stars": 2190,
+  "stars": 2216,
   "license": "MIT",
   "pushed": "2026-10-12",
   "archived": false,
   "desc": "🤺 Rapier physics in React",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=7Y656bMpANs",
    "https://www.youtube.com/watch?v=aD9X6Lc3dVk"
@@ -274,168 +274,168 @@
  },
  "simbasjungles/free-my-tv": {
   "repo": "simbasjungles/free-my-tv",
-  "stars": 7098,
+  "stars": 7113,
   "license": "MIT",
   "pushed": "2026-12-07",
   "archived": false,
   "desc": "A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=9rFnS0Z0B9M"
   ]
  },
  "omlahore/RemoveMacAI": {
   "repo": "omlahore/RemoveMacAI",
-  "stars": 6549,
+  "stars": 6555,
   "license": "MIT",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and eve",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=9rFnS0Z0B9M"
   ]
  },
  "4evy/pared": {
   "repo": "4evy/pared",
-  "stars": 293,
+  "stars": 295,
   "license": "MIT",
   "pushed": "2026-11-23",
   "archived": false,
   "desc": "Remove unwanted Apple Intelligence models without disabling SIP. CLI, nix-darwin, and Home Manager support.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=9rFnS0Z0B9M"
   ]
  },
  "Droid-Deck/DroidDeck": {
   "repo": "Droid-Deck/DroidDeck",
-  "stars": 24239,
+  "stars": 24379,
   "license": "GPL-3.0",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "DroidDeck brings the SteamOS experience to Android",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=9rFnS0Z0B9M"
   ]
  },
  "KnifeLemon/Filee": {
   "repo": "KnifeLemon/Filee",
-  "stars": 35328,
+  "stars": 35539,
   "license": "MIT",
-  "pushed": "2026-12-09",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=9rFnS0Z0B9M"
   ]
  },
  "ARahim3/DigUp": {
   "repo": "ARahim3/DigUp",
-  "stars": 6814,
+  "stars": 6847,
   "license": "MIT",
   "pushed": "2026-10-26",
   "archived": false,
   "desc": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, bui",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=9rFnS0Z0B9M"
   ]
  },
  "Louis-CFM/coucou": {
   "repo": "Louis-CFM/coucou",
-  "stars": 7645,
+  "stars": 7653,
   "license": "MIT",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Ant",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=9rFnS0Z0B9M"
   ]
  },
  "Niko1221/Strata": {
   "repo": "Niko1221/Strata",
-  "stars": 59630,
+  "stars": 60506,
   "license": "MIT",
   "pushed": "2026-12-10",
   "archived": false,
   "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=9rFnS0Z0B9M"
   ]
  },
  "yetone/magpie": {
   "repo": "yetone/magpie",
-  "stars": 47578,
+  "stars": 47886,
   "license": "MIT",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex,",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=9rFnS0Z0B9M"
   ]
  },
  "storytold/photocraft": {
   "repo": "storytold/photocraft",
-  "stars": 83984,
+  "stars": 84144,
   "license": "Apache-2.0",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=9rFnS0Z0B9M"
   ]
  },
  "Wan-Video/Wan2.2": {
   "repo": "Wan-Video/Wan2.2",
-  "stars": 19518,
+  "stars": 19546,
   "license": "Apache-2.0",
   "pushed": "2026-09-21",
   "archived": false,
   "desc": "Wan: Open and Advanced Large-Scale Video Generative Models",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=cPYuLP2cSkY"
   ]
  },
  "Lightricks/LTX-2": {
   "repo": "Lightricks/LTX-2",
-  "stars": 10595,
+  "stars": 10609,
   "license": "Apache-2.0",
   "pushed": "2026-11-24",
   "archived": false,
   "desc": "Official Python inference and LoRA trainer package for the LTX-2 audio–video generative model.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=cPYuLP2cSkY"
   ]
  },
  "openfilm/openfilm": {
   "repo": "openfilm/openfilm",
-  "stars": 10673,
+  "stars": 10717,
   "license": "MIT",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=cPYuLP2cSkY"
   ]
  },
  "Nutlope/hallmark": {
   "repo": "Nutlope/hallmark",
-  "stars": 69196,
+  "stars": 69465,
   "license": "MIT",
   "pushed": "2026-11-11",
   "archived": false,
   "desc": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/shorts/UqXeu1nS0EY",
    "https://www.youtube.com/watch?v=Cm-aOd5qSyY"
@@ -443,12 +443,12 @@
  },
  "huggingface/tau": {
   "repo": "huggingface/tau",
-  "stars": 3099,
+  "stars": 3105,
   "license": "MIT",
   "pushed": "2026-12-07",
   "archived": false,
   "desc": "A Python port of Pi’s minimalist coding agent.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=Ct-mtWqV3Ro",
    "https://www.youtube.com/watch?v=c_XfCbuNRLU"
@@ -461,7 +461,7 @@
   "pushed": "2026-06-11",
   "archived": false,
   "desc": "",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=2H78l10fkMQ",
    "https://www.youtube.com/watch?v=c_XfCbuNRLU"
@@ -469,12 +469,12 @@
  },
  "earendil-works/pi": {
   "repo": "earendil-works/pi",
-  "stars": 126584,
+  "stars": 126761,
   "license": "MIT",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=InQaYeoMwf0",
    "https://www.youtube.com/watch?v=c_XfCbuNRLU"
@@ -482,36 +482,36 @@
  },
  "anomalyco/opencode": {
   "repo": "anomalyco/opencode",
-  "stars": 232265,
+  "stars": 232479,
   "license": "MIT",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "The open source coding agent.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=c_XfCbuNRLU"
   ]
  },
  "alejandro-ao/tau": {
   "repo": "huggingface/tau",
-  "stars": 3099,
+  "stars": 3105,
   "license": "MIT",
   "pushed": "2026-12-07",
   "archived": false,
   "desc": "A Python port of Pi’s minimalist coding agent.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=5duo9qHw660"
   ]
  },
  "python/cpython": {
   "repo": "python/cpython",
-  "stars": 78009,
+  "stars": 78019,
   "license": "NOASSERTION",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "The Python programming language",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=2H78l10fkMQ"
   ]
@@ -523,7 +523,7 @@
   "pushed": "2026-06-04",
   "archived": false,
   "desc": "",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=InQaYeoMwf0",
    "https://www.youtube.com/watch?v=ut8mTsgzdhY"
@@ -536,19 +536,19 @@
   "pushed": "2026-11-13",
   "archived": false,
   "desc": "",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=reasSdkWUuc"
   ]
  },
  "google-gemini/gemini-live-api-examples": {
   "repo": "google-gemini/gemini-live-api-examples",
-  "stars": 605,
+  "stars": 607,
   "license": "none",
   "pushed": "2026-12-02",
   "archived": false,
   "desc": "Gemini Live provides multimodal realtime agent capabilities. Build voice agents that can process vision and text in realtime.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/shorts/-cYYlhQEg8Q",
    "https://www.youtube.com/shorts/MOhOTv1oG6o",
@@ -557,12 +557,12 @@
  },
  "google-gemini/gemini-skills": {
   "repo": "google-gemini/gemini-skills",
-  "stars": 5253,
+  "stars": 5270,
   "license": "Apache-2.0",
   "pushed": "2026-12-10",
   "archived": false,
   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/shorts/-cYYlhQEg8Q",
    "https://www.youtube.com/shorts/MOhOTv1oG6o",
@@ -571,12 +571,12 @@
  },
  "livekit/agents": {
   "repo": "livekit/agents",
-  "stars": 15549,
+  "stars": 15565,
   "license": "Apache-2.0",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "A framework for building realtime voice AI agents 🤖🎙️📹 ",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/shorts/-cYYlhQEg8Q",
    "https://www.youtube.com/shorts/MOhOTv1oG6o",
@@ -585,12 +585,12 @@
  },
  "pipecat-ai/pipecat": {
   "repo": "pipecat-ai/pipecat",
-  "stars": 17708,
+  "stars": 17734,
   "license": "BSD-2-Clause",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/shorts/-cYYlhQEg8Q",
    "https://www.youtube.com/shorts/MOhOTv1oG6o",
@@ -599,12 +599,12 @@
  },
  "pipecat-ai/pipecat-examples": {
   "repo": "pipecat-ai/pipecat-examples",
-  "stars": 447,
+  "stars": 449,
   "license": "BSD-2-Clause",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "Pipecat example applications. Use and learn from these patterns to build your own voice AI applications.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/shorts/-cYYlhQEg8Q",
    "https://www.youtube.com/shorts/MOhOTv1oG6o",
@@ -618,7 +618,7 @@
   "pushed": "2025-05-27",
   "archived": false,
   "desc": "A Conversational Speech Generation Model",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/shorts/-cYYlhQEg8Q",
    "https://www.youtube.com/shorts/MOhOTv1oG6o",
@@ -627,12 +627,12 @@
  },
  "kyutai-labs/moshi": {
   "repo": "kyutai-labs/moshi",
-  "stars": 11664,
+  "stars": 11666,
   "license": "Apache-2.0",
   "pushed": "2026-09-09",
   "archived": false,
   "desc": "Moshi is a speech-text foundation model and full-duplex spoken dialogue framework. It uses Mimi, a state-of-the-art streaming neural audio c",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/shorts/-cYYlhQEg8Q",
    "https://www.youtube.com/shorts/MOhOTv1oG6o",
@@ -641,60 +641,60 @@
  },
  "bilawalsidhu/gods-eye-view": {
   "repo": "bilawalsidhu/gods-eye-view",
-  "stars": 68929,
+  "stars": 69034,
   "license": "NOASSERTION",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealisti",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=XGyc4Q7wAVE"
   ]
  },
  "ben-z/findphone": {
   "repo": "ben-z/findphone",
-  "stars": 1372,
+  "stars": 1374,
   "license": "none",
   "pushed": "2026-08-01",
   "archived": false,
   "desc": "Locate a nearby Bluetooth device by signal strength, from the macOS command line — for when Find My isn't available",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=XGyc4Q7wAVE"
   ]
  },
  "matt-j-penny/rough-cut": {
   "repo": "matt-j-penny/rough-cut",
-  "stars": 12,
+  "stars": 15,
   "license": "none",
   "pushed": "2026-12-02",
   "archived": false,
   "desc": "Turn raw talking-head footage into a rough cut: removes bad takes, false starts and dead air from a word-level transcript.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=zFlbP6Joh2k"
   ]
  },
  "matt-j-penny/free-b-roll": {
   "repo": "matt-j-penny/free-b-roll",
-  "stars": 14,
+  "stars": 16,
   "license": "none",
   "pushed": "2026-12-02",
   "archived": false,
   "desc": "Find free stock B-roll on Pixabay, Pexels and Unsplash, then cut it into your video over the original audio.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=zFlbP6Joh2k"
   ]
  },
  "matt-j-penny/motion-graphics": {
   "repo": "matt-j-penny/motion-graphics",
-  "stars": 15,
+  "stars": 17,
   "license": "none",
   "pushed": "2026-12-02",
   "archived": false,
   "desc": "Describe a motion graphic and it picks the best motion-graphics repo for the job, installs it and makes the graphic in your style.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=zFlbP6Joh2k"
   ]
@@ -749,24 +749,24 @@
  },
  "Jakeschincariol/instagram-agent-skill": {
   "repo": "Jakeschincariol/instagram-agent-skill",
-  "stars": 12902,
+  "stars": 12987,
   "license": "MIT",
   "pushed": "2026-09-13",
   "archived": false,
   "desc": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a hum",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/shorts/VbAJFIyf81Y"
   ]
  },
  "Forward-Future/scarlet": {
   "repo": "Forward-Future/scarlet",
-  "stars": 1849,
+  "stars": 1887,
   "license": "MIT",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-11",
   "archived": false,
   "desc": "Scarlet is an AI video editor for macOS and Windows.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/watch?v=FKAAgghZliI",
    "https://www.youtube.com/watch?v=wxKtyHbCT1w"
@@ -779,9 +779,33 @@
   "pushed": "2026-10-24",
   "archived": false,
   "desc": "Spotify-Wrapped-style year in review for your Claude Code usage. Runs 100% locally, nothing uploaded.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "videos": [
    "https://www.youtube.com/shorts/-B6kj-wfrAg"
+  ]
+ },
+ "zhouxiaoka/autoclip": {
+  "repo": "zhouxiaoka/autoclip",
+  "stars": 23827,
+  "license": "MIT",
+  "pushed": "2026-12-11",
+  "archived": false,
+  "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程",
+  "checked": "2026-12-11",
+  "videos": [
+   "https://www.youtube.com/shorts/cMHUeBv60Rw"
+  ]
+ },
+ "microsoft/TokenEconomizer": {
+  "repo": "microsoft/TokenEconomizer",
+  "stars": 8840,
+  "license": "MIT",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "desc": "Experience-Driven Black-Box Cost Control for Coding Agents",
+  "checked": "2026-12-11",
+  "videos": [
+   "https://www.youtube.com/shorts/biAcQfBqL6w"
   ]
  }
 }
