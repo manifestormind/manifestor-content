@@ -123,3 +123,31 @@ https://www.youtube.com/@itstundealao | PRIORITY SOURCE | owner 12/12; 3 newest 
 https://www.youtube.com/watch?v=kv1mMepgJv4 | SKIP | tested claims: Arcane skill (paid, failed = hype), drone-lines image (hype), screenshot-to-code (websites), Claude Watch (works but needs Whisper key; we get reel transcripts via Firecrawl anyapi already); lesson: test before trusting
 https://www.youtube.com/watch?v=L05Zi0dj1w8 | SKIP | tested: video-editing skill (hype), Banana interior skill (hype, Google key), Claude "record a skill" (app feature), 1-camera-to-4 (talking head)
 https://www.youtube.com/watch?v=whiNh6dM_RQ | SKIP (know-how) | his setup is minimal (few skills, connectors for analytics/tasks); confirms our approach
+https://www.youtube.com/shorts/s9O-zjeBpiA | APPROVAL A-0011 | SelfScale (paid) SKIP; the method = Instagram trial reels, verified in IG Graph API (trial_params) and Zernio (trialParams) -> approval for 2 trial reels/week
+https://www.youtube.com/watch?v=hmpDoil0o3k | ADOPT (know-how) | "Grokbot" system is a paid affiliate funnel (Videro, ManyChat); we already have Zernio + comment DM; adopted step 4 "multiply winners": producer/winners.py + RUNBOOK §1, tested on ig-metrics.csv
+https://www.youtube.com/shorts/sFh7FKzYMlQ | SKIP | GoHighLevel MCP, sponsored, paid CRM (30-day trial then monthly); our email funnel + Sender already cover it
+https://www.youtube.com/shorts/ULhLFmGOrI4 | SKIP | unslop-anything (MIT) lints app/web CSS for AI-look patterns (purple gradients, emoji icons); we build no web pages and our reel/classic look is a fixed brand template
+https://www.youtube.com/shorts/QjzaYqsqlec | SKIP (already judged) | video-shotcraft = Remotion, see repo verdict above
+lemomo-ai/lemo-opuscar | SKIP | no licence stated (NOASSERTION) = no right to use code; HyperFrames already gives us code-made film styles
+ManimCommunity/manim | SKIP | MIT math animation; adds nothing over HyperFrames + reel_engine for text reels
+Wan-Video/Wan2.2 | SKIP | needs a large GPU; AI video is not our licensed-stock brand look
+Lightricks/LTX-2 | SKIP | needs a large GPU; AI video, same reason
+patch-gg/pixelfx | SKIP | pixel-art effects, off-brand (premium minimal)
+anomalyco/opencode | SKIP | coding agent; we already run on Claude
+earendil-works/pi | SKIP | coding-agent toolkit; off-topic
+huggingface/tau | SKIP | coding agent port; off-topic
+coleam00/Archon | SKIP | coding harness; off-topic
+coleam00/ai-software-factory | SKIP | software release factory; off-topic
+coleam00/claude-code-second-brain | SKIP | personal second brain; our state files + runbook already do this
+career-ops-hq/career-ops | SKIP | job search agent; off-topic
+cloudflare/security-audit-skill | SKIP | code security audits; we ship no app code
+google-gemini/gemini-skills | SKIP | Gemini API skills, needs a Google key; we use Claude
+HKUDS/Game-Anything | SKIP | learning games; off-topic
+KnifeLemon/Filee | SKIP | desktop file converter; ffmpeg/PIL cover us
+Niko1221/Strata | SKIP | local LLM inference on own hardware; off-topic
+SesameAILabs/csm | SKIP | speech model, no commit in 12+ months, we use no voiceover
+kyutai-labs/moshi | SKIP | voice dialogue model; off-topic
+livekit/agents | SKIP | realtime voice agents; off-topic
+python/cpython | SKIP | already installed
+storytold/photocraft | SKIP | desktop photo editor; PIL covers us
+yetone/magpie | SKIP | pools paid AI plans; off-topic
