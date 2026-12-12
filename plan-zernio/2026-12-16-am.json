@@ -1,60 +1,108 @@
 {
- "posts": [
-  {
-   "id": "2026-12-17-am-01",
-   "channel": "instagram",
-   "type": "reel",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-17-am-01.mp4",
-   "cover_url": "",
-   "title": "",
-   "caption": "If you keep avoiding your bank app, start smaller than a budget.\n\nTry a 2-minute money check-in:\n1. Open the app and write down one number. Just the number.\n2. Remind yourself: numbers are information, not a verdict.\n3. Write one thing you spent on with intention this week.\n\nThat's it. Clarity first. Plans can come later.\n\nA reflection tool, not therapy or financial advice. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\n#moneymindset #budgeting #moneyjournal #budgetplanner #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/products/money-with-intention-budget-planner-workbook-money-mindset-journal-30-day-spending-tracker-pdf?utm_source=instagram&utm_medium=social&utm_campaign=mm009_mwi&utm_content=2026-12-17-am-01",
-   "board_id": "",
-   "alt_text": "",
-   "synthetic": "false"
-  },
-  {
-   "id": "2026-12-17-am-02",
-   "channel": "facebook",
-   "type": "reel",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-17-am-01.mp4",
-   "cover_url": "",
-   "title": "A 2-minute money check-in",
-   "caption": "If you keep avoiding your bank app, start smaller than a budget.\n\nTry a 2-minute money check-in:\n1. Open the app and write down one number. Just the number.\n2. Remind yourself: numbers are information, not a verdict.\n3. Write one thing you spent on with intention this week.\n\nThat's it. Clarity first. Plans can come later.\n\nA reflection tool, not therapy or financial advice. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\nMoney With Intention, a budget workbook and 30-day money journal:\nhttps://manifestormind.com/products/money-with-intention-budget-planner-workbook-money-mindset-journal-30-day-spending-tracker-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm009_mwi&utm_content=2026-12-17-am-02\n\n#moneymindset #budgeting #moneyjournal #budgetplanner #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/products/money-with-intention-budget-planner-workbook-money-mindset-journal-30-day-spending-tracker-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm009_mwi&utm_content=2026-12-17-am-02",
-   "board_id": "",
-   "alt_text": "",
-   "synthetic": "false"
-  },
-  {
-   "id": "2026-12-16-am-classic-01-fb",
-   "channel": "facebook",
-   "type": "image",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-classic-01.jpg",
-   "cover_url": "",
-   "title": "",
-   "caption": "Read it once before your feet hit the floor.\n\nThen take one slow breath and begin.\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools:\nhttps://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-16-am-classic-01-fb\n\n#morningaffirmations #affirmations #morningroutine #manifestation #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-16-am-classic-01-fb",
-   "board_id": "",
-   "alt_text": "Cream card with a gold arch: Calm, clear and already on my way.",
-   "synthetic": "false"
-  },
-  {
-   "id": "2026-12-16-am-classic-01-ig",
-   "channel": "instagram",
-   "type": "image",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-classic-01.jpg",
-   "cover_url": "",
-   "title": "",
-   "caption": "Read it once before your feet hit the floor.\n\nThen take one slow breath and begin.\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools at the link in our bio.\n\n#morningaffirmations #affirmations #morningroutine #manifestation #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-16-am-classic-01-ig",
-   "board_id": "",
-   "alt_text": "Cream card with a gold arch: Calm, clear and already on my way.",
-   "synthetic": "false"
-  }
- ]
+  "posts": [
+    {
+      "id": "2026-12-17-am-01",
+      "channel": "instagram",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-17-am-01.mp4",
+      "cover_url": "",
+      "title": "",
+      "caption": "If you keep avoiding your bank app, start smaller than a budget.\n\nTry a 2-minute money check-in:\n1. Open the app and write down one number. Just the number.\n2. Remind yourself: numbers are information, not a verdict.\n3. Write one thing you spent on with intention this week.\n\nThat's it. Clarity first. Plans can come later.\n\nA reflection tool, not therapy or financial advice. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\n#moneymindset #budgeting #moneyjournal #budgetplanner #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/products/money-with-intention-budget-planner-workbook-money-mindset-journal-30-day-spending-tracker-pdf?utm_source=instagram&utm_medium=social&utm_campaign=mm009_mwi&utm_content=2026-12-17-am-01",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-17-am-02",
+      "channel": "facebook",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-17-am-01.mp4",
+      "cover_url": "",
+      "title": "A 2-minute money check-in",
+      "caption": "If you keep avoiding your bank app, start smaller than a budget.\n\nTry a 2-minute money check-in:\n1. Open the app and write down one number. Just the number.\n2. Remind yourself: numbers are information, not a verdict.\n3. Write one thing you spent on with intention this week.\n\nThat's it. Clarity first. Plans can come later.\n\nA reflection tool, not therapy or financial advice. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\n#moneymindset #budgeting #moneyjournal #budgetplanner #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-17-am-02",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-16-am-classic-01-fb",
+      "channel": "facebook",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-classic-01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Read it once before your feet hit the floor.\n\nThen take one slow breath and begin.\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools:\nhttps://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-16-am-classic-01-fb\n\n#morningaffirmations #affirmations #morningroutine #manifestation #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-16-am-classic-01-fb",
+      "board_id": "",
+      "alt_text": "Cream card with a gold arch: Calm, clear and already on my way.",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-16-am-classic-01-ig",
+      "channel": "instagram",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-classic-01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Read it once before your feet hit the floor.\n\nThen take one slow breath and begin.\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools at the link in our bio.\n\n#morningaffirmations #affirmations #morningroutine #manifestation #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-16-am-classic-01-ig",
+      "board_id": "",
+      "alt_text": "Cream card with a gold arch: Calm, clear and already on my way.",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-16-am-c1-ig",
+      "channel": "instagram",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "How to choose your word for 2027 in one sitting.\n\nStart with how you want to feel by next December. Write ten words, cross out the ones that feel heavy, circle the three that are left, and keep the one that makes you exhale.\n\nThe Dream Life System has 54 word tiles to put your word on your vision board. Link in bio.\n\nWhat's your word for 2027? Tell me below.\n\nA reflection practice, not a promise of results.\n\n#wordoftheyear #2027goals #visionboard #newyearintentions #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/products/dream-life-system-manifestation-workbook-vision-board-kit-30-day-journal-pdf?utm_source=instagram&utm_medium=social&utm_campaign=mm002_dreamlife&utm_content=2026-12-16-am-c1-ig",
+      "board_id": "",
+      "alt_text": "How to choose your word for 2027.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s07.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s08.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-16-am-c1-fb",
+      "channel": "facebook",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "How to choose your word for 2027 in one sitting.\n\nStart with how you want to feel by next December. Write ten words, cross out the ones that feel heavy, circle the three that are left, and keep the one that makes you exhale.\n\nThe Dream Life System has 54 word tiles to put your word on your vision board. Link in bio.\n\nWhat's your word for 2027? Tell me below.\n\nA reflection practice, not a promise of results.\n\n#wordoftheyear #2027goals #visionboard #newyearintentions #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/products/dream-life-system-manifestation-workbook-vision-board-kit-30-day-journal-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm002_dreamlife&utm_content=2026-12-16-am-c1-fb",
+      "board_id": "",
+      "alt_text": "How to choose your word for 2027.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s07.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-16-am-c1-s08.jpg"
+      ]
+    }
+  ]
 }

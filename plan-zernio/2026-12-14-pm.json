@@ -1,46 +1,110 @@
 {
- "posts": [
-  {
-   "id": "2026-12-14-pm-t1-ig",
-   "channel": "instagram",
-   "type": "reel",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-14-pm-t1.mp4",
-   "cover_url": "",
-   "title": "",
-   "caption": "It's easy to get stuck trying to plan every step before you'll let yourself want something.\n\nTry this: get very clear on the what. How it feels, what it looks like, why it matters to you.\nThen loosen your grip on the how. Do the next obvious step and stay open to routes you can't see yet.\n\nSome of the best paths aren't on your map today.\n\nWrite your \"what\" in one sentence below.\n\nA reflection practice, not a promise of results.\n\n#manifestation #visionboard #letgo #mindset #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/products/dream-life-system-manifestation-workbook-vision-board-kit-30-day-journal-pdf?utm_source=instagram&utm_medium=social&utm_campaign=mm002_dreamlife&utm_content=2026-12-14-pm-t1-ig",
-   "board_id": "",
-   "alt_text": "",
-   "synthetic": "false"
-  },
-  {
-   "id": "2026-12-14-pm-classic-01-fb",
-   "channel": "facebook",
-   "type": "image",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-classic-01.jpg",
-   "cover_url": "",
-   "title": "",
-   "caption": "Notice how you talk to yourself after a long day. Would you say it to a friend?\n\nTry one kinder sentence tonight, out loud if you can.\n\nA reflection tool, not therapy. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\nMore calm, printable reflection tools:\nhttps://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-14-pm-classic-01-fb\n\n#selflove #selftalk #selfcompassion #affirmations #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-14-pm-classic-01-fb",
-   "board_id": "",
-   "alt_text": "Espresso card with a large gold quotation mark: Be the voice you needed to hear.",
-   "synthetic": "false"
-  },
-  {
-   "id": "2026-12-14-pm-t1-fb",
-   "channel": "facebook",
-   "type": "reel",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-14-pm-t1.mp4",
-   "cover_url": "",
-   "title": "Hold the what. Loosen the how.",
-   "caption": "It's easy to get stuck trying to plan every step before you'll let yourself want something.\n\nTry this: get very clear on the what. How it feels, what it looks like, why it matters to you.\nThen loosen your grip on the how. Do the next obvious step and stay open to routes you can't see yet.\n\nSome of the best paths aren't on your map today.\n\nWrite your \"what\" in one sentence below.\n\nA reflection practice, not a promise of results.\n\nThe Dream Life System: a manifestation workbook, vision board kit and 30-day journal:\nhttps://manifestormind.com/products/dream-life-system-manifestation-workbook-vision-board-kit-30-day-journal-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm002_dreamlife&utm_content=2026-12-14-pm-t1-fb\n\n#manifestation #visionboard #letgo #mindset #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/products/dream-life-system-manifestation-workbook-vision-board-kit-30-day-journal-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm002_dreamlife&utm_content=2026-12-14-pm-t1-fb",
-   "board_id": "",
-   "alt_text": "",
-   "synthetic": "false"
-  }
- ]
+  "posts": [
+    {
+      "id": "2026-12-14-pm-t1-ig",
+      "channel": "instagram",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-14-pm-t1.mp4",
+      "cover_url": "",
+      "title": "",
+      "caption": "It's easy to get stuck trying to plan every step before you'll let yourself want something.\n\nTry this: get very clear on the what. How it feels, what it looks like, why it matters to you.\nThen loosen your grip on the how. Do the next obvious step and stay open to routes you can't see yet.\n\nSome of the best paths aren't on your map today.\n\nWrite your \"what\" in one sentence below.\n\nA reflection practice, not a promise of results.\n\n#manifestation #visionboard #letgo #mindset #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/products/dream-life-system-manifestation-workbook-vision-board-kit-30-day-journal-pdf?utm_source=instagram&utm_medium=social&utm_campaign=mm002_dreamlife&utm_content=2026-12-14-pm-t1-ig",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-14-pm-classic-01-fb",
+      "channel": "facebook",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-classic-01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Notice how you talk to yourself after a long day. Would you say it to a friend?\n\nTry one kinder sentence tonight, out loud if you can.\n\nA reflection tool, not therapy. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\nMore calm, printable reflection tools:\nhttps://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-14-pm-classic-01-fb\n\n#selflove #selftalk #selfcompassion #affirmations #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-14-pm-classic-01-fb",
+      "board_id": "",
+      "alt_text": "Espresso card with a large gold quotation mark: Be the voice you needed to hear.",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-14-pm-t1-fb",
+      "channel": "facebook",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-14-pm-t1.mp4",
+      "cover_url": "",
+      "title": "Hold the what. Loosen the how.",
+      "caption": "It's easy to get stuck trying to plan every step before you'll let yourself want something.\n\nTry this: get very clear on the what. How it feels, what it looks like, why it matters to you.\nThen loosen your grip on the how. Do the next obvious step and stay open to routes you can't see yet.\n\nSome of the best paths aren't on your map today.\n\nWrite your \"what\" in one sentence below.\n\nA reflection practice, not a promise of results.\n\n#manifestation #visionboard #letgo #mindset #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-14-pm-t1-fb",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-14-pm-c1-ig",
+      "channel": "instagram",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Things to stop apologizing for, starting this week.\n\nNeeding time. Taking up space. Changing your mind. Not being available right now.\nTry \"thank you for waiting\" instead of \"sorry\" and notice how it feels.\n\nWhich one do you say most often?\n\n#stopapologizing #selfworth #confidence #womenempowerment #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=v4_carousel&utm_content=2026-12-14-pm-c1-ig",
+      "board_id": "",
+      "alt_text": "Things to stop apologizing for.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s07.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s08.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s09.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-14-pm-c1-fb",
+      "channel": "facebook",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Things to stop apologizing for, starting this week.\n\nNeeding time. Taking up space. Changing your mind. Not being available right now.\nTry \"thank you for waiting\" instead of \"sorry\" and notice how it feels.\n\nWhich one do you say most often?\n\n#stopapologizing #selfworth #confidence #womenempowerment #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=v4_carousel&utm_content=2026-12-14-pm-c1-fb",
+      "board_id": "",
+      "alt_text": "Things to stop apologizing for.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s07.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s08.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-c1-s09.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-14-pm-b1-ig",
+      "channel": "instagram",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-14-pm-b1.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Some things end so you can hear yourself again.\n\nNot every ending is a loss. Some make room for a quieter, clearer voice.\n\nWhat ended this year that gave you space?\n\nA reflection tool, not therapy. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\n#lettinggo #newchapter #selflove #healing #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=v4_bookpage&utm_content=2026-12-14-pm-b1-ig",
+      "board_id": "",
+      "alt_text": "Book page: Some things end so you can hear yourself again.",
+      "synthetic": "false"
+    }
+  ]
 }
