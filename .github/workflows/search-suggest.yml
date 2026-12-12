@@ -1,0 +1,19 @@
+name: search-suggest
+on:
+  schedule:
+    - cron: "23 3 * * 2"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  suggest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/search_suggest.py
+      - name: Commit
+        run: |
+          git config user.name "manifestor-bot"
+          git config user.email "bot@manifestormind.com"
+          git add state/search-suggest.md
+          git diff --cached --quiet || (git commit -m "search suggestions" && git pull --rebase -q && git push)
