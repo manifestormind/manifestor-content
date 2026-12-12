@@ -1,4 +1,4 @@
-# Instagram metrics 2026-12-11 (60 posts, last 120 days)
+# Instagram metrics 2026-12-12 (66 posts, last 120 days)
 
 score = views + 10*(saves+shares) + 3*comments
 
@@ -10,15 +10,17 @@ score = views + 10*(saves+shares) + 3*comments
 - 2026-10-16 | 143 views, 1 saves, 0 shares | Did you notice why having a clear goal changes everything? | 
 
 ## Bottom 5
-- 2026-12-09 | 1 views | Old habits  old roles  old stories about what you're like. You can thank them and still mo
 - 2026-12-08 | 1 views | Try it for one minute this morning. Pick one small scene from the life you want and notice
 - 2026-12-07 | 1 views | The 3-6-9 method in one breath: one short present-tense sentence  written 3 times in the m
 - 2026-12-07 | 1 views | Not a reward for finishing everything. Part of the plan itself.
-- 2026-12-10 | 0 views | Whatever you believe about energy and quantum ideas  this part is simple: what you keep lo
+- 2026-12-11 | 0 views | 
+- 2026-12-10 | 0 views | 
 
-## Last 14 days (2026-11-25 to 2026-12-09, posts at least 2 days old)
-- video: 10 posts, median 6 views, saves+shares 0, best 36 | Most of us wait for big proof before we believe we're changing. Try collecting small proof
-- image: 11 posts, median 2 views, saves+shares 0, best 3 | You can take up space at the table  in the group chat  in your own plans.
+## Last 14 days (2026-11-26 to 2026-12-10, posts at least 2 days old)
+- video: 15 posts, median 6 views, saves+shares 0, best 36 | Most of us wait for big proof before we believe we're changing. Try collecting small proof
+- image: 14 posts, median 2 views, saves+shares 0, best 3 | Whatever you believe about energy and quantum ideas  this part is simple: what you keep lo
 
 ## By music track (avg score)
-- Dif - Mike Block (Producer): 3 (1 reels)
+- Good Times Together - PiNKSHGRFNGR: 10 (1 reels)
+- Dif - Mike Block (Producer): 8 (1 reels)
+- Farolito (Little Star) - Gloria Estefan: 5 (1 reels)
