@@ -61,7 +61,8 @@ def pick(acc, caption, used):
 
 def caption(p, ch):
     # Instagram: no raw link (not clickable there; "link in bio" lives in the caption text). Facebook: link appended.
-    return p["caption"] + ("\n\n" + p["link"] if p.get("link") and ch == "facebook" else "")
+    # Kritik 12/12: append only if the caption does not already carry the link (FB captions often end with it -> was posted twice)
+    return p["caption"] + ("\n\n" + p["link"] if p.get("link") and ch == "facebook" and p["link"] not in p["caption"] else "")
 
 def media(p):
     if p.get("type") == "reel": return [{"type": "video", "url": p["media_url"]}]
