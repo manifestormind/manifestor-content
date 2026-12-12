@@ -1,34 +1,43 @@
-# Watchlist feed (2026-12-11 17:38 UTC)
+# Watchlist feed (2026-12-12 17:15 UTC)
 
 ## NEW items (not processed yet)
-- [YouTube] Nabité AI Novinky: Gemini, Claude, ChatGPT, Nano Banana 3 aj Higgsfield! | https://www.youtube.com/watch?v=hx3CB8Nbq_M | 2026-12-11 | source: https://youtube.com/@zaujalo-ma
-- [YouTube] AI v Gboarde prepíše posunkový jazyk do textu | https://www.youtube.com/shorts/ZSxjOevaSGQ | 2026-12-11 | source: https://youtube.com/@kamilaujesky
-- [YouTube] AI Gemini už ovláda Mac za teba, zatiaľ len v USA | https://www.youtube.com/shorts/kZtQxXNLtDo | 2026-12-11 | source: https://youtube.com/@kamilaujesky
-- [YouTube] KONEČNE AI upraví len to, čo chceš. Testoval som | https://www.youtube.com/watch?v=5oGnXOxn440 | 2026-12-11 | source: https://youtube.com/@kamilaujesky
-- [YouTube] AI od Google generuje hrateľný svet v reálnom čase | https://www.youtube.com/shorts/Pm4hqJL2GCE | 2026-12-10 | source: https://youtube.com/@kamilaujesky
-- [YouTube] Master 97% of Claude Duet in Under 23 Minutes | https://www.youtube.com/watch?v=tDE2FVehUw4 | 2026-12-11 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] Riverside and Claude Edited This Whole Video for Me | https://www.youtube.com/shorts/9Sd5wPnPMHo | 2026-12-10 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
-- [YouTube] Google's free fix for AI agents writing outdated web code #shorts | https://www.youtube.com/shorts/Sz1AtMbexi8 | 2026-12-11 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
-- [YouTube] Someone built a free OpusClip, and it runs on your computer #shorts | https://www.youtube.com/shorts/cMHUeBv60Rw | 2026-12-11 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
-- [YouTube] Microsoft's free plugin cut coding agent costs up to 31% #shorts | https://www.youtube.com/shorts/biAcQfBqL6w | 2026-12-10 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
-- [YouTube] You don't need a GPU to read PDFs anymore 🔥 | https://www.youtube.com/shorts/DTHmF4av8e8 | 2026-12-11 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
-- [YouTube] How to Make Premium Vox-Style Documentary Animations With Claude AI | https://www.youtube.com/watch?v=eVMJGInNYoA | 2026-12-11 | source: https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A
-- [YouTube] How To Build an INSANE 3D Animated Website Using Claude (i wish someone showed me this before) | https://www.youtube.com/watch?v=oFLlzdnjqpE | 2026-12-11 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
-- [YouTube] What could AI help us discover? | https://www.youtube.com/watch?v=eog15BLdmh4 | 2026-12-11 | source: https://www.youtube.com/channel/UCrDwWp7EBBv4NwvScIpBDOA
-- [YouTube] Welcome to Anthropic | https://www.youtube.com/watch?v=RgXOg5SzkWM | 2026-12-11 | source: https://www.youtube.com/channel/UCrDwWp7EBBv4NwvScIpBDOA
-- [YouTube] Inside Anthropic: Our new podcast | https://www.youtube.com/shorts/qLA1x2ytak8 | 2026-12-11 | source: https://www.youtube.com/channel/UCrDwWp7EBBv4NwvScIpBDOA
-- [YouTube] Claude Code Review, explained | https://www.youtube.com/shorts/FGnR--LaNJM | 2026-12-11 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] Claude Duet: Work has a new rhythm | https://www.youtube.com/shorts/Gydc63v6a5I | 2026-12-10 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] Claude Duet: Work has a new rhythm | https://www.youtube.com/watch?v=EGV79NQS7O0 | 2026-12-10 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] Claude Duet Agent Explained for Beginners #Claude #Duet #anthropic | https://www.youtube.com/shorts/ymkvleWFiVc | 2026-12-11 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
-- [YouTube] These AI vision models run on your phone | https://www.youtube.com/shorts/TGgGQ3T8jiI | 2026-12-10 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] Each Agent Department has 5 core parts | https://www.youtube.com/shorts/Rtw0icZqKrI | 2026-12-10 | source: https://youtube.com/@gregisenberg
-- [YouTube] Claude Duet Has No Waitlist Now: The Smart Part Is the Brake | https://www.youtube.com/shorts/cC_pAsHDrU8 | 2026-12-11 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] A 44 GB AI Model on a 4 GB Graphics Card: Magnitude Explained | https://www.youtube.com/shorts/8zH4YIV2DjU | 2026-12-11 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] How an OpenAI Model Thought About Its Own Training | https://www.youtube.com/shorts/r-tc8q5aCgQ | 2026-12-10 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] How AI Labs Copy Each Other's Models | https://www.youtube.com/watch?v=PMbEmwVR3m8 | 2026-12-10 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] MCP is officially COOKED | https://www.youtube.com/shorts/Woxk8HgOlkY | 2026-12-11 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] Build 3D Prints with Claude Code | https://www.youtube.com/shorts/GrmZsgAgD10 | 2026-12-10 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] GPT 6.3 Astra je v ChatGPT! A vyzerá perfektne! #shorts #ai | https://www.youtube.com/shorts/PDyWOw_Cr6A | 2026-12-12 | source: https://youtube.com/@zaujalo-ma
+- [YouTube] AI komunikuje rečou, ktorej ľudia nerozumejú | https://www.youtube.com/shorts/gciQZrmKOhI | 2026-12-12 | source: https://youtube.com/@kamilaujesky
+- [YouTube] AI robot trafil 50 košov za sebou | https://www.youtube.com/shorts/2louWZYQWZA | 2026-12-12 | source: https://youtube.com/@kamilaujesky
+- [YouTube] AI agent od Google, ktorý 24/7 vylepšuje tvoj web | https://www.youtube.com/shorts/mRW1fBzlPic | 2026-12-11 | source: https://youtube.com/@kamilaujesky
+- [YouTube] GPT-6.3 Astra is the 3d KING | https://www.youtube.com/shorts/XubpWLQbqZg | 2026-12-11 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] I Tested GPT-6.3 Astra. What You Need to Know. | https://www.youtube.com/watch?v=c8Y0PckYY-s | 2026-12-11 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] GPT-6.3 Astra Is Here! | https://www.youtube.com/shorts/5AqzDrkdgh0 | 2026-12-11 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] Where Do Your Claude Prompts Actually Go? | https://www.youtube.com/shorts/2JkwwF5GUXo | 2026-12-11 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] Install A Full, Agentic Marketing Team | https://www.youtube.com/shorts/sFh7FKzYMlQ | 2026-12-11 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] My Claude Code Second Brain Saves Me 25+ Hours a Week (Steal It) | https://www.youtube.com/watch?v=TNUPV_hMCo0 | 2026-12-11 | source: https://www.youtube.com/@ColeMedin
+- [YouTube] Turn Claude Into a Content Machine That Posts Trial Reels | https://www.youtube.com/shorts/s9O-zjeBpiA | 2026-12-12 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] Build a Faceless Finance Cartoon Channel Inside Claude | https://www.youtube.com/shorts/sIhutarai3M | 2026-12-11 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] Claude Animated 10 Styles From One Prompt | https://www.youtube.com/shorts/QWJXp5VjL_A | 2026-12-11 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] 6 Claude Skills That Feel Like They Shouldn't Be Allowed | https://www.youtube.com/shorts/PejX0K9-N0Y | 2026-12-11 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] How to Use Nano Banana 3 Better Than 99% of People (Claude Code) | https://www.youtube.com/watch?v=57aaWByeTcs | 2026-12-11 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] This free Claude Code add-on turns any topic into a game #shorts | https://www.youtube.com/shorts/Q69K2lacJIA | 2026-12-12 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+- [YouTube] The creator of Claude Code shows how he uses it #shorts | https://www.youtube.com/shorts/MGGv9dtN9R8 | 2026-12-12 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+- [YouTube] This free Claude agent gets your job applications ready #shorts | https://www.youtube.com/shorts/N-V7XClrt1Q | 2026-12-11 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+- [YouTube] OpenAI GPT 6.3 Astra vs Claude Fable 5.2 Build The Same Website (Same Prompt) | https://www.youtube.com/watch?v=vZCAV4XIh7I | 2026-12-12 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
+- [YouTube] Keep exploring. Keep discovering. Keep thinking. | https://www.youtube.com/watch?v=oYTDHC3gqug | 2026-12-11 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
+- [YouTube] The holidays are busy, and so is your to-do list | https://www.youtube.com/shorts/zwANieI63iM | 2026-12-11 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
+- [YouTube] Top ChatGPT Astra 6.3 Benefits & Use Cases | https://www.youtube.com/watch?v=CG2hhyzXE28 | 2026-12-12 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] GPT Astra 6.3 is So Good, It Will Make You Cry | https://www.youtube.com/shorts/G4cTUwzMf7U | 2026-12-12 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] The End of Blender | https://www.youtube.com/shorts/NoVkKb_01b0 | 2026-12-12 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] OpenAI Is So Back | https://www.youtube.com/watch?v=TcFllBLc8F0 | 2026-12-11 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] ASTRA 6.3!!!!! | https://www.youtube.com/watch?v=udNj8ZVGWgo | 2026-12-11 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] AI just made the worst app of all time | https://www.youtube.com/shorts/xl86mSx2A5c | 2026-12-11 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] GPT-6.3 Astra is Unbelievable | https://www.youtube.com/watch?v=Y5j_E1g_5r8 | 2026-12-12 | source: https://youtube.com/@gregisenberg
+- [YouTube] How Grokbot Got Me 10,000 Instagram Followers in 24 Days (Fully Automated) | https://www.youtube.com/watch?v=hmpDoil0o3k | 2026-12-12 | source: https://www.youtube.com/channel/UCZ2UamYbfBiUJN6zABwOQtg
+- [YouTube] GPT-6.3 Astra Is Here: Fast, Eager, and One Catch | https://www.youtube.com/shorts/JtUMcBghFh0 | 2026-12-12 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] GPT-6.3 Astra Made Opus 5.5 Look Slow at AAA-Style Games | https://www.youtube.com/watch?v=bR_4HGhRKtI | 2026-12-12 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] This Free Repo Catches AI-Looking Design in Your Code (No AI Inside) | https://www.youtube.com/shorts/ULhLFmGOrI4 | 2026-12-12 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] How Claude Code Resumes a Failed Workflow | https://www.youtube.com/shorts/yMGz_ccmX88 | 2026-12-11 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Design 3D Prints With Claude Code (Sculta Full Tutorial) | https://www.youtube.com/watch?v=_gQgUAv-1R4 | 2026-12-11 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Turn Your Product into a Video with AI | https://www.youtube.com/shorts/QjzaYqsqlec | 2026-12-12 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] 7 Free Courses From Anthropic (No Tuition Required) | https://www.youtube.com/shorts/sSRzunXxXIQ | 2026-12-11 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] Google AntiGravity 2.0 is FINALLY Here... | https://www.youtube.com/watch?v=FH0hyvOWp4Q | 2026-12-11 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
 
 ## Instagram profiles (no free feed – owner sends concrete reel links)
 - https://www.instagram.com/hayderdotdev
