@@ -1,46 +1,112 @@
 {
- "posts": [
-  {
-   "id": "2026-12-17-am-r1-ig",
-   "channel": "instagram",
-   "type": "reel",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-17-am-r1.mp4",
-   "cover_url": "",
-   "title": "",
-   "caption": "A simple way to close the day, so it doesn't follow you into bed.\n\nWrite three short lines:\nOne thing I did today.\nOne thing I'm letting go of.\nOne thing I'm thankful for.\n\nThen close the notebook. The day is done, even if the list isn't.\n\nSave this and try it tonight.\n\nA reflection tool, not therapy. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\n#eveningroutine #journaling #gratitude #mindfulness #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/products/gratitude-journal-thank-you-already-90-day-guided-gratitude-journal-with-daily-prompts-gratitude-in-advance-printable-digital-pdf?utm_source=instagram&utm_medium=social&utm_campaign=mm012_gratitude&utm_content=2026-12-17-am-r1-ig",
-   "board_id": "",
-   "alt_text": "",
-   "synthetic": "false"
-  },
-  {
-   "id": "2026-12-17-am-classic-01-fb",
-   "channel": "facebook",
-   "type": "image",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-classic-01.jpg",
-   "cover_url": "",
-   "title": "",
-   "caption": "A decision made over and over turns into a debate. Decide, then let your next small action carry it.\n\nWhat have you already decided this year?\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools:\nhttps://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-17-am-classic-01-fb\n\n#intention #manifestation #lawofassumption #mindset #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-17-am-classic-01-fb",
-   "board_id": "",
-   "alt_text": "Cream framed card: Decide once. Then live like it.",
-   "synthetic": "false"
-  },
-  {
-   "id": "2026-12-17-am-r1-fb",
-   "channel": "facebook",
-   "type": "reel",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-17-am-r1.mp4",
-   "cover_url": "",
-   "title": "Close the day in three lines",
-   "caption": "A simple way to close the day, so it doesn't follow you into bed.\n\nWrite three short lines:\nOne thing I did today.\nOne thing I'm letting go of.\nOne thing I'm thankful for.\n\nThen close the notebook. The day is done, even if the list isn't.\n\nSave this and try it tonight.\n\nA reflection tool, not therapy. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\nThank You, Already, a 90-day gratitude journal with a new prompt every day:\nhttps://manifestormind.com/products/gratitude-journal-thank-you-already-90-day-guided-gratitude-journal-with-daily-prompts-gratitude-in-advance-printable-digital-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm012_gratitude&utm_content=2026-12-17-am-r1-fb\n\n#eveningroutine #journaling #gratitude #mindfulness #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/products/gratitude-journal-thank-you-already-90-day-guided-gratitude-journal-with-daily-prompts-gratitude-in-advance-printable-digital-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm012_gratitude&utm_content=2026-12-17-am-r1-fb",
-   "board_id": "",
-   "alt_text": "",
-   "synthetic": "false"
-  }
- ]
+  "posts": [
+    {
+      "id": "2026-12-17-am-classic-01-fb",
+      "channel": "facebook",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-classic-01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "A decision made over and over turns into a debate. Decide, then let your next small action carry it.\n\nWhat have you already decided this year?\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools:\nhttps://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-17-am-classic-01-fb\n\n#intention #manifestation #lawofassumption #mindset #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-17-am-classic-01-fb",
+      "board_id": "",
+      "alt_text": "Cream framed card: Decide once. Then live like it.",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-17-am-v1-ig",
+      "channel": "instagram",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-17-am-v1.mp4",
+      "cover_url": "",
+      "title": "",
+      "caption": "Quit waiting to feel ready. Ready usually shows up after you start.\n\nPick the smallest version of the thing and do it today, a little scared. Confidence tends to follow action, not the other way around.\n\nSend this to the friend who's been \"almost ready\" all year.\n\nA reflection practice, not a promise of results.\n\n#mindsetshift #identityshift #newyearmindset #manifestation #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=v4_loop&utm_content=2026-12-17-am-v1-ig",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-17-am-v1-fb",
+      "channel": "facebook",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-17-am-v1.mp4",
+      "cover_url": "",
+      "title": "Quit waiting to feel ready",
+      "caption": "Quit waiting to feel ready. Ready usually shows up after you start.\n\nPick the smallest version of the thing and do it today, a little scared. Confidence tends to follow action, not the other way around.\n\nSend this to the friend who's been \"almost ready\" all year.\n\nA reflection practice, not a promise of results.\n\n#mindsetshift #identityshift #newyearmindset #manifestation #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=v4_loop&utm_content=2026-12-17-am-v1-fb",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-17-am-c1-ig",
+      "channel": "instagram",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Stop waiting for proof. Here are 7 small signs you already changed.\n\nBig proof rarely shows up first. Small proof does: the trigger that leaves sooner, the thought you catch early, the \"when\" that replaced \"if.\"\n\nTonight, write one line of evidence you noticed today. Small counts.\n\nWhich sign is yours? Tell me the number.\n\nA reflection practice, not a promise of results.\n\n#lawofassumption #manifestation #identityshift #evidencejournal #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/products/law-of-assumption-workbook-scripting-journal-5-methods-21-day-manifestation-plan-pdf?utm_source=instagram&utm_medium=social&utm_campaign=mm006_loa&utm_content=2026-12-17-am-c1-ig",
+      "board_id": "",
+      "alt_text": "Stop waiting for proof. 7 small signs you already changed.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s07.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s08.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s09.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s10.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-17-am-c1-fb",
+      "channel": "facebook",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Stop waiting for proof. Here are 7 small signs you already changed.\n\nBig proof rarely shows up first. Small proof does: the trigger that leaves sooner, the thought you catch early, the \"when\" that replaced \"if.\"\n\nTonight, write one line of evidence you noticed today. Small counts.\n\nWhich sign is yours? Tell me the number.\n\nA reflection practice, not a promise of results.\n\n#lawofassumption #manifestation #identityshift #evidencejournal #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/products/law-of-assumption-workbook-scripting-journal-5-methods-21-day-manifestation-plan-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm006_loa&utm_content=2026-12-17-am-c1-fb",
+      "board_id": "",
+      "alt_text": "Stop waiting for proof. 7 small signs you already changed.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s07.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s08.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s09.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-c1-s10.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-17-am-b1-ig",
+      "channel": "instagram",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-17-am-b1.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "You don't need more proof. You need a decision.\n\nProof tends to show up after you decide, not before. Make the decision on paper tonight, in one sentence.\n\nSend this to yourself.\n\n#lawofassumption #decide #identityshift #mindset #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=v4_bookpage&utm_content=2026-12-17-am-b1-ig",
+      "board_id": "",
+      "alt_text": "Book page: You don't need more proof. You need a decision.",
+      "synthetic": "false"
+    }
+  ]
 }

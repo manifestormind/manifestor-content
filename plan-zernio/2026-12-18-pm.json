@@ -1,46 +1,108 @@
 {
- "posts": [
-  {
-   "id": "2026-12-11-pm-t1-ig",
-   "channel": "instagram",
-   "type": "reel",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-11-pm-t1.mp4",
-   "cover_url": "",
-   "title": "",
-   "caption": "If this week left you feeling drained, try a quick energy check.\n\nDraw two columns on a page: drains and fills.\nUnder drains, list what this week took from you. Under fills, list what gave something back.\n\nThen pick one drain to drop or shrink next week, and one fill to add on purpose. Just one of each. Write that fill down as tomorrow's one intention.\n\nWhat's at the top of your fills column?\n\nA reflection practice, not a promise of results.\n\n#energy #selfcare #weeklyreset #journaling #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/products/daily-reset-system-undated-daily-planner-manifestation-planner-pdf?utm_source=instagram&utm_medium=social&utm_campaign=mm001_dailyreset&utm_content=2026-12-11-pm-t1-ig",
-   "board_id": "",
-   "alt_text": "",
-   "synthetic": "false"
-  },
-  {
-   "id": "2026-12-18-pm-02",
-   "channel": "facebook",
-   "type": "reel",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-18-pm-01.mp4",
-   "cover_url": "",
-   "title": "Stop checking if it's working",
-   "caption": "If you keep checking whether it's working, you're practicing doubt.\n\nChecking quietly says \"I'm not sure this is mine.\"\nYou don't plant a seed and dig it up every morning to see if it grew.\n\nTry this instead: at night, write one line of evidence you already noticed today. Small counts. Then close the notebook and go live your day.\n\nSave this for the next time doubt shows up.\n\nA reflection practice, not a promise of results.\n\nThe Law of Assumption Workbook includes an evidence log, a doubt reset and a 21-day plan:\nhttps://manifestormind.com/products/law-of-assumption-workbook-scripting-journal-5-methods-21-day-manifestation-plan-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm006_loa&utm_content=2026-12-18-pm-02\n\n#lawofassumption #manifestation #evidencelog #identityshift #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/products/law-of-assumption-workbook-scripting-journal-5-methods-21-day-manifestation-plan-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm006_loa&utm_content=2026-12-18-pm-02",
-   "board_id": "",
-   "alt_text": "",
-   "synthetic": "false"
-  },
-  {
-   "id": "2026-12-18-pm-classic-01-fb",
-   "channel": "facebook",
-   "type": "image",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-classic-01.jpg",
-   "cover_url": "",
-   "title": "",
-   "caption": "Before the weekend fills up, block one calm hour and guard it like any other plan.\n\nWhat will you do with yours?\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools:\nhttps://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-18-pm-classic-01-fb\n\n#slowliving #holidayseason #selfcare #intentionalliving #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-18-pm-classic-01-fb",
-   "board_id": "",
-   "alt_text": "Espresso card with a large gold quotation mark and the line: Peace is a plan too.",
-   "synthetic": "false"
-  }
- ]
+  "posts": [
+    {
+      "id": "2026-12-18-pm-02",
+      "channel": "facebook",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-18-pm-01.mp4",
+      "cover_url": "",
+      "title": "Stop checking if it's working",
+      "caption": "If you keep checking whether it's working, you're practicing doubt.\n\nChecking quietly says \"I'm not sure this is mine.\"\nYou don't plant a seed and dig it up every morning to see if it grew.\n\nTry this instead: at night, write one line of evidence you already noticed today. Small counts. Then close the notebook and go live your day.\n\nSave this for the next time doubt shows up.\n\nA reflection practice, not a promise of results.\n\n#lawofassumption #manifestation #evidencelog #identityshift #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-18-pm-02",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-18-pm-classic-01-fb",
+      "channel": "facebook",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-classic-01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Before the weekend fills up, block one calm hour and guard it like any other plan.\n\nWhat will you do with yours?\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools:\nhttps://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-18-pm-classic-01-fb\n\n#slowliving #holidayseason #selfcare #intentionalliving #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-18-pm-classic-01-fb",
+      "board_id": "",
+      "alt_text": "Espresso card with a large gold quotation mark and the line: Peace is a plan too.",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-18-pm-v1-ig",
+      "channel": "instagram",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-18-pm-v1.mp4",
+      "cover_url": "",
+      "title": "",
+      "caption": "Drop the old story tonight, the one that starts with \"I always…\" or \"I never…\"\n\nWrite it down once. Then write the new version underneath, in present tense. Read only the new one before bed.\n\nWhich old story are you done telling?\n\nA reflection practice, not a promise of results.\n\n#lawofassumption #scripting #mindsetshift #selfconcept #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=v4_loop&utm_content=2026-12-18-pm-v1-ig",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-18-pm-c1-ig",
+      "channel": "instagram",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Letting go is easier with words. Here are sentences for the person you still think about.\n\nRead them slowly. You don't have to feel all of them yet. Pick the one that feels closest to true and say it once tonight.\n\nWhich one do you need? Send this to yourself so it's there when you need it.\n\nA reflection tool, not therapy. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\n#lettinggo #movingon #healingjourney #selflove #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=v4_carousel&utm_content=2026-12-18-pm-c1-ig",
+      "board_id": "",
+      "alt_text": "Sentences for the person you still think about.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s07.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s08.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-18-pm-c1-fb",
+      "channel": "facebook",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Letting go is easier with words. Here are sentences for the person you still think about.\n\nRead them slowly. You don't have to feel all of them yet. Pick the one that feels closest to true and say it once tonight.\n\nWhich one do you need? Send this to yourself so it's there when you need it.\n\nA reflection tool, not therapy. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\n#lettinggo #movingon #healingjourney #selflove #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=v4_carousel&utm_content=2026-12-18-pm-c1-fb",
+      "board_id": "",
+      "alt_text": "Sentences for the person you still think about.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s07.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-c1-s08.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-18-pm-b1-ig",
+      "channel": "instagram",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-18-pm-b1.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Missing someone is not a sign to go back.\n\nMissing them is a feeling. Going back is a decision. You're allowed to feel the first without making the second.\n\nSend this to someone who needs it tonight.\n\nA reflection tool, not therapy. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\n#lettinggo #movingon #breakuphealing #selflove #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=v4_bookpage&utm_content=2026-12-18-pm-b1-ig",
+      "board_id": "",
+      "alt_text": "Book page: Missing someone is not a sign to go back.",
+      "synthetic": "false"
+    }
+  ]
 }

@@ -1,60 +1,110 @@
 {
- "posts": [
-  {
-   "id": "2026-12-19-pm-01",
-   "channel": "instagram",
-   "type": "reel",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-19-pm-01.mp4",
-   "cover_url": "",
-   "title": "",
-   "caption": "Holiday spending gets blurry fast. One number helps.\n\nBefore you shop, write down the total you're okay spending this week. Not the dream number, the real one.\nAfter each purchase, write it down. That's it. No judgment, no spreadsheet.\n\nNumbers are information, not a verdict.\n\nSave this before your next store run.\n\nA planning and reflection tool, not financial advice. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\n#moneymindset #budgeting #holidaybudget #intentionalspending #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/products/money-with-intention-budget-planner-workbook-money-mindset-journal-30-day-spending-tracker-pdf?utm_source=instagram&utm_medium=social&utm_campaign=mm009_mwi&utm_content=2026-12-19-pm-01",
-   "board_id": "",
-   "alt_text": "",
-   "synthetic": "false"
-  },
-  {
-   "id": "2026-12-19-pm-02",
-   "channel": "facebook",
-   "type": "reel",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-19-pm-01.mp4",
-   "cover_url": "",
-   "title": "Before you shop, write one number",
-   "caption": "Holiday spending gets blurry fast. One number helps.\n\nBefore you shop, write down the total you're okay spending this week. Not the dream number, the real one.\nAfter each purchase, write it down. That's it. No judgment, no spreadsheet.\n\nNumbers are information, not a verdict.\n\nSave this before your next store run.\n\nA planning and reflection tool, not financial advice. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\nMoney With Intention, a budget workbook with a spending tracker and a simple monthly plan:\nhttps://manifestormind.com/products/money-with-intention-budget-planner-workbook-money-mindset-journal-30-day-spending-tracker-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm009_mwi&utm_content=2026-12-19-pm-02\n\n#moneymindset #budgeting #holidaybudget #intentionalspending #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/products/money-with-intention-budget-planner-workbook-money-mindset-journal-30-day-spending-tracker-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm009_mwi&utm_content=2026-12-19-pm-02",
-   "board_id": "",
-   "alt_text": "",
-   "synthetic": "false"
-  },
-  {
-   "id": "2026-12-19-pm-classic-01-fb",
-   "channel": "facebook",
-   "type": "image",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-classic-01.jpg",
-   "cover_url": "",
-   "title": "",
-   "caption": "The table doesn't need to look like a magazine. The people around it need you there, not perfect.\n\nSave this for the busy days ahead.\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools:\nhttps://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-19-pm-classic-01-fb\n\n#holidays #presence #mindfulness #slowliving #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-19-pm-classic-01-fb",
-   "board_id": "",
-   "alt_text": "Espresso card in a thin gold frame with the line: The gift is presence, not perfection.",
-   "synthetic": "false"
-  },
-  {
-   "id": "2026-12-19-pm-classic-01-ig",
-   "channel": "instagram",
-   "type": "image",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-classic-01.jpg",
-   "cover_url": "",
-   "title": "",
-   "caption": "The table doesn't need to look like a magazine. The people around it need you there, not perfect.\n\nSave this for the busy days ahead.\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools at the link in our bio.\n\n#holidays #presence #mindfulness #slowliving #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-19-pm-classic-01-ig",
-   "board_id": "",
-   "alt_text": "Espresso card in a thin gold frame with the line: The gift is presence, not perfection.",
-   "synthetic": "false"
-  }
- ]
+  "posts": [
+    {
+      "id": "2026-12-19-pm-classic-01-fb",
+      "channel": "facebook",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-classic-01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "The table doesn't need to look like a magazine. The people around it need you there, not perfect.\n\nSave this for the busy days ahead.\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools:\nhttps://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-19-pm-classic-01-fb\n\n#holidays #presence #mindfulness #slowliving #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-19-pm-classic-01-fb",
+      "board_id": "",
+      "alt_text": "Espresso card in a thin gold frame with the line: The gift is presence, not perfection.",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-19-pm-classic-01-ig",
+      "channel": "instagram",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-classic-01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "The table doesn't need to look like a magazine. The people around it need you there, not perfect.\n\nSave this for the busy days ahead.\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools at the link in our bio.\n\n#holidays #presence #mindfulness #slowliving #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-19-pm-classic-01-ig",
+      "board_id": "",
+      "alt_text": "Espresso card in a thin gold frame with the line: The gift is presence, not perfection.",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-19-pm-v1-ig",
+      "channel": "instagram",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-19-pm-v1.mp4",
+      "cover_url": "",
+      "title": "",
+      "caption": "Your doubt is just a habit, and a habit can be practiced in a new direction.\n\nEvery time you catch \"this won't work,\" add one word: \"yet.\" Then name one small thing that already is working.\n\nSave this for the next doubtful day.\n\nA reflection practice, not a promise of results.\n\n#selfdoubt #lawofassumption #mindsetshift #manifestation #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=v4_loop&utm_content=2026-12-19-pm-v1-ig",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-19-pm-v1-fb",
+      "channel": "facebook",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-19-pm-v1.mp4",
+      "cover_url": "",
+      "title": "Your doubt is just a habit",
+      "caption": "Your doubt is just a habit, and a habit can be practiced in a new direction.\n\nEvery time you catch \"this won't work,\" add one word: \"yet.\" Then name one small thing that already is working.\n\nSave this for the next doubtful day.\n\nA reflection practice, not a promise of results.\n\n#selfdoubt #lawofassumption #mindsetshift #manifestation #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=v4_loop&utm_content=2026-12-19-pm-v1-fb",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-19-pm-c1-ig",
+      "channel": "instagram",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "How to do the 369 method, step by step, without the hype.\n\nOne short present-tense sentence. Write it 3 times in the morning, 6 in the afternoon, 9 in the evening. Keep the same sentence for a few weeks, and if you miss a round, just do the next one.\n\nSave this for tomorrow morning. What sentence would you pick?\n\nA mindset practice, not financial advice or a promise of results.\n\n#369method #369manifestation #moneyaffirmations #scripting #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/products/money-affirmation-cards-printable-abundance-cards-369-money-script-phone-wallpapers-pdf?utm_source=instagram&utm_medium=social&utm_campaign=mm005_money&utm_content=2026-12-19-pm-c1-ig",
+      "board_id": "",
+      "alt_text": "The 3-6-9 method, step by step.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s07.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s08.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s09.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-19-pm-c1-fb",
+      "channel": "facebook",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "How to do the 369 method, step by step, without the hype.\n\nOne short present-tense sentence. Write it 3 times in the morning, 6 in the afternoon, 9 in the evening. Keep the same sentence for a few weeks, and if you miss a round, just do the next one.\n\nSave this for tomorrow morning. What sentence would you pick?\n\nA mindset practice, not financial advice or a promise of results.\n\n#369method #369manifestation #moneyaffirmations #scripting #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/products/money-affirmation-cards-printable-abundance-cards-369-money-script-phone-wallpapers-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm005_money&utm_content=2026-12-19-pm-c1-fb",
+      "board_id": "",
+      "alt_text": "The 3-6-9 method, step by step.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s07.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s08.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-19-pm-c1-s09.jpg"
+      ]
+    }
+  ]
 }
