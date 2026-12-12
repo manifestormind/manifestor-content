@@ -2,7 +2,10 @@
 
 What US users really type (YouTube + Google suggest, keyless). Producer: put a real
 phrase from here at the START of every YouTube Short title and Pinterest pin title;
-keep our own wording after it. Never promise results. Built by scripts/search_suggest.py.
+keep our own wording after it. Built by scripts/search_suggest.py.
+SKIP phrases that promise results or speed (fast, instantly, in 24 hours, overnight),
+control another person (specific person, to text/chase/want you), spells, subliminal, frequency.
+Good: how to, for beginners, explained, journal, example, how to write, affirmations.
 
 ## law of assumption
 - youtube: law of assumption · law of assumption subliminal · law of assumption meditation · law of assumption success stories · law of assumption neville goddard · law of assumption affirmations · law of assumption sp · law of assumption money · law of assumption sleep meditation · law of assumption explained · law of assumption how to manifest · law of assumption how to use · law of assumption how to feel it real · law of assumption how to · law of assumption how to assume

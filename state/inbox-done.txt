@@ -105,3 +105,13 @@ https://www.youtube.com/watch?v=eVMJGInNYoA | SKIP | Vox-style 2.5D animation: k
 https://www.youtube.com/watch?v=8Pg6G5h05hk | SKIP | talk recap, description only has affiliate links (voice-to-text app, paid VPS); no concrete free tool
 https://www.youtube.com/watch?v=oz2CwrPV2Rg | SKIP (already have) | context-engineering know-how (short instructions, load details on demand, regular audits) = our runbook + plan_lint deterministic checks (12/10)
 https://www.youtube.com/watch?v=80fV5H-Wc_4 | SKIP (already have) | Claude Code "Code Mode" = harness feature we cannot set in scheduled runs; we already batch work in scripts instead of many single tool calls
+https://www.instagram.com/reel/DgmtV3ZtQ7e/ | ADOPT (idea) | PurffleShorts (Chamanrajragu/purffle-shorts, MIT, 142 stars, active): its "search-led SEO" rebuilt as own keyless scripts/search_suggest.py + weekly Action search-suggest (Tue 03:23 UTC), test run 12/12 OK, 1,145 suggestions -> state/search-suggest.md for Short + pin titles; full tool not installed (needs YouTube OAuth, replaces Make, AI voice/footage off-brand)
+Chamanrajragu/purffle-shorts | ADOPT (idea only) | see DgmtV3ZtQ7e
+https://www.instagram.com/reel/DgwBNw0RkcV/ | ADOPT | open-loop chain method (each line answers and opens a new question; transcript via anyapi, 5 credits) -> catalog/hooks.md, hooks 55-58 + Director test vs book-page carousels
+https://www.instagram.com/reel/DgxxnnptBzs/ | ADOPT (format) | 30 skills list hidden behind "Comment SKILLS"; adopted only the "find your row" sorter format -> catalog/hooks.md; comment-keyword DM already approved (RUNBOOK 5.14a)
+https://www.instagram.com/reel/DgsZu6ZhP1i/ | SKIP | "Cinematic Skill" (smartworldarafath/Video_Skill_for_Claude, MIT, 4 commits, created 12/07) makes narrated long documentaries from archive photos for faceless YouTube; we make 5-12 s loop reels in brand look, no voiceover
+https://www.youtube.com/shorts/9Sd5wPnPMHo | SKIP | Riverside sponsored, paid plan, edits long talking-head recordings; we have none
+https://www.youtube.com/shorts/Rtw0icZqKrI | SKIP (already have) | agent departments: memory as markdown facts/logbook/lessons in Git, autonomy earned by feedback = our runbook + state files + approvals
+https://www.youtube.com/shorts/Woxk8HgOlkY | SKIP (already have) | Cloudflare Code Mode MCP, same as 80fV5H-Wc_4
+https://www.youtube.com/watch?v=5oGnXOxn440 | SKIP | AI news (Canva Cora, Nano Banana 3 image edits, Gemini agent): AI images are not our licensed-stock/brand-code look
+https://www.youtube.com/watch?v=tDE2FVehUw4 | SKIP | Claude Duet = always-on assistant in a paid Claude plan; our agents already run as scheduled tasks

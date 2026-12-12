@@ -60,7 +60,10 @@ def main(out="state/search-suggest.md", dry=False):
         f"# Search suggestions ({now})", "",
         "What US users really type (YouTube + Google suggest, keyless). Producer: put a real",
         "phrase from here at the START of every YouTube Short title and Pinterest pin title;",
-        "keep our own wording after it. Never promise results. Built by scripts/search_suggest.py.",
+        "keep our own wording after it. Built by scripts/search_suggest.py.",
+        "SKIP phrases that promise results or speed (fast, instantly, in 24 hours, overnight),",
+        "control another person (specific person, to text/chase/want you), spells, subliminal, frequency.",
+        "Good: how to, for beginners, explained, journal, example, how to write, affirmations.",
         "",
     ]
     for seed, by in results.items():
