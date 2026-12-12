@@ -1,4 +1,4 @@
-# Instagram trending music (12/12/2026 12:09 UTC, live list via Zernio)
+# Instagram trending music (12/12/2026 14:47 UTC, live list via Zernio)
 
 1. Hot Cocoa Swing – Peaceful Reveries
 2. Rivers and Roads – The Head And The Heart
@@ -23,5 +23,5 @@
 21. SHINE YOUR LIGHT – JVKE, Forrest Frank
 22. Cap SZN – MRG
 23. Carol Of The Bells (Trap Beat Edit) – Frenk
-24. Samitolo (feat. Franklin Tejedor) – Las Alegres Ambulancias
-25. Love U – avenham
+24. Tell A Different Story – CaroMia
+25. Up – Chela Rivas
