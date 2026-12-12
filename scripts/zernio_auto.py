@@ -3,7 +3,7 @@
   schedule : create Zernio posts with scheduledFor (America/New_York) for today and tomorrow; idempotent (state/zernio-done.json)
 Times (owner 12/10: people are on phones in the evening): 07:30, 11:30, 14:00, 18:30, 20:30, 22:00 ET; Stories 09:30 and 21:15 ET.
 Tomorrow is scheduled only after the Kritik approved it (state/critic/<date>.ok) or after 20:00 ET as a fallback.
-Music: IG reels get a Meta-library track (~60% trending, heavy/988 topics calm), never repeated (state/used-audio.json)."""
+Music: IG reels get a Meta-library track (live trending list first, heavy/988 topics calm), no repeat within 14 days (state/used-audio.json)."""
 import os, sys, json, glob, random, datetime, urllib.request, urllib.parse, urllib.error
 sys.path.insert(0, os.path.dirname(__file__))
 KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"; TZ = "America/New_York"
@@ -49,14 +49,24 @@ HEAVY = ("988", "suicide", "grief", "therapy", "sad", "pain", "trigger", "shadow
 CALM = ["handpan", "meditation", "calm piano", "ambient", "soft piano", "healing", "gratitude", "cinematic"]
 
 def pick(acc, caption, used):
+    """Owner 12/12: music must be viral. Non-heavy reels: Instagram's live TRENDING list (no q) first, always.
+    Heavy/988 topics: calm tracks. A track may return after 14 days (trends repeat; same-week repeats stay blocked)."""
+    import datetime as _dt
     heavy = any(w in caption.lower() for w in HEAVY)
-    qs = [random.choice(CALM)] if heavy else ([""] if random.random() < 0.6 else [random.choice(CALM)])
-    cands = []
-    for q in qs + [random.choice(CALM)]:
+    cutoff = (_dt.date.today() - _dt.timedelta(days=14)).isoformat()
+    recent = {k for k, v in used.items() if str((v or {}).get("date", "")) >= cutoff}
+    qs = [random.choice(CALM), random.choice(CALM)] if heavy else ["", "trending", random.choice(CALM)]
+    cands, seen = [], set()
+    for q in qs:
         r = call("GET", f"/accounts/{acc}/instagram/audio", params={"audioType": "music", **({"q": q} if q else {})})
         lst = r.get("audio") or r.get("assets") or r.get("data") or []
-        top = [x for x in lst if str(x.get("audioId") or x.get("audio_id") or x.get("id")) not in used][:8]
-        random.shuffle(top); cands += top
+        top = []
+        for x in lst:
+            a = str(x.get("audioId") or x.get("audio_id") or x.get("id"))
+            if a in recent or a in seen: continue
+            seen.add(a); top.append(x)
+        top = top[:10]
+        random.shuffle(top); cands += top   # trending candidates first
     return cands, heavy
 
 def caption(p, ch):
