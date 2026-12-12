@@ -48,6 +48,8 @@ def sweep():
 HEAVY = ("988", "suicide", "grief", "therapy", "sad", "pain", "trigger", "shadow", "anxiety", "lonely")
 CALM = ["handpan", "meditation", "calm piano", "ambient", "soft piano", "healing", "gratitude", "cinematic"]
 
+BLOCK = [l.strip().lower() for l in (open("state/audio-block.txt").read().splitlines() if os.path.exists("state/audio-block.txt") else []) if l.strip()]
+
 def pick(acc, caption, used):
     """Owner 12/12: music must be viral. Non-heavy reels: Instagram's live TRENDING list (no q) first, always.
     Heavy/988 topics: calm tracks. A track may return after 14 days (trends repeat; same-week repeats stay blocked)."""
@@ -63,7 +65,8 @@ def pick(acc, caption, used):
         top = []
         for x in lst:
             a = str(x.get("audioId") or x.get("audio_id") or x.get("id"))
-            if a in recent or a in seen: continue
+            name = f"{x.get('title')} {x.get('displayArtist') or x.get('igUsername') or ''}".lower()
+            if a in recent or a in seen or any(b in name for b in BLOCK): continue
             seen.add(a); top.append(x)
         top = top[:10]
         random.shuffle(top); cands += top   # trending candidates first
