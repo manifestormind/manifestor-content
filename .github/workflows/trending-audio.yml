@@ -1,0 +1,16 @@
+name: trending-audio
+on:
+  workflow_dispatch:
+  schedule: [{cron: "40 13 * * *"}]
+permissions: {contents: write}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/zernio_trending.py
+        env: {ZERNIO_API_KEY: "${{ secrets.ZERNIO_API_KEY }}"}
+      - run: |
+          git config user.name manifestor-bot; git config user.email bot@users.noreply.github.com
+          git add state/trending-audio.md; git commit -m "trending audio" || exit 0
+          git pull -q --rebase && git push
