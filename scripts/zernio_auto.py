@@ -3,7 +3,7 @@
   schedule : create Zernio posts with scheduledFor (America/New_York) for today and tomorrow; idempotent (state/zernio-done.json)
 Times (owner 12/10: people are on phones in the evening): 07:30, 11:30, 14:00, 18:30, 20:30, 22:00 ET; Stories 09:30 and 21:15 ET.
 Tomorrow is scheduled only after the Kritik approved it (state/critic/<date>.ok) or after 20:00 ET as a fallback.
-Music: IG reels get a Meta-library track that FITS THE NICHE (uplifting/calm queries first, trending list only last, block-filtered; heavy/988 topics calm), no repeat within 14 days (state/used-audio.json)."""
+Music: IG reels get a Meta-library track that FITS THE NICHE (uplifting/calm queries first, trending list only last, block-filtered; heavy/988 topics calm), no track repeat within 60 days, no artist twice within 14 days (state/used-audio.json)."""
 import os, sys, json, glob, random, datetime, urllib.request, urllib.parse, urllib.error
 sys.path.insert(0, os.path.dirname(__file__))
 KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"; TZ = "America/New_York"
@@ -49,7 +49,7 @@ HEAVY = ("988", "suicide", "grief", "therapy", "sad", "pain", "trigger", "shadow
 # Owner 12/13/2026: tone first. Niche = manifestation, personal growth, visualization, wellness, quantum/consciousness (Dispenza, Lipton, Proctor, Hay). NOT a club. Reference vibe: "I'm Happy - Sleeping Lion" (warm, hopeful, easy tempo).
 NICHE = ["feel good", "uplifting", "hopeful", "inspirational", "positive vibes", "acoustic happy", "sunrise", "morning light", "peaceful", "gratitude", "calm piano", "soft piano", "ambient", "cinematic hopeful"]
 # Proven in the niche (12/13/2026 scan of @drjoedispenza, @conscious_soulll, @powerofpositivity, @brucelipton reels; see manifestor-ops records/music-niche.md)
-PROVEN = ["Hans Zimmer Cornfield Chase", "Hans Zimmer Anything Can Happen", "Todd Warner Moore Path", "Enya Caribbean Blue", "Enigma Sadeness", "Extraordinary Moment Chilløut", "Improline Dreams", "Golden Brown slowed", "Atlantis Seafret", "Arcade Fire Dimensions"]
+STYLE = ["cinematic", "cinematic emotional", "orchestral", "epic inspirational", "ambient", "new age", "meditation", "emotional piano", "soft piano", "piano", "slowed", "slowed reverb", "dreamy", "ethereal", "inspirational", "uplifting", "hopeful", "motivational", "peaceful", "healing", "spiritual", "relaxing", "strings", "film score", "instrumental", "lofi calm", "acoustic", "sunrise", "nature"]
 CALM = ["handpan", "meditation", "calm piano", "ambient", "soft piano", "healing", "gratitude", "cinematic"]
 
 BLOCK = [l.strip().lower() for l in (open("state/audio-block.txt").read().splitlines() if os.path.exists("state/audio-block.txt") else []) if l.strip()]
@@ -59,9 +59,11 @@ def pick(acc, caption, used):
     Heavy/988 topics: calm tracks. A track may return after 14 days (trends repeat; same-week repeats stay blocked)."""
     import datetime as _dt
     heavy = any(w in caption.lower() for w in HEAVY)
-    cutoff = (_dt.date.today() - _dt.timedelta(days=14)).isoformat()
+    cutoff = (_dt.date.today() - _dt.timedelta(days=60)).isoformat()
     recent = {k for k, v in used.items() if str((v or {}).get("date", "")) >= cutoff}
-    qs = [random.choice(CALM), random.choice(CALM)] if heavy else random.sample(PROVEN, 3) + random.sample(NICHE, 2) + ["trending"]   # niche-fit first, trending only as a filtered last resort
+    acut = (_dt.date.today() - _dt.timedelta(days=14)).isoformat()
+    rartists = {str(v.get("title", "")).split(" - ")[-1].lower() for v in used.values() if v and str(v.get("date", "")) >= acut}
+    qs = [random.choice(CALM), random.choice(CALM)] if heavy else random.sample(STYLE, 4) + random.sample(NICHE, 1) + ["trending"]   # niche-fit first, trending only as a filtered last resort
     cands, seen = [], set()
     for q in qs:
         r = call("GET", f"/accounts/{acc}/instagram/audio", params={"audioType": "music", **({"q": q} if q else {})})
@@ -70,7 +72,8 @@ def pick(acc, caption, used):
         for x in lst:
             a = str(x.get("audioId") or x.get("audio_id") or x.get("id"))
             name = f"{x.get('title')} {x.get('displayArtist') or x.get('igUsername') or ''}".lower()
-            if a in recent or a in seen or any(b in name for b in BLOCK): continue
+            artist = str(x.get("displayArtist") or x.get("display_artist") or "").lower()
+            if a in recent or a in seen or (artist and artist in rartists) or any(b in name for b in BLOCK): continue
             seen.add(a); top.append(x)
         top = top[:10]
         random.shuffle(top); cands += top   # niche candidates first (trending list comes last and is block-filtered)
