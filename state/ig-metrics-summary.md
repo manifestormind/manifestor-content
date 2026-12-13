@@ -1,4 +1,4 @@
-# Instagram metrics 2026-12-12 (66 posts, last 120 days)
+# Instagram metrics 2026-12-13 (71 posts, last 120 days)
 
 score = views + 10*(saves+shares) + 3*comments
 
@@ -10,17 +10,19 @@ score = views + 10*(saves+shares) + 3*comments
 - 2026-10-16 | 143 views, 1 saves, 0 shares | Did you notice why having a clear goal changes everything? | 
 
 ## Bottom 5
-- 2026-12-08 | 1 views | Try it for one minute this morning. Pick one small scene from the life you want and notice
-- 2026-12-07 | 1 views | The 3-6-9 method in one breath: one short present-tense sentence  written 3 times in the m
 - 2026-12-07 | 1 views | Not a reward for finishing everything. Part of the plan itself.
+- 2026-12-12 | 0 views | 
+- 2026-12-11 | 0 views | 
 - 2026-12-11 | 0 views | 
 - 2026-12-10 | 0 views | 
 
-## Last 14 days (2026-11-26 to 2026-12-10, posts at least 2 days old)
-- video: 15 posts, median 6 views, saves+shares 0, best 36 | Most of us wait for big proof before we believe we're changing. Try collecting small proof
-- image: 14 posts, median 2 views, saves+shares 0, best 3 | Whatever you believe about energy and quantum ideas  this part is simple: what you keep lo
+## Last 14 days (2026-11-27 to 2026-12-11, posts at least 2 days old)
+- video: 19 posts, median 6 views, saves+shares 0, best 36 | Most of us wait for big proof before we believe we're changing. Try collecting small proof
+- image: 16 posts, median 3 views, saves+shares 0, best 4 | A line for the moments you feel behind.
 
 ## By music track (avg score)
-- Good Times Together - PiNKSHGRFNGR: 10 (1 reels)
+- I'm Happy - Sleeping Lion: 11 (1 reels)
+- Good Times Together - PiNKSHGRFNGR: 11 (1 reels)
 - Dif - Mike Block (Producer): 8 (1 reels)
-- Farolito (Little Star) - Gloria Estefan: 5 (1 reels)
+- Farolito (Little Star) - Gloria Estefan: 7 (1 reels)
+- VOGUE (feat. Tame Impala & FKA Twigs) - Don Toliver: 3 (1 reels)
