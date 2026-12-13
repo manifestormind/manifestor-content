@@ -1,16 +1,13 @@
-https://www.youtube.com/watch?v=YHRCFtHD5yo | I Tested 9 Ways to Use Claude Code for Free (3 are worth it) | Nate Herk | AI Automation
 https://www.youtube.com/watch?v=DMdqpLr2DlQ | How to Put Claude Code on a VPS in 10 Minutes | Nate Herk | AI Automation
 https://www.youtube.com/watch?v=Z8lf5oWKfj0 | Matt Pocock: The Most Valuable Skill to Learn in the Age of AI | Nate Herk | AI Automation
 https://www.youtube.com/watch?v=KZiF2J83zaY | AI Agents Just Became Multiplayer. Here's How to Build Them. | Nate Herk | AI Automation
 https://www.youtube.com/watch?v=Ktnwygcnd8U | No, Seriously. Claude Code is Starting To Get Dangerous | Nate Herk | AI Automation
 https://www.youtube.com/watch?v=9KOtMsZ9I28 | How to Build Codex Skills Better than 99% of People | Nate Herk | AI Automation
-https://www.youtube.com/watch?v=oWCcN6hSFjA | This ONE GPT-6 Astra Skill Replaces Your Higgsfield Subscription | Nate Herk | AI Automation
 https://www.youtube.com/watch?v=HIRDzMtuWFk | Anthropic Engineer Explains: What to Build Instead of AI Agents | Nate Herk | AI Automation
 https://www.youtube.com/watch?v=6LNlCpQPYFc | How to Actually Choose the Right AI Agent | Nate Herk | AI Automation
 https://www.youtube.com/watch?v=udvkCmWgxng | I Tested OpenAI’s New Agent (Dots) – Here’s The Truth | Duncan Rogoff | Learn Claude Code
 https://www.youtube.com/watch?v=keRiRVDhvoA | How the Engineer Behind Grok Bot Actually Builds AI Agents | Duncan Rogoff | Learn Claude Code
 https://www.youtube.com/watch?v=12M2AIlM_nA | 3 Claude Agents to Build First (Even If You Don't Code) | Duncan Rogoff | Learn Claude Code
-https://www.youtube.com/watch?v=Cft-TBQv_Y4 | I Tested Claude Motion vs. Claude Code for Motion Design | Duncan Rogoff | Learn Claude Code
 https://www.youtube.com/watch?v=5D6UkmsPDPA | I Turned Claude Code Into a Game Studio (free kit) | Duncan Rogoff | Learn Claude Code
 https://www.youtube.com/watch?v=w-Vasd7QboI | This Open Source Repo Just Killed EVERY Adobe Product! (free) | Duncan Rogoff | Learn Claude Code
 https://www.youtube.com/watch?v=_k5hb5q_yHc | I Built a Team of Self-Improving AI Agents (opus 5.5) | Duncan Rogoff | Learn Claude Code
