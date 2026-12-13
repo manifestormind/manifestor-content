@@ -112,6 +112,8 @@ def schedule():
                 psd = {}
                 if ch == "facebook" and p.get("type") == "reel": psd = {"contentType": "reel", "title": (p.get("title") or "")[:90]}
                 if ch == "instagram" and p.get("type") == "reel": psd = {"shareToFeed": True}
+                # A-0011 (owner 12/13/2026): trial reels – shown first to non-followers; only reels marked "trial": true, never FB/Stories
+                if ch == "instagram" and p.get("type") == "reel" and p.get("trial"): psd["trialParams"] = {"graduationStrategy": "SS_PERFORMANCE"}
                 tries = [None]
                 if ch == "instagram" and p.get("type") == "reel":
                     cands, heavy = pick(acc["instagram"], p["caption"], used); tries = cands[:6] or [None]
