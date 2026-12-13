@@ -48,6 +48,8 @@ def sweep():
 HEAVY = ("988", "suicide", "grief", "therapy", "sad", "pain", "trigger", "shadow", "anxiety", "lonely")
 # Owner 12/13/2026: tone first. Niche = manifestation, personal growth, visualization, wellness, quantum/consciousness (Dispenza, Lipton, Proctor, Hay). NOT a club. Reference vibe: "I'm Happy - Sleeping Lion" (warm, hopeful, easy tempo).
 NICHE = ["feel good", "uplifting", "hopeful", "inspirational", "positive vibes", "acoustic happy", "sunrise", "morning light", "peaceful", "gratitude", "calm piano", "soft piano", "ambient", "cinematic hopeful"]
+# Proven in the niche (12/13/2026 scan of @drjoedispenza, @conscious_soulll, @powerofpositivity, @brucelipton reels; see manifestor-ops records/music-niche.md)
+PROVEN = ["Hans Zimmer Cornfield Chase", "Hans Zimmer Anything Can Happen", "Todd Warner Moore Path", "Enya Caribbean Blue", "Enigma Sadeness", "Extraordinary Moment Chilløut", "Improline Dreams", "Golden Brown slowed", "Atlantis Seafret", "Arcade Fire Dimensions"]
 CALM = ["handpan", "meditation", "calm piano", "ambient", "soft piano", "healing", "gratitude", "cinematic"]
 
 BLOCK = [l.strip().lower() for l in (open("state/audio-block.txt").read().splitlines() if os.path.exists("state/audio-block.txt") else []) if l.strip()]
@@ -59,7 +61,7 @@ def pick(acc, caption, used):
     heavy = any(w in caption.lower() for w in HEAVY)
     cutoff = (_dt.date.today() - _dt.timedelta(days=14)).isoformat()
     recent = {k for k, v in used.items() if str((v or {}).get("date", "")) >= cutoff}
-    qs = [random.choice(CALM), random.choice(CALM)] if heavy else random.sample(NICHE, 3) + ["trending"]   # niche-fit first, trending only as a filtered last resort
+    qs = [random.choice(CALM), random.choice(CALM)] if heavy else random.sample(PROVEN, 3) + random.sample(NICHE, 2) + ["trending"]   # niche-fit first, trending only as a filtered last resort
     cands, seen = [], set()
     for q in qs:
         r = call("GET", f"/accounts/{acc}/instagram/audio", params={"audioType": "music", **({"q": q} if q else {})})
