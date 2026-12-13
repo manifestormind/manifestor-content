@@ -151,3 +151,5 @@ livekit/agents | SKIP | realtime voice agents; off-topic
 python/cpython | SKIP | already installed
 storytold/photocraft | SKIP | desktop photo editor; PIL covers us
 yetone/magpie | SKIP | pools paid AI plans; off-topic
+https://github.com/ethanplusai/sellbird (formerly Harvey) | SKIP | B2B cold-email agent, needs own always-on computer, paid mailbox+warmup+separate domain, AGPL, Anthropic 'ordinary individual usage'; we sell $ journals to consumers (12/13/2026)
+https://youtube.com/@cr8automations | WATCH | Czech Claude/agents channel (Matej Polivka), no single tool adopted from it (12/13/2026)
