@@ -1,33 +1,26 @@
-# Watchlist feed (2026-12-13 17:15 UTC)
+# Watchlist feed (2026-12-14 17:44 UTC)
 
 ## NEW items (not processed yet)
-- [YouTube] Vytvorte si Komixy v Gemini Notebook (NotebookLM) #shorts #ai | https://www.youtube.com/shorts/svMSPQwqpCc | 2026-12-13 | source: https://youtube.com/@zaujalo-ma
-- [YouTube] AI agenti: s lepším zadaním 100 % namiesto 20 % | https://www.youtube.com/shorts/3ik16eHICU0 | 2026-12-13 | source: https://youtube.com/@kamilaujesky
-- [YouTube] AI od Googlu upraví len časť fotky. Testoval som | https://www.youtube.com/shorts/Pq8WtoAUgnA | 2026-12-13 | source: https://youtube.com/@kamilaujesky
-- [YouTube] 15 Mind Blowing Ways to Use Claude in 2027 | https://www.youtube.com/watch?v=8ccw0DznyRQ | 2026-12-13 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] This free Claude skill makes moving pixel art from one sentence #shorts | https://www.youtube.com/shorts/mYtFQc9TK3g | 2026-12-12 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
-- [YouTube] Talk to AI without saying a word 🤫 | https://www.youtube.com/shorts/ZjNWkf1dQLE | 2026-12-13 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
-- [YouTube] I Tested GPT-6.3 Astra vs Opus 5.5 on Motion Graphics & Animations (Honest Results) | https://www.youtube.com/watch?v=exJn2LHEk0I | 2026-12-13 | source: https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A
-- [YouTube] OpenAI GPT-6.3 Astra and Claude Fable 5.2 Build The Same UI Design (Same Prompt) | https://www.youtube.com/watch?v=z4hOGxP0tPA | 2026-12-13 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
-- [YouTube] How to get the most out of Claude Duet | https://www.youtube.com/watch?v=GdhaI9s6Unc | 2026-12-12 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] Formula for Good Taste - How to Human Episode 1 by Ansh Mehra | https://www.youtube.com/shorts/0tYWw3JOecQ | 2026-12-13 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
-- [YouTube] I Made These Games With OpenAI’s New Model | https://www.youtube.com/shorts/FojluAGKOqU | 2026-12-12 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] Be 10x more ambitious to get the most out of GPT-6.3 Astra | https://www.youtube.com/shorts/pndtetTCyR0 | 2026-12-12 | source: https://youtube.com/@gregisenberg
-- [YouTube] How to prompt GPT-6.3 Astra | https://www.youtube.com/shorts/XJZS1CBMNjE | 2026-12-12 | source: https://youtube.com/@gregisenberg
-- [YouTube] 20 FREE Skills To 20x Your AI Motion Graphics | https://www.youtube.com/watch?v=VpCU79z9E6M | 2026-12-13 | source: https://www.youtube.com/channel/UCZ2UamYbfBiUJN6zABwOQtg
-- [YouTube] Gemini Notebook now runs Gemini 4: what changed for your files | https://www.youtube.com/shorts/lqcN2tzW5k0 | 2026-12-13 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] How Do You Cool an AI Chip With Water Without Getting It Wet? | https://www.youtube.com/shorts/__-kgMSBcqI | 2026-12-13 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] This Free Repo Makes AI Apps Answer With Charts, Not Walls of Text | https://www.youtube.com/shorts/UjJ0oq4_OKk | 2026-12-13 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] How Claude Code Handles a Giant Tool Result | https://www.youtube.com/shorts/PHf5iY0O4Ik | 2026-12-12 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] 20 Insane Things People Built With GPT Astra This Week | https://www.youtube.com/watch?v=iVV2Q6L5um4 | 2026-12-12 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Insane GitHub Repos You Need To Use Right Now | https://www.youtube.com/watch?v=qFO7XklwjQ4 | 2026-12-13 | source: https://www.youtube.com/channel/UCelfWQr9sXVMTvBzviPGlFw
-- [YouTube] Claude Can Actually See & Search the Internet | https://www.youtube.com/shorts/YChd7YvDW9k | 2026-12-13 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] How to Add the Right Tools to Claude Code | https://www.youtube.com/shorts/3wM8Mz1SGFI | 2026-12-13 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] TAKHLE MŮŽETE ZÍSKAT CLAUDE CODE NA ROK ZDARMA👉 #ai #claude | https://www.youtube.com/shorts/6x9wTil8Sh8 | 2026-12-12 | source: https://youtube.com/@cr8automations
-- [YouTube] Tohle dokáže můj JARVIS👉 #ai #chatgpt | https://www.youtube.com/shorts/pIDMlli37VY | 2026-12-10 | source: https://youtube.com/@cr8automations
-- [YouTube] CLAUDE MI EDITUJE VIDEA OD A DO Z, TADY JE JAK 👉 #ai #claude | https://www.youtube.com/shorts/PF4tDgk02ic | 2026-12-08 | source: https://youtube.com/@cr8automations
-- [YouTube] Claude Code pro Začátečníky: všechno, co potřebujete vědět do 20 Minut. | https://www.youtube.com/watch?v=ByVVIiHkelU | 2026-12-06 | source: https://youtube.com/@cr8automations
-- [YouTube] Claude už vám může j Volat….. #ai #claude | https://www.youtube.com/shorts/HUDqGy1RZM4 | 2026-12-06 | source: https://youtube.com/@cr8automations
+- [YouTube] AI agent v Google Workspace dostane vlastný e-mail | https://www.youtube.com/shorts/CQqmMYprknw | 2026-12-14 | source: https://youtube.com/@kamilaujesky
+- [YouTube] AI navrhla diel auta: pohltí takmer 2× viac | https://www.youtube.com/shorts/OIraPYxHJ38 | 2026-12-14 | source: https://youtube.com/@kamilaujesky
+- [YouTube] I'm Begging You to Start This AI Business in 2027 | https://www.youtube.com/watch?v=A7vPE_5yWxE | 2026-12-14 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] Engineers... Don't Get EXPLOITED: My Post Quantum Cryptography Guide | https://www.youtube.com/watch?v=rOdwPZjrRAQ | 2026-12-14 | source: https://www.youtube.com/@indydevdan
+- [YouTube] How to Run Coding Agents Across a Whole Team | https://www.youtube.com/shorts/X0dchaShHMQ | 2026-12-14 | source: https://www.youtube.com/@ColeMedin
+- [YouTube] OpenAI GPT-6.3 Astra vs Claude Fable 5.2 Build The Same Video Game (Same Prompt) | https://www.youtube.com/watch?v=MuC3oDJXhTU | 2026-12-14 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
+- [YouTube] Running an Alaskan fishing business with AI | https://www.youtube.com/watch?v=Z8ZEPCJ1wMk | 2026-12-14 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
+- [YouTube] Unsexy AI Agents for Real Estate Part 1 | https://www.youtube.com/shorts/tEKCHvNXz1s | 2026-12-14 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] Anthropic Is WAY Further Ahead Than We Thought | https://www.youtube.com/watch?v=ykamGE8Eghg | 2026-12-13 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] You're overcomplicating your prompts | https://www.youtube.com/shorts/l0fjieerBMM | 2026-12-13 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] Using GPT-6.3 Astra in Non-AI Industries is a huge unfair advantage | https://www.youtube.com/shorts/q8YutiAs964 | 2026-12-14 | source: https://youtube.com/@gregisenberg
+- [YouTube] Claude Projects Just Changed (Do This Before You Upgrade) | https://www.youtube.com/shorts/cPvBFOivqDQ | 2026-12-14 | source: https://youtube.com/@designwithmay
+- [YouTube] Type This Into Claude to Make $1,000 This Weekend | https://www.youtube.com/shorts/sMWSsvfix90 | 2026-12-14 | source: https://youtube.com/@patrickdang
+- [YouTube] Why Your Tesla Plays Music but Grok Can't Read Your Texts | https://www.youtube.com/shorts/r57M2q12hiM | 2026-12-14 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] 25 Biggest AI Releases This Week (GPT-6.3 Astra) | https://www.youtube.com/watch?v=2Sw1swEDweE | 2026-12-14 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Andrew Ng's AI Coworker Keeps Your Keys Out of the Room | https://www.youtube.com/shorts/jn0YmlrX5qE | 2026-12-14 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] How To Make A Free App From 0 (No Code) | https://www.youtube.com/watch?v=jg7n_RgVFyY | 2026-12-13 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Why One Blender Edit Changed 100 Wheels | https://www.youtube.com/shorts/PLaMsSGmdwo | 2026-12-13 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] How to Build the Best Claude + ChatGPT Memory System | https://www.youtube.com/shorts/rRlWlbiucco | 2026-12-14 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] Nový Nano Banana 3 je tu a tohle dokáže... | https://www.youtube.com/watch?v=0mLHG8pMQ2Q | 2026-12-13 | source: https://youtube.com/@cr8automations
 
 ## Instagram profiles (no free feed – owner sends concrete reel links)
 - https://www.instagram.com/hayderdotdev
