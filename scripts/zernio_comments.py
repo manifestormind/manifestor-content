@@ -6,7 +6,8 @@ State: state/comments-seen.json. Only commenter text and ids are stored (public 
 import os, json, re, urllib.request, urllib.parse, urllib.error, uuid
 KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"
 GUIDE = "https://manifestormind.github.io/manifestor-content/free/?utm_source=instagram&utm_medium=dm&utm_campaign=leadmagnet_7day"
-KW = re.compile(r"\b(manifest|guide|free|journal|yes please|link)\b", re.I)
+# Director 12/14/2026: only the explicit CTA words, so ordinary comments ("I'm manifesting this") get a human reply, not a DM
+KW = re.compile(r"\b(guide|journal)\b", re.I)
 def call(method, path, body=None, params=None):
     u = BASE + path + ("?" + urllib.parse.urlencode(params) if params else "")
     r = urllib.request.Request(u, method=method, data=json.dumps(body).encode() if body else None,
@@ -44,12 +45,12 @@ for row in rows:
         if not cid or cid in seen: continue
         if (author.get("id") if isinstance(author, dict) else None) in ours or cm.get("isOwn") or cm.get("fromOwner"): seen[cid] = "own"; continue
         if KW.search(text):
-            m = ("Here's your free 7-Day Gratitude Journal (print + tablet), instant download: " + GUIDE +
+            m = ("Hi! This is an automatic reply to your comment. Here's the free 7-Day Gratitude Journal (print + tablet), instant download: " + GUIDE +
                  "\n\nStart tonight with three small thank-yous. 🤍 – MANIFESTOR MIND")
             x = call("POST", f"/inbox/comments/{pid}/{cid}/private-reply", {"accountId": aid, "message": m})
             ok = "_error" not in x; dm += ok
             call("POST", f"/inbox/comments/{pid}", {"accountId": aid, "commentId": cid,
-                 "message": "Sent it to your DMs 🤍" if ok else "It's linked in our bio 🤍"}); pub += 1
+                 "message": "Sent it to your DMs 🤍" if ok else "Our DM didn't go through. The free guide is at free.manifestormind.com 🤍"}); pub += 1
             seen[cid] = "keyword-dm" if ok else "keyword-public"
         else:
             queue.append({"postId": pid, "accountId": aid, "commentId": cid, "platform": plat, "text": text[:400]}); seen[cid] = "queued"; q += 1
