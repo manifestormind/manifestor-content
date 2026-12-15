@@ -72,7 +72,7 @@ if os.environ.get("PROBE_MODE") == "hits" and ig:
                     aa = t.get("displayArtist") or t.get("display_artist") or t.get("igUsername") or t.get("ig_username") or ""
                     ok_title = norm(tt).startswith(nt[:12]) if at == "music" else (nt[:10] in norm(tt))
                     ok_artist = na[:5] in norm(tt + " " + aa) if at == "original_sound" else na[:6] in norm(aa)
-                    if ok_title and (ok_artist or (at == "original_sound" and len(nt) >= 12)):
+                    if ok_title and ok_artist:
                         found = {"id": str(t.get("audioId") or t.get("audio_id") or t.get("id")), "title": tt, "artist": aa, "type": at}; break
                 if found: break
             if found: avail.setdefault(mood, []).append(found)
