@@ -45,7 +45,6 @@ if os.environ.get("PROBE_MODE") == "hits" and ig:
             title, artist = h.split("|", 1)
             r = call(f"/accounts/{ig}/instagram/audio", {"audioType": "music", "q": f"{title} {artist}"})
             found = None
-            if len(miss) < 4 and not avail: print("DEBUG", h, "->", "ERR "+str(r.get("_error"))+" "+str(r.get("_body",""))[:150] if "_error" in r else [(t.get("title"), t.get("displayArtist") or t.get("display_artist")) for t in (r.get("audio") or r.get("assets") or r.get("data") or [])[:5]])
             for t in (r.get("audio") or r.get("assets") or r.get("data") or []) if "_error" not in r else []:
                 tt, aa = t.get("title") or "", t.get("displayArtist") or t.get("display_artist") or ""
                 if norm(tt).startswith(norm(title)[:12]) and norm(artist)[:6] in norm(aa):
