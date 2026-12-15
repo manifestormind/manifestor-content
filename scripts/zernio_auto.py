@@ -52,6 +52,31 @@ NICHE = ["feel good", "uplifting", "hopeful", "inspirational", "positive vibes",
 STYLE = ["cinematic", "cinematic emotional", "orchestral", "epic inspirational", "ambient", "new age", "meditation", "emotional piano", "soft piano", "piano", "slowed", "slowed reverb", "dreamy", "ethereal", "inspirational", "uplifting", "hopeful", "motivational", "peaceful", "healing", "spiritual", "relaxing", "strings", "film score", "instrumental", "lofi calm", "acoustic", "sunrise", "nature", "gratitude instrumental", "inner peace", "tranquility", "morning mist", "take a moment to breathe", "freedom instrumental", "future self", "dream big", "oceans instrumental", "woodland", "beautiful moments", "little joys", "piano instrumental cover", "interstellar piano"]
 CALM = ["handpan", "meditation", "calm piano", "ambient", "soft piano", "healing", "gratitude", "cinematic"]
 
+# Owner 12/15/2026: topic -> music mood (instrumental first). First matching topic wins; default = uplifting.
+MOODS = {
+  "calm":       ["calm piano", "soft piano", "meditation", "ambient", "healing", "handpan"],
+  "love":       ["romantic piano", "tender acoustic", "soft love instrumental", "emotional piano", "warm acoustic", "gentle strings"],
+  "money":      ["confident inspirational", "uplifting cinematic", "success instrumental", "motivational instrumental", "bright orchestral"],
+  "worth":      ["emotional piano", "hopeful strings", "healing", "inspirational piano", "cinematic emotional"],
+  "gratitude":  ["gratitude instrumental", "morning light", "acoustic happy", "warm acoustic", "peaceful", "sunrise"],
+  "manifest":   ["ethereal", "dreamy cinematic", "ambient", "interstellar piano", "new age", "cosmic ambient"],
+  "motivation": ["epic inspirational", "cinematic", "motivational", "film score", "orchestral"],
+  "uplifting":  ["uplifting", "hopeful", "inspirational", "feel good instrumental", "positive vibes"],
+}
+TOPICS = [
+  ("love",       ("love", "partner", "relationship", "text", "reply", "dating", "heart", "soulmate", "attachment", "him ", "her ")),
+  ("money",      ("money", "abundance", "wealth", "rich", "income", "salary", "financial", "spend", "dollar")),
+  ("worth",      ("worth", "enough", "self-love", "apolog", "boundar", "healing", "letting go", "let go", "people pleas", "no.")),
+  ("gratitude",  ("grateful", "gratitude", "thank", "morning", "calm", "peace", "breathe", "slow")),
+  ("manifest",   ("manifest", "visualiz", "assum", "369", "3-6-9", "quantum", "universe", "frequency", "identity", "future self", "law of")),
+  ("motivation", ("stop waiting", "discipline", "start", "action", "decide", "proof", "goal", "january", "2027")),
+]
+def mood_of(caption):
+    c = caption.lower()
+    for m, keys in TOPICS:
+        if any(k in c for k in keys): return m
+    return "uplifting"
+
 BLOCK = [l.strip().lower() for l in (open("state/audio-block.txt").read().splitlines() if os.path.exists("state/audio-block.txt") else []) if l.strip()]
 
 def pick(acc, caption, used):
@@ -63,7 +88,9 @@ def pick(acc, caption, used):
     recent = {k for k, v in used.items() if str((v or {}).get("date", "")) >= cutoff}
     acut = (_dt.date.today() - _dt.timedelta(days=14)).isoformat()
     rartists = {str(v.get("title", "")).split(" - ")[-1].lower() for v in used.values() if v and str(v.get("date", "")) >= acut}
-    qs = [random.choice(CALM), random.choice(CALM)] if heavy else random.sample(STYLE, 4) + random.sample(NICHE, 1) + ["trending"]   # niche-fit first, trending only as a filtered last resort
+    mood = "calm" if heavy else mood_of(caption)
+    # Owner 12/15/2026: music must FIT the post's topic, never random. 3 queries of the topic's mood first, then 1 general niche query; no raw trending list (it returned rap/club).
+    qs = random.sample(MOODS[mood], 3) + random.sample(NICHE, 1)
     cands, seen = [], set()
     for q in qs:
         r = call("GET", f"/accounts/{acc}/instagram/audio", params={"audioType": "music", **({"q": q} if q else {})})
@@ -77,7 +104,7 @@ def pick(acc, caption, used):
             seen.add(a); top.append(x)
         top = top[:10]
         random.shuffle(top); cands += top   # niche candidates first (trending list comes last and is block-filtered)
-    return cands, heavy
+    return cands, heavy, mood
 
 def caption(p, ch):
     # Instagram: no raw link (not clickable there; "link in bio" lives in the caption text). Facebook: link appended.
@@ -137,9 +164,9 @@ def schedule():
                 if ch == "instagram" and p.get("type") == "reel": psd = {"shareToFeed": True}
                 # A-0011 (owner 12/13/2026): trial reels – shown first to non-followers; only reels marked "trial": true, never FB/Stories
                 if ch == "instagram" and p.get("type") == "reel" and p.get("trial"): psd["trialParams"] = {"graduationStrategy": "SS_PERFORMANCE"}
-                tries = [None]
+                tries, mood = [None], ""
                 if ch == "instagram" and p.get("type") == "reel":
-                    cands, heavy = pick(acc["instagram"], p["caption"], used); tries = cands[:6] or [None]
+                    cands, heavy, mood = pick(acc["instagram"], p["caption"], used); tries = cands[:6] or [None]
                 res, title, aid = None, "", ""
                 for c in tries:
                     d2 = dict(psd)
@@ -159,7 +186,7 @@ def schedule():
                 if "_error" in res:
                     tg(f"⚠️ {ch} {p['id']} sa nepodarilo naplánovať (skúsim pri ďalšom behu)."); continue
                 done[p["id"]] = {"zernio": (res.get("post") or res).get("_id"), "at": at, **({"audio": aid} if aid else {})}
-                if aid: used[aid] = {"title": title, "date": day, "post": p["id"]}
+                if aid: used[aid] = {"title": title, "date": day, "post": p["id"], "mood": mood}
                 save("state/zernio-done.json", done); save("state/used-audio.json", used)
                 log.append(f"{at[11:16]} {'IG' if ch == 'instagram' else 'FB'} {p.get('type')}" + (f" 🎵 {title}" if title else ""))
         # Stories: the day's first two IG reels, re-shared as Stories (no caption, no link sticker via API)
