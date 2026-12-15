@@ -306,3 +306,4 @@ https://www.youtube.com/watch?v=oz2CwrPV2Rg | Anthropic Engineers Just 10x'd Eve
 https://www.youtube.com/watch?v=YHRCFtHD5yo | I Tested 9 Ways to Use Claude Code for Free (3 are worth it) | Nate Herk | AI Automation
 https://www.youtube.com/watch?v=oWCcN6hSFjA | This ONE GPT-6 Astra Skill Replaces Your Higgsfield Subscription | Nate Herk | AI Automation
 https://www.youtube.com/watch?v=Cft-TBQv_Y4 | I Tested Claude Motion vs. Claude Code for Motion Design | Duncan Rogoff | Learn Claude Code
+https://www.youtube.com/watch?v=yM9WUVlfhBk | I Tested 5 Trending GitHub Repos. My Pick Was Fourth | Beau Johnson
