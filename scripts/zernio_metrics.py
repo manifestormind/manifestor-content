@@ -55,5 +55,10 @@ for x in rows:
     if x["track"]: tr.setdefault(x["track"], []).append(score(x))
 if tr:
     L += ["", "## By music track (avg score)"] + [f"- {t}: {sum(v)/len(v):.0f} ({len(v)} reels)" for t, v in sorted(tr.items(), key=lambda kv: -sum(kv[1])/len(kv[1]))]
+try:  # Scout 12/15/2026: outliers (>= 3x median) + sends per reach; never break the daily summary
+    import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from ig_outliers import section; L += section(rows)
+except Exception as e:
+    L += ["", f"(outlier section skipped: {type(e).__name__})"]
 open("state/ig-metrics-summary.md", "w").write("\n".join(L) + "\n")
 print("rows", len(rows))
