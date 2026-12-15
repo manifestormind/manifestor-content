@@ -1,60 +1,105 @@
 {
- "posts": [
-  {
-   "id": "2026-12-29-pm-01",
-   "channel": "instagram",
-   "type": "reel",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-29-pm-01.mp4",
-   "cover_url": "",
-   "title": "",
-   "caption": "If you want one habit for next year, make it small enough to keep.\n\nTwo minutes, same time, same cup, same page. Write three thank-yous. That's the whole habit.\nMiss a day? Don't start over or make up for it. Just turn the page.\n\nSmall and steady beats big and abandoned.\n\nSave this for January 1.\n\nA reflection tool, not therapy. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\n#gratitudejournal #newyearhabits #gratitude #morningroutine #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/products/gratitude-journal-thank-you-already-90-day-guided-gratitude-journal-with-daily-prompts-gratitude-in-advance-printable-digital-pdf?utm_source=instagram&utm_medium=social&utm_campaign=mm012_gratitude&utm_content=2026-12-29-pm-01",
-   "board_id": "",
-   "alt_text": "",
-   "synthetic": "false"
-  },
-  {
-   "id": "2026-12-29-pm-02",
-   "channel": "facebook",
-   "type": "reel",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-29-pm-01.mp4",
-   "cover_url": "",
-   "title": "One habit for next year: two minutes",
-   "caption": "If you want one habit for next year, make it small enough to keep.\n\nTwo minutes, same time, same cup, same page. Write three thank-yous. That's the whole habit.\nMiss a day? Don't start over or make up for it. Just turn the page.\n\nSmall and steady beats big and abandoned.\n\nSave this for January 1.\n\nA reflection tool, not therapy. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\nThank You, Already is undated, so you can start any day:\nhttps://manifestormind.com/products/gratitude-journal-thank-you-already-90-day-guided-gratitude-journal-with-daily-prompts-gratitude-in-advance-printable-digital-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm012_gratitude&utm_content=2026-12-29-pm-02\n\n#gratitudejournal #newyearhabits #gratitude #morningroutine #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/products/gratitude-journal-thank-you-already-90-day-guided-gratitude-journal-with-daily-prompts-gratitude-in-advance-printable-digital-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm012_gratitude&utm_content=2026-12-29-pm-02",
-   "board_id": "",
-   "alt_text": "",
-   "synthetic": "false"
-  },
-  {
-   "id": "2026-12-29-pm-classic-01-fb",
-   "channel": "facebook",
-   "type": "image",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-classic-01.jpg",
-   "cover_url": "",
-   "title": "",
-   "caption": "Before your next decision, big or small, ask yourself what the calm version of you would choose. Then do that.\n\nSave this, and write your answer in your journal tonight.\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools:\nhttps://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-29-pm-classic-01-fb\n\n#newyear #journalprompts #selfreflection #calm #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-29-pm-classic-01-fb",
-   "board_id": "",
-   "alt_text": "Espresso card in a thin gold frame with the question: What would the calm version of me choose?",
-   "synthetic": "false"
-  },
-  {
-   "id": "2026-12-29-pm-classic-01-ig",
-   "channel": "instagram",
-   "type": "image",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-classic-01.jpg",
-   "cover_url": "",
-   "title": "",
-   "caption": "Before your next decision, big or small, ask yourself what the calm version of you would choose. Then do that.\n\nSave this, and write your answer in your journal tonight.\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools at the link in our bio.\n\n#newyear #journalprompts #selfreflection #calm #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-29-pm-classic-01-ig",
-   "board_id": "",
-   "alt_text": "Espresso card in a thin gold frame with the question: What would the calm version of me choose?",
-   "synthetic": "false"
-  }
- ]
+  "posts": [
+    {
+      "id": "2026-12-29-pm-01",
+      "channel": "instagram",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-29-pm-01.mp4",
+      "cover_url": "",
+      "title": "",
+      "caption": "If you want one habit for next year, make it small enough to keep.\n\nTwo minutes, same time, same cup, same page. Write three thank-yous. That's the whole habit.\nMiss a day? Don't start over or make up for it. Just turn the page.\n\nSmall and steady beats big and abandoned.\n\nSave this for January 1.\n\nA reflection tool, not therapy. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\n#gratitudejournal #newyearhabits #gratitude #morningroutine #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-29-pm-01",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-29-pm-02",
+      "channel": "facebook",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-29-pm-01.mp4",
+      "cover_url": "",
+      "title": "One habit for next year: two minutes",
+      "caption": "If you want one habit for next year, make it small enough to keep.\n\nTwo minutes, same time, same cup, same page. Write three thank-yous. That's the whole habit.\nMiss a day? Don't start over or make up for it. Just turn the page.\n\nSmall and steady beats big and abandoned.\n\nSave this for January 1.\n\nA reflection tool, not therapy. If you're in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\n#gratitudejournal #newyearhabits #gratitude #morningroutine #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-29-pm-02",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-29-pm-classic-01-fb",
+      "channel": "facebook",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-classic-01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Before your next decision, big or small, ask yourself what the calm version of you would choose. Then do that.\n\nSave this, and write your answer in your journal tonight.\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools:\nhttps://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-29-pm-classic-01-fb\n\n#newyear #journalprompts #selfreflection #calm #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2026-12-29-pm-classic-01-fb",
+      "board_id": "",
+      "alt_text": "Espresso card in a thin gold frame with the question: What would the calm version of me choose?",
+      "synthetic": "false"
+    },
+    {
+      "id": "2026-12-29-pm-c1-ig",
+      "channel": "instagram",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-c1-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "What to say when someone asks \"What are your resolutions?\"\n\n\"Fewer goals, more follow-through.\"\n\"One word for the whole year.\"\n\"I'm keeping it small on purpose.\"\n\"Ask me in March.\"\n\nYou don't owe anyone a big announcement. Quiet plans count.\n\nComment GUIDE and we'll send you our free 7-Day Gratitude Journal (printable + tablet) by DM.\n\n#newyearsresolutions #newyear2027 #intentions #mindset #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=v4_carousel&utm_content=2026-12-29-pm-c1-ig",
+      "board_id": "",
+      "alt_text": "Carousel of 7 cream book-page slides: What to say when someone asks “What are your resolutions?” / “Fewer goals, more follow-through.” / “One word for the whole year.” / “I'm keeping it small on purpose.” / “Ask me in March.” / You don't owe anyone a big announcement. / Comment GUIDE and we'll send you our free 7-Day Gratitude Journal by DM.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-c1-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-c1-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-c1-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-c1-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-c1-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-c1-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-c1-s07.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-29-pm-c1-fb",
+      "channel": "facebook",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-c1-fb-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "What to say when someone asks \"What are your resolutions?\"\n\n\"Fewer goals, more follow-through.\"\n\"One word for the whole year.\"\n\"I'm keeping it small on purpose.\"\n\"Ask me in March.\"\n\nYou don't owe anyone a big announcement. Quiet plans count.\n\nSave this for later, or send it to someone who needs it.\n\n#newyearsresolutions #newyear2027 #intentions #mindset #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=v4_carousel&utm_content=2026-12-29-pm-c1-fb",
+      "board_id": "",
+      "alt_text": "Carousel of 6 cream book-page slides: What to say when someone asks “What are your resolutions?” / “Fewer goals, more follow-through.” / “One word for the whole year.” / “I'm keeping it small on purpose.” / “Ask me in March.” / You don't owe anyone a big announcement.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-c1-fb-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-c1-fb-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-c1-fb-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-c1-fb-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-c1-fb-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-c1-fb-s06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-29-pm-b1-ig",
+      "channel": "instagram",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-pm-b1.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Decide. Then follow through.\n\nQuietly, no announcement needed. The people who need to see it will see it in what you do. What's one decision you've already made for 2027?\n\n#mindset #discipline #identityshift #2027goals #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=v4_bookpage&utm_content=2026-12-29-pm-b1-ig",
+      "board_id": "",
+      "alt_text": "Book page: Decide. Then follow through.",
+      "synthetic": "false"
+    }
+  ]
 }

@@ -1,46 +1,103 @@
 {
- "posts": [
-  {
-   "id": "2027-01-01-pm-01",
-   "channel": "instagram",
-   "type": "reel",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-01-pm-01.mp4",
-   "cover_url": "",
-   "title": "",
-   "caption": "Your first intention of the year can be small.\n\nOne sentence for today only:\n\"Today I move slowly and say what I mean.\"\nWrite it down in the morning. Read it again at lunch. Tomorrow, choose again.\n\nFive minutes, one clear intention, every day. A year gets built one day at a time.\n\nHappy New Year from MANIFESTOR MIND.\n\nA reflection practice, not a promise of results.\n\n#intentions #newyear #dailyintention #morningroutine #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/products/daily-reset-system-undated-daily-planner-manifestation-planner-pdf?utm_source=instagram&utm_medium=social&utm_campaign=mm001_dailyreset&utm_content=2027-01-01-pm-01",
-   "board_id": "",
-   "alt_text": "",
-   "synthetic": "false"
-  },
-  {
-   "id": "2027-01-01-pm-02",
-   "channel": "facebook",
-   "type": "reel",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-01-pm-01.mp4",
-   "cover_url": "",
-   "title": "Your first intention of the year",
-   "caption": "Your first intention of the year can be small.\n\nOne sentence for today only:\n\"Today I move slowly and say what I mean.\"\nWrite it down in the morning. Read it again at lunch. Tomorrow, choose again.\n\nFive minutes, one clear intention, every day. A year gets built one day at a time.\n\nHappy New Year from MANIFESTOR MIND.\n\nA reflection practice, not a promise of results.\n\nDaily Reset System, an undated daily planner and manifestation planner:\nhttps://manifestormind.com/products/daily-reset-system-undated-daily-planner-manifestation-planner-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm001_dailyreset&utm_content=2027-01-01-pm-02\n\n#intentions #newyear #dailyintention #morningroutine #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/products/daily-reset-system-undated-daily-planner-manifestation-planner-pdf?utm_source=facebook&utm_medium=social&utm_campaign=mm001_dailyreset&utm_content=2027-01-01-pm-02",
-   "board_id": "",
-   "alt_text": "",
-   "synthetic": "false"
-  },
-  {
-   "id": "2027-01-01-pm-classic-01-fb",
-   "channel": "facebook",
-   "type": "image",
-   "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-pm-classic-01.jpg",
-   "cover_url": "",
-   "title": "",
-   "caption": "No pressure to get the whole year right today. Write the first page kindly and let tomorrow write the second.\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools:\nhttps://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2027-01-01-pm-classic-01-fb\n\n#newyear #january #intentions #gentlestart #manifestormind",
-   "tags": "",
-   "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2027-01-01-pm-classic-01-fb",
-   "board_id": "",
-   "alt_text": "Espresso card with a faint large word one behind the line: Page one. Written gently.",
-   "synthetic": "false"
-  }
- ]
+  "posts": [
+    {
+      "id": "2027-01-01-pm-01",
+      "channel": "instagram",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-01-pm-01.mp4",
+      "cover_url": "",
+      "title": "",
+      "caption": "Your first intention of the year can be small.\n\nOne sentence for today only:\n\"Today I move slowly and say what I mean.\"\nWrite it down in the morning. Read it again at lunch. Tomorrow, choose again.\n\nFive minutes, one clear intention, every day. A year gets built one day at a time.\n\nHappy New Year from MANIFESTOR MIND.\n\nA reflection practice, not a promise of results.\n\n#intentions #newyear #dailyintention #morningroutine #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=classic_value&utm_content=2027-01-01-pm-01",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false"
+    },
+    {
+      "id": "2027-01-01-pm-02",
+      "channel": "facebook",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-01-pm-01.mp4",
+      "cover_url": "",
+      "title": "Your first intention of the year",
+      "caption": "Your first intention of the year can be small.\n\nOne sentence for today only:\n\"Today I move slowly and say what I mean.\"\nWrite it down in the morning. Read it again at lunch. Tomorrow, choose again.\n\nFive minutes, one clear intention, every day. A year gets built one day at a time.\n\nHappy New Year from MANIFESTOR MIND.\n\nA reflection practice, not a promise of results.\n\n#intentions #newyear #dailyintention #morningroutine #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2027-01-01-pm-02",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false"
+    },
+    {
+      "id": "2027-01-01-pm-classic-01-fb",
+      "channel": "facebook",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-pm-classic-01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "No pressure to get the whole year right today. Write the first page kindly and let tomorrow write the second.\n\nA mindset practice, not a promise of results.\n\nMore calm, printable reflection tools:\nhttps://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2027-01-01-pm-classic-01-fb\n\n#newyear #january #intentions #gentlestart #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=classic_value&utm_content=2027-01-01-pm-classic-01-fb",
+      "board_id": "",
+      "alt_text": "Espresso card with a faint large word one behind the line: Page one. Written gently.",
+      "synthetic": "false"
+    },
+    {
+      "id": "2027-01-01-pm-c1-ig",
+      "channel": "instagram",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-pm-c1-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Gratitude for the first day of the year.\n\nFor waking up to a fresh page. For the people who stayed. For what I learned the hard way. For what's already on its way.\n\nFour lines are enough to start a gratitude habit.\n\nComment GUIDE and we'll send you our free 7-Day Gratitude Journal (printable + tablet) by DM.\n\n#gratitude #gratitudejournal #newyearsday #thankful #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=v4_carousel&utm_content=2027-01-01-pm-c1-ig",
+      "board_id": "",
+      "alt_text": "Carousel of 6 cream book-page slides: Gratitude for the first day of the year. / For waking up to a fresh page. / For the people who stayed. / For what I learned the hard way. / For what's already on its way. / Comment GUIDE and we'll send you our free 7-Day Gratitude Journal by DM.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-pm-c1-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-pm-c1-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-pm-c1-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-pm-c1-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-pm-c1-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-pm-c1-s06.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-01-pm-c1-fb",
+      "channel": "facebook",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-pm-c1-fb-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Gratitude for the first day of the year.\n\nFor waking up to a fresh page. For the people who stayed. For what I learned the hard way. For what's already on its way.\n\nFour lines are enough to start a gratitude habit.\n\nSave this for later, or send it to someone who needs it.\n\n#gratitude #gratitudejournal #newyearsday #thankful #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=v4_carousel&utm_content=2027-01-01-pm-c1-fb",
+      "board_id": "",
+      "alt_text": "Carousel of 5 cream book-page slides: Gratitude for the first day of the year. / For waking up to a fresh page. / For the people who stayed. / For what I learned the hard way. / For what's already on its way.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-pm-c1-fb-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-pm-c1-fb-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-pm-c1-fb-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-pm-c1-fb-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-pm-c1-fb-s05.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-01-pm-b1-ig",
+      "channel": "instagram",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-pm-b1.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "2027 is not a test. It's a practice.\n\nSome days you'll do it well, some days you'll start again. Both count. Save this for the second week of January.\n\n#newyear2027 #mindset #selfcompassion #growthmindset #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=v4_bookpage&utm_content=2027-01-01-pm-b1-ig",
+      "board_id": "",
+      "alt_text": "Book page: 2027 is not a test. It's a practice.",
+      "synthetic": "false"
+    }
+  ]
 }
