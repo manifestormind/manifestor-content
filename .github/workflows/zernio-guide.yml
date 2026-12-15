@@ -1,0 +1,21 @@
+name: zernio-guide
+on:
+  workflow_dispatch:
+    inputs:
+      dry: {description: "1 = only list", default: "0"}
+  schedule:
+    - cron: "40 * * * *"
+concurrency: zernio-comments
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/zernio_guide.py
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          DRY: ${{ github.event.inputs.dry || '0' }}
+      - run: |
+          git config user.name "manifestor-bot"; git config user.email "bot@users.noreply.github.com"
+          git add state; git diff --cached --quiet || (git commit -qm "guide automation" && git pull -q --rebase && git push -q)

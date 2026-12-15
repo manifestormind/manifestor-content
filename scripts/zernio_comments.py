@@ -23,6 +23,7 @@ accs = call("GET", "/accounts").get("accounts", [])
 ours = {a.get("_id") for a in accs}
 pr = next((a.get("profileId") for a in accs if a.get("profileId")), None)
 profile = pr.get("_id") if isinstance(pr, dict) else pr
+native = load("state/guide-native.json", {})
 seen = load("state/comments-seen.json", {}); queue = load("state/comments-queue.json", [])
 r = call("GET", "/inbox/comments", params={"profileId": profile, "limit": 50})
 if "_error" in r:
@@ -44,6 +45,8 @@ for row in rows:
         author = cm.get("from") or cm.get("author") or {}
         if not cid or cid in seen: continue
         if (author.get("id") if isinstance(author, dict) else None) in ours or cm.get("isOwn") or cm.get("fromOwner"): seen[cid] = "own"; continue
+        if KW.search(text) and (pid in native or str(row.get('platformPostId') or '') in native):
+            seen[cid] = "native"; continue  # instant native DM already handles this post
         if KW.search(text):
             m = ("Hi! This is an automatic reply to your comment. Here's the free 7-Day Gratitude Journal (print + tablet), instant download: " + GUIDE +
                  "\n\nStart tonight with three small thank-yous. 🤍 – MANIFESTOR MIND")
