@@ -148,8 +148,11 @@ def main():
     build_tools(gh_links)
 
 def build_tools(gh_links):
+    if os.path.exists("state/yt-api-links.json"):  # full-catalogue descriptions from the free YouTube Data API
+        for repo, urls in json.load(open("state/yt-api-links.json")).items():
+            gh_links.setdefault(repo, set()).update(urls)
     known = json.load(open("state/tools-known.json")) if os.path.exists("state/tools-known.json") else {}
-    for repo in list(gh_links)[:60]:
+    for repo in list(gh_links)[:150]:
         if repo in known and known[repo].get("stars") is not None and known[repo].get("checked") == datetime.date.today().isoformat():
             continue
         o, r = repo.split("/")

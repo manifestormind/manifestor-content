@@ -10,6 +10,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: YouTube Data API scan (free, descriptions of all videos)
+        continue-on-error: true
+        run: python3 scripts/yt_api_scan.py
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
       - run: python3 scripts/watch_fetch.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
