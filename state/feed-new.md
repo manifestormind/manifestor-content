@@ -1,37 +1,11 @@
-# Watchlist feed (2026-12-15 17:34 UTC)
+# Watchlist feed (2026-12-15 19:08 UTC)
 
 ## NEW items (not processed yet)
-- [YouTube] GPT 6.3 ASTRA - Famózne dobrý model? | https://www.youtube.com/watch?v=QS9Lbh54teE | 2026-12-15 | source: https://youtube.com/@zaujalo-ma
-- [YouTube] AI v Canve má nové meno Cora. Bude fungovať? | https://www.youtube.com/shorts/wyjX_2rIKs0 | 2026-12-15 | source: https://youtube.com/@kamilaujesky
-- [YouTube] AI galéria Claude Explore: firemná aj verejná | https://www.youtube.com/shorts/98Sx-gnEbpc | 2026-12-15 | source: https://youtube.com/@kamilaujesky
-- [YouTube] I Tested ChatGPT's Skydive. What You Need to Know. | https://www.youtube.com/watch?v=eDxivJuAP6k | 2026-12-15 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] Instant Outbound Campaigns That Actually Work (Here's Why...) | https://www.youtube.com/shorts/jkyNtE7BXlc | 2026-12-14 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] How much would my daily token usage cost in cloud APIs vs running it locally? #ASUS #ProArtP16 | https://www.youtube.com/shorts/hPB0bepJ-pg | 2026-12-15 | source: https://www.youtube.com/@ColeMedin
-- [YouTube] GPT-6.3 Astra vs Claude Fable 5.2 (INSANE Use Cases) | https://www.youtube.com/watch?v=qdVZLppBw9w | 2026-12-14 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
-- [YouTube] Give me 10 Minutes and I'll make your Claude 10x Better | https://www.youtube.com/watch?v=wVt6a_r-t-k | 2026-12-14 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
-- [YouTube] Boris Acket: Instruments in Everything | https://www.youtube.com/watch?v=Aq1eIkQQNfk | 2026-12-15 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] How Harvey counts on Claude to reason like a lawyer | https://www.youtube.com/watch?v=AODgOqW4DGw | 2026-12-14 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] Introducing widgets on Android | https://www.youtube.com/watch?v=_T-8fcJO9K8 | 2026-12-14 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] Introducing widgets on iOS | https://www.youtube.com/watch?v=Vyf_xvsn4Os | 2026-12-14 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] OpenAI Skydive Explained! | https://www.youtube.com/shorts/_jJoBAk9RHQ | 2026-12-15 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
-- [YouTube] ChatGPT Can Now Control Your Mac by Voice | https://www.youtube.com/shorts/-LI-gh0D6vI | 2026-12-15 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] What xQc Gets Right About AI | https://www.youtube.com/watch?v=I_DQY3v5Hfo | 2026-12-15 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] Is Claude Sabotaging Your Work? | https://www.youtube.com/shorts/4Zr0Y6hK1TQ | 2026-12-14 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] What Is an AI Token? | https://www.youtube.com/shorts/S4__F57bbEg | 2026-12-14 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] Start 1 Person AI Agency in 2027 ($100k/mo+) | https://www.youtube.com/watch?v=-TKvXpmISKE | 2026-12-14 | source: https://youtube.com/@gregisenberg
-- [YouTube] If I Had to Land a $5,000 Client in 21 Days With Claude, Here’s Exactly What I’d Do | https://www.youtube.com/shorts/rauTC5y6M84 | 2026-12-15 | source: https://youtube.com/@patrickdang
-- [YouTube] 6 Claude AI Side Hustles You Can Start with $0 For Beginners (Before 2027) | https://www.youtube.com/watch?v=q-0Oj4ZWKGQ | 2026-12-15 | source: https://youtube.com/@patrickdang
-- [YouTube] Blender + Sunra = Cheapest AI Videos | https://www.youtube.com/watch?v=Sj1Lrei1NPs | 2026-12-14 | source: https://www.youtube.com/channel/UCZ2UamYbfBiUJN6zABwOQtg
-- [YouTube] Claude’s New Widget Can Keep Using Your Plan After You Remove It | https://www.youtube.com/shorts/pHQDmKsgGqU | 2026-12-15 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] 5 GitHub Repos Blowing Up This Week (I Ran All 5) | https://www.youtube.com/watch?v=qULGnU1FG5A | 2026-12-15 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] I Let ChatGPT’s Skydive Control My Mac by Voice | https://www.youtube.com/watch?v=91J8-553lLk | 2026-12-15 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] How to Give Each Client Separate AI Memory With Hindsight | https://www.youtube.com/shorts/JvgpdmpTX7M | 2026-12-15 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] How ChatGPT Skydive lets you change a cut mid-edit | https://www.youtube.com/shorts/mcjdlxZNmaU | 2026-12-14 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] This GitHub #1 Trending Repo Just Killed Blender (Use This Now) | https://www.youtube.com/watch?v=ruE12tnSDI8 | 2026-12-15 | source: https://www.youtube.com/channel/UCelfWQr9sXVMTvBzviPGlFw
-- [YouTube] 12 Insane Use Cases for OpenAI SkyDive | https://www.youtube.com/watch?v=AxQf3-gJwRY | 2026-12-15 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] How to Run Bigger AI Models for FREE! | https://www.youtube.com/shorts/pO8QSLnGNiw | 2026-12-14 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] I Let Antigravity Build My Website… Holy Sh*t | https://www.youtube.com/watch?v=ME4MPQGxluU | 2026-12-14 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] Tohle je jeden z nejsilnějších AI Video modelů.... Tohle vše zvládne | https://www.youtube.com/watch?v=H2bJVLZwvk4 | 2026-12-14 | source: https://youtube.com/@cr8automations
+- [YouTube] This Claude MCP Changed Fitness App Development Forever! (i wish someone showed me this before) | https://www.youtube.com/watch?v=S_NAdfBxwA4 | 2026-12-15 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
+- [YouTube] I Let Grok Bot Run My Day | https://www.youtube.com/shorts/JdnGMEeDGjQ | 2026-12-15 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] DeepSeek Flash 1214 vs MiniMax 3.1 (My Picks After 5 Tests) | https://www.youtube.com/watch?v=JWuDsUC-m0s | 2026-12-15 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] They Gave an AI Shopkeeper an AI Boss | https://www.youtube.com/shorts/WH9_ZLUaQ9w | 2026-12-14 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] I Tested 5 Trending GitHub Repos. My Pick Was Fourth | https://www.youtube.com/watch?v=yM9WUVlfhBk | 2026-12-14 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
 
 ## Instagram profiles (no free feed – owner sends concrete reel links)
 - https://www.instagram.com/hayderdotdev
