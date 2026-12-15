@@ -34,6 +34,23 @@ if ig:
 open("state/audio-probe.md", "w").write("\n".join(out) + "\n")
 print("\n".join(out)[:200])
 
+
+# mode=orig (owner 12/15/2026): Meta Audio API type original_sound = audio of existing Reels (where viral songs live); no q = TRENDING.
+if os.environ.get("PROBE_MODE") == "orig" and ig:
+    def rows(r):
+        return (r.get("audio") or r.get("assets") or r.get("data") or []) if "_error" not in r else []
+    for at in ("original_sound", "music"):
+        r = call(f"/accounts/{ig}/instagram/audio", {"audioType": at})
+        print(f"## TRENDING {at}: ", r if "_error" in r else f"count {len(rows(r))}")
+        for t in rows(r)[:30]:
+            print("  -", t.get("title"), "|", t.get("displayArtist") or t.get("display_artist") or t.get("igUsername") or t.get("ig_username"), "|", t.get("audioId") or t.get("audio_id"), "|", t.get("durationMs") or t.get("duration_in_ms"))
+    for q in ("Cornfield Chase", "Hans Zimmer", "Fix You", "Nuvole Bianche", "Atlantis Seafret", "Experience Einaudi", "Time Hans Zimmer", "Holocene"):
+        r = call(f"/accounts/{ig}/instagram/audio", {"audioType": "original_sound", "q": q})
+        print(f"## original_sound q={q}: ", r if "_error" in r else f"count {len(rows(r))}")
+        for t in rows(r)[:6]:
+            print("  -", t.get("title"), "|", t.get("displayArtist") or t.get("display_artist") or t.get("igUsername") or t.get("ig_username"), "|", t.get("audioId") or t.get("audio_id"))
+    raise SystemExit
+
 # mode=hits (owner 12/15/2026): which known songs from state/hits.json does the Instagram library offer to OUR account?
 if os.environ.get("PROBE_MODE") == "hits" and ig:
     import unicodedata
