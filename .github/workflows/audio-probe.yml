@@ -1,5 +1,8 @@
 name: audio-probe
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {description: "'' or hits", required: false, default: ''}
 permissions:
   contents: write
 jobs:
@@ -10,7 +13,8 @@ jobs:
       - run: python3 scripts/zernio_audio_probe.py
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          PROBE_MODE: ${{ github.event.inputs.mode }}
       - run: |
           git config user.name "manifestor-bot"; git config user.email "bot@manifestormind.com"
-          git add state/audio-probe.md; git commit -m "audio probe" || exit 0
+          git add state/audio-probe.md state/hits-available.json 2>/dev/null; git add state/audio-probe.md; git commit -m "audio probe" || exit 0
           git pull --rebase origin main; git push

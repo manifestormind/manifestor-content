@@ -33,3 +33,24 @@ if ig:
             out.append(f"- {t.get('title')} | {t.get('displayArtist') or t.get('display_artist')} | id {t.get('audioId') or t.get('audio_id')} | {t.get('durationMs') or t.get('duration_in_ms')} ms | ads_ok {t.get('isAdsEligible', t.get('is_ads_eligible'))}")
 open("state/audio-probe.md", "w").write("\n".join(out) + "\n")
 print("\n".join(out)[:200])
+
+# mode=hits (owner 12/15/2026): which known songs from state/hits.json does the Instagram library offer to OUR account?
+if os.environ.get("PROBE_MODE") == "hits" and ig:
+    import unicodedata
+    norm = lambda s: "".join(c for c in unicodedata.normalize("NFKD", str(s).lower()) if c.isalnum())
+    hits = json.load(open("state/hits.json")); avail, miss = {}, []
+    for mood, lst in hits.items():
+        if mood.startswith("_"): continue
+        for h in lst:
+            title, artist = h.split("|", 1)
+            r = call(f"/accounts/{ig}/instagram/audio", {"audioType": "music", "q": f"{title} {artist}"})
+            found = None
+            for t in (r.get("audio") or r.get("assets") or r.get("data") or []) if "_error" not in r else []:
+                tt, aa = t.get("title") or "", t.get("displayArtist") or t.get("display_artist") or ""
+                if norm(tt).startswith(norm(title)[:12]) and norm(artist)[:6] in norm(aa):
+                    found = {"id": str(t.get("audioId") or t.get("audio_id") or t.get("id")), "title": tt, "artist": aa}; break
+            if found: avail.setdefault(mood, []).append(found)
+            else: miss.append(f"{mood}: {h}")
+    json.dump(avail, open("state/hits-available.json", "w"), indent=1, ensure_ascii=False)
+    print("hits available:", {m: len(v) for m, v in avail.items()}, "| missing:", len(miss))
+    print("missing:", "; ".join(miss)[:1500])
