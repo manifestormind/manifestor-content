@@ -61,7 +61,7 @@ def main():
     for v, x in vids.items():
         for repo in x["gh"]: links.setdefault(repo, []).append(f"https://www.youtube.com/watch?v={v}")
     json.dump(links, open("state/yt-api-links.json", "w"), indent=1)
-    rows = sorted(((x["d"], v, x) for v, x in vids.items() if x["gh"] or x["kw"]), reverse=True)
+    rows = sorted(((x["d"], v, x) for v, x in vids.items() if x["gh"] or KW.search(x["t"])), reverse=True)
     out = [f"# YouTube digest (free, YouTube Data API): {len(vids)} videos read, {len(rows)} mention repos or tool keywords", "",
            "Format: date | channel | title | repos in description | URL. Link Scout: pick the most promising 3-5 per run for a transcript (1 credit each, within the credit cap); everything else is judged from title + repos for free.", ""]
     for d, v, x in rows[:400]:
