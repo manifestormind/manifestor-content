@@ -92,6 +92,15 @@ def pick(acc, caption, used):
     # Owner 12/15/2026: music must FIT the post's topic, never random. 3 queries of the topic's mood first, then 1 general niche query; no raw trending list (it returned rap/club).
     qs = random.sample(MOODS[mood], 3) + random.sample(NICHE, 1)
     cands, seen = [], set()
+    # Owner 12/15/2026: known emotional hits that fit the topic come FIRST (viral pattern); a hit returns after 21 days, an artist after 7.
+    hits = load("state/hits-available.json", {}) if "load" in globals() else {}
+    hcut = (_dt.date.today() - _dt.timedelta(days=21)).isoformat(); a7 = (_dt.date.today() - _dt.timedelta(days=7)).isoformat()
+    hrecent = {k for k, v in used.items() if str((v or {}).get("date", "")) >= hcut}
+    hart = {str(v.get("title", "")).split(" - ")[-1].lower() for v in used.values() if v and str(v.get("date", "")) >= a7}
+    hl = [h for h in hits.get(mood, []) if h["id"] not in hrecent and h["artist"].lower() not in hart and not any(b in (h["title"] + " " + h["artist"]).lower() for b in BLOCK)]
+    random.shuffle(hl)
+    for h in hl[:3]:
+        seen.add(h["id"]); cands.append({"audioId": h["id"], "title": h["title"], "displayArtist": h["artist"]})
     for q in qs:
         r = call("GET", f"/accounts/{acc}/instagram/audio", params={"audioType": "music", **({"q": q} if q else {})})
         lst = r.get("audio") or r.get("assets") or r.get("data") or []
