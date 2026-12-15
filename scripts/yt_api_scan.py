@@ -9,7 +9,7 @@ import os, re, sys, json, urllib.request, urllib.parse, urllib.error
 KEY = os.environ.get("YT_API_KEY", "")
 GH_RE = re.compile(r"https?://github\.com/([\w.-]+)/([\w.-]+)", re.I)
 SKIP = {"sponsors", "topics", "orgs", "features", "marketplace", "settings", "login", "about", "pricing", "collections", "trending", "apps", "enterprise", "readme"}
-KW = re.compile(r"github|repos?\b|skills?\b|mcp\b|plugin|open.?source|claude|agent|automation|workflow|n8n|prompt|template|free tool", re.I)
+KW = re.compile(r"github|repos?\b|skills?\b|mcp\b|plugin|open.?source|claude code|agent skills", re.I)
 MAX_PAGES_FIRST = 40  # 2,000 newest videos per channel on the first full pass
 
 def api(path, **p):
@@ -51,7 +51,7 @@ def main():
                     s = it["snippet"]
                     vids[it["id"]] = {"t": s.get("title", "")[:140], "d": s.get("publishedAt", "")[:10], "c": names.get(cid) or s.get("channelTitle", ""),
                                       "gh": sorted({f"{o}/{rp.rstrip('.')}" for o, rp in GH_RE.findall(s.get("description", "")) if o.lower() not in SKIP}),
-                                      "kw": bool(KW.search(s.get("title", "") + " " + s.get("description", "")[:1500]))}
+                                      "kw": bool(KW.search(s.get("title", "")))}
             pages += 1; token = r.get("nextPageToken")
             if not token or (full and not new) or pages >= (1 if full else MAX_PAGES_FIRST): break
         if ok: state[cid] = {"full": True}
