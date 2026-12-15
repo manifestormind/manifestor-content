@@ -1,5 +1,7 @@
 name: audio-probe
 on:
+  schedule:
+    - cron: '17 4 * * 0'
   workflow_dispatch:
     inputs:
       mode: {description: "'' or hits", required: false, default: ''}
@@ -13,7 +15,7 @@ jobs:
       - run: python3 scripts/zernio_audio_probe.py
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
-          PROBE_MODE: ${{ github.event.inputs.mode }}
+          PROBE_MODE: ${{ github.event.inputs.mode || 'hits' }}
       - run: |
           git config user.name "manifestor-bot"; git config user.email "bot@manifestormind.com"
           git add state/audio-probe.md state/hits-available.json 2>/dev/null; git add state/audio-probe.md; git commit -m "audio probe" || exit 0

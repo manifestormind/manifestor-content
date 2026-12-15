@@ -56,18 +56,28 @@ if os.environ.get("PROBE_MODE") == "hits" and ig:
     import unicodedata
     norm = lambda s: "".join(c for c in unicodedata.normalize("NFKD", str(s).lower()) if c.isalnum())
     hits = json.load(open("state/hits.json")); avail, miss = {}, []
+    def rows(r):
+        return (r.get("audio") or r.get("assets") or r.get("data") or []) if "_error" not in r else []
     for mood, lst in hits.items():
         if mood.startswith("_"): continue
         for h in lst:
             title, artist = h.split("|", 1)
-            r = call(f"/accounts/{ig}/instagram/audio", {"audioType": "music", "q": f"{title} {artist}"})
+            nt, na = norm(title), norm(artist)
             found = None
-            for t in (r.get("audio") or r.get("assets") or r.get("data") or []) if "_error" not in r else []:
-                tt, aa = t.get("title") or "", t.get("displayArtist") or t.get("display_artist") or ""
-                if norm(tt).startswith(norm(title)[:12]) and norm(artist)[:6] in norm(aa):
-                    found = {"id": str(t.get("audioId") or t.get("audio_id") or t.get("id")), "title": tt, "artist": aa}; break
+            # 1) licensed music; 2) original_sound = audio of existing Reels (where the viral versions live, owner 12/15/2026)
+            for at in ("music", "original_sound"):
+                r = call(f"/accounts/{ig}/instagram/audio", {"audioType": at, "q": f"{title} {artist}"})
+                for t in rows(r):
+                    tt = t.get("title") or ""
+                    aa = t.get("displayArtist") or t.get("display_artist") or t.get("igUsername") or t.get("ig_username") or ""
+                    ok_title = norm(tt).startswith(nt[:12]) if at == "music" else (nt[:10] in norm(tt))
+                    ok_artist = na[:5] in norm(tt + " " + aa) if at == "original_sound" else na[:6] in norm(aa)
+                    if ok_title and (ok_artist or (at == "original_sound" and len(nt) >= 12)):
+                        found = {"id": str(t.get("audioId") or t.get("audio_id") or t.get("id")), "title": tt, "artist": aa, "type": at}; break
+                if found: break
             if found: avail.setdefault(mood, []).append(found)
             else: miss.append(f"{mood}: {h}")
     json.dump(avail, open("state/hits-available.json", "w"), indent=1, ensure_ascii=False)
     print("hits available:", {m: len(v) for m, v in avail.items()}, "| missing:", len(miss))
     print("missing:", "; ".join(miss)[:1500])
+    print("found:", "; ".join(f"{m}: {x['title']} ({x['type']})" for m,l in avail.items() for x in l)[:3000])
