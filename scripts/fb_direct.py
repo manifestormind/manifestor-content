@@ -1,0 +1,113 @@
+"""MANIFESTOR MIND – Facebook Page publishing straight through Meta's Graph API (free; owner 12/16/2026, option A:
+Facebook leaves Zernio so the free Zernio slot goes to TikTok). Never prints secrets.
+Reads the same plan-zernio/<day>-am|pm.json "facebook" posts and schedules today + tomorrow natively on the Page
+(scheduled_publish_time) at the same ET slots as zernio_auto.py. Idempotent through state/zernio-done.json (key = post id,
+value {"fb": <id>, "at": ...}). Needs secrets FB_PAGE_ID and FB_PAGE_TOKEN (a non-expiring Page token); idle without them.
+Types: image -> /photos, carousel -> unpublished photos + /feed attached_media, reel -> /video_reels (start, hosted file_url, finish SCHEDULED)."""
+import os, sys, json, time, datetime, urllib.request, urllib.parse, urllib.error
+from zoneinfo import ZoneInfo
+sys.path.insert(0, os.path.dirname(__file__))
+PAGE, TOKEN = os.environ.get("FB_PAGE_ID"), os.environ.get("FB_PAGE_TOKEN")
+V = "v26.0"; G = f"https://graph.facebook.com/{V}"; ET = ZoneInfo("America/New_York")
+SLOTS = ["07:30", "09:30", "11:30", "14:00", "16:00", "18:30", "20:30", "22:00"]
+
+
+def api(path, data=None, method="POST", base=G, headers=None):
+    body = (b"" if headers else urllib.parse.urlencode({**(data or {}), "access_token": TOKEN}).encode()) if method == "POST" else None
+    url = base + path + ("" if method == "POST" else "?" + urllib.parse.urlencode({**(data or {}), "access_token": TOKEN}))
+    r = urllib.request.Request(url, data=body, method=method, headers=headers or {})
+    try: return json.load(urllib.request.urlopen(r, timeout=180))
+    except urllib.error.HTTPError as e:
+        t = e.read().decode()[:400].replace(TOKEN or "-", "***")
+        return {"_error": e.code, "_body": t}
+
+
+def load(f, d):
+    try: return json.load(open(f))
+    except Exception: return d
+
+
+def save(f, o):
+    os.makedirs(os.path.dirname(f) or ".", exist_ok=True); json.dump(o, open(f, "w"), indent=1, ensure_ascii=False)
+
+
+def tg(text):
+    try:
+        import tg as T; T.send(text)
+    except Exception as e: print("tg failed", type(e).__name__)
+
+
+def text(p):
+    c = p["caption"]
+    return c + ("\n\n" + p["link"] if p.get("link") and p["link"] not in c else "")
+
+
+def publish(p, ts):
+    t = p.get("type")
+    if t == "image":
+        r = api(f"/{PAGE}/photos", {"url": p["media_url"], "caption": text(p), "published": "false", "scheduled_publish_time": ts})
+        return r.get("post_id") or r.get("id"), r
+    if t == "carousel":
+        ids = []
+        for u in (p.get("media_urls") or [p["media_url"]])[:10]:
+            r = api(f"/{PAGE}/photos", {"url": u, "published": "false", "temporary": "true"})
+            if "id" not in r: return None, r
+            ids.append(r["id"])
+        d = {"message": text(p), "published": "false", "scheduled_publish_time": ts}
+        for i, x in enumerate(ids): d[f"attached_media[{i}]"] = json.dumps({"media_fbid": x})
+        r = api(f"/{PAGE}/feed", d); return r.get("id"), r
+    if t == "reel":
+        s = api(f"/{PAGE}/video_reels", {"upload_phase": "start"})
+        vid = s.get("video_id")
+        if not vid: return None, s
+        u = api(f"/{vid}", {}, base=f"https://rupload.facebook.com/video-upload/{V}",
+                headers={"Authorization": "OAuth " + TOKEN, "file_url": p["media_url"]})
+        if not u.get("success"): return None, u
+        r = api(f"/{PAGE}/video_reels", {"upload_phase": "finish", "video_id": vid, "video_state": "SCHEDULED",
+                                          "scheduled_publish_time": ts, "description": text(p), "title": (p.get("title") or "")[:90]})
+        return (vid if r.get("success") else None), r
+    return None, {"_error": "type", "_body": t}
+
+
+def main():
+    if not (PAGE and TOKEN): print("fb_direct idle (no FB_PAGE_ID/FB_PAGE_TOKEN)"); return
+    if os.path.exists("state/fb-direct-off.txt"): print("fb_direct off"); return
+    import tg as T
+    now = T.ny_now().replace(tzinfo=None); today = now.strftime("%Y-%m-%d")
+    tomorrow = (now + datetime.timedelta(days=1)).strftime("%Y-%m-%d")
+    done = load("state/zernio-done.json", {}); log = []
+    for day in (today, tomorrow):
+        if day == tomorrow and not os.path.exists(f"state/critic/{day}.ok") and now.hour < 20: continue
+        posts = []
+        for slot in ("am", "pm"): posts += load(f"plan-zernio/{day}-{slot}.json", {"posts": []})["posts"]
+        mine = [p for p in posts if p.get("channel") == "facebook"]
+        late = 0
+        for i, p in enumerate(mine):
+            if p["id"] in done: continue
+            t = datetime.datetime.strptime(f"{day} {SLOTS[min(i, len(SLOTS) - 1)]}", "%Y-%m-%d %H:%M")
+            if t < now + datetime.timedelta(minutes=15): t = now + datetime.timedelta(minutes=20 + 20 * late); late += 1
+            ts = int(t.replace(tzinfo=ET).timestamp())
+            pid, r = publish(p, ts)
+            if not pid:
+                print("fb fail", p["id"], r.get("_error"), str(r.get("_body", r))[:200])
+                if r.get("_error") in (400, 403) and "OAuth" in str(r.get("_body", "")): tg("⚠️ Facebook token prestal platiť – treba ho obnoviť (napíš Claudovi)."); return
+                tg(f"⚠️ Facebook {p['id']} sa nepodarilo naplánovať (skúsim pri ďalšom behu)."); continue
+            done[p["id"]] = {"fb": pid, "at": t.strftime("%Y-%m-%dT%H:%M:00")}; save("state/zernio-done.json", done)
+            log.append(f"{t:%H:%M} FB {p.get('type')}")
+            time.sleep(2)
+    if log: tg("🗓 Facebook naplánovaný priamo (čas USA ET):\n" + "\n".join(log[:20]))
+    print("\n".join(log) or "fb: nothing new")
+
+
+def check():
+    """read-only test of the secrets: Page name + permissions; prints nothing secret"""
+    if not (PAGE and TOKEN): print("missing FB_PAGE_ID/FB_PAGE_TOKEN"); sys.exit(1)
+    r = api(f"/{PAGE}", {"fields": "name,id"}, method="GET")
+    d = api("/debug_token", {"input_token": TOKEN}, method="GET").get("data", {})
+    print("page:", r.get("name"), r.get("_error", ""), "| token type:", d.get("type"), "| expires:", d.get("expires_at"),
+          "| scopes:", ",".join(d.get("scopes", [])))
+    if "_error" in r: sys.exit(1)
+
+
+if __name__ == "__main__":
+    check() if sys.argv[1:] == ["check"] else main()

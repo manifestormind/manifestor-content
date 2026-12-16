@@ -174,6 +174,7 @@ def schedule():
         late = 0
         for ch in ("instagram", "facebook"):
             if not acc.get(ch): print("no account", ch); continue
+            if ch == "facebook" and os.environ.get("FB_PAGE_TOKEN"): print("facebook -> fb_direct.py"); continue   # option A 12/16/2026
             mine = [p for p in posts if p.get("channel") == ch]
             for i, p in enumerate(mine):
                 if p["id"] in done: continue
