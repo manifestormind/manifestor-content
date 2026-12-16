@@ -131,6 +131,17 @@ def when(day, hhmm, now, k):
     if moved: t = now + datetime.timedelta(minutes=15 + 20 * k)
     return t.strftime("%Y-%m-%dT%H:%M:00"), moved
 
+def collab_pick(day, n=3):
+    """state/collab-targets.txt = owner-approved usernames (one per line, # comments). state/collab-invited.json = {user: date}."""
+    if not os.path.exists("state/collab-targets.txt"): return []
+    tg_ = [l.strip().lstrip("@") for l in open("state/collab-targets.txt") if l.strip() and not l.startswith("#")]
+    inv = load("state/collab-invited.json", {})
+    cut = (datetime.date.fromisoformat(day) - datetime.timedelta(days=30)).isoformat()
+    free = [u for u in tg_ if inv.get(u, "0000") < cut][:n]
+    for u in free: inv[u] = day
+    save("state/collab-invited.json", inv)
+    return free
+
 def schedule():
     if glob.glob("plan-paused/20*.json"): print("paused"); return
     now = now_et().replace(tzinfo=None); today = now.strftime("%Y-%m-%d")
@@ -171,6 +182,11 @@ def schedule():
                 psd = {}
                 if ch == "facebook" and p.get("type") == "reel": psd = {"contentType": "reel", "title": (p.get("title") or "")[:90]}
                 if ch == "instagram" and p.get("type") == "reel": psd = {"shareToFeed": True}
+                # Collab invites (owner approved 12/16/2026): up to 3 usernames per IG feed post/carousel/reel from the plan field "collaborators"
+                if ch == "instagram" and p.get("type") == "carousel" and not p.get("collaborators") and not p.get("funnel"):
+                    p["collaborators"] = collab_pick(day)   # auto: 3 approved niche accounts, each invited at most once per 30 days
+                if ch == "instagram" and p.get("collaborators") and p.get("type") in ("image", "carousel", "reel"):
+                    psd["collaborators"] = [u.lstrip("@") for u in p["collaborators"]][:3]
                 # Trial reels need an IG account with 200+ followers (12/15 reel failed) -> only active when state/trial-enabled.txt exists (create it at 200 followers)
                 # A-0011 (owner 12/13/2026): trial reels – shown first to non-followers; only reels marked "trial": true, never FB/Stories
                 if ch == "instagram" and p.get("type") == "reel" and p.get("trial") and os.path.exists("state/trial-enabled.txt"): psd["trialParams"] = {"graduationStrategy": "SS_PERFORMANCE"}
@@ -190,6 +206,11 @@ def schedule():
                     if "_error" not in res: break
                     if res["_error"] >= 500: break   # unclear: the post may exist already – never retry (double post)
                     print("retry", p["id"], res["_error"], res["_body"][:160])
+                if "_error" in res and res["_error"] < 500 and psd.get("collaborators"):   # invite rejected -> publish without collaborators
+                    print("collab rejected, retry without", p["id"], res["_body"][:160]); psd.pop("collaborators", None)
+                    res = call("POST", "/posts", {"content": caption(p, ch), "mediaItems": media(p),
+                        "platforms": [{"platform": ch, "accountId": acc[ch], **({"platformSpecificData": psd} if psd else {})}],
+                        "scheduledFor": at, "timezone": TZ})
                 if "_error" in res and res["_error"] >= 500:
                     done[p["id"]] = {"zernio": None, "unsure": res["_error"]}; save("state/zernio-done.json", done)
                     print("unsure, not retried:", p["id"]); continue

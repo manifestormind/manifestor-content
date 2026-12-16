@@ -1,0 +1,35 @@
+# Instagram Collab invites – owner approved ALL on 12/16/2026 ("vsetky ti schvalujem").
+# zernio_auto.py adds up to 3 of these as collaborators to each IG text carousel (not GUIDE posts); each account at most once per 30 days (state/collab-invited.json).
+# Smaller niche accounts first (higher chance to accept), then the theme pages the owner follows. Scout adds ~10 new real niche accounts per week (same audience, no spam, public).
+manifest_with_steph
+manifest.with.jennyt
+happymindmentor
+journalbymoon
+goodprintables
+wisewords_45
+thegoodsayings.in
+coachwithsteff
+manifestation_rituals_
+keyforsuccessmind
+thirdeyethoughts
+enlightenthoughts
+quantumobservers
+power.of.spiritual.energy
+positiveenergy_plus
+master.thyself
+the_higher_self__
+mindsetvibrations
+innertune.affirmations
+manifestationwishes
+quantum__manifestation
+subconsciousthinkers
+higher.dimension_
+_awaken_one_
+thesecret365
+lawofattractionlive
+universe.guidance
+conscious_soulll
+manifestation_law__
+lawofattractions0
+spiritualgoal
+powerofpositivity
