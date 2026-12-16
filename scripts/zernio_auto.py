@@ -171,8 +171,9 @@ def schedule():
                 psd = {}
                 if ch == "facebook" and p.get("type") == "reel": psd = {"contentType": "reel", "title": (p.get("title") or "")[:90]}
                 if ch == "instagram" and p.get("type") == "reel": psd = {"shareToFeed": True}
+                # Trial reels need an IG account with 200+ followers (12/15 reel failed) -> only active when state/trial-enabled.txt exists (create it at 200 followers)
                 # A-0011 (owner 12/13/2026): trial reels – shown first to non-followers; only reels marked "trial": true, never FB/Stories
-                if ch == "instagram" and p.get("type") == "reel" and p.get("trial"): psd["trialParams"] = {"graduationStrategy": "SS_PERFORMANCE"}
+                if ch == "instagram" and p.get("type") == "reel" and p.get("trial") and os.path.exists("state/trial-enabled.txt"): psd["trialParams"] = {"graduationStrategy": "SS_PERFORMANCE"}
                 tries, mood = [None], ""
                 if ch == "instagram" and p.get("type") == "reel":
                     cands, heavy, mood = pick(acc["instagram"], p["caption"], used); tries = cands[:6] or [None]
