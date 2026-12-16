@@ -42,24 +42,41 @@ def main(now=None):
     start = open("state/pin-rss-start.txt").read().strip() if os.path.exists("state/pin-rss-start.txt") else "2026-12-15-pm"
     start_t = slot_time(start)
     feeds = {b: [] for b in BOARDS}
+    upcoming = {}  # board -> earliest future pin (so a new/empty feed is never empty; Pinterest rejects empty feeds)
     skipped = []
     for f in sorted(glob.glob("plan/20*.json")):
         name = os.path.basename(f)[:-5]
         t = slot_time(name)
-        if not t or t < start_t or t > now:
+        if not t or t < start_t:
             continue
+        future = t > now
         for i, p in enumerate(json.load(open(f)).get("posts", [])):
             if p.get("channel") != "pinterest":
                 continue
             b, link = str(p.get("board_id") or ""), p.get("link") or ""
             if b not in BOARDS or not link.startswith("https://manifestormind.com/") or not p.get("media_url"):
                 skipped.append(p.get("id")); continue
-            feeds[b].append((t + timedelta(minutes=i), p))
+            if future:
+                upcoming.setdefault(b, (t + timedelta(minutes=i), p))
+            else:
+                feeds[b].append((t + timedelta(minutes=i), p))
+    # keep each board's first-ever item stable: once a board got its early item, it stays (state/pin-rss-early.json)
+    early = json.load(open("state/pin-rss-early.json")) if os.path.exists("state/pin-rss-early.json") else {}
+    for b in BOARDS:
+        ids = {p["id"] for _, p in feeds[b]}
+        if b in early:
+            if early[b]["id"] not in ids:
+                feeds[b].append((datetime.fromisoformat(early[b]["t"]), early[b]["p"]))
+        elif not feeds[b] and b in upcoming:
+            t, p = upcoming[b]
+            early[b] = {"id": p["id"], "t": t.isoformat(), "p": p}
+            feeds[b].append((t, p))
+    json.dump(early, open("state/pin-rss-early.json", "w"), indent=1)
     os.makedirs("pins", exist_ok=True)
     total = 0
     for b, items in feeds.items():
         slug, title = BOARDS[b]
-        items = sorted(items, key=lambda x: x[0])[-KEEP:]
+        seen = set(); items = [x for x in sorted(items, key=lambda x: x[0]) if not (x[1]["id"] in seen or seen.add(x[1]["id"]))][-KEEP:]
         total += len(items)
         out = ['<?xml version="1.0" encoding="UTF-8"?>',
                '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">', "<channel>",
