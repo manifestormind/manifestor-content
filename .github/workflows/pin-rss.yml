@@ -1,0 +1,22 @@
+name: pin-rss
+# Free Pinterest publishing: rebuild per-board RSS feeds (pins/*.xml) hourly; Pinterest auto-publishes new items daily.
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pin-rss
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/pin_rss.py
+      - run: |
+          git config user.name "manifestor-bot"; git config user.email "bot@manifestormind.com"
+          git add pins
+          git diff --cached --quiet && exit 0
+          git commit -m "pin-rss: update feeds"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1

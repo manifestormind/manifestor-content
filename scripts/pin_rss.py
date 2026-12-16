@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Free Pinterest publishing via Pinterest's own RSS auto-publish (no Make, no paid app).
+
+Reads plan/YYYY-MM-DD-{am,pm}.json, takes every pinterest post whose slot time has passed
+(from the start slot in state/pin-rss-start.txt), and writes one RSS 2.0 feed per board to
+pins/<board-slug>.xml (served by GitHub Pages). Pinterest reads each feed daily and creates
+the new pins on the board connected to that feed (oldest first, max 200/day).
+Pin link = product URL on the claimed domain manifestormind.com (required by Pinterest).
+"""
+import glob, json, os, re, html
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime
+from zoneinfo import ZoneInfo
+
+NY = ZoneInfo("America/New_York")
+BASE = "https://manifestormind.github.io/manifestor-content"
+BOARDS = {
+    "232005886993362333": ("manifestation-journal-prompts", "Manifestation Journal Prompts"),
+    "232005886993362335": ("law-of-assumption-scripting", "Law of Assumption & Scripting"),
+    "232005886993362337": ("gratitude-journal-prompts", "Gratitude Journal Prompts"),
+    "232005886993362339": ("self-love-affirmations-self-worth", "Self-Love Affirmations & Self-Worth"),
+    "232005886993362340": ("money-mindset-abundance", "Money Mindset & Abundance"),
+    "232005886993362346": ("vision-board-visualization", "Vision Board & Visualization"),
+    "232005886993362350": ("morning-routine-habit-printables", "Morning Routine & Habit Printables"),
+    "232005886993362354": ("human-design-manifestor-type", "Human Design & Manifestor Type"),
+}
+SLOT = {"am": (11, 30), "pm": (19, 0)}  # New York time = Make's old 17:30 / 01:00 CET runs
+KEEP = 60  # newest items per feed (Pinterest only adds items it has not pinned yet)
+
+
+def slot_time(name):
+    m = re.match(r"(\d{4}-\d{2}-\d{2})-(am|pm)$", name)
+    if not m:
+        return None
+    d = datetime.strptime(m.group(1), "%Y-%m-%d")
+    h, mi = SLOT[m.group(2)]
+    return d.replace(hour=h, minute=mi, tzinfo=NY)
+
+
+def main(now=None):
+    now = now or datetime.now(timezone.utc)
+    start = open("state/pin-rss-start.txt").read().strip() if os.path.exists("state/pin-rss-start.txt") else "2026-12-15-pm"
+    start_t = slot_time(start)
+    feeds = {b: [] for b in BOARDS}
+    skipped = []
+    for f in sorted(glob.glob("plan/20*.json")):
+        name = os.path.basename(f)[:-5]
+        t = slot_time(name)
+        if not t or t < start_t or t > now:
+            continue
+        for i, p in enumerate(json.load(open(f)).get("posts", [])):
+            if p.get("channel") != "pinterest":
+                continue
+            b, link = str(p.get("board_id") or ""), p.get("link") or ""
+            if b not in BOARDS or not link.startswith("https://manifestormind.com/") or not p.get("media_url"):
+                skipped.append(p.get("id")); continue
+            feeds[b].append((t + timedelta(minutes=i), p))
+    os.makedirs("pins", exist_ok=True)
+    total = 0
+    for b, items in feeds.items():
+        slug, title = BOARDS[b]
+        items = sorted(items, key=lambda x: x[0])[-KEEP:]
+        total += len(items)
+        out = ['<?xml version="1.0" encoding="UTF-8"?>',
+               '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">', "<channel>",
+               f"<title>MANIFESTOR MIND – {html.escape(title)}</title>",
+               "<link>https://manifestormind.com/</link>",
+               f"<description>{html.escape(title)} – printable journals and workbooks by MANIFESTOR MIND.</description>",
+               "<language>en-us</language>"]
+        for t, p in reversed(items):
+            img = p["media_url"]
+            out += ["<item>",
+                    f"<title>{html.escape((p.get('title') or '')[:100])}</title>",
+                    f"<link>{html.escape(p['link'])}</link>",
+                    f"<guid isPermaLink=\"false\">{html.escape(p['id'])}</guid>",
+                    f"<pubDate>{format_datetime(t.astimezone(timezone.utc))}</pubDate>",
+                    f"<description>{html.escape((p.get('caption') or '')[:500])}</description>",
+                    f'<enclosure url="{html.escape(img)}" type="image/jpeg" length="0"/>',
+                    f'<media:content url="{html.escape(img)}" medium="image" type="image/jpeg"/>',
+                    "</item>"]
+        out += ["</channel>", "</rss>"]
+        open(f"pins/{slug}.xml", "w").write("\n".join(out) + "\n")
+    print(f"feeds written: {len(BOARDS)}, items: {total}, skipped: {skipped}")
+
+
+if __name__ == "__main__":
+    main()
