@@ -7,7 +7,7 @@ Music: IG reels get a Meta-library track that FITS THE NICHE (uplifting/calm que
 import os, sys, json, glob, random, datetime, urllib.request, urllib.parse, urllib.error
 sys.path.insert(0, os.path.dirname(__file__))
 KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"; TZ = "America/New_York"
-SLOTS = ["07:30", "11:30", "14:00", "16:00", "18:30", "20:30", "22:00"]  # 7th slot added 12/16 for SYSTEM v5 (up to 7 IG/day)
+SLOTS = ["07:30", "09:30", "11:30", "14:00", "16:00", "18:30", "20:30", "22:00"]  # 7th slot added 12/16 for SYSTEM v5 (up to 7 IG/day)
 STORY_SLOTS = ["09:30", "21:15"]
 
 def call(method, path, body=None, params=None):
