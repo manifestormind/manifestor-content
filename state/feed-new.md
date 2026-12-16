@@ -1,11 +1,57 @@
-# Watchlist feed (2026-12-15 19:08 UTC)
+# Watchlist feed (2026-12-16 16:47 UTC)
 
 ## NEW items (not processed yet)
-- [YouTube] This Claude MCP Changed Fitness App Development Forever! (i wish someone showed me this before) | https://www.youtube.com/watch?v=S_NAdfBxwA4 | 2026-12-15 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
-- [YouTube] I Let Grok Bot Run My Day | https://www.youtube.com/shorts/JdnGMEeDGjQ | 2026-12-15 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] DeepSeek Flash 1214 vs MiniMax 3.1 (My Picks After 5 Tests) | https://www.youtube.com/watch?v=JWuDsUC-m0s | 2026-12-15 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] They Gave an AI Shopkeeper an AI Boss | https://www.youtube.com/shorts/WH9_ZLUaQ9w | 2026-12-14 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] I Tested 5 Trending GitHub Repos. My Pick Was Fourth | https://www.youtube.com/watch?v=yM9WUVlfhBk | 2026-12-14 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Claude už vie robiť widgety pre iPhone a Android :) #shorts #ai | https://www.youtube.com/shorts/co55ryewBBw | 2026-12-15 | source: https://youtube.com/@zaujalo-ma
+- [YouTube] AI firmy chcú spoločný formát. Kto nepodpísal? | https://www.youtube.com/shorts/Ivkv5cvbBPc | 2026-12-16 | source: https://youtube.com/@kamilaujesky
+- [YouTube] I Told Claude to “Make No Mistakes” 100 Times (It Started Hiding Them) | https://www.youtube.com/watch?v=COi3px3Y33g | 2026-12-16 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] You NEED to Stop Using One LLM for All Your AI Coding | https://www.youtube.com/shorts/iUk8zzzqHkU | 2026-12-16 | source: https://www.youtube.com/@ColeMedin
+- [YouTube] Why AI Agents Break in Production (And How to Make Them Unbreakable) | https://www.youtube.com/watch?v=doT2Ngir3KA | 2026-12-15 | source: https://www.youtube.com/@ColeMedin
+- [YouTube] 10 GPT-Astra Projects You Need to See to Believe (with prompts) | https://www.youtube.com/watch?v=r__vQFNsJz4 | 2026-12-16 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+- [YouTube] GPT-6.3 Astra Is Way Better Than We Thought | https://www.youtube.com/watch?v=TYImHX3V7Dk | 2026-12-16 | source: https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A
+- [YouTube] What could AI help us discover? | https://www.youtube.com/shorts/1I5ty4lQl2c | 2026-12-16 | source: https://www.youtube.com/channel/UCrDwWp7EBBv4NwvScIpBDOA
+- [YouTube] Hill climbing with Claude Code | https://www.youtube.com/watch?v=rjI-Xieb9v8 | 2026-12-15 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
+- [YouTube] Can AI Guess iPhone Passcodes or Handwriting? Fact Checking Viral AI Claims | https://www.youtube.com/shorts/AHGCPVasKig | 2026-12-16 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] Open Source AI Just Got Scary Good | https://www.youtube.com/watch?v=RsK_2eLVZH8 | 2026-12-16 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] Why the Flamingo Disappears When You Pause This Video | https://www.youtube.com/shorts/VSCq90fHqTw | 2026-12-16 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] How Baku Lets AI Agents Use Blender Without a Screen | https://www.youtube.com/shorts/3RYwYFE9U_I | 2026-12-16 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] How xQc Uses Rage Prompting to Build a Game With AI | https://www.youtube.com/shorts/vyXBWkpPApE | 2026-12-15 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] 14 Days of Skydive in 18 Minutes (VERDICT) | https://www.youtube.com/watch?v=7H-_TUMqiQA | 2026-12-16 | source: https://youtube.com/@gregisenberg
+- [YouTube] How I'd Make $1,000 With AI in 7 Days (Nights & Weekends Only) | https://www.youtube.com/shorts/X_gG9VVHbbI | 2026-12-16 | source: https://youtube.com/@patrickdang
+- [YouTube] It's Never Been Easier to Make $2,000 With AI This Weekend | https://www.youtube.com/shorts/w1uPV4aqp5o | 2026-12-15 | source: https://youtube.com/@patrickdang
+- [YouTube] Gemini Decision 2 Flagged 3 Missing Signatures in 100 PDFs | https://www.youtube.com/shorts/nl1DAiqIHA4 | 2026-12-16 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Claude vs DeepSeek. What OpenRouter’s Data Shows | https://www.youtube.com/watch?v=ts_PP6p492I | 2026-12-16 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Why an Instant Coupon Saves Zero Time in Archify’s Checkout | https://www.youtube.com/shorts/OeUoLDtNxag | 2026-12-16 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Build Your First App In Minutes With Google AI Studio (COPY ME) | https://www.youtube.com/watch?v=iZZyDZSCylY | 2026-12-15 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Why AI Can Miss a Tennis Bounce on Video | https://www.youtube.com/shorts/O5beKNM3Nhw | 2026-12-15 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Stanford Made a Free AI Agents Course (Most People Don't Know) | https://www.youtube.com/shorts/xYeqPbxduA8 | 2026-12-16 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] Beat 20 AI Influencers, Win $250,000 | https://www.youtube.com/watch?v=907lYru1Oao | 2026-12-16 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] Pořád váš AI editing vypadá jako čistý slop? Zkuste tohle…. #ai #claude | https://www.youtube.com/shorts/W8f40V5LtBs | 2026-12-16 | source: https://youtube.com/@cr8automations
+- [YouTube] What the heck is a plugin? 🔌 | https://www.youtube.com/shorts/cL1X4Gkc678 | 2026-12-15 | source: https://youtube.com/@lukebarousse
+- [YouTube] The Claude setting nobody talks about: 🪝 Hooks | https://www.youtube.com/shorts/dSfNz329KgQ | 2026-12-14 | source: https://youtube.com/@lukebarousse
+- [YouTube] Stop repeating yourself: turn repeated prompts into skills | https://www.youtube.com/shorts/9R_77y3oJR4 | 2026-12-11 | source: https://youtube.com/@lukebarousse
+- [YouTube] The ONE file every Claude user needs | https://www.youtube.com/shorts/7FZKSXT3EVo | 2026-12-10 | source: https://youtube.com/@lukebarousse
+- [YouTube] How I use subagents to 10x my Claude workflow | https://www.youtube.com/shorts/RDY8hGyLLHQ | 2026-12-09 | source: https://youtube.com/@lukebarousse
+- [YouTube] How to Make AI Videos for Beginners | https://www.youtube.com/watch?v=nLa604CHPWo | 2026-12-16 | source: https://youtube.com/@kevinstratvert
+- [YouTube] How to Build Anything in Minecraft with Claude AI | https://www.youtube.com/watch?v=3XYXhCtIHtU | 2026-12-15 | source: https://youtube.com/@kevinstratvert
+- [YouTube] How to Use Claude Code (Step-by-Step Tutorial) | https://www.youtube.com/watch?v=orWqp7D_asg | 2026-12-10 | source: https://youtube.com/@kevinstratvert
+- [YouTube] How to Use Nano Banana 3 | https://www.youtube.com/watch?v=RUnmuAvYsqM | 2026-12-10 | source: https://youtube.com/@kevinstratvert
+- [YouTube] How to Accept Credit Card Payments for Your Business | https://www.youtube.com/watch?v=5dYFPRxMF7c | 2026-12-08 | source: https://youtube.com/@kevinstratvert
+- [YouTube] How to Build an App with AI for Your Business (Best AI App Builder) | https://www.youtube.com/watch?v=P3edDfjNg4Y | 2026-12-16 | source: https://youtube.com/@iamaimaster
+- [YouTube] MAGI-2 Tutorial: How to Make AI Videos for FREE (Seedance Alternative) | https://www.youtube.com/watch?v=3Gev0WsDcXo | 2026-12-13 | source: https://youtube.com/@iamaimaster
+- [YouTube] Claude Apps Tutorial: How to Build an App with Claude (No Code) | https://www.youtube.com/watch?v=7J8pd9QiiCA | 2026-12-11 | source: https://youtube.com/@iamaimaster
+- [YouTube] How to Make a Live Website with Claude Code (Full Tutorial) | https://www.youtube.com/watch?v=FJc0xfuhFlg | 2026-12-11 | source: https://youtube.com/@iamaimaster
+- [YouTube] How to Build an AI App with ChatGPT (Vibe Coding Tutorial) | https://www.youtube.com/watch?v=5KWimZU7qVg | 2026-12-10 | source: https://youtube.com/@iamaimaster
+- [YouTube] Run 3 AI Agents at Once 1 | https://www.youtube.com/shorts/lAZ_RkcjjMw | 2026-12-16 | source: https://youtube.com/@techwithtim
+- [YouTube] I Tried Coding With Local AI (7 Models vs Claude Opus) | https://www.youtube.com/watch?v=x6uXE7spcwY | 2026-12-15 | source: https://youtube.com/@techwithtim
+- [YouTube] My AI Agent Logs In Without Seeing My Password | https://www.youtube.com/shorts/eEQnLSIXrSo | 2026-12-15 | source: https://youtube.com/@techwithtim
+- [YouTube] Never Give Your AI Full Database Access | https://www.youtube.com/shorts/Hop-amGKsmU | 2026-12-15 | source: https://youtube.com/@techwithtim
+- [YouTube] Complete AI Engineer Roadmap for 2027 | https://www.youtube.com/watch?v=A0tQaZbfQkE | 2026-12-14 | source: https://youtube.com/@techwithtim
+- [YouTube] Claude Can Edit Full Videos While You Sleep (FREE SKILLS) | https://www.youtube.com/watch?v=5OAWa1SydGU | 2026-12-14 | source: https://youtube.com/@danny_why
+- [YouTube] The New Way To Get Monetized Faster on YouTube | https://www.youtube.com/watch?v=9ayXSpyxFk8 | 2026-12-08 | source: https://youtube.com/@danny_why
+- [YouTube] The ONLY Website Builders Worth Using in 2027 | https://www.youtube.com/watch?v=AzDYdaIt7zo | 2026-12-15 | source: https://youtube.com/@meticsmedia
+- [YouTube] Hostinger Review 2027: Everything You Need to Know in 10 Minutes | https://www.youtube.com/watch?v=zLgluCzmQIc | 2026-12-09 | source: https://youtube.com/@meticsmedia
+- [YouTube] How to Create and Use Claude Skills | https://www.youtube.com/shorts/aeCZebyhprs | 2026-12-08 | source: https://youtube.com/@kevinstratvert
+- [YouTube] Claude Skills Tutorial for Beginners | https://www.youtube.com/watch?v=mKqDoEfcEC4 | 2026-12-07 | source: https://youtube.com/@kevinstratvert
 
 ## Instagram profiles (no free feed – owner sends concrete reel links)
 - https://www.instagram.com/hayderdotdev

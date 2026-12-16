@@ -42,7 +42,8 @@
   "https://www.youtube.com/watch?v=AgOPGltPJCM",
   "https://www.youtube.com/watch?v=qFO7XklwjQ4",
   "https://www.youtube.com/watch?v=XLgSv1OT5NY",
-  "https://www.youtube.com/watch?v=nO5Lbb9utAw"
+  "https://www.youtube.com/watch?v=nO5Lbb9utAw",
+  "https://www.youtube.com/watch?v=ZSvcxjNZdxk"
  ],
  "every-app/open-seo": [
   "https://www.youtube.com/watch?v=HhZdNYI4pJs",
@@ -120,7 +121,11 @@
   "https://www.youtube.com/watch?v=Ot582-E61ac",
   "https://www.youtube.com/watch?v=AhXfI1rSUPc",
   "https://www.youtube.com/watch?v=HoaFCSYCJhA",
-  "https://www.youtube.com/watch?v=AFRL9dtUHeI"
+  "https://www.youtube.com/watch?v=AFRL9dtUHeI",
+  "https://www.youtube.com/watch?v=misjUj4Q_ho",
+  "https://www.youtube.com/watch?v=UQ9PbbPNvnc",
+  "https://www.youtube.com/watch?v=SM17ps6-gAY",
+  "https://www.youtube.com/watch?v=uuUo7gWuH9w"
  ],
  "czlonkowski/n8n-mcp": [
   "https://www.youtube.com/watch?v=OCO3aq3G0mk",
@@ -135,7 +140,12 @@
  ],
  "github/github-mcp-server": [
   "https://www.youtube.com/watch?v=OCO3aq3G0mk",
-  "https://www.youtube.com/watch?v=TrDW2Puhw0Y"
+  "https://www.youtube.com/watch?v=TrDW2Puhw0Y",
+  "https://www.youtube.com/watch?v=84-sHkG4AQU",
+  "https://www.youtube.com/watch?v=uuUo7gWuH9w",
+  "https://www.youtube.com/watch?v=PHICGGjN5Pc",
+  "https://www.youtube.com/watch?v=qYqIhX9hTQk",
+  "https://www.youtube.com/watch?v=Pxp9mB51U-A"
  ],
  "n8n-io/self-hosted-ai-starter-kit": [
   "https://www.youtube.com/watch?v=F1psr8uFwUU",
@@ -931,7 +941,8 @@
   "https://www.youtube.com/watch?v=yB_OegSxL2Q",
   "https://www.youtube.com/watch?v=L-vMIFI-GyI",
   "https://www.youtube.com/watch?v=bjdJ51vWMR0",
-  "https://www.youtube.com/watch?v=fEq_UxAnMVg"
+  "https://www.youtube.com/watch?v=fEq_UxAnMVg",
+  "https://www.youtube.com/watch?v=DNWLIAK4BUY"
  ],
  "docling-project/docling": [
   "https://www.youtube.com/watch?v=fg0_0M8kZ8g"
@@ -990,13 +1001,19 @@
   "https://www.youtube.com/watch?v=ZoyPqXvnnZ8"
  ],
  "ollama/ollama": [
-  "https://www.youtube.com/watch?v=mNcXue7X8H0"
+  "https://www.youtube.com/watch?v=mNcXue7X8H0",
+  "https://www.youtube.com/watch?v=km5-0jhv0JI",
+  "https://www.youtube.com/watch?v=UtSSMs6ObqY",
+  "https://www.youtube.com/watch?v=Oo8-nEuDBkk",
+  "https://www.youtube.com/watch?v=d0o89z134CQ",
+  "https://www.youtube.com/watch?v=JLmI0GJuGlY"
  ],
  "supabase-community/supabase-mcp": [
   "https://www.youtube.com/watch?v=MBaTuJfICP4"
  ],
  "luminati-io/brightdata-mcp": [
-  "https://www.youtube.com/watch?v=TV8SyEuSMIA"
+  "https://www.youtube.com/watch?v=TV8SyEuSMIA",
+  "https://www.youtube.com/watch?v=6DXuadyaJ4g"
  ],
  "neondatabase-labs/mcp-server-neon": [
   "https://www.youtube.com/watch?v=j9jKqPU_GgY",
@@ -1018,7 +1035,8 @@
   "https://www.youtube.com/watch?v=lbyPJqCI-tw"
  ],
  "modelcontextprotocol/python-sdk": [
-  "https://www.youtube.com/watch?v=lbyPJqCI-tw"
+  "https://www.youtube.com/watch?v=lbyPJqCI-tw",
+  "https://www.youtube.com/watch?v=-8k9lGpGQ6g"
  ],
  "open-webui/open-webui": [
   "https://www.youtube.com/watch?v=6zn8vVTeFE0",
@@ -1340,7 +1358,8 @@
   "https://www.youtube.com/watch?v=0E_b626WuwI",
   "https://www.youtube.com/watch?v=eLDq5TfIHys",
   "https://www.youtube.com/watch?v=Z9glbip8pZc",
-  "https://www.youtube.com/watch?v=9jRiuhtg1Pw"
+  "https://www.youtube.com/watch?v=9jRiuhtg1Pw",
+  "https://www.youtube.com/watch?v=VMvZuhcDdnw"
  ],
  "mengto/skills": [
   "https://www.youtube.com/watch?v=85Avki4ihNE"
@@ -1353,7 +1372,10 @@
   "https://www.youtube.com/watch?v=_ZSrFN_ayZs",
   "https://www.youtube.com/watch?v=Ot582-E61ac",
   "https://www.youtube.com/watch?v=yztej_mvpr0",
-  "https://www.youtube.com/watch?v=AFRL9dtUHeI"
+  "https://www.youtube.com/watch?v=AFRL9dtUHeI",
+  "https://www.youtube.com/watch?v=misjUj4Q_ho",
+  "https://www.youtube.com/watch?v=UQ9PbbPNvnc",
+  "https://www.youtube.com/watch?v=VMvZuhcDdnw"
  ],
  "pbakaus/impeccable": [
   "https://www.youtube.com/watch?v=_ZSrFN_ayZs",
@@ -1381,7 +1403,8 @@
  ],
  "upstash/context7": [
   "https://www.youtube.com/watch?v=Dy70TSGnQz8",
-  "https://www.youtube.com/watch?v=gYTEC9M7i1c"
+  "https://www.youtube.com/watch?v=gYTEC9M7i1c",
+  "https://www.youtube.com/watch?v=uuUo7gWuH9w"
  ],
  "wshobson/agents": [
   "https://www.youtube.com/watch?v=Dy70TSGnQz8",
@@ -1404,7 +1427,9 @@
  ],
  "Niko1221/Strata": [
   "https://www.youtube.com/watch?v=9rFnS0Z0B9M",
-  "https://www.youtube.com/watch?v=LU6ySWeNTf0"
+  "https://www.youtube.com/watch?v=LU6ySWeNTf0",
+  "https://www.youtube.com/watch?v=GB_BtdCnAIE",
+  "https://www.youtube.com/watch?v=6B0rdCDR7E8"
  ],
  "omlahore/RemoveMacAI": [
   "https://www.youtube.com/watch?v=9rFnS0Z0B9M"
@@ -1420,7 +1445,8 @@
   "https://www.youtube.com/watch?v=9rFnS0Z0B9M"
  ],
  "Lightricks/LTX-2": [
-  "https://www.youtube.com/watch?v=cPYuLP2cSkY"
+  "https://www.youtube.com/watch?v=cPYuLP2cSkY",
+  "https://www.youtube.com/watch?v=Xe0YmwcS0O4"
  ],
  "openfilm/openfilm": [
   "https://www.youtube.com/watch?v=cPYuLP2cSkY",
@@ -1458,7 +1484,8 @@
   "https://www.youtube.com/watch?v=EJb9aVjWGcY"
  ],
  "openai/whisper.git": [
-  "https://www.youtube.com/watch?v=dg_TWk8Zfjk"
+  "https://www.youtube.com/watch?v=dg_TWk8Zfjk",
+  "https://www.youtube.com/watch?v=8SQV-B83tPU"
  ],
  "huggingface/tau": [
   "https://www.youtube.com/watch?v=Ct-mtWqV3Ro",
@@ -1637,7 +1664,8 @@
   "https://www.youtube.com/watch?v=e7t9HU2Z6t8"
  ],
  "block/buzz": [
-  "https://www.youtube.com/watch?v=1RTq_EWv2Yo"
+  "https://www.youtube.com/watch?v=1RTq_EWv2Yo",
+  "https://www.youtube.com/watch?v=cHlmP4LYdPg"
  ],
  "cathrynlavery/diagram-design": [
   "https://www.youtube.com/watch?v=1RTq_EWv2Yo",
@@ -1684,7 +1712,8 @@
  ],
  "garrytan/gstack": [
   "https://www.youtube.com/watch?v=2lmBj_XQq0I",
-  "https://www.youtube.com/watch?v=sXVbWkoCVaA"
+  "https://www.youtube.com/watch?v=sXVbWkoCVaA",
+  "https://www.youtube.com/watch?v=ZSvcxjNZdxk"
  ],
  "jamiepine/voicebox": [
   "https://www.youtube.com/watch?v=2lmBj_XQq0I"
@@ -1725,7 +1754,8 @@
  ],
  "paperclipai/paperclip": [
   "https://www.youtube.com/watch?v=sXVbWkoCVaA",
-  "https://www.youtube.com/watch?v=PS3C7QbSHk8"
+  "https://www.youtube.com/watch?v=PS3C7QbSHk8",
+  "https://www.youtube.com/watch?v=RHZLJhp-JMM"
  ],
  "teorth/erdosproblems": [
   "https://www.youtube.com/watch?v=TbqPhoH_7TU"
@@ -2211,7 +2241,8 @@
   "https://www.youtube.com/watch?v=8C4YXZtSqrE",
   "https://www.youtube.com/watch?v=4pW1HRhyKVM",
   "https://www.youtube.com/watch?v=VLIGOwOGsWc",
-  "https://www.youtube.com/watch?v=kpBgBNzb2pY"
+  "https://www.youtube.com/watch?v=kpBgBNzb2pY",
+  "https://www.youtube.com/watch?v=DYdvJCxWd6M"
  ],
  "hindsightai/hindsight": [
   "https://www.youtube.com/watch?v=2Sw1swEDweE"
@@ -2837,7 +2868,12 @@
   "https://www.youtube.com/watch?v=LqN_ItMqovA"
  ],
  "VoltAgent/awesome-openclaw-skills": [
-  "https://www.youtube.com/watch?v=JC53AcoFh-Q"
+  "https://www.youtube.com/watch?v=JC53AcoFh-Q",
+  "https://www.youtube.com/watch?v=M0ciMpB-EMY",
+  "https://www.youtube.com/watch?v=WDHgibiZ9S8",
+  "https://www.youtube.com/watch?v=WSata1-1IJQ",
+  "https://www.youtube.com/watch?v=bSiMSSeno9g",
+  "https://www.youtube.com/watch?v=fcZMmP5dsl4"
  ],
  "cloudflare/moltworker": [
   "https://www.youtube.com/watch?v=JC53AcoFh-Q"
@@ -3049,7 +3085,8 @@
   "https://www.youtube.com/watch?v=Y2Fb90BjyoQ"
  ],
  "openai/whisper": [
-  "https://www.youtube.com/watch?v=F1Ou8TWfa_8"
+  "https://www.youtube.com/watch?v=F1Ou8TWfa_8",
+  "https://www.youtube.com/watch?v=8SQV-B83tPU"
  ],
  "mustafa-hidiroglu/claude-teacher-skill": [
   "https://www.youtube.com/watch?v=8EKnp02E-LU"
@@ -3177,7 +3214,8 @@
   "https://www.youtube.com/watch?v=cA20fxEp128"
  ],
  "666ghj/MiroFish": [
-  "https://www.youtube.com/watch?v=dC29jQN9G5g"
+  "https://www.youtube.com/watch?v=dC29jQN9G5g",
+  "https://www.youtube.com/watch?v=QmdCkaTM1P4"
  ],
  "Vincentwei1021/anything2explainer": [
   "https://www.youtube.com/watch?v=rL2qoEk81vk"
@@ -3186,7 +3224,8 @@
   "https://www.youtube.com/watch?v=9w9rDY7RpyM"
  ],
  "truefoundry/trueforge": [
-  "https://www.youtube.com/watch?v=usBux0YpCtk"
+  "https://www.youtube.com/watch?v=usBux0YpCtk",
+  "https://www.youtube.com/watch?v=HzGOWq5UyjY"
  ],
  "chaseai-yt/claudex-loop": [
   "https://www.youtube.com/watch?v=9a6oCFbs0O8",
@@ -3228,5 +3267,954 @@
  ],
  "matej-polivka/ai-zamestnanec": [
   "https://www.youtube.com/watch?v=BeWT211DfEs"
+ ],
+ "inngest/inngest": [
+  "https://www.youtube.com/watch?v=doT2Ngir3KA"
+ ],
+ "gokayfem/glsl-studies": [
+  "https://www.youtube.com/watch?v=r__vQFNsJz4"
+ ],
+ "earthtojake/2.5d": [
+  "https://www.youtube.com/watch?v=TYImHX3V7Dk"
+ ],
+ "awesomedata/awesome-public-datasets": [
+  "https://www.youtube.com/watch?v=uhyMqbZI6rM",
+  "https://www.youtube.com/watch?v=1kU_ASADlPY",
+  "https://www.youtube.com/watch?v=MfUzKeEKtr8"
+ ],
+ "jupyterlab/jupyter-ai": [
+  "https://www.youtube.com/watch?v=nm46I3KboxI"
+ ],
+ "kafonek/kernel-sidecar": [
+  "https://www.youtube.com/watch?v=nm46I3KboxI"
+ ],
+ "tizz98/jupychat": [
+  "https://www.youtube.com/watch?v=nm46I3KboxI"
+ ],
+ "lukebarousse/Data_Analyst_Streamlit_App_V1": [
+  "https://www.youtube.com/watch?v=iNEwkaYmPqY"
+ ],
+ "semasuka/Credit-card-approval-prediction-classification": [
+  "https://www.youtube.com/watch?v=5Q0gB7imNOo"
+ ],
+ "lukebarousse/Job_Analysis": [
+  "https://www.youtube.com/watch?v=Zcy-ND_4ydQ"
+ ],
+ "lukebarousse/MountainBikeStats": [
+  "https://www.youtube.com/watch?v=aw14VK9sN2s",
+  "https://www.youtube.com/watch?v=DNJfUPfSZpY"
+ ],
+ "lukebarousse/Python_Intro": [
+  "https://www.youtube.com/watch?v=MJOYxUU0wRg",
+  "https://www.youtube.com/watch?v=WslmhWukJdM",
+  "https://www.youtube.com/watch?v=MADnq-md0yw",
+  "https://www.youtube.com/watch?v=NnfbVOt9IR0",
+  "https://www.youtube.com/watch?v=eCN_GRRAoF8",
+  "https://www.youtube.com/watch?v=-3S_fS4yNA8",
+  "https://www.youtube.com/watch?v=ip_HcMI0EQQ"
+ ],
+ "UiPath/uipath-python": [
+  "https://www.youtube.com/watch?v=TSLQyhYUSLE"
+ ],
+ "cliff-simpkins/UiPath-Workshops": [
+  "https://www.youtube.com/watch?v=TSLQyhYUSLE"
+ ],
+ "agentspan-ai/agentspan": [
+  "https://www.youtube.com/watch?v=YKPO2S6j7MM",
+  "https://www.youtube.com/watch?v=zFw19qGAeGo"
+ ],
+ "ddewinter/yt-kaneai-linkbio": [
+  "https://www.youtube.com/watch?v=1dVaUR-vWdU"
+ ],
+ "kevstrat/MikesMacaroonMarketWebsite.git": [
+  "https://www.youtube.com/watch?v=Nzv-tzU-UAw"
+ ],
+ "openai/shap-e": [
+  "https://www.youtube.com/watch?v=G8TlZAU2Cbs"
+ ],
+ "Genymobile/scrcpy": [
+  "https://www.youtube.com/watch?v=owijYeRAlEw"
+ ],
+ "AUTOMATIC1111/stable-diffusion-webui": [
+  "https://www.youtube.com/watch?v=onmqbI5XPH8"
+ ],
+ "AUTOMATIC1111/stable-diffusion-webui.git": [
+  "https://www.youtube.com/watch?v=onmqbI5XPH8"
+ ],
+ "RobinLinus/snapdrop": [
+  "https://www.youtube.com/watch?v=66kkARfXdx8"
+ ],
+ "github/gitignore": [
+  "https://www.youtube.com/watch?v=tRZGeaHPoaw"
+ ],
+ "ChrisAnd1998/TaskbarXI": [
+  "https://www.youtube.com/watch?v=RswaXcWWCo0"
+ ],
+ "rcmaehl/WhyNotWin11": [
+  "https://www.youtube.com/watch?v=Z4D6Uo4MtYQ"
+ ],
+ "arthurwinerAI/telnyx-voice-ai-agents": [
+  "https://www.youtube.com/watch?v=AAV84FdvC1o"
+ ],
+ "team-telnyx/telnyx-ai-agent-lib-example": [
+  "https://www.youtube.com/watch?v=AAV84FdvC1o"
+ ],
+ "leonxlnx/taste-skill": [
+  "https://www.youtube.com/watch?v=KaHryxOAMzY"
+ ],
+ "techwithtim/ai-staging": [
+  "https://www.youtube.com/watch?v=KaHryxOAMzY"
+ ],
+ "n8n-io/nod": [
+  "https://www.youtube.com/watch?v=J2xSrDdZSLQ"
+ ],
+ "techwithtim/self-updating-llm-wiki": [
+  "https://www.youtube.com/watch?v=dZ-Uj4bZBsY"
+ ],
+ "techwithtim/realtime-ai-avatar": [
+  "https://www.youtube.com/watch?v=OtpdA8Ye2OY"
+ ],
+ "imagekit-developer/imagekit-video-player": [
+  "https://www.youtube.com/watch?v=misjUj4Q_ho"
+ ],
+ "techwithtim/descope-mcp-video": [
+  "https://www.youtube.com/watch?v=He8tUwLzLnU"
+ ],
+ "MoonshotAI/kimi-code": [
+  "https://www.youtube.com/watch?v=mq-rVs7oUXw"
+ ],
+ "mindsdb/mindshub": [
+  "https://www.youtube.com/watch?v=QID-QHVLYYc"
+ ],
+ "BehiSecc/VibeSec-Skill": [
+  "https://www.youtube.com/watch?v=SM17ps6-gAY",
+  "https://www.youtube.com/watch?v=ZSvcxjNZdxk"
+ ],
+ "techwithtim/Agentspan-Course": [
+  "https://www.youtube.com/watch?v=zFw19qGAeGo"
+ ],
+ "techwithtim/BattleBotsApp": [
+  "https://www.youtube.com/watch?v=vVIvatIpzJ4"
+ ],
+ "firecrawl/firecrawl-claude-plugin": [
+  "https://www.youtube.com/watch?v=ZSvcxjNZdxk"
+ ],
+ "techwithtim/AIEmailAssistant": [
+  "https://www.youtube.com/watch?v=8FBGb0NS_zc"
+ ],
+ "techwithtim/AmazonPriceScraper-Python": [
+  "https://www.youtube.com/watch?v=2EZMBq4gWOY"
+ ],
+ "jonigl/mcp-client-for-ollama": [
+  "https://www.youtube.com/watch?v=GAyNvq6Ayps"
+ ],
+ "techwithtim/AIBrandSearch": [
+  "https://www.youtube.com/watch?v=2mSCfK8TgkM"
+ ],
+ "timescale/timescaledb": [
+  "https://www.youtube.com/watch?v=BharE_Kc9sQ"
+ ],
+ "techwithtim/NextJSVideoPlayer": [
+  "https://www.youtube.com/watch?v=QL15V0vzt88"
+ ],
+ "techwithtim/Django-YouTube-Clone": [
+  "https://www.youtube.com/watch?v=_SgRXhguJRM"
+ ],
+ "techwithtim/React-FastAPI-B2B-SaaS": [
+  "https://www.youtube.com/watch?v=BvsBJynm64k"
+ ],
+ "techwithtim/Scaleable-Web-AI-Agent": [
+  "https://www.youtube.com/watch?v=6UZtdTS4Pjo"
+ ],
+ "techwithtim/BuildAndDeployAIAgent": [
+  "https://www.youtube.com/watch?v=eSbeub2ZeNk"
+ ],
+ "astral-sh/ruff": [
+  "https://www.youtube.com/watch?v=Cn6juk073uM"
+ ],
+ "techwithtim/FastAPIPhotoVideoSharing": [
+  "https://www.youtube.com/watch?v=SR5NYCdzKkc"
+ ],
+ "techwithtim/PythonAIAgentin10Minutes": [
+  "https://www.youtube.com/watch?v=gaGaPpnexxA"
+ ],
+ "techwithtim/AmazonPriceCompetitorAnalysisLLM": [
+  "https://www.youtube.com/watch?v=Wif4zLlruqo"
+ ],
+ "techwithtim/ProductionGradeRAGPythonApp": [
+  "https://www.youtube.com/watch?v=AUQJ9eeP-Ls"
+ ],
+ "techwithtim/NextJs-Clerk-MCP-Server-App": [
+  "https://www.youtube.com/watch?v=wI6ufTULIj0"
+ ],
+ "techwithtim/Advanced-Langflow-Web-Agent": [
+  "https://www.youtube.com/watch?v=cUC-hyjpNxk"
+ ],
+ "techwithtim/5-Mini-JS-Projects-for-Beginners": [
+  "https://www.youtube.com/watch?v=WoNmm4YS8e4",
+  "https://www.youtube.com/watch?v=2ml4x0rO1PQ"
+ ],
+ "techwithtim/JavaScript-Slot-Machine": [
+  "https://www.youtube.com/watch?v=WoNmm4YS8e4",
+  "https://www.youtube.com/watch?v=E3XxeE7NF30"
+ ],
+ "techwithtim/LearnJsWith5Projects": [
+  "https://www.youtube.com/watch?v=WoNmm4YS8e4",
+  "https://www.youtube.com/watch?v=kZMwrXyxQYE"
+ ],
+ "techwithtim/MiniJavaScriptProjects": [
+  "https://www.youtube.com/watch?v=WoNmm4YS8e4",
+  "https://www.youtube.com/watch?v=ZIw7QGVwaNI"
+ ],
+ "techwithtim/PanadasTutorial": [
+  "https://www.youtube.com/watch?v=EXIgjIBu4EU"
+ ],
+ "techwithtim/DeepgramVoiceAgent": [
+  "https://www.youtube.com/watch?v=hDKBREokidU"
+ ],
+ "techwithtim/AdvancedMCPServerWithAuth": [
+  "https://www.youtube.com/watch?v=j5f2EQf5hkw"
+ ],
+ "techwithtim/Choose-Your-Own-Adventure-AI": [
+  "https://www.youtube.com/watch?v=_1P0Uqk50Ps"
+ ],
+ "techwithtim/Advanced-Research-Agent": [
+  "https://www.youtube.com/watch?v=xekw62yQu14"
+ ],
+ "techwithtim/SecureAIApp": [
+  "https://www.youtube.com/watch?v=13tMEW8r6C0"
+ ],
+ "techwithtim/3-Beginner-AI-Projects": [
+  "https://www.youtube.com/watch?v=XZdY15sHUa8"
+ ],
+ "techwithtim/BrightDataMCPServerAgent": [
+  "https://www.youtube.com/watch?v=6DXuadyaJ4g"
+ ],
+ "techwithtim/LangGraph-Tutorial": [
+  "https://www.youtube.com/watch?v=1w5cCXlh7JQ"
+ ],
+ "techwithtim/Python-Discord-Bot": [
+  "https://www.youtube.com/watch?v=YD_N6Ffoojw"
+ ],
+ "techwithtim/AutomateFinancesWithPython": [
+  "https://www.youtube.com/watch?v=wqBlmAWqa6A"
+ ],
+ "techwithtim/PythonMCPServer": [
+  "https://www.youtube.com/watch?v=-8k9lGpGQ6g"
+ ],
+ "techwithtim/LocalAIAgentWithRAG": [
+  "https://www.youtube.com/watch?v=E4l91XKQSgw"
+ ],
+ "QuantGeekDev/coincap-mcp": [
+  "https://www.youtube.com/watch?v=L94WBLL0KjY"
+ ],
+ "punkpeye/awesome-mcp-servers": [
+  "https://www.youtube.com/watch?v=L94WBLL0KjY"
+ ],
+ "techwithtim/PythonJSAIVoiceAgent": [
+  "https://www.youtube.com/watch?v=y0YszswRYaM"
+ ],
+ "techwithtim/PythonAIAgentFromScratch": [
+  "https://www.youtube.com/watch?v=bTMPwUgLZf0"
+ ],
+ "techwithtim/BDAIScraperAgent": [
+  "https://www.youtube.com/watch?v=G5djZjdxVvo"
+ ],
+ "techwithtim/VAPI-AI-Voice-Assistant": [
+  "https://www.youtube.com/watch?v=h0FyNmnFk6o"
+ ],
+ "techwithtim/API-For-Your-LLM": [
+  "https://www.youtube.com/watch?v=cy6EAp4iNN4"
+ ],
+ "techwithtim/Langchain-Transformers-Python": [
+  "https://www.youtube.com/watch?v=1h6lfzJ0wZw"
+ ],
+ "techwithtim/I-Learned-Python-With-These-Projects": [
+  "https://www.youtube.com/watch?v=ehD6tdxmjDU"
+ ],
+ "techwithtim/LiveKit-AI-Car-Call-Centre": [
+  "https://www.youtube.com/watch?v=Ew7fOQpkKBw"
+ ],
+ "techwithtim/AI-Sponsor-Detection": [
+  "https://www.youtube.com/watch?v=oyIQenEvWN8"
+ ],
+ "techwithtim/OllamaTutorial": [
+  "https://www.youtube.com/watch?v=UtSSMs6ObqY"
+ ],
+ "emcie-co/parlant": [
+  "https://www.youtube.com/watch?v=qX3Dq8p7x0Y"
+ ],
+ "techwithtim/AI-Coding-Tutor": [
+  "https://www.youtube.com/watch?v=qX3Dq8p7x0Y"
+ ],
+ "techwithtim/convex-reddit-clone": [
+  "https://www.youtube.com/watch?v=N2vE2bP5Mok"
+ ],
+ "techwithtim/Langflow-Customer-Support-Agent": [
+  "https://www.youtube.com/watch?v=QmUsG_3wHPg"
+ ],
+ "techwithtim/Learn-React-In-One-Project": [
+  "https://www.youtube.com/watch?v=G6D9cBaLViA"
+ ],
+ "techwithtim/FastAPI-React-Integration": [
+  "https://www.youtube.com/watch?v=aSdVU9-SxH4"
+ ],
+ "techwithtim/AI-Image-Generator": [
+  "https://www.youtube.com/watch?v=-X_d2AVXVkQ"
+ ],
+ "techwithtim/Learn-Go-With-One-Project": [
+  "https://www.youtube.com/watch?v=0ySoir3qBuM"
+ ],
+ "techwithtim/2048-In-Python": [
+  "https://www.youtube.com/watch?v=RuTmd4g5K8Q",
+  "https://www.youtube.com/watch?v=6ZyylFcjfIg"
+ ],
+ "techwithtim/Pong-Python": [
+  "https://www.youtube.com/watch?v=RuTmd4g5K8Q",
+  "https://www.youtube.com/watch?v=vVGTZlnnX3U"
+ ],
+ "techwithtim/Pygame-Car-Racer": [
+  "https://www.youtube.com/watch?v=RuTmd4g5K8Q",
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg",
+  "https://www.youtube.com/watch?v=agnVylvZ038",
+  "https://www.youtube.com/watch?v=V_B5ZCli-rA",
+  "https://www.youtube.com/watch?v=WfqXcyF0_b0",
+  "https://www.youtube.com/watch?v=L3ktUWfAMPg"
+ ],
+ "techwithtim/PygameForBeginners": [
+  "https://www.youtube.com/watch?v=RuTmd4g5K8Q",
+  "https://www.youtube.com/watch?v=jO6qQDNa2UY"
+ ],
+ "techwithtim/Python-Checkers": [
+  "https://www.youtube.com/watch?v=RuTmd4g5K8Q",
+  "https://www.youtube.com/watch?v=mYbrH1Cl3nw",
+  "https://www.youtube.com/watch?v=RjdrFHEgV2o",
+  "https://www.youtube.com/watch?v=_kOXGzkbnps",
+  "https://www.youtube.com/watch?v=LSYj8GZMjWY",
+  "https://www.youtube.com/watch?v=vnd3RfeG3NM"
+ ],
+ "techwithtim/Python-Checkers-AI": [
+  "https://www.youtube.com/watch?v=RuTmd4g5K8Q",
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg",
+  "https://www.youtube.com/watch?v=mYbrH1Cl3nw",
+  "https://www.youtube.com/watch?v=RjdrFHEgV2o"
+ ],
+ "techwithtim/Python-Game-Dev-Intro": [
+  "https://www.youtube.com/watch?v=RuTmd4g5K8Q",
+  "https://www.youtube.com/watch?v=waY3LfJhQLY"
+ ],
+ "techwithtim/Python-Platformer": [
+  "https://www.youtube.com/watch?v=RuTmd4g5K8Q",
+  "https://www.youtube.com/watch?v=B6DrRN5z_uU"
+ ],
+ "techwithtim/Advanced-Multi-Agent-Workout-App": [
+  "https://www.youtube.com/watch?v=msLovKSj8Q0"
+ ],
+ "techwithtim/LearnPythonWith5Projects": [
+  "https://www.youtube.com/watch?v=BO6LjtEOGZw"
+ ],
+ "techwithtim/LiveKit-AI-Voice-Assitant": [
+  "https://www.youtube.com/watch?v=DNWLIAK4BUY"
+ ],
+ "techwithtim/AI-Web-Scraper": [
+  "https://www.youtube.com/watch?v=Oo8-nEuDBkk"
+ ],
+ "techwithtim/10-Advanced-Python-Features": [
+  "https://www.youtube.com/watch?v=6ViGc5NgdSw"
+ ],
+ "techwithtim/5-Python-AI-Projects": [
+  "https://www.youtube.com/watch?v=HIvQWdqvl7o"
+ ],
+ "techwithtim/Streamlit-Intro-App": [
+  "https://www.youtube.com/watch?v=2siBrMsqF44"
+ ],
+ "techwithtim/React-AI-App": [
+  "https://www.youtube.com/watch?v=kel893RIvHA"
+ ],
+ "techwithtim/Personal-Finance-Tracker": [
+  "https://www.youtube.com/watch?v=Dn1EjhcQk64"
+ ],
+ "docker/genai-stack": [
+  "https://www.youtube.com/watch?v=Y9YbCvzAwas"
+ ],
+ "techwithtim/Flask-Web-App-Tutorial": [
+  "https://www.youtube.com/watch?v=uN7X819DUlQ",
+  "https://www.youtube.com/watch?v=dam0GPOAvVI"
+ ],
+ "techwithtim/GitHub-AI-Assitant-Agent": [
+  "https://www.youtube.com/watch?v=uN7X819DUlQ"
+ ],
+ "techwithtim/Fast-API-CRUD-App": [
+  "https://www.youtube.com/watch?v=lWsGhG6N_1E"
+ ],
+ "techwithtim/Python-JS-Portfolio-Website": [
+  "https://www.youtube.com/watch?v=e-VTui5-hRE"
+ ],
+ "Tech-With-Tim/twtcodejam.net": [
+  "https://www.youtube.com/watch?v=lEDH-vq5l6M"
+ ],
+ "techwithtim/NEAT-Flappy-Bird": [
+  "https://www.youtube.com/watch?v=lEDH-vq5l6M",
+  "https://www.youtube.com/watch?v=HvjYxuU6LHk",
+  "https://www.youtube.com/watch?v=WFr2WgN9_xE"
+ ],
+ "techwithtim/Price-Tracking-Web-Scraper": [
+  "https://www.youtube.com/watch?v=lEDH-vq5l6M",
+  "https://www.youtube.com/watch?v=DJnH0jR8y5Q"
+ ],
+ "techwithtim/Langflow-RAG-Tutorial": [
+  "https://www.youtube.com/watch?v=rz40ukZ3krQ"
+ ],
+ "techwithtim/AI-Agent-Code-Generator": [
+  "https://www.youtube.com/watch?v=JLmI0GJuGlY"
+ ],
+ "techwithtim/Django-React-Full-Stack-App": [
+  "https://www.youtube.com/watch?v=c-QsfbznSXI"
+ ],
+ "techwithtim/django-rest-api": [
+  "https://www.youtube.com/watch?v=t-uAgI-AUxc"
+ ],
+ "techwithtim/Golf-Game": [
+  "https://www.youtube.com/watch?v=y_1-hOBcLas",
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg",
+  "https://www.youtube.com/watch?v=lmiM8Oaw09w"
+ ],
+ "techwithtim/Online-Chess-Game": [
+  "https://www.youtube.com/watch?v=y_1-hOBcLas",
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg",
+  "https://www.youtube.com/watch?v=HvjYxuU6LHk"
+ ],
+ "techwithtim/Schedule-Creator": [
+  "https://www.youtube.com/watch?v=y_1-hOBcLas",
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg",
+  "https://www.youtube.com/watch?v=HvjYxuU6LHk"
+ ],
+ "techwithtim/Sudoku-GUI-Solver": [
+  "https://www.youtube.com/watch?v=y_1-hOBcLas",
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg",
+  "https://www.youtube.com/watch?v=HvjYxuU6LHk",
+  "https://www.youtube.com/watch?v=jl5yUEdekEM"
+ ],
+ "techwithtim/Tower-Defense-Game": [
+  "https://www.youtube.com/watch?v=y_1-hOBcLas",
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg"
+ ],
+ "techwithtim/Flask-React-Full-Stack-App": [
+  "https://www.youtube.com/watch?v=PppslXOR7TA"
+ ],
+ "techwithtim/PythonAgentAI": [
+  "https://www.youtube.com/watch?v=ul0QsodYct4"
+ ],
+ "robin900/gspread-formatting": [
+  "https://www.youtube.com/watch?v=zCEJurLGFRk"
+ ],
+ "techwithtim/Google-Sheets-API-Python": [
+  "https://www.youtube.com/watch?v=zCEJurLGFRk"
+ ],
+ "techwithtim/3-Mini-Python-Projects": [
+  "https://www.youtube.com/watch?v=NpmFbWO6HPU",
+  "https://www.youtube.com/watch?v=21FnnGKSRZo"
+ ],
+ "techwithtim/3-Mini-Python-Projects-For-Intermediates": [
+  "https://www.youtube.com/watch?v=NpmFbWO6HPU",
+  "https://www.youtube.com/watch?v=txKBWtvV99Y"
+ ],
+ "techwithtim/5-Python-Projects-For-Beginners": [
+  "https://www.youtube.com/watch?v=NpmFbWO6HPU",
+  "https://www.youtube.com/watch?v=DLn3jOsNRVE"
+ ],
+ "techwithtim/Python-Aim-Trainer": [
+  "https://www.youtube.com/watch?v=NpmFbWO6HPU"
+ ],
+ "techwithtim/Python-Beginner-Automation-Projects": [
+  "https://www.youtube.com/watch?v=NpmFbWO6HPU",
+  "https://www.youtube.com/watch?v=zT7niRUOs9o"
+ ],
+ "techwithtim/Python-Scripting-Project": [
+  "https://www.youtube.com/watch?v=NpmFbWO6HPU",
+  "https://www.youtube.com/watch?v=dQlw1Cdd3pw"
+ ],
+ "techwithtim/Python-Slot-Machine": [
+  "https://www.youtube.com/watch?v=NpmFbWO6HPU",
+  "https://www.youtube.com/watch?v=th4OBktqK1I"
+ ],
+ "techwithtim/Turtle-Racing-V2": [
+  "https://www.youtube.com/watch?v=NpmFbWO6HPU",
+  "https://www.youtube.com/watch?v=gQP0geNsO4A"
+ ],
+ "techwithtim/WPM_Typing_Test": [
+  "https://www.youtube.com/watch?v=NpmFbWO6HPU",
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg",
+  "https://www.youtube.com/watch?v=NQ5i1kJAA6Y"
+ ],
+ "crypto-bug-hunters/bug-less": [
+  "https://www.youtube.com/watch?v=HpK79yY5GPE"
+ ],
+ "cartesi/DevGuide": [
+  "https://www.youtube.com/watch?v=UwBOi_mUKHE",
+  "https://www.youtube.com/watch?v=AhBLgJxw53A",
+  "https://www.youtube.com/watch?v=LO5eRF1FdkI",
+  "https://www.youtube.com/watch?v=logFYVSgQnA",
+  "https://www.youtube.com/watch?v=Wanv3_LVqfs",
+  "https://www.youtube.com/watch?v=eDIFT3aOexw"
+ ],
+ "cartesi/rollups-examples.git": [
+  "https://www.youtube.com/watch?v=UwBOi_mUKHE",
+  "https://www.youtube.com/watch?v=AhBLgJxw53A",
+  "https://www.youtube.com/watch?v=LO5eRF1FdkI",
+  "https://www.youtube.com/watch?v=logFYVSgQnA",
+  "https://www.youtube.com/watch?v=Wanv3_LVqfs",
+  "https://www.youtube.com/watch?v=eDIFT3aOexw"
+ ],
+ "cartesi/rollups-contracts": [
+  "https://www.youtube.com/watch?v=AhBLgJxw53A"
+ ],
+ "sunodo/sunodo": [
+  "https://www.youtube.com/watch?v=AhBLgJxw53A"
+ ],
+ "rapidsai/cudf": [
+  "https://www.youtube.com/watch?v=Yl3xCV2bN6E"
+ ],
+ "techwithtim/SeleniumTutorial": [
+  "https://www.youtube.com/watch?v=NB8OceGZGjA"
+ ],
+ "techwithtim/YouTube-Sentiment-Analysis": [
+  "https://www.youtube.com/watch?v=lVbElR_HwXQ"
+ ],
+ "techwithtim/Slingshot-Effect-Simulation": [
+  "https://www.youtube.com/watch?v=HTfwhmHVpqM"
+ ],
+ "techwithtim/React-Trivia-Game": [
+  "https://www.youtube.com/watch?v=Z-7DRZT4DKA"
+ ],
+ "Avaiga/taipy": [
+  "https://www.youtube.com/watch?v=YDKuknw9WGs"
+ ],
+ "techwithtim/Conways-Game-Of-Life": [
+  "https://www.youtube.com/watch?v=YDKuknw9WGs"
+ ],
+ "techwithtim/AI-Choose-Your-Own-Adventure-Game": [
+  "https://www.youtube.com/watch?v=nhYcTh6vw9A"
+ ],
+ "mindsdb/mindsdb": [
+  "https://www.youtube.com/watch?v=aOAyv2NAK1c",
+  "https://www.youtube.com/watch?v=SWd_KU70C0s"
+ ],
+ "techwithtim/MindsDB-AI-Email-Assistant": [
+  "https://www.youtube.com/watch?v=aOAyv2NAK1c"
+ ],
+ "r-spacex/SpaceX-API": [
+  "https://www.youtube.com/watch?v=lwquHLH958w"
+ ],
+ "techwithtim/SpaceX-Launch-Visualization": [
+  "https://www.youtube.com/watch?v=lwquHLH958w"
+ ],
+ "techwithtim/Python-Security-System": [
+  "https://www.youtube.com/watch?v=s4Aj1CXbLLw"
+ ],
+ "techwithtim/Stable-Diffusion-Deployment": [
+  "https://www.youtube.com/watch?v=6sUDDsHVM90"
+ ],
+ "triton-inference-server/pytriton": [
+  "https://www.youtube.com/watch?v=6sUDDsHVM90"
+ ],
+ "triton-inference-server/tutorials": [
+  "https://www.youtube.com/watch?v=6sUDDsHVM90"
+ ],
+ "techwithtim/Python-Live-Chat-App": [
+  "https://www.youtube.com/watch?v=mkXdvs8H7TA"
+ ],
+ "techwithtim/Brick-Breaker-Python": [
+  "https://www.youtube.com/watch?v=K-Ek0gT8JPM"
+ ],
+ "Bunch-of-cells/UnoLife": [
+  "https://www.youtube.com/watch?v=svJ0FtfyfRo"
+ ],
+ "SoulNinja-dev/friendcord": [
+  "https://www.youtube.com/watch?v=svJ0FtfyfRo"
+ ],
+ "benrobo/proact": [
+  "https://www.youtube.com/watch?v=svJ0FtfyfRo"
+ ],
+ "emrsyah/Randomiq": [
+  "https://www.youtube.com/watch?v=svJ0FtfyfRo"
+ ],
+ "milan090/zero-to-chad": [
+  "https://www.youtube.com/watch?v=svJ0FtfyfRo"
+ ],
+ "techwithtim/A-Path-Finding-Visualization": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg",
+  "https://www.youtube.com/watch?v=HvjYxuU6LHk",
+  "https://www.youtube.com/watch?v=jl5yUEdekEM"
+ ],
+ "techwithtim/Agar-IO": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg"
+ ],
+ "techwithtim/Black-Jack": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg"
+ ],
+ "techwithtim/Chat-Web-App": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg",
+  "https://www.youtube.com/watch?v=7N3fQBuve3Y",
+  "https://www.youtube.com/watch?v=MgkldDDFJF4",
+  "https://www.youtube.com/watch?v=i824zN0DGIo"
+ ],
+ "techwithtim/Flappy-Bird": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg"
+ ],
+ "techwithtim/Flask-Blog-Tutorial": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg",
+  "https://www.youtube.com/watch?v=tMNJtYDSOBY",
+  "https://www.youtube.com/watch?v=M_OKJnIdYeU",
+  "https://www.youtube.com/watch?v=f_bml-MILAs",
+  "https://www.youtube.com/watch?v=W4GItcW7W-U",
+  "https://www.youtube.com/watch?v=GQcM8wdduLI"
+ ],
+ "techwithtim/Hangman": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg"
+ ],
+ "techwithtim/LIvestream_platformer": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg"
+ ],
+ "techwithtim/NEAT-Pong-Python": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg",
+  "https://www.youtube.com/watch?v=2f6TmKm7yx0"
+ ],
+ "techwithtim/Number-Guesser-Neural-Net": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg"
+ ],
+ "techwithtim/Pictonary-Livestream": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg"
+ ],
+ "techwithtim/Python-Drawing-Program": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg"
+ ],
+ "techwithtim/Python-Fractal-Art": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg",
+  "https://www.youtube.com/watch?v=_ABdBoW4DV8"
+ ],
+ "techwithtim/Python-Planet-Simulation": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg",
+  "https://www.youtube.com/watch?v=WTLPmUHTPqo"
+ ],
+ "techwithtim/Python-Security-Camera": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg",
+  "https://www.youtube.com/watch?v=Exic9E5rNok"
+ ],
+ "techwithtim/Snake-Game": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg"
+ ],
+ "techwithtim/Sorting-Algorithm-Visualizer": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg",
+  "https://www.youtube.com/watch?v=twRidO-_vqQ"
+ ],
+ "techwithtim/Tetris-Game": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg",
+  "https://www.youtube.com/watch?v=HvjYxuU6LHk"
+ ],
+ "techwithtim/Turtle-Race": [
+  "https://www.youtube.com/watch?v=D2UP8MRbmVg"
+ ],
+ "techwithtim/Django-Auth-And-Perms": [
+  "https://www.youtube.com/watch?v=WuyKxdLcw3w"
+ ],
+ "techwithtim/Passage-React-Flask-Auth": [
+  "https://www.youtube.com/watch?v=4XLdWcgygMQ"
+ ],
+ "techwithtim/k8s-flask-demo": [
+  "https://www.youtube.com/watch?v=PlWPH_VUlNE"
+ ],
+ "techwithtim/Instagram-Clone": [
+  "https://www.youtube.com/watch?v=iRORiaLAgaE"
+ ],
+ "techwithtim/Ethereum-Wallet-Tracker": [
+  "https://www.youtube.com/watch?v=x5FHbr0Em5A"
+ ],
+ "gin-gonic/gin": [
+  "https://www.youtube.com/watch?v=bj77B59nkTQ"
+ ],
+ "techwithtim/Go-API-Tutorial": [
+  "https://www.youtube.com/watch?v=bj77B59nkTQ"
+ ],
+ "techwithtim/3-Python-Automation-Projects": [
+  "https://www.youtube.com/watch?v=Oz3W-LKfafE"
+ ],
+ "techwithtim/Solidity-NFT-Auction": [
+  "https://www.youtube.com/watch?v=t_vTQEQVCkQ"
+ ],
+ "kameleo-io/local-api-examples": [
+  "https://www.youtube.com/watch?v=LEe1IxA2h_I"
+ ],
+ "techwithtim/Kameleo-Demo": [
+  "https://www.youtube.com/watch?v=LEe1IxA2h_I"
+ ],
+ "techwithtim/Image-Scraper-And-Downloader": [
+  "https://www.youtube.com/watch?v=NBuED2PivbY"
+ ],
+ "D-A-D-R-F/healthelp": [
+  "https://www.youtube.com/watch?v=sSW32VaBbNA"
+ ],
+ "Daki-DM/Whealthier": [
+  "https://www.youtube.com/watch?v=sSW32VaBbNA"
+ ],
+ "Fin413/GalacticGainz": [
+  "https://www.youtube.com/watch?v=sSW32VaBbNA"
+ ],
+ "Nisarg0007/ReVIVE_TWT_Codejam": [
+  "https://www.youtube.com/watch?v=sSW32VaBbNA"
+ ],
+ "benrobo/vera": [
+  "https://www.youtube.com/watch?v=sSW32VaBbNA"
+ ],
+ "opencv/opencv": [
+  "https://www.youtube.com/watch?v=Exic9E5rNok"
+ ],
+ "AgoraIO-Community/agora-rtc-react": [
+  "https://www.youtube.com/watch?v=lUrWJVCCVGc"
+ ],
+ "techwithtim/Agora-Group-Video-Calling": [
+  "https://www.youtube.com/watch?v=lUrWJVCCVGc"
+ ],
+ "techwithtim/Beautiful-Soup-Tutorial": [
+  "https://www.youtube.com/watch?v=zAEfWiC_KBU",
+  "https://www.youtube.com/watch?v=lC6mucyD17k",
+  "https://www.youtube.com/watch?v=lOzyQgv71_4",
+  "https://www.youtube.com/watch?v=gRLHr664tXA"
+ ],
+ "techwithtim/Tuya-Smart-IOT-Tutorial": [
+  "https://www.youtube.com/watch?v=Jj2T4TuHRRo"
+ ],
+ "satwikkansal/wtfpython": [
+  "https://www.youtube.com/watch?v=hz7ipeH5Dug"
+ ],
+ "purpledobie/pygoat": [
+  "https://www.youtube.com/watch?v=1N6VBHMoPsw"
+ ],
+ "Afilidia/AfilidiaTimathon-Exploration": [
+  "https://www.youtube.com/watch?v=IOy7DVkG-og"
+ ],
+ "KrishnaKanth1729/Airborne-TWT-Codejam-5": [
+  "https://www.youtube.com/watch?v=IOy7DVkG-og"
+ ],
+ "Programming-Addicts/BookSplore": [
+  "https://www.youtube.com/watch?v=IOy7DVkG-og"
+ ],
+ "Zhenyu-Liang/Solario": [
+  "https://www.youtube.com/watch?v=IOy7DVkG-og"
+ ],
+ "codingwith3dv/PIGOdES": [
+  "https://www.youtube.com/watch?v=IOy7DVkG-og"
+ ],
+ "techwithtim/TypingDNA-Verify-API-Tutorial": [
+  "https://www.youtube.com/watch?v=B_1Qah25EyE"
+ ],
+ "techwithtim/PythonPaintProgram": [
+  "https://www.youtube.com/watch?v=N20eXcfyQ_4"
+ ],
+ "techwithtim/Projectile-Motion-Physics-Engine": [
+  "https://www.youtube.com/watch?v=F14BKKHeAKU"
+ ],
+ "techwithtim/ExcelPythonTutorial": [
+  "https://www.youtube.com/watch?v=7YS6YDQKFh0"
+ ],
+ "FlexChart/flexchart": [
+  "https://www.youtube.com/watch?v=YETgGK8Dnss"
+ ],
+ "Sanchit-Jain07/Spotify-Stats": [
+  "https://www.youtube.com/watch?v=YETgGK8Dnss"
+ ],
+ "SnowballSH/Figurify": [
+  "https://www.youtube.com/watch?v=YETgGK8Dnss"
+ ],
+ "milan090/physics-lab": [
+  "https://www.youtube.com/watch?v=YETgGK8Dnss"
+ ],
+ "techguy940/Vealize": [
+  "https://www.youtube.com/watch?v=YETgGK8Dnss"
+ ],
+ "techwithtim/Flask-App-Hosted-On-VPS": [
+  "https://www.youtube.com/watch?v=KVFF-HTYbXM"
+ ],
+ "TypingDNA/TypingDnaRecorder-JavaScript": [
+  "https://www.youtube.com/watch?v=SFgEPbmeJOk"
+ ],
+ "TypingDNA/autocomplete-disabler": [
+  "https://www.youtube.com/watch?v=SFgEPbmeJOk"
+ ],
+ "techwithtim/TypingDNA-Implementation": [
+  "https://www.youtube.com/watch?v=SFgEPbmeJOk"
+ ],
+ "techwithtim/Chess.com-API": [
+  "https://www.youtube.com/watch?v=KYNbHGs-qG4"
+ ],
+ "techwithtim/Python-Quiz": [
+  "https://www.youtube.com/watch?v=u9ZqynGOXl8"
+ ],
+ "techwithtim/OpenCV-Tutorials": [
+  "https://www.youtube.com/watch?v=mPCZLOVTEc4",
+  "https://www.youtube.com/watch?v=T-0lZWYWE9Y",
+  "https://www.youtube.com/watch?v=I7lCpTOfxF4",
+  "https://www.youtube.com/watch?v=ddSo8Nb0mTw",
+  "https://www.youtube.com/watch?v=bPSfyK_DJAg",
+  "https://www.youtube.com/watch?v=rKcwcARdg9M",
+  "https://www.youtube.com/watch?v=wlYPhdTbRmk",
+  "https://www.youtube.com/watch?v=qCR2Weh64h4"
+ ],
+ "Champions-clan/Robert-Assistant": [
+  "https://www.youtube.com/watch?v=4iiw3yx7pTk"
+ ],
+ "Rishi-Bidani/Virtual-Assistant-Violet": [
+  "https://www.youtube.com/watch?v=4iiw3yx7pTk"
+ ],
+ "TWT-Code-Jam-FAST/Probox": [
+  "https://www.youtube.com/watch?v=4iiw3yx7pTk"
+ ],
+ "milan090/ency": [
+  "https://www.youtube.com/watch?v=4iiw3yx7pTk"
+ ],
+ "techguy940/Cryptant": [
+  "https://www.youtube.com/watch?v=4iiw3yx7pTk"
+ ],
+ "techwithtim/Music-Controller-Web-App-Tutorial": [
+  "https://www.youtube.com/watch?v=Lsq9oRZ2WiU",
+  "https://www.youtube.com/watch?v=WvbU4B5hBFE",
+  "https://www.youtube.com/watch?v=R-22NeS-P2c",
+  "https://www.youtube.com/watch?v=rYDDWVuv-kI",
+  "https://www.youtube.com/watch?v=YDgZd9i3le4",
+  "https://www.youtube.com/watch?v=JOpmlhAZsPI",
+  "https://www.youtube.com/watch?v=uhyHwY94vwQ",
+  "https://www.youtube.com/watch?v=ZP8ZMlKjT4o",
+  "https://www.youtube.com/watch?v=2i6FeATm9ZY",
+  "https://www.youtube.com/watch?v=H9rHrlNTpq8",
+  "https://www.youtube.com/watch?v=bQXhG1eZGLM",
+  "https://www.youtube.com/watch?v=k6ELzQgPHMM",
+  "https://www.youtube.com/watch?v=YEmjBEDyVSY",
+  "https://www.youtube.com/watch?v=6c2NqDyxppU",
+  "https://www.youtube.com/watch?v=uhSmgR1hEwg",
+  "https://www.youtube.com/watch?v=JD-age0BPVo"
+ ],
+ "techwithtim/ColoredTextInPython": [
+  "https://www.youtube.com/watch?v=u51Zjlnui4Y"
+ ],
+ "Alex7734/WiseDrinker": [
+  "https://www.youtube.com/watch?v=mAy-J5TrdPU"
+ ],
+ "FirePlank/Student-Portal": [
+  "https://www.youtube.com/watch?v=mAy-J5TrdPU"
+ ],
+ "Ryo-not-rio/Snake-Lingo": [
+  "https://www.youtube.com/watch?v=mAy-J5TrdPU"
+ ],
+ "YuvrajGeek/QUAD-twt_oct.git": [
+  "https://www.youtube.com/watch?v=mAy-J5TrdPU"
+ ],
+ "izzy-q/pomodoro-timer": [
+  "https://www.youtube.com/watch?v=mAy-J5TrdPU"
+ ],
+ "milan090/courseyard": [
+  "https://www.youtube.com/watch?v=mAy-J5TrdPU"
+ ],
+ "polytaskdev/Polytask": [
+  "https://www.youtube.com/watch?v=mAy-J5TrdPU"
+ ],
+ "takos22/timathon-for-students": [
+  "https://www.youtube.com/watch?v=mAy-J5TrdPU"
+ ],
+ "techguy940/Studentology": [
+  "https://www.youtube.com/watch?v=mAy-J5TrdPU"
+ ],
+ "techwithtim/Slack-Bot": [
+  "https://www.youtube.com/watch?v=5gxSHuscNS8",
+  "https://www.youtube.com/watch?v=Hnlr9H0kCHE",
+  "https://www.youtube.com/watch?v=uhOxwIZwV1g",
+  "https://www.youtube.com/watch?v=O0WwgAnFSCc",
+  "https://www.youtube.com/watch?v=sEFx0b9y_Xo",
+  "https://www.youtube.com/watch?v=6gHvqXrfjuo",
+  "https://www.youtube.com/watch?v=KJ5bFv-IRFM"
+ ],
+ "NVIDIA/NeMo": [
+  "https://www.youtube.com/watch?v=rzcZLZTwmf8"
+ ],
+ "Atharv-Khatri/Password-Encryption-Generator-Timathon-Submission-": [
+  "https://www.youtube.com/watch?v=Nl5KqXasBx4"
+ ],
+ "Burakcoli/Abstract-Art-Generator": [
+  "https://www.youtube.com/watch?v=Nl5KqXasBx4"
+ ],
+ "FrankR-7/Pixel-Jams-Game-Timathon-": [
+  "https://www.youtube.com/watch?v=Nl5KqXasBx4"
+ ],
+ "LittleFinchy/Star-Map-Generator_v2": [
+  "https://www.youtube.com/watch?v=Nl5KqXasBx4"
+ ],
+ "SiliGoose/Password-Generator": [
+  "https://www.youtube.com/watch?v=Nl5KqXasBx4"
+ ],
+ "StormCreeper/Tree-Generator": [
+  "https://www.youtube.com/watch?v=Nl5KqXasBx4"
+ ],
+ "calebjcourtney/chess-endgame-training": [
+  "https://www.youtube.com/watch?v=Nl5KqXasBx4"
+ ],
+ "neryash/DeepCard": [
+  "https://www.youtube.com/watch?v=Nl5KqXasBx4"
+ ],
+ "sarzz2/All-In-One-Gen": [
+  "https://www.youtube.com/watch?v=Nl5KqXasBx4"
+ ],
+ "techwithtim/Flutter-Tutorial": [
+  "https://www.youtube.com/watch?v=MvhAOfKT58A",
+  "https://www.youtube.com/watch?v=qWjnxjB-sTA",
+  "https://www.youtube.com/watch?v=a78Qc8rpO7c",
+  "https://www.youtube.com/watch?v=LeTgMYlGVrM",
+  "https://www.youtube.com/watch?v=35BFOsQ_tZw",
+  "https://www.youtube.com/watch?v=VHK8VrTFk4c",
+  "https://www.youtube.com/watch?v=KDCoqqQN_vM",
+  "https://www.youtube.com/watch?v=mXREh3S8Yw0",
+  "https://www.youtube.com/watch?v=jNDsTI-poYo",
+  "https://www.youtube.com/watch?v=aqtCU7Nk9h4",
+  "https://www.youtube.com/watch?v=ly0hAtV7EBg"
+ ],
+ "microsoft/vscode-python": [
+  "https://www.youtube.com/watch?v=VuMJ0fDj4mM",
+  "https://www.youtube.com/watch?v=L9nCPdIXneI",
+  "https://www.youtube.com/watch?v=1NKGJI_r1e8"
+ ],
+ "FirebaseExtended/flutterfire": [
+  "https://www.youtube.com/watch?v=a78Qc8rpO7c"
+ ],
+ "flutter/flutter.git": [
+  "https://www.youtube.com/watch?v=ly0hAtV7EBg"
+ ],
+ "techwithtim/Cornavirus-Voice-Assistant": [
+  "https://www.youtube.com/watch?v=gJY8D468Jv0"
+ ],
+ "techwithtim/Python-Brainfuck": [
+  "https://www.youtube.com/watch?v=G-tuXeMyb58"
+ ],
+ "techwithtim/FrontendVibes": [
+  "https://www.youtube.com/watch?v=8gNTyr1DXc4"
+ ],
+ "techwithtim/pizzapi": [
+  "https://www.youtube.com/watch?v=IuiG3MUzcIE",
+  "https://www.youtube.com/watch?v=1cCai6JC_dQ",
+  "https://www.youtube.com/watch?v=XdL2cESAYrs",
+  "https://www.youtube.com/watch?v=Cxk5NBOBT7o",
+  "https://www.youtube.com/watch?v=J_ud6KxX_s0"
+ ],
+ "techwithtim/Walk-In-Clinic-Android-App": [
+  "https://www.youtube.com/watch?v=j6GdOEKA580"
+ ],
+ "meticsmedia/wordpress-website-skill": [
+  "https://www.youtube.com/watch?v=p6sPn17Rm_Q"
+ ],
+ "meticsmedia/10k-websites": [
+  "https://www.youtube.com/watch?v=-7jk1Y7AU7w"
+ ],
+ "openclaw/skills": [
+  "https://www.youtube.com/watch?v=fcZMmP5dsl4"
+ ],
+ "calebmeticsmedia/Deploy-Web-App-Tutorial": [
+  "https://www.youtube.com/watch?v=_FErnBwMpj8"
  ]
 }
