@@ -184,7 +184,7 @@ def schedule():
                 if ch == "facebook" and p.get("type") == "reel": psd = {"contentType": "reel", "title": (p.get("title") or "")[:90]}
                 if ch == "instagram" and p.get("type") == "reel": psd = {"shareToFeed": True}
                 # Collab invites (owner approved 12/16/2026): up to 3 usernames per IG feed post/carousel/reel from the plan field "collaborators"
-                if ch == "instagram" and p.get("type") == "carousel" and not p.get("collaborators") and not p.get("funnel"):
+                if ch == "instagram" and p.get("type") == "carousel" and not p.get("collaborators") and not p.get("funnel") and "988" not in p.get("caption", ""):
                     p["collaborators"] = collab_pick(day)   # auto: 3 approved niche accounts, each invited at most once per 30 days
                 if ch == "instagram" and p.get("collaborators") and p.get("type") in ("image", "carousel", "reel"):
                     psd["collaborators"] = [u.lstrip("@") for u in p["collaborators"]][:3]
