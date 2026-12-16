@@ -222,6 +222,25 @@ def schedule():
                 log.append(f"{at[11:16]} {'IG' if ch == 'instagram' else 'FB'} {p.get('type')}" + (f" 🎵 {title}" if title else ""))
         # Stories: the day's first two IG reels, re-shared as Stories (no caption, no link sticker via API)
         reels = [p for p in posts if p.get("channel") == "instagram" and p.get("type") == "reel"][:2]
+        # TikTok (owner 12/16/2026): every IG text carousel also goes to TikTok as a photo post with TikTok's automatic music.
+        # Idle until a TikTok account is connected in Zernio. Max 4 a day (TikTok business cap is 15 photo posts / 24 h).
+        if acc.get("tiktok"):
+            tts = [p for p in posts if p.get("channel") == "instagram" and p.get("type") == "carousel" and not p.get("funnel")][:4]
+            for j, p in enumerate(tts):
+                tid = p["id"] + "-tt"
+                if tid in done: continue
+                at, moved = when(day, ["10:30", "13:00", "17:30", "21:30"][j], now, late); late += moved
+                title = p["caption"].split("\n")[0][:88]
+                desc = p["caption"].replace("Comment GUIDE", "Visit our profile for the free journal")[:3900]
+                res = call("POST", "/posts", {"content": title, "mediaItems": media(p),
+                    "platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}],
+                    "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "media_type": "photo",
+                        "photo_cover_index": 0, "description": desc, "auto_add_music": True,
+                        "content_preview_confirmed": True, "express_consent_given": True},
+                    "scheduledFor": at, "timezone": TZ})
+                if "_error" in res: print("tiktok fail", p["id"], res["_error"], res["_body"][:200]); tg(f"⚠️ TikTok {p['id']} sa nepodarilo naplánovať (skúsim pri ďalšom behu)."); continue
+                done[tid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done)
+                log.append(f"{at[11:16]} TikTok carousel")
         for j, p in enumerate(reels):
             sid = p["id"] + "-story"
             if sid in done or not acc.get("instagram"): continue
