@@ -2,6 +2,17 @@
 """Monthly: what people actually ask about manifestation (Reddit RSS + YouTube comments) -> state/questions.md
 Free, no AI. Input for hooks only: we never copy posts, we read the QUESTIONS people ask. (Link Scout idea G-015, owner approved 12/17/2026)"""
 import os, re, json, html, urllib.request, urllib.parse, collections, datetime, xml.etree.ElementTree as ET
+
+import re as _re
+_EN = set("how what why when can do does is are should will would i my you your it the a to of for if with not me this that in on".split())
+_Q = _re.compile(r"^(how|what|why|when|where|which|who|can|could|do|does|did|is|are|am|should|will|would|has|have|any|anyone)\b", _re.I)
+def real_q(t):
+    """English, a real question (starts with a question word), about the practice rather than the video or its maker."""
+    w = _re.findall(r"[a-z']+", t.lower())
+    if len(w) < 5 or sum(x in _EN for x in w) / len(w) < 0.3: return False
+    if not _Q.match(t.strip()): return False
+    return not _re.search(r"\b(video|channel|subscribe|song|music|link|she said|he said|upload|part 2)\b", t, _re.I)
+
 UA = {"User-Agent": "Mozilla/5.0 (compatible; manifestor-questions/1.0; +https://manifestormind.com)"}
 SUBS = ["lawofattraction", "NevilleGoddard", "lawofassumption", "manifestation", "Journaling"]
 YT_Q = ["law of assumption", "manifestation journal", "how to manifest", "self concept", "scripting manifestation"]
@@ -19,7 +30,7 @@ for s in SUBS:
         n = 0
         for e in ET.fromstring(x).iter("{http://www.w3.org/2005/Atom}entry"):
             t = html.unescape(e.findtext("{http://www.w3.org/2005/Atom}title") or "").strip()
-            if "?" in t and 15 < len(t) < 160: qs.append(("reddit r/" + s, t)); n += 1
+            if "?" in t and 15 < len(t) < 160 and real_q(t): qs.append(("reddit r/" + s, t)); n += 1
         log.append(f"reddit r/{s}: {n} questions")
     except Exception as e: log.append(f"reddit r/{s}: blocked (Reddit serves a block page to GitHub runners)")
 if KEY:
@@ -33,7 +44,7 @@ if KEY:
             for th in json.loads(c).get("items", []):
                 t = th["snippet"]["topLevelComment"]["snippet"]["textDisplay"].strip().replace("\n", " ")
                 for sent in re.split(r"(?<=[?])\s+", t):
-                    if sent.endswith("?") and 20 < len(sent) < 160: qs.append(("youtube: " + q, sent)); n += 1
+                    if sent.endswith("?") and 20 < len(sent) < 160 and real_q(sent): qs.append(("youtube: " + q, sent)); n += 1
         log.append(f"yt {q}: {n} questions")
 else: log.append("yt: no YT_API_KEY")
 # cluster by opening words (how do i / why / what if / can i ...)
