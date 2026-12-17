@@ -1,4 +1,4 @@
-# Instagram metrics 2026-12-17 (102 posts, last 120 days)
+# Instagram metrics 2026-12-17 (105 posts, last 120 days)
 
 score = views + 10*(saves+shares) + 3*comments
 
@@ -32,6 +32,7 @@ score = views + 10*(saves+shares) + 3*comments
 - Farolito (Little Star) - Gloria Estefan: 7 (1 reels)
 - Warm Memories - Vestevent: 5 (1 reels)
 - VOGUE (feat. Tame Impala & FKA Twigs) - Don Toliver: 4 (1 reels)
+- Marconi Union - Weightless Pt1 - marconiunion: 3 (1 reels)
 - Enya - Only time - natalie.vedeneeva: 2 (1 reels)
 - Ludovico Einaudi - Experience - samyula: 1 (1 reels)
 
