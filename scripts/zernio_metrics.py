@@ -62,3 +62,32 @@ except Exception as e:
     L += ["", f"(outlier section skipped: {type(e).__name__})"]
 open("state/ig-metrics-summary.md", "w").write("\n".join(L) + "\n")
 print("rows", len(rows))
+
+# TikTok (owner 12/17/2026): same analytics for the TikTok account -> state/tiktok-metrics.csv + state/tiktok-metrics-summary.md. Never breaks the IG part.
+try:
+    tt = next((a for a in accs if a.get("platform") == "tiktok"), None)
+    if tt:
+        r = get("/analytics", {"platform": "tiktok", "accountId": tt.get("_id"), "source": "all", "limit": 100, "page": 1,
+                               "fromDate": (datetime.date.today() - datetime.timedelta(days=60)).isoformat()})
+        if "_error" in r: print("tiktok analytics error", r["_error"], r["_body"])
+        trows = []
+        for p in r.get("posts", []):
+            a = p.get("analytics") or {}
+            trows.append({"published": (p.get("publishedAt") or p.get("createdAt") or "")[:16], "url": p.get("platformPostUrl", ""),
+                "caption": (p.get("content") or "").split("\n")[0][:90].replace(",", " "),
+                **{k: a.get(k, 0) for k in ("views", "likes", "comments", "shares", "saves")}})
+        if trows:
+            with open("state/tiktok-metrics.csv", "w", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=list(trows[0].keys())); w.writeheader(); w.writerows(trows)
+            ts = sorted(trows, key=lambda x: x["views"], reverse=True); v = [x["views"] for x in trows]
+            T = [f"# TikTok metrics {datetime.date.today().isoformat()} ({len(trows)} posts)", "",
+                 f"total views {sum(v)}, median {statistics.median(v):g}, likes {sum(x['likes'] for x in trows)}, saves {sum(x['saves'] for x in trows)}, shares {sum(x['shares'] for x in trows)}", "", "## Top 5 (make more like these)"]
+            T += [f"- {x['published']} | {x['views']} views, {x['likes']} likes, {x['saves']} saves | {x['caption']}" for x in ts[:5]]
+            T += ["", "## Bottom 5"] + [f"- {x['published']} | {x['views']} views | {x['caption']}" for x in ts[-5:]]
+            by = {}
+            for x in trows: by.setdefault(x["published"][11:13], []).append(x["views"])
+            T += ["", "## By posting hour (UTC, avg views)"] + [f"- {h}: {sum(q)/len(q):.0f} ({len(q)})" for h, q in sorted(by.items())]
+            open("state/tiktok-metrics-summary.md", "w").write("\n".join(T) + "\n")
+        print("tiktok posts:", len(trows))
+except Exception as e:
+    print("tiktok metrics skipped:", type(e).__name__)
