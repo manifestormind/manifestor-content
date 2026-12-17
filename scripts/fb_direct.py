@@ -100,6 +100,10 @@ def dedupe():
 def dedupe_published():
     """owner approved 12/17: delete duplicate PUBLISHED posts from the last 2 days; keep the copy with most reactions+comments"""
     x = api(f"/{PAGE}/published_posts", {"fields": "message,created_time,reactions.summary(true),comments.summary(true)", "limit": "30"}, method="GET")
+    if "_error" in x:
+        print("reactions not readable, retry without:", str(x.get("_body"))[:150])
+        x = api(f"/{PAGE}/published_posts", {"fields": "message,created_time", "limit": "30"}, method="GET")
+    print("published posts read:", len(x.get("data", [])), x.get("_error", ""))
     since = (datetime.datetime.utcnow() - datetime.timedelta(days=2)).strftime("%Y-%m-%dT%H")
     groups = {}
     for q in x.get("data", []):
