@@ -107,11 +107,14 @@ def check():
     print("page:", r.get("name"), r.get("_error", ""), "| token type:", d.get("type"), "| expires:", d.get("expires_at"),
           "| scopes:", ",".join(d.get("scopes", [])))
     if "_error" in r: sys.exit(1)
-    done = load("state/zernio-done.json", {})
-    for k, v in sorted(done.items(), key=lambda x: x[1].get("at", "")):
-        if "fb" not in v or v.get("at", "") < datetime.datetime.utcnow().strftime("%Y-%m-%d"): continue
-        x = api(f"/{v['fb']}", {"fields": "is_published,created_time,permalink_url"}, method="GET")
-        print(k, v["at"], "published=%s" % x.get("is_published"), x.get("permalink_url", ""), x.get("_error", ""), str(x.get("_body", ""))[:120])
+    for edge in ("published_posts", "scheduled_posts"):
+        x = api(f"/{PAGE}/{edge}", {"fields": "created_time,scheduled_publish_time,message", "limit": "25"}, method="GET")
+        print("==", edge, x.get("_error", ""), str(x.get("_body", ""))[:150])
+        for q in x.get("data", []):
+            print(" ", q.get("created_time", ""), q.get("scheduled_publish_time", ""), (q.get("message") or "")[:50].replace("\n", " "))
+    x = api(f"/{PAGE}/video_reels", {"fields": "created_time,status,description", "limit": "10"}, method="GET")
+    print("== reels", x.get("_error", ""))
+    for q in x.get("data", []): print(" ", q.get("created_time", ""), (q.get("status") or {}).get("video_status", ""), (q.get("description") or "")[:40].replace("\n", " "))
 
 
 if __name__ == "__main__":
