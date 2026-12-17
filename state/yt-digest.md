@@ -1,10 +1,16 @@
-# YouTube digest (free, YouTube Data API): 18356 videos read, 2346 mention repos or tool keywords
+# YouTube digest (free, YouTube Data API): 18393 videos read, 2352 mention repos or tool keywords
 
 Format: date | channel | title | repos in description | URL. Link Scout: pick the most promising 3-5 per run for a transcript (1 credit each, within the credit cap); everything else is judged from title + repos for free.
 
+- 2026-12-17 | Beau Johnson | 5 Free GitHub Repos That Let Claude Code Design Like a Pro | dembrandt/dembrandt, dickwu/apple-design-skill, erkamyaman/unslop-anything, nextlevelbuilder/ui-ux-pro-max-skill | https://www.youtube.com/watch?v=xkMx46uf_jo
+- 2026-12-17 | Jack Roberts | Stop Making 'AI Slop' Websites: 3 Free Claude Plugins | meta/astryx, nutlope/hallmark | https://www.youtube.com/watch?v=wZ--Gz_VqK0
+- 2026-12-17 | AI LABS | This New Release Just Gave Claude Code Its Own Skydive | kendrekaran/freefall | https://www.youtube.com/watch?v=uGon_IFPOpc
+- 2026-12-17 | Beau Johnson | 5 Free GitHub Repos for Claude Code to Check Bills | dimastbk/python-calamine, duckdb/duckdb, duckdb/duckdb-python, jmcnamara/XlsxWriter | https://www.youtube.com/watch?v=oorubhUtT9I
+- 2026-12-17 | Cole Medin | If We Can Code "100x" Faster With AI, Why Don’t We Ship 100x Faster? | coleam00/Archon, coleam00/skills | https://www.youtube.com/watch?v=PZLC3WKuvK8
 - 2026-12-16 | Jay E | RoboNuggets | 10 GPT-Astra Projects You Need to See to Believe (with prompts) | gokayfem/glsl-studies | https://www.youtube.com/watch?v=r__vQFNsJz4
 - 2026-12-16 | RandomAI | GPT-6.3 Astra Is Way Better Than We Thought | earthtojake/2.5d | https://www.youtube.com/watch?v=TYImHX3V7Dk
 - 2026-12-16 | Matthew Berman | Open Source AI Just Got Scary Good | - | https://www.youtube.com/watch?v=RsK_2eLVZH8
+- 2026-12-16 | Build This Next | Your Laptop Can Run Giant AI Models Now (Free, No GPU) | JustVugg/colibri, JustVugg/lumabri, NousResearch/hermes-agent, open-webui/open-webui | https://www.youtube.com/watch?v=Cw1m8oKeNr8
 - 2026-12-15 | AI LABS | How To Make Insane 3D Websites With Claude Code (GitHub's #1 Tool) | wrong-nebula/sculta | https://www.youtube.com/watch?v=ruE12tnSDI8
 - 2026-12-15 | Claude | Hill climbing with Claude Code | - | https://www.youtube.com/watch?v=rjI-Xieb9v8
 - 2026-12-15 | Beau Johnson | 5 GitHub Repos Blowing Up This Week (I Ran All 5) | HKUDS/CLI-Anything, cathrynlavery/diagram-design, dream-num/univer, kajisho5/ffmpeg-skill | https://www.youtube.com/watch?v=qULGnU1FG5A
@@ -396,9 +402,3 @@ Format: date | channel | title | repos in description | URL. Link Scout: pick th
 - 2026-09-30 | AI LABS | How To Use Claude Code To Build Amazing Sites With Opus 5.5 | oso95/scroll-world | https://www.youtube.com/watch?v=DP7mgLUKN_U
 - 2026-09-30 | Duncan Rogoff | Learn Claude Code | Claude Code can run your social media (Blotato) | - | https://www.youtube.com/watch?v=6EHoElgVVSQ
 - 2026-09-29 | Tech With Tim | The AI Skills That Sit on Top of Coding | - | https://www.youtube.com/watch?v=EpHVYqaqw_o
-- 2026-09-28 | Tech With Tim | Every Company Wants This AI Skill | - | https://www.youtube.com/watch?v=s5E6pwMBgNg
-- 2026-09-28 | Tech With Tim | Building a Real App with Claude Code (Start to Finish) | anthropics/claude-code, imagekit-developer/imagekit-video-player, nextlevelbuilder/ui-ux-pro-max-skill | https://www.youtube.com/watch?v=misjUj4Q_ho
-- 2026-09-28 | IndyDevDan | 10 Levels of Jev For Agentic Engineers | disler/ten-levels-of-jev | https://www.youtube.com/watch?v=_U-O5lYhJ7Q
-- 2026-09-28 | Duncan Rogoff | Learn Claude Code | I replaced my $100 video editor with Claude Code | - | https://www.youtube.com/watch?v=S2dlYbXIYFw
-- 2026-09-28 | 100x Engineers | The Free Claude Skill That Writes Better Prompts For You | - | https://www.youtube.com/watch?v=KvXsOsbBS30
-- 2026-09-28 | AI LABS | Insane Jev Use Cases You Need To Use Right Now | tamaratran/fast-jev-compaction | https://www.youtube.com/watch?v=2nc_QMuNp18
