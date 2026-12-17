@@ -5,12 +5,13 @@ date,channel,metric,value
 2026-12-17,youtube,views_last50_videos,280
 2026-12-17,youtube,videos_7d,15
 2026-12-17,tiktok,followers,0
-2026-12-17,tiktok,following,0
-2026-12-17,tiktok,likes_total,40
-2026-12-17,tiktok,videos,1
+2026-12-17,tiktok,following,5
+2026-12-17,tiktok,likes_total,42
+2026-12-17,tiktok,videos,2
 2026-12-17,facebook,followers,12
 2026-12-17,facebook,page_likes,12
 2026-12-17,facebook,posts_7d,43
+2026-12-17,facebook,reactions_7d,6
 2026-12-17,instagram,posts_7d,52
 2026-12-17,instagram,views_7d,292
 2026-12-17,instagram,interactions_7d,16
