@@ -120,6 +120,8 @@ def caption(p, ch):
     # Kritik 12/12: append only if the caption does not already carry the link (FB captions often end with it -> was posted twice)
     return p["caption"] + ("\n\n" + p["link"] if p.get("link") and ch == "facebook" and p["link"] not in p["caption"] else "")
 
+BASE_IMG = "https://manifestormind.github.io/manifestor-content/media/img/"
+
 def media(p):
     if p.get("type") == "reel": return [{"type": "video", "url": p["media_url"]}]
     return [{"type": "image", "url": u} for u in (p.get("media_urls") or [p["media_url"]])][:10]
@@ -232,8 +234,14 @@ def schedule():
                 if tid in done: continue
                 at, moved = when(day, ["10:30", "13:00", "17:30", "21:30"][j], now, late); late += moved
                 title = p["caption"].split("\n")[0][:88]
-                desc = p["caption"].replace("Comment GUIDE", "Visit our profile for the free journal")[:3900]
-                res = call("POST", "/posts", {"content": title, "mediaItems": media(p),
+                # Owner 12/17: TikTok gets hundreds of views but no link -> every post ends with a follow + typed-URL slide and caption line.
+                # state/tiktok-cta.txt = domain shown (manifestormind.com until open.manifestormind.com has HTTPS)
+                dom = (open("state/tiktok-cta.txt").read().strip() if os.path.exists("state/tiktok-cta.txt") else "manifestormind.com")
+                cta_img = BASE_IMG + ("tt-cta-open.jpg" if dom.startswith("open.") else "tt-cta-shop.jpg")
+                cta_line = ("Free letter from your future self, ready to print: " if dom.startswith("open.") else "Printable journals and kits: ") + dom
+                desc = (p["caption"].replace("Comment GUIDE", "Follow for more") + "\n\nFollow for one small shift a day. " + cta_line)[:3900]
+                items = media(p)[:9] + [{"type": "image", "url": cta_img}]
+                res = call("POST", "/posts", {"content": title, "mediaItems": items,
                     "platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}],
                     "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "media_type": "photo",
                         "photo_cover_index": 0, "description": desc, "auto_add_music": True,
