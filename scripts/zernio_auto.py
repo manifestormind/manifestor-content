@@ -266,4 +266,25 @@ def schedule():
 def publish():   # backwards compatible name
     sweep(); schedule()
 
-{"sweep": sweep, "schedule": schedule, "publish": publish}[sys.argv[1]]()
+def ttnow(pid):
+    """Owner asked for one TikTok post right now: publish plan post <pid> to TikTok in ~4 minutes (same CTA slide and caption as the schedule)."""
+    done = load("state/zernio-done.json", {}); tid = pid + "-tt"
+    if tid in done: print("already on TikTok:", tid); return
+    acc = {x.get("platform"): (x.get("_id") or x.get("id")) for x in call("GET", "/accounts").get("accounts", [])}
+    p = next((x for f in glob.glob("plan-zernio/%s-*.json" % pid[:10]) for x in load(f, {"posts": []})["posts"] if x["id"] == pid), None)
+    if not (p and acc.get("tiktok")) or p.get("funnel"): print("not found / no tiktok / funnel post"); sys.exit(1)
+    at = (now_et().replace(tzinfo=None) + datetime.timedelta(minutes=4)).strftime("%Y-%m-%dT%H:%M:00")
+    dom = (open("state/tiktok-cta.txt").read().strip() if os.path.exists("state/tiktok-cta.txt") else "manifestormind.com")
+    cta_img = BASE_IMG + ("tt-cta-open.jpg" if dom.startswith("open.") else "tt-cta-shop.jpg")
+    cta_line = ("Free letter from your future self, ready to print: " if dom.startswith("open.") else "Printable journals and kits: ") + dom
+    desc = (p["caption"].replace("Comment GUIDE", "Follow for more") + "\n\nFollow for one small shift a day. " + cta_line)[:3900]
+    res = call("POST", "/posts", {"content": p["caption"].split("\n")[0][:88], "mediaItems": media(p)[:9] + [{"type": "image", "url": cta_img}],
+        "platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}],
+        "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "media_type": "photo", "photo_cover_index": 0,
+            "description": desc, "auto_add_music": True, "content_preview_confirmed": True, "express_consent_given": True},
+        "scheduledFor": at, "timezone": TZ})
+    if "_error" in res: print("tiktok fail", res["_error"], res["_body"][:300]); sys.exit(1)
+    done[tid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done); print("tiktok now:", tid, at, done[tid]["zernio"])
+
+if sys.argv[1].startswith("ttnow:"): ttnow(sys.argv[1].split(":", 1)[1])
+else: {"sweep": sweep, "schedule": schedule, "publish": publish}[sys.argv[1]]()
