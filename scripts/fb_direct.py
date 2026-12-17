@@ -69,6 +69,34 @@ def publish(p, ts):
     return None, {"_error": "type", "_body": t}
 
 
+def key(m):
+    return " ".join((m or "").split())[:80]
+
+
+def existing():
+    """message starts of the Page's scheduled posts and posts published in the last 3 days (guards against double posting)"""
+    ks = set()
+    for edge in ("scheduled_posts", "published_posts"):
+        x = api(f"/{PAGE}/{edge}", {"fields": "message,created_time", "limit": "60"}, method="GET")
+        for q in x.get("data", []): ks.add(key(q.get("message")))
+    return ks
+
+
+def dedupe():
+    """delete duplicate SCHEDULED (not yet public) posts: same text + same time -> keep the one recorded in state, else the first"""
+    known = {str(v.get("fb")) for v in load("state/zernio-done.json", {}).values() if v.get("fb")}
+    x = api(f"/{PAGE}/scheduled_posts", {"fields": "message,scheduled_publish_time", "limit": "100"}, method="GET")
+    groups = {}
+    for q in x.get("data", []): groups.setdefault((key(q.get("message")), q.get("scheduled_publish_time")), []).append(q["id"])
+    for g, ids in groups.items():
+        if len(ids) < 2: continue
+        keep = next((i for i in ids if i in known or any(i.endswith("_" + k.split("_")[-1]) for k in known)), ids[0])
+        for i in ids:
+            if i == keep: continue
+            r = api(f"/{i}", {}, method="DELETE")
+            print("deleted dup", i, "keep", keep, g[0][:40], r.get("_error", ""), str(r.get("_body", ""))[:100])
+
+
 def main():
     if not (PAGE and TOKEN): print("fb_direct idle (no FB_PAGE_ID/FB_PAGE_TOKEN)"); return
     if os.path.exists("state/fb-direct-off.txt"): print("fb_direct off"); return
@@ -76,6 +104,7 @@ def main():
     now = T.ny_now().replace(tzinfo=None); today = now.strftime("%Y-%m-%d")
     tomorrow = (now + datetime.timedelta(days=1)).strftime("%Y-%m-%d")
     done = load("state/zernio-done.json", {}); log = []
+    seen = existing()
     for day in (today, tomorrow):
         if day == tomorrow and not os.path.exists(f"state/critic/{day}.ok") and now.hour < 20: continue
         posts = []
@@ -84,6 +113,8 @@ def main():
         late = 0
         for i, p in enumerate(mine):
             if p["id"] in done: continue
+            if key(text(p)) in seen:
+                done[p["id"]] = {"fb": "dup-skip", "at": day}; save("state/zernio-done.json", done); print("skip, already on page:", p["id"]); continue
             t = datetime.datetime.strptime(f"{day} {SLOTS[min(i, len(SLOTS) - 1)]}", "%Y-%m-%d %H:%M")
             if t < now + datetime.timedelta(minutes=15): t = now + datetime.timedelta(minutes=20 + 20 * late); late += 1
             ts = int(t.replace(tzinfo=ET).timestamp())
@@ -118,4 +149,4 @@ def check():
 
 
 if __name__ == "__main__":
-    check() if sys.argv[1:] == ["check"] else main()
+    {"check": check, "dedupe": dedupe}.get((sys.argv[1:] or [""])[0], main)()

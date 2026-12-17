@@ -1,5 +1,8 @@
 name: fb-check
-on: {workflow_dispatch: {}}
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {default: "check"}
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -8,4 +11,4 @@ jobs:
       - env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
-        run: python3 scripts/fb_direct.py check
+        run: python3 scripts/fb_direct.py "${{ inputs.mode || 'check' }}"

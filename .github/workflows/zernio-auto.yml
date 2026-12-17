@@ -31,4 +31,4 @@ jobs:
         run: |
           git config user.name "manifestor-bot"; git config user.email "bot@users.noreply.github.com"
           git add -A plan plan-zernio state
-          git diff --cached --quiet || (git commit -qm "zernio-auto" && git pull -q --rebase && git push -q)
+          git diff --cached --quiet || { git commit -qm "zernio-auto"; for i in 1 2 3 4; do git pull -q --rebase -X theirs && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep $((i*7)); done; exit 1; }
