@@ -7,7 +7,7 @@ Types: image -> /photos, carousel -> unpublished photos + /feed attached_media, 
 import os, sys, json, time, datetime, urllib.request, urllib.parse, urllib.error
 from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.dirname(__file__))
-PAGE, TOKEN = os.environ.get("FB_PAGE_ID"), os.environ.get("FB_PAGE_TOKEN")
+PAGE, TOKEN = os.environ.get("FB_PAGE_ID") or "1388556527676541", os.environ.get("FB_PAGE_TOKEN")
 V = "v26.0"; G = f"https://graph.facebook.com/{V}"; ET = ZoneInfo("America/New_York")
 SLOTS = ["07:30", "09:30", "11:30", "14:00", "16:00", "18:30", "20:30", "22:00"]
 
