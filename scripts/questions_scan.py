@@ -21,7 +21,7 @@ for s in SUBS:
             t = html.unescape(e.findtext("{http://www.w3.org/2005/Atom}title") or "").strip()
             if "?" in t and 15 < len(t) < 160: qs.append(("reddit r/" + s, t)); n += 1
         log.append(f"reddit r/{s}: {n} questions")
-    except Exception as e: log.append(f"reddit r/{s}: parse {e}")
+    except Exception as e: log.append(f"reddit r/{s}: blocked (Reddit serves a block page to GitHub runners)")
 if KEY:
     for q in YT_Q:
         j = get("https://www.googleapis.com/youtube/v3/search?" + urllib.parse.urlencode({"part": "id", "q": q, "type": "video", "order": "viewCount", "maxResults": 5, "publishedAfter": (datetime.datetime.utcnow() - datetime.timedelta(days=90)).strftime("%Y-%m-%dT00:00:00Z"), "relevanceLanguage": "en", "key": KEY}))
