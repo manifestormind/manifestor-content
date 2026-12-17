@@ -37,8 +37,13 @@ def tg(text):
     except Exception as e: print("tg failed", type(e).__name__)
 
 
+FB_CTA = "Want a free printable letter from your future self? Comment LETTER and we'll reply with it."
 def text(p):
     c = p["caption"]
+    if not (p.get("funnel") or "Comment GUIDE" in c or "Comment LETTER" in c):   # owner 12/18: clear comment CTA on every post
+        L = c.rstrip().split("\n"); i = len(L)
+        while i > 0 and L[i - 1].strip().startswith("#"): i -= 1
+        c = "\n".join(L[:i]).rstrip() + "\n\n" + FB_CTA + ("\n\n" + "\n".join(L[i:]) if L[i:] else "")
     return c + ("\n\n" + p["link"] if p.get("link") and p["link"] not in c else "")
 
 
@@ -49,7 +54,9 @@ def publish(p, ts):
         return r.get("post_id") or r.get("id"), r
     if t == "carousel":
         ids = []
-        for u in (p.get("media_urls") or [p["media_url"]])[:10]:
+        us = (p.get("media_urls") or [p["media_url"]])[:10]
+        if "Comment LETTER" in text(p) and len(us) < 10: us = us + ["https://manifestormind.github.io/manifestor-content/media/img/cta-letter.jpg"]
+        for u in us:
             r = api(f"/{PAGE}/photos", {"url": u, "published": "false", "temporary": "true"})
             if "id" not in r: return None, r
             ids.append(r["id"])

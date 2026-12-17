@@ -7,7 +7,8 @@ import os, json, re, urllib.request, urllib.parse, urllib.error, uuid
 KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"
 GUIDE = "https://manifestormind.github.io/manifestor-content/free/?utm_source=instagram&utm_medium=dm&utm_campaign=leadmagnet_7day"
 # Director 12/14/2026: only the explicit CTA words, so ordinary comments ("I'm manifesting this") get a human reply, not a DM
-KW = re.compile(r"\b(guide|journal)\b", re.I)
+KW = re.compile(r"\b(guide|journal|letter)\b", re.I)
+LETTER = "https://open.manifestormind.com/?utm_source=instagram&utm_medium=dm&utm_campaign=letter_comment"
 def call(method, path, body=None, params=None):
     u = BASE + path + ("?" + urllib.parse.urlencode(params) if params else "")
     r = urllib.request.Request(u, method=method, data=json.dumps(body).encode() if body else None,
@@ -48,12 +49,16 @@ for row in rows:
         if KW.search(text) and (pid in native or str(row.get('platformPostId') or '') in native):
             seen[cid] = "native"; continue  # instant native DM already handles this post
         if KW.search(text):
-            m = ("Hi! This is an automatic reply to your comment. Here's the free 7-Day Gratitude Journal (print + tablet), instant download: " + GUIDE +
-                 "\n\nStart tonight with three small thank-yous. 🤍 – MANIFESTOR MIND")
+            if re.search(r"\bletter\b", text, re.I):
+                m = ("Hi! This is an automatic reply to your comment. Here's your free printable letter from your future self: " + LETTER +
+                     "\n\nWrite it tonight, seal it, open it when you need it. 🤍 – MANIFESTOR MIND")
+            else:
+                m = ("Hi! This is an automatic reply to your comment. Here's the free 7-Day Gratitude Journal (print + tablet), instant download: " + GUIDE +
+                     "\n\nStart tonight with three small thank-yous. 🤍 – MANIFESTOR MIND")
             x = call("POST", f"/inbox/comments/{pid}/{cid}/private-reply", {"accountId": aid, "message": m})
             ok = "_error" not in x; dm += ok
             call("POST", f"/inbox/comments/{pid}", {"accountId": aid, "commentId": cid,
-                 "message": "Sent it to your DMs 🤍" if ok else "Our DM didn't go through. The free guide is at free.manifestormind.com 🤍"}); pub += 1
+                 "message": "Sent it to your DMs 🤍" if ok else "Our DM didn't go through. Type open.manifestormind.com into your browser for the free letter 🤍"}); pub += 1
             seen[cid] = "keyword-dm" if ok else "keyword-public"
         else:
             queue.append({"postId": pid, "accountId": aid, "commentId": cid, "platform": plat, "text": text[:400]}); seen[cid] = "queued"; q += 1

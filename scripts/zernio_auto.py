@@ -115,10 +115,21 @@ def pick(acc, caption, used):
         random.shuffle(top); cands += top   # niche candidates first (trending list comes last and is block-filtered)
     return cands, heavy, mood
 
+LETTER_CTA = {"instagram": "Want a free printable letter from your future self? Comment LETTER and we'll send it to you.",
+              "facebook": "Want a free printable letter from your future self? Comment LETTER and we'll reply with it."}
+def with_cta(text, ch, p):
+    """Owner 12/18/2026: every post must tell people clearly what to comment. One plain line before the hashtags.
+    Skipped when the post already asks for a comment keyword or is a funnel post."""
+    if p.get("funnel") or "Comment GUIDE" in text or "Comment LETTER" in text: return text
+    lines = text.rstrip().split("\n"); i = len(lines)
+    while i > 0 and lines[i - 1].strip().startswith("#"): i -= 1
+    head, tags = "\n".join(lines[:i]).rstrip(), "\n".join(lines[i:])
+    return head + "\n\n" + LETTER_CTA[ch] + ("\n\n" + tags if tags else "")
 def caption(p, ch):
     # Instagram: no raw link (not clickable there; "link in bio" lives in the caption text). Facebook: link appended.
     # Kritik 12/12: append only if the caption does not already carry the link (FB captions often end with it -> was posted twice)
-    return p["caption"] + ("\n\n" + p["link"] if p.get("link") and ch == "facebook" and p["link"] not in p["caption"] else "")
+    c = with_cta(p["caption"], ch, p) if ch in LETTER_CTA else p["caption"]
+    return c + ("\n\n" + p["link"] if p.get("link") and ch == "facebook" and p["link"] not in c else "")
 
 BASE_IMG = "https://manifestormind.github.io/manifestor-content/media/img/"
 
@@ -144,6 +155,13 @@ def tt_cta(p, n):
         mode = 2
     if mode == 2: return BASE_IMG + "tt-cta-shop.jpg", "Printable journals and kits: manifestormind.com"
     return BASE_IMG + "tt-cta-open.jpg", "Free letter from your future self, ready to print: open.manifestormind.com"
+
+def media_feed(p, ch):
+    """IG/FB feed: a carousel with room for it ends with the 'Comment LETTER' slide when its caption carries the LETTER line."""
+    m = media(p)
+    if p.get("type") == "carousel" and len(m) < 10 and ch in LETTER_CTA and "Comment LETTER" in caption(p, ch):
+        m = m + [{"type": "image", "url": BASE_IMG + "cta-letter.jpg"}]
+    return m
 
 def media(p):
     if p.get("type") == "reel": return [{"type": "video", "url": p["media_url"]}]
@@ -226,7 +244,7 @@ def schedule():
                         aid = str(c.get("audioId") or c.get("audio_id") or c.get("id"))
                         title = f'{c.get("title")} - {c.get("displayArtist") or c.get("display_artist")}'
                         d2["audioConfiguration"] = {"audioId": aid, "audioVolume": 70 if heavy else 85, "videoVolume": 0}
-                    res = call("POST", "/posts", {"content": caption(p, ch), "mediaItems": media(p),
+                    res = call("POST", "/posts", {"content": caption(p, ch), "mediaItems": media_feed(p, ch),
                         "platforms": [{"platform": ch, "accountId": acc[ch], **({"platformSpecificData": d2} if d2 else {})}],
                         "scheduledFor": at, "timezone": TZ})
                     if "_error" not in res: break
@@ -234,7 +252,7 @@ def schedule():
                     print("retry", p["id"], res["_error"], res["_body"][:160])
                 if "_error" in res and res["_error"] < 500 and psd.get("collaborators"):   # invite rejected -> publish without collaborators
                     print("collab rejected, retry without", p["id"], res["_body"][:160]); psd.pop("collaborators", None)
-                    res = call("POST", "/posts", {"content": caption(p, ch), "mediaItems": media(p),
+                    res = call("POST", "/posts", {"content": caption(p, ch), "mediaItems": media_feed(p, ch),
                         "platforms": [{"platform": ch, "accountId": acc[ch], **({"platformSpecificData": psd} if psd else {})}],
                         "scheduledFor": at, "timezone": TZ})
                 if "_error" in res and res["_error"] >= 500:
@@ -251,7 +269,9 @@ def schedule():
         # TikTok (owner 12/16/2026): every IG text carousel also goes to TikTok as a photo post with TikTok's automatic music.
         # Idle until a TikTok account is connected in Zernio. Max 4 a day (TikTok business cap is 15 photo posts / 24 h).
         if acc.get("tiktok"):
-            tts = [p for p in posts if p.get("channel") == "instagram" and p.get("type") == "carousel" and not p.get("funnel")][:4]
+            # Owner 12/18: TikTok mix = text slideshows first, then single quote slides (image posts), 4 a day, all photo mode (TikTok music)
+            ig = [p for p in posts if p.get("channel") == "instagram" and not p.get("funnel")]
+            tts = ([p for p in ig if p.get("type") == "carousel"][:3] + [p for p in ig if p.get("type") == "image"])[:4]
             for j, p in enumerate(tts):
                 tid = p["id"] + "-tt"
                 if tid in done: continue
