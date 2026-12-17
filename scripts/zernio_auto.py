@@ -122,6 +122,29 @@ def caption(p, ch):
 
 BASE_IMG = "https://manifestormind.github.io/manifestor-content/media/img/"
 
+# Owner 12/17 late: rotate the last TikTok slide instead of always the free-letter domain:
+# free letter (open.manifestormind.com) -> product that fits the post (manifestormind.com) -> shop (manifestormind.com).
+TT_PRODUCTS = [("enough", "Enough: Self-Worth Workbook", ("people pleas", "boundar", "self-worth", "self worth", "not enough", "say no", "said yes")),
+    ("securelove", "Secure Love: Attachment Workbook", ("attachment", "calm love", "reread the text", "anxious", "relationship", "dating")),
+    ("money", "Money With Intention: Budget Workbook", ("money", "budget", "bank app", "spending", "saving")),
+    ("gratitude", "Thank You, Already: Gratitude Journal", ("gratitude", "grateful", "thank you")),
+    ("loa", "Law of Assumption Workbook", ("law of assumption", "369", "scripting", "living in the end", "assume", "i am ")),
+    ("shadow", "Shadow Work Journal", ("shadow", "trigger", "inner child", "strong reaction")),
+    ("dreamlife", "Dream Life System: Vision Board Kit", ("vision board", "dream life", "visualiz")),
+    ("humandesign", "Human Design Workbook", ("human design", "manifestor type", "your type", "inner authority")),
+    ("belonging", "Belonging: Social Confidence Workbook", ("lonely", "loneliness", "friend", "belong", "small talk")),
+    ("cards", "Money Affirmation Cards", ("affirmation card",))]
+def tt_cta(p, n):
+    """returns (image url, caption line) for the n-th TikTok post"""
+    mode = n % 3; cap = p.get("caption", "").lower()
+    if mode == 1:
+        for key, name, kws in TT_PRODUCTS:
+            if any(k in cap for k in kws):
+                return BASE_IMG + "tt-cta-p-%s.jpg" % key, "The whole practice on paper: %s. Printable PDF at manifestormind.com" % name
+        mode = 2
+    if mode == 2: return BASE_IMG + "tt-cta-shop.jpg", "Printable journals and kits: manifestormind.com"
+    return BASE_IMG + "tt-cta-open.jpg", "Free letter from your future self, ready to print: open.manifestormind.com"
+
 def media(p):
     if p.get("type") == "reel": return [{"type": "video", "url": p["media_url"]}]
     return [{"type": "image", "url": u} for u in (p.get("media_urls") or [p["media_url"]])][:10]
@@ -236,9 +259,7 @@ def schedule():
                 title = p["caption"].split("\n")[0][:88]
                 # Owner 12/17: TikTok gets hundreds of views but no link -> every post ends with a follow + typed-URL slide and caption line.
                 # state/tiktok-cta.txt = domain shown (manifestormind.com until open.manifestormind.com has HTTPS)
-                dom = (open("state/tiktok-cta.txt").read().strip() if os.path.exists("state/tiktok-cta.txt") else "manifestormind.com")
-                cta_img = BASE_IMG + ("tt-cta-open.jpg" if dom.startswith("open.") else "tt-cta-shop.jpg")
-                cta_line = ("Free letter from your future self, ready to print: " if dom.startswith("open.") else "Printable journals and kits: ") + dom
+                cta_img, cta_line = tt_cta(p, sum(1 for k in done if k.endswith("-tt")))
                 desc = (p["caption"].replace("Comment GUIDE", "Follow for more") + "\n\nFollow for one small shift a day. " + cta_line)[:3900]
                 items = media(p)[:9] + [{"type": "image", "url": cta_img}]
                 res = call("POST", "/posts", {"content": title, "mediaItems": items,
@@ -274,9 +295,7 @@ def ttnow(pid):
     p = next((x for f in glob.glob("plan-zernio/%s-*.json" % pid[:10]) for x in load(f, {"posts": []})["posts"] if x["id"] == pid), None)
     if not (p and acc.get("tiktok")) or p.get("funnel"): print("not found / no tiktok / funnel post"); sys.exit(1)
     at = (now_et().replace(tzinfo=None) + datetime.timedelta(minutes=4)).strftime("%Y-%m-%dT%H:%M:00")
-    dom = (open("state/tiktok-cta.txt").read().strip() if os.path.exists("state/tiktok-cta.txt") else "manifestormind.com")
-    cta_img = BASE_IMG + ("tt-cta-open.jpg" if dom.startswith("open.") else "tt-cta-shop.jpg")
-    cta_line = ("Free letter from your future self, ready to print: " if dom.startswith("open.") else "Printable journals and kits: ") + dom
+    cta_img, cta_line = tt_cta(p, sum(1 for k in done if k.endswith("-tt")))
     desc = (p["caption"].replace("Comment GUIDE", "Follow for more") + "\n\nFollow for one small shift a day. " + cta_line)[:3900]
     res = call("POST", "/posts", {"content": p["caption"].split("\n")[0][:88], "mediaItems": media(p)[:9] + [{"type": "image", "url": cta_img}],
         "platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}],
