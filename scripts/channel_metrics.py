@@ -51,7 +51,7 @@ except Exception as e: notes.append("tiktok: %s" % (str(e)[:60] or type(e).__nam
 
 # ---- Facebook page (own page token; fields that the current permissions allow) ----
 try:
-    T = os.environ.get("FB_PAGE_TOKEN", ""); P = os.environ.get("FB_PAGE_ID", "")
+    T = os.environ.get("FB_PAGE_TOKEN", ""); P = os.environ.get("FB_PAGE_ID") or "1388556527676541"
     if not (T and P): raise RuntimeError("no token")
     G = "https://graph.facebook.com/v26.0"
     def g(path, **q):
