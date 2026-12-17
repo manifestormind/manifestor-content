@@ -57,7 +57,10 @@ try:
     def g(path, **q):
         q["access_token"] = T
         try: return json.loads(http(G + path + "?" + urllib.parse.urlencode(q)))
-        except urllib.error.HTTPError as e: return {"_error": e.code}
+        except urllib.error.HTTPError as e:
+            try: msg = json.loads(e.read().decode()).get("error", {}).get("message", "")
+            except Exception: msg = ""
+            return {"_error": e.code, "_msg": msg}
     p = g("/" + P, fields="followers_count,fan_count")
     if "_error" in p: notes.append("facebook page fields: http %s" % p["_error"])
     else: add("facebook", "followers", p.get("followers_count")); add("facebook", "page_likes", p.get("fan_count"))
@@ -72,11 +75,13 @@ try:
     wk = (datetime.date.today() - datetime.timedelta(days=7)).isoformat()
     add("facebook", "posts_7d", sum(1 for r in fp if r[0] >= wk))
     if fp and fp[0][3] != "": add("facebook", "reactions_7d", sum(int(r[3] or 0) for r in fp if r[0] >= wk))
-    ins = g("/%s/insights" % P, metric="page_impressions_unique,page_post_engagements,page_views_total", period="week")
-    if "_error" in ins: notes.append("facebook insights: not readable (needs read_insights)")
-    else:
+    # page metrics change often at Meta: try each one alone, keep what works, log what does not
+    for met in ("page_impressions_unique", "page_media_view", "page_post_engagements", "page_views_total", "page_follows", "page_daily_follows_unique"):
+        ins = g("/%s/insights" % P, metric=met, period="week")
+        if "_error" in ins: notes.append("facebook insight %s: http %s %s" % (met, ins["_error"], ins.get("_msg", "")[:90])); continue
         for d in ins.get("data", []):
-            v = (d.get("values") or [{}])[-1].get("value"); add("facebook", d.get("name") + "_week", v)
+            v = (d.get("values") or [{}])[-1].get("value")
+            if isinstance(v, (int, float)): add("facebook", d.get("name") + "_week", v)
 except Exception as e: notes.append("facebook: %s" % type(e).__name__)
 
 # ---- Pinterest (public profile page) ----
