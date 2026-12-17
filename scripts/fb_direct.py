@@ -97,6 +97,23 @@ def dedupe():
             print("deleted dup", i, "keep", keep, g[0][:40], r.get("_error", ""), str(r.get("_body", ""))[:100])
 
 
+def dedupe_published():
+    """owner approved 12/17: delete duplicate PUBLISHED posts from the last 2 days; keep the copy with most reactions+comments"""
+    x = api(f"/{PAGE}/published_posts", {"fields": "message,created_time,reactions.summary(true),comments.summary(true)", "limit": "30"}, method="GET")
+    since = (datetime.datetime.utcnow() - datetime.timedelta(days=2)).strftime("%Y-%m-%dT%H")
+    groups = {}
+    for q in x.get("data", []):
+        if q.get("created_time", "") < since: continue
+        groups.setdefault(key(q.get("message")), []).append(q)
+    for g, qs in groups.items():
+        if len(qs) < 2: continue
+        sc = lambda q: q.get("reactions", {}).get("summary", {}).get("total_count", 0) + q.get("comments", {}).get("summary", {}).get("total_count", 0)
+        qs.sort(key=sc, reverse=True)
+        for q in qs[1:]:
+            r = api(f"/{q['id']}", {}, method="DELETE")
+            print("deleted published dup", q["id"], "score", sc(q), "kept", qs[0]["id"], "score", sc(qs[0]), g[:40], r.get("_error", ""), str(r.get("_body", ""))[:100])
+
+
 def main():
     if not (PAGE and TOKEN): print("fb_direct idle (no FB_PAGE_ID/FB_PAGE_TOKEN)"); return
     if os.path.exists("state/fb-direct-off.txt"): print("fb_direct off"); return
@@ -149,4 +166,4 @@ def check():
 
 
 if __name__ == "__main__":
-    {"check": check, "dedupe": dedupe}.get((sys.argv[1:] or [""])[0], main)()
+    {"check": check, "dedupe": dedupe, "dedupe_published": dedupe_published}.get((sys.argv[1:] or [""])[0], main)()
