@@ -1,0 +1,16 @@
+name: questions-scan
+on:
+  schedule:
+    - cron: "23 5 3,17 * *"
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: { YT_API_KEY: "${{ secrets.YT_API_KEY }}" }
+        run: python3 scripts/questions_scan.py
+      - run: |
+          git config user.name "manifestor-bot"; git config user.email "bot@manifestormind.com"
+          git add state/questions.md; git diff --cached --quiet || { git commit -qm "questions scan"; for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && exit 0; sleep $((i*6)); done; exit 1; }
