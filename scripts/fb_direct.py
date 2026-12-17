@@ -107,6 +107,11 @@ def check():
     print("page:", r.get("name"), r.get("_error", ""), "| token type:", d.get("type"), "| expires:", d.get("expires_at"),
           "| scopes:", ",".join(d.get("scopes", [])))
     if "_error" in r: sys.exit(1)
+    done = load("state/zernio-done.json", {})
+    for k, v in sorted(done.items(), key=lambda x: x[1].get("at", "")):
+        if "fb" not in v or v.get("at", "") < datetime.datetime.utcnow().strftime("%Y-%m-%d"): continue
+        x = api(f"/{v['fb']}", {"fields": "is_published,created_time,permalink_url"}, method="GET")
+        print(k, v["at"], "published=%s" % x.get("is_published"), x.get("permalink_url", ""), x.get("_error", ""), str(x.get("_body", ""))[:120])
 
 
 if __name__ == "__main__":
