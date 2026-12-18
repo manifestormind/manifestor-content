@@ -86,7 +86,7 @@ except Exception as e: notes.append("facebook: %s" % type(e).__name__)
 
 # ---- Pinterest (public profile page) ----
 try:
-    U = os.environ.get("PIN_USER", "")
+    U = os.environ.get("PIN_USER") or "manifestormind"   # account name from ops catalog/pinterest-boards.md
     if not U: raise RuntimeError("no user")
     h = http("https://www.pinterest.com/%s/" % U)
     m = re.search(r'"follower_count":(\d+)', h); add("pinterest", "followers", m.group(1) if m else None)

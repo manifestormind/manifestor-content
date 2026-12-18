@@ -275,11 +275,15 @@ def schedule():
         if acc.get("tiktok"):
             # Owner 12/18: TikTok mix = text slideshows first, then single quote slides (image posts), 4 a day, all photo mode (TikTok music)
             ig = [p for p in posts if p.get("channel") == "instagram" and not p.get("funnel")]
-            tts = ([p for p in ig if p.get("type") == "carousel"][:3] + [p for p in ig if p.get("type") == "image"])[:4]
-            for j, p in enumerate(tts):
+            car = [p for p in ig if p.get("type") == "carousel"]
+            cands = car[:3] + [p for p in ig if p.get("type") == "image"] + car[3:]
+            SL = ["10:30", "13:00", "17:30", "21:30"]
+            taken = {(done.get(p["id"] + "-tt") or {}).get("at", "")[11:16] for p in cands if (done.get(p["id"] + "-tt") or {}).get("at", "").startswith(day)}
+            free = [x for x in SL if x not in taken]      # a post already published earlier (ttnow) does not eat a slot of this day
+            tts = list(zip([p for p in cands if p["id"] + "-tt" not in done], free))
+            for p, slot in tts:
                 tid = p["id"] + "-tt"
-                if tid in done: continue
-                at, moved = when(day, ["10:30", "13:00", "17:30", "21:30"][j], now, late); late += moved
+                at, moved = when(day, slot, now, late); late += moved
                 title = p["caption"].split("\n")[0][:88]
                 # Owner 12/17: TikTok gets hundreds of views but no link -> every post ends with a follow + typed-URL slide and caption line.
                 # state/tiktok-cta.txt = domain shown (manifestormind.com until open.manifestormind.com has HTTPS)
