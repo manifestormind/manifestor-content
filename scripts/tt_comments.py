@@ -36,6 +36,24 @@ if not any(a.get("name") == NAME for a in mine):
         "typoTolerance": True, "excludeKeywords": ["comment letter"], "commentReply": REPLY[0], "commentReplyVariations": REPLY[1:], "isActive": True})
     print("automation created" if "_error" not in r else "automation FAIL %s %s" % (r["_error"], r["_body"][:200]))
 else: print("automation ok")
+# ---- 1b) Instagram: account-wide LETTER automation = instant DM with a button (owner 12/18: replies must not wait for the 3-hourly poll) ----
+ig = next((a for a in accs if a.get("platform") == "instagram"), None)
+if ig:
+    iaid = ig.get("_id"); ipr = ig.get("profileId"); ipr = ipr if isinstance(ipr, str) else (ipr or {}).get("_id")
+    INAME = "IG LETTER -> free letter DM (instant)"
+    LURL = "https://open.manifestormind.com/?utm_source=instagram&utm_medium=dm&utm_campaign=letter_comment"
+    il = call("GET", "/comment-automations", params={"profileId": ipr})
+    ia = il.get("automations") or il.get("data") or (il if isinstance(il, list) else [])
+    have = [a for a in ia if a.get("platform") == "instagram" and a.get("name") == INAME]
+    ok = bool(have)
+    if not have and "_error" not in il:
+        r = call("POST", "/comment-automations", {"profileId": ipr, "accountId": iaid, "name": INAME, "keywords": ["letter", "letters"], "matchMode": "word", "typoTolerance": True,
+            "dmMessage": "Hi {{first_name}}! This is an automatic reply to your comment. Here's your free printable letter from your future self.\n\nWrite it tonight, seal it, open it when you need it. 🤍 – MANIFESTOR MIND",
+            "buttons": [{"type": "url", "title": "Get the free letter", "url": LURL}], "linkTracking": False,
+            "commentReply": "Sent it to your DMs, {{first_name}} 🤍", "commentReplyVariations": ["Just sent it to your DMs 🤍", "It's in your DMs, {{first_name}} 🤍", "Check your DMs 🤍"], "isActive": True})
+        ok = "_error" not in r; print("ig automation created" if ok else "ig automation FAIL %s %s" % (r["_error"], r["_body"][:220]))
+    else: print("ig automation ok" if ok else "ig automation list error")
+    json.dump({"instagram": ok}, open("state/letter-native.json", "w"))
 # ---- 2) first comment + pin ----
 FIRST = ["Want the free printable letter from your future self? Comment LETTER and we'll reply with it 🤍",
          "Free printable letter from your future self 🤍 Comment LETTER and we'll reply with where to get it.",

@@ -267,7 +267,7 @@ def schedule():
                 done[p["id"]] = {"zernio": (res.get("post") or res).get("_id"), "at": at, **({"audio": aid} if aid else {})}
                 if aid: used[aid] = {"title": title, "date": day, "post": p["id"], "mood": mood}
                 save("state/zernio-done.json", done); save("state/used-audio.json", used)
-                log.append(f"{at[11:16]} {'IG' if ch == 'instagram' else 'FB'} {p.get('type')}" + (f" 🎵 {title}" if title else ""))
+                log.append(f"{at[5:7]}/{at[8:10]} {at[11:16]} {'IG' if ch == 'instagram' else 'FB'} {p.get('type')}" + (f" 🎵 {title}" if title else ""))
         # Stories: the day's first two IG reels, re-shared as Stories (no caption, no link sticker via API)
         reels = [p for p in posts if p.get("channel") == "instagram" and p.get("type") == "reel"][:2]
         # TikTok (owner 12/16/2026): every IG text carousel also goes to TikTok as a photo post with TikTok's automatic music.
@@ -277,7 +277,8 @@ def schedule():
             ig = [p for p in posts if p.get("channel") == "instagram" and not p.get("funnel")]
             car = [p for p in ig if p.get("type") == "carousel"]
             cands = car[:3] + [p for p in ig if p.get("type") == "image"] + car[3:]
-            SL = ["10:30", "13:00", "17:30", "21:30"]
+            # weekdays 10:30/13:00/17:30/21:30 ET; Sat+Sun the first slot moves to 09:00 (Buffer 2026: weekend mornings are TikTok's strongest window)
+            SL = ["09:00" if datetime.date.fromisoformat(day).weekday() >= 5 else "10:30", "13:00", "17:30", "21:30"]
             taken = {(done.get(p["id"] + "-tt") or {}).get("at", "")[11:16] for p in cands if (done.get(p["id"] + "-tt") or {}).get("at", "").startswith(day)}
             free = [x for x in SL if x not in taken]      # a post already published earlier (ttnow) does not eat a slot of this day
             tts = list(zip([p for p in cands if p["id"] + "-tt" not in done], free))
@@ -298,7 +299,7 @@ def schedule():
                     "scheduledFor": at, "timezone": TZ})
                 if "_error" in res: print("tiktok fail", p["id"], res["_error"], res["_body"][:200]); tg(f"⚠️ TikTok {p['id']} sa nepodarilo naplánovať (skúsim pri ďalšom behu)."); continue
                 done[tid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done)
-                log.append(f"{at[11:16]} TikTok carousel")
+                log.append(f"{at[5:7]}/{at[8:10]} {at[11:16]} TikTok {'slideshow' if p.get('type') == 'carousel' else 'citát'}")
         if acc.get("tiktok") and reels:   # TikTok video test: 1 a day, 19:30 ET (records/data/decisions.csv 2026-12-18)
             p = reels[0]; vid = p["id"] + "-ttv"
             if vid not in done:
@@ -310,7 +311,7 @@ def schedule():
                         "content_preview_confirmed": True, "express_consent_given": True},
                     "scheduledFor": at, "timezone": TZ})
                 if "_error" in res: print("tiktok video fail", p["id"], res["_error"], res["_body"][:200])
-                else: done[vid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done); log.append(f"{at[11:16]} TikTok video")
+                else: done[vid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done); log.append(f"{at[5:7]}/{at[8:10]} {at[11:16]} TikTok video")
         for j, p in enumerate(reels):
             sid = p["id"] + "-story"
             if sid in done or not acc.get("instagram"): continue
@@ -320,8 +321,8 @@ def schedule():
                 "scheduledFor": at, "timezone": TZ})
             if "_error" in res: print("story fail", res["_error"], res["_body"][:160]); continue
             done[sid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done)
-            log.append(f"{at[11:16]} IG story")
-    if log: tg("🗓 Naplánované v Zernio (čas USA ET):\n" + "\n".join(log[:20]))
+            log.append(f"{at[5:7]}/{at[8:10]} {at[11:16]} IG story")
+    if log: tg("🗓 Naplánované (dátum a čas USA, východ):\n" + "\n".join(sorted(log)[:30]))
     print("\n".join(log) or "nothing new")
 
 def publish():   # backwards compatible name

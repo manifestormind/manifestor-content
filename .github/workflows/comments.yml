@@ -2,7 +2,7 @@ name: comments
 on:
   workflow_dispatch:
   schedule:
-    - cron: "25 0,3,6,9,12,15,18,21 * * *"
+    - cron: "7,37 * * * *"   # every 30 min (owner 12/18: first comment and replies must be fast)
 concurrency: zernio-comments
 jobs:
   run:
