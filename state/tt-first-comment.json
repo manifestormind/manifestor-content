@@ -1,18 +1,26 @@
 {
  "7720426400116739361": {
   "comment": "7720366573622084391",
-  "pinned": false
+  "pinned": true,
+  "pin_tries": 1,
+  "visible": true
  },
  "7720421256188792097": {
   "comment": "7720373854866752295",
-  "pinned": false
+  "pinned": true,
+  "pin_tries": 1,
+  "visible": true
  },
  "7720403246476496161": {
   "comment": "7720386605362053921",
-  "pinned": false
+  "pinned": true,
+  "pin_tries": 1,
+  "visible": true
  },
  "7720296039948782887": {
   "comment": "7720366277198103329",
-  "pinned": false
+  "pinned": true,
+  "pin_tries": 1,
+  "visible": true
  }
 }
