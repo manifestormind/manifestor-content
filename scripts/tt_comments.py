@@ -1,0 +1,60 @@
+"""TikTok comment funnel (owner 12/18/2026: "a comment with a call to action under every post, keyword -> automatic reply").
+Our account is connected through TikTok's Business API lane (scope comment.list.manage), so Zernio can do this although DMs are closed in the EEA.
+1) keeps ONE account-wide automation alive: comment contains the word LETTER -> public reply with the free-letter address
+2) under every own TikTok post of the last 7 days: posts our first comment ("Comment LETTER ...") once and pins it
+State: state/tt-first-comment.json. Never prints secrets."""
+import os, json, urllib.request, urllib.error, urllib.parse
+K = os.environ["ZERNIO_API_KEY"]
+def call(m, path, body=None, params=None):
+    u = "https://zernio.com/api/v1" + path + ("?" + urllib.parse.urlencode(params) if params else "")
+    r = urllib.request.Request(u, method=m, data=json.dumps(body).encode() if body is not None else None,
+        headers={"Authorization": "Bearer " + K, "Content-Type": "application/json", "User-Agent": "manifestor"})
+    try: return json.load(urllib.request.urlopen(r, timeout=60))
+    except urllib.error.HTTPError as e: return {"_error": e.code, "_body": e.read().decode()[:300]}
+def load(f, d):
+    try: return json.load(open(f))
+    except Exception: return d
+accs = call("GET", "/accounts").get("accounts", [])
+tt = next((a for a in accs if a.get("platform") == "tiktok"), None)
+if not tt: print("no tiktok account"); raise SystemExit
+aid = tt.get("_id"); prof = tt.get("profileId"); prof = prof if isinstance(prof, str) else (prof or {}).get("_id")
+NAME = "TikTok LETTER -> free letter (public reply)"
+REPLY = ["Here you go 🤍 Type open.manifestormind.com into your browser. The letter is free and ready to print.",
+         "Yours 🤍 It's at open.manifestormind.com (type it into your browser). Free, printable, takes one evening.",
+         "Sent with love 🤍 Free printable letter: open.manifestormind.com – type it into your browser.",
+         "Here it is 🤍 open.manifestormind.com – type it into your browser for the free letter from your future self."]
+# ---- 1) automation ----
+lst = call("GET", "/comment-automations", params={"profileId": prof})
+autos = lst.get("automations") or lst.get("data") or (lst if isinstance(lst, list) else [])
+if "_error" in lst: print("list automations", lst["_error"], lst["_body"][:120]); autos = []
+mine = [a for a in autos if a.get("platform") == "tiktok"]
+for a in mine:
+    if a.get("name") != NAME:
+        d = call("DELETE", "/comment-automations/%s" % (a.get("id") or a.get("_id"))); print("removed old automation", a.get("name"), d.get("_error", "ok"))
+if not any(a.get("name") == NAME for a in mine):
+    r = call("POST", "/comment-automations", {"profileId": prof, "accountId": aid, "name": NAME, "keywords": ["letter", "letters"], "matchMode": "word",
+        "typoTolerance": True, "excludeKeywords": ["comment letter"], "commentReply": REPLY[0], "commentReplyVariations": REPLY[1:], "isActive": True})
+    print("automation created" if "_error" not in r else "automation FAIL %s %s" % (r["_error"], r["_body"][:200]))
+else: print("automation ok")
+# ---- 2) first comment + pin ----
+FIRST = ["Want the free printable letter from your future self? Comment LETTER and we'll reply with it 🤍",
+         "Free printable letter from your future self 🤍 Comment LETTER and we'll reply with where to get it.",
+         "Comment LETTER for the free printable letter from your future self 🤍"]
+seen = load("state/tt-first-comment.json", {})
+posts = call("GET", "/inbox/comments", params={"accountId": aid, "platform": "tiktok", "limit": 30})
+rows = posts.get("data") or posts.get("posts") or []
+if "_error" in posts: print("list posts", posts["_error"], posts["_body"][:120])
+new = 0
+for i, p in enumerate(rows):
+    vid = str(p.get("id") or p.get("postId") or "")
+    if not vid or vid in seen: continue
+    if new >= 6: break                       # never a burst
+    r = call("POST", "/inbox/comments/" + vid, {"accountId": aid, "message": FIRST[(len(seen)) % len(FIRST)]})
+    if "_error" in r: print("comment FAIL", vid, r["_error"], r["_body"][:200]); continue
+    cid = str(r.get("commentId") or (r.get("comment") or {}).get("id") or (r.get("data") or {}).get("commentId") or (r.get("data") or {}).get("id") or "")
+    pin = call("POST", "/inbox/comments/%s/%s/pin" % (vid, cid), {"accountId": aid}) if cid else {"_error": "no id", "_body": json.dumps(r)[:200]}
+    seen[vid] = {"comment": cid, "pinned": "_error" not in pin}; new += 1
+    print("comment ok", vid, "pin", "ok" if "_error" not in pin else "FAIL %s %s" % (pin["_error"], pin["_body"][:160]))
+    json.dump(seen, open("state/tt-first-comment.json", "w"), indent=1)
+open("state/comments-status-tt.txt", "w").write("ok, %d posts seen, %d first comments total, %d new\n" % (len(rows), len(seen), new))
+print("tt: posts", len(rows), "new first comments", new)

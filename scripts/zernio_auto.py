@@ -154,7 +154,11 @@ def tt_cta(p, n):
                 return BASE_IMG + "tt-cta-p-%s.jpg" % key, "The whole practice on paper: %s. Printable PDF at manifestormind.com" % name
         mode = 2
     if mode == 2: return BASE_IMG + "tt-cta-shop.jpg", "Printable journals and kits: manifestormind.com"
-    return BASE_IMG + "tt-cta-open.jpg", "Free letter from your future self, ready to print: open.manifestormind.com"
+    return BASE_IMG + "tt-cta-letter.jpg", "Or type open.manifestormind.com into your browser."
+
+TT_LETTER = "Comment LETTER for a free printable letter from your future self."   # owner 12/18: keyword CTA on TikTok too (Zernio auto-replies publicly)
+def tt_desc(p, cta_line):
+    return (p["caption"].replace("Comment GUIDE", "Follow for more") + "\n\nFollow for one small shift a day. " + TT_LETTER + " " + cta_line)[:3900]
 
 def media_feed(p, ch):
     """IG/FB feed: a carousel with room for it ends with the 'Comment LETTER' slide when its caption carries the LETTER line."""
@@ -280,7 +284,7 @@ def schedule():
                 # Owner 12/17: TikTok gets hundreds of views but no link -> every post ends with a follow + typed-URL slide and caption line.
                 # state/tiktok-cta.txt = domain shown (manifestormind.com until open.manifestormind.com has HTTPS)
                 cta_img, cta_line = tt_cta(p, sum(1 for k in done if k.endswith("-tt")))
-                desc = (p["caption"].replace("Comment GUIDE", "Follow for more") + "\n\nFollow for one small shift a day. " + cta_line)[:3900]
+                desc = tt_desc(p, cta_line)
                 items = media(p)[:9] + [{"type": "image", "url": cta_img}]
                 res = call("POST", "/posts", {"content": title, "mediaItems": items,
                     "platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}],
@@ -291,6 +295,18 @@ def schedule():
                 if "_error" in res: print("tiktok fail", p["id"], res["_error"], res["_body"][:200]); tg(f"⚠️ TikTok {p['id']} sa nepodarilo naplánovať (skúsim pri ďalšom behu)."); continue
                 done[tid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done)
                 log.append(f"{at[11:16]} TikTok carousel")
+        if acc.get("tiktok") and reels:   # TikTok video test: 1 a day, 19:30 ET (records/data/decisions.csv 2026-12-18)
+            p = reels[0]; vid = p["id"] + "-ttv"
+            if vid not in done:
+                at, moved = when(day, "19:30", now, late); late += moved
+                desc = tt_desc(p, "Printable journals and kits: manifestormind.com")[:2100]
+                res = call("POST", "/posts", {"content": desc, "mediaItems": [{"type": "video", "url": p["media_url"]}],
+                    "platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}],
+                    "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
+                        "content_preview_confirmed": True, "express_consent_given": True},
+                    "scheduledFor": at, "timezone": TZ})
+                if "_error" in res: print("tiktok video fail", p["id"], res["_error"], res["_body"][:200])
+                else: done[vid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done); log.append(f"{at[11:16]} TikTok video")
         for j, p in enumerate(reels):
             sid = p["id"] + "-story"
             if sid in done or not acc.get("instagram"): continue
@@ -316,7 +332,7 @@ def ttnow(pid):
     if not (p and acc.get("tiktok")) or p.get("funnel"): print("not found / no tiktok / funnel post"); sys.exit(1)
     at = (now_et().replace(tzinfo=None) + datetime.timedelta(minutes=4)).strftime("%Y-%m-%dT%H:%M:00")
     cta_img, cta_line = tt_cta(p, sum(1 for k in done if k.endswith("-tt")))
-    desc = (p["caption"].replace("Comment GUIDE", "Follow for more") + "\n\nFollow for one small shift a day. " + cta_line)[:3900]
+    desc = tt_desc(p, cta_line)
     res = call("POST", "/posts", {"content": p["caption"].split("\n")[0][:88], "mediaItems": media(p)[:9] + [{"type": "image", "url": cta_img}],
         "platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}],
         "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "media_type": "photo", "photo_cover_index": 0,
