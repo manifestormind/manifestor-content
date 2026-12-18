@@ -1,11 +1,15 @@
-# YouTube digest (free, YouTube Data API): 18393 videos read, 2352 mention repos or tool keywords
+# YouTube digest (free, YouTube Data API): 18425 videos read, 2356 mention repos or tool keywords
 
 Format: date | channel | title | repos in description | URL. Link Scout: pick the most promising 3-5 per run for a transcript (1 credit each, within the credit cap); everything else is judged from title + repos for free.
 
+- 2026-12-18 | Cole Medin | What It Actually Takes to Succeed With AI in 2027 (Get Ready Now) | coleam00/Archon, dynamous-community/archon-software-factory, walidboulanouar/freefall | https://www.youtube.com/watch?v=y8nmX6CG4CM
+- 2026-12-18 | Jack Roberts | This Free GitHub Repo Fixes Claude's Average Ideas | mankidev/antialgorithm | https://www.youtube.com/watch?v=CX-8UwttDUc
 - 2026-12-17 | Beau Johnson | 5 Free GitHub Repos That Let Claude Code Design Like a Pro | dembrandt/dembrandt, dickwu/apple-design-skill, erkamyaman/unslop-anything, nextlevelbuilder/ui-ux-pro-max-skill | https://www.youtube.com/watch?v=xkMx46uf_jo
 - 2026-12-17 | Jack Roberts | Stop Making 'AI Slop' Websites: 3 Free Claude Plugins | meta/astryx, nutlope/hallmark | https://www.youtube.com/watch?v=wZ--Gz_VqK0
 - 2026-12-17 | AI LABS | This New Release Just Gave Claude Code Its Own Skydive | kendrekaran/freefall | https://www.youtube.com/watch?v=uGon_IFPOpc
 - 2026-12-17 | Beau Johnson | 5 Free GitHub Repos for Claude Code to Check Bills | dimastbk/python-calamine, duckdb/duckdb, duckdb/duckdb-python, jmcnamara/XlsxWriter | https://www.youtube.com/watch?v=oorubhUtT9I
+- 2026-12-17 | Build This Next | Claude Code Can Run on a Free Model at Home #shorts | - | https://www.youtube.com/watch?v=kzrW9wdYJxs
+- 2026-12-17 | Jack Roberts | I Tested Muse Video 2… It Feels Illegal | cth9191/cpp-motion-guide | https://www.youtube.com/watch?v=Xfs96qoGkII
 - 2026-12-17 | Cole Medin | If We Can Code "100x" Faster With AI, Why Don’t We Ship 100x Faster? | coleam00/Archon, coleam00/skills | https://www.youtube.com/watch?v=PZLC3WKuvK8
 - 2026-12-16 | Jay E | RoboNuggets | 10 GPT-Astra Projects You Need to See to Believe (with prompts) | gokayfem/glsl-studies | https://www.youtube.com/watch?v=r__vQFNsJz4
 - 2026-12-16 | RandomAI | GPT-6.3 Astra Is Way Better Than We Thought | earthtojake/2.5d | https://www.youtube.com/watch?v=TYImHX3V7Dk
@@ -398,7 +402,3 @@ Format: date | channel | title | repos in description | URL. Link Scout: pick th
 - 2026-09-30 | Cole Medin | The BEST Jev Use Cases for AI Coding (Absolute Game Changers) | browser-use/jev-ultrafast, shitianfang/jev-use | https://www.youtube.com/watch?v=qwnJJMNGwgY
 - 2026-09-30 | Jack Roberts | Claude Code + TinyFish = Unlimited FREE Scraping | - | https://www.youtube.com/watch?v=qqRo3vwAoPw
 - 2026-09-30 | 100x Engineers | 11 free Claude skills that run your LinkedIn | - | https://www.youtube.com/watch?v=digXr16EWrc
-- 2026-09-30 | Tech With Tim | These AI Skills Are Learnable | - | https://www.youtube.com/watch?v=Y7BNSNLlqmI
-- 2026-09-30 | AI LABS | How To Use Claude Code To Build Amazing Sites With Opus 5.5 | oso95/scroll-world | https://www.youtube.com/watch?v=DP7mgLUKN_U
-- 2026-09-30 | Duncan Rogoff | Learn Claude Code | Claude Code can run your social media (Blotato) | - | https://www.youtube.com/watch?v=6EHoElgVVSQ
-- 2026-09-29 | Tech With Tim | The AI Skills That Sit on Top of Coding | - | https://www.youtube.com/watch?v=EpHVYqaqw_o

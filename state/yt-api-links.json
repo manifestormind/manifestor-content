@@ -587,10 +587,12 @@
   "https://www.youtube.com/watch?v=Ri3iyi3qFlI",
   "https://www.youtube.com/watch?v=U6LbW2IFUQw",
   "https://www.youtube.com/watch?v=EgXOaH-ZqfU",
-  "https://www.youtube.com/watch?v=PZLC3WKuvK8"
+  "https://www.youtube.com/watch?v=PZLC3WKuvK8",
+  "https://www.youtube.com/watch?v=y8nmX6CG4CM"
  ],
  "dynamous-community/archon-software-factory": [
-  "https://www.youtube.com/watch?v=IsWEWB-Ownk"
+  "https://www.youtube.com/watch?v=IsWEWB-Ownk",
+  "https://www.youtube.com/watch?v=y8nmX6CG4CM"
  ],
  "cloudflare/security-audit-skill": [
   "https://www.youtube.com/watch?v=f1gAilgILeI",
@@ -4259,5 +4261,14 @@
  ],
  "nutlope/hallmark": [
   "https://www.youtube.com/watch?v=wZ--Gz_VqK0"
+ ],
+ "walidboulanouar/freefall": [
+  "https://www.youtube.com/watch?v=y8nmX6CG4CM"
+ ],
+ "mankidev/antialgorithm": [
+  "https://www.youtube.com/watch?v=CX-8UwttDUc"
+ ],
+ "cth9191/cpp-motion-guide": [
+  "https://www.youtube.com/watch?v=Xfs96qoGkII"
  ]
 }
