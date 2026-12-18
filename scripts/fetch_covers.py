@@ -1,5 +1,6 @@
 """One-off helper: saves each product's public cover image (og:image of its shop page) to media/covers/<key>.jpg for the TikTok product slides."""
-import re, urllib.request, io, sys
+import re, urllib.request, io, sys, os
+os.makedirs("media/covers", exist_ok=True)
 from PIL import Image
 B = "https://manifestormind.com/products/"
 P = {"enough": "enough-self-worth-workbook-people-pleasing-boundaries-worksheets-30-day-journal-pdf",
