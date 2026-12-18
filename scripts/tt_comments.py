@@ -56,5 +56,14 @@ for i, p in enumerate(rows):
     seen[vid] = {"comment": cid, "pinned": "_error" not in pin}; new += 1
     print("comment ok", vid, "pin", "ok" if "_error" not in pin else "FAIL %s %s" % (pin["_error"], pin["_body"][:160]))
     json.dump(seen, open("state/tt-first-comment.json", "w"), indent=1)
+# pin retry: TikTok needs a moment before a fresh comment can be pinned
+for vid, v in list(seen.items()):
+    if v.get("pinned") or not v.get("comment") or v.get("pin_tries", 0) >= 6: continue
+    c = call("GET", "/inbox/comments/" + vid, params={"accountId": aid})
+    ours = [x for x in (c.get("comments") or []) if str(x.get("id") or x.get("commentId")) == str(v["comment"])]
+    pin = call("POST", "/inbox/comments/%s/%s/pin" % (vid, v["comment"]), {"accountId": aid})
+    v["pin_tries"] = v.get("pin_tries", 0) + 1; v["pinned"] = "_error" not in pin; v["visible"] = bool(ours)
+    print("pin retry", vid, "visible" if ours else "not listed (%d comments)" % len(c.get("comments") or []), "ok" if v["pinned"] else "FAIL " + pin["_body"][:260])
+json.dump(seen, open("state/tt-first-comment.json", "w"), indent=1)
 open("state/comments-status-tt.txt", "w").write("ok, %d posts seen, %d first comments total, %d new\n" % (len(rows), len(seen), new))
 print("tt: posts", len(rows), "new first comments", new)
