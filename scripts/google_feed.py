@@ -17,6 +17,7 @@ for it in root.iter("item"):
     counts[label] = counts.get(label, 0) + 1
     excl = "Free_listings,Shopping_ads,Display_ads" if label == "digital" else ""
     rows.append((pid, "" if label == "digital" else label, excl))
+import os; os.makedirs("feeds", exist_ok=True)
 with open("feeds/google-supplemental.tsv", "w") as f:
     f.write("id\tshipping_label\texcluded_destination\n")
     for r in rows: f.write("\t".join(r) + "\n")
