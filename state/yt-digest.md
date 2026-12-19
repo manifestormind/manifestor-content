@@ -1,8 +1,12 @@
-# YouTube digest (free, YouTube Data API): 18425 videos read, 2356 mention repos or tool keywords
+# YouTube digest (free, YouTube Data API): 18455 videos read, 2360 mention repos or tool keywords
 
 Format: date | channel | title | repos in description | URL. Link Scout: pick the most promising 3-5 per run for a transcript (1 credit each, within the credit cap); everything else is judged from title + repos for free.
 
+- 2026-12-19 | Nate Herk | AI Automation | I asked n8n's founder if they panicked because of Claude Code | - | https://www.youtube.com/watch?v=p6BOTeBdMWQ
+- 2026-12-19 | 100x Engineers | Anthropic open-sourced their new programming language 🤯 | - | https://www.youtube.com/watch?v=LSwlXIDdi88
+- 2026-12-19 | AI LABS | Anthropic Just Revealed The Biggest Flaw In Your Claude Code Workflow | - | https://www.youtube.com/watch?v=A7DCx2ZTEWg
 - 2026-12-18 | Cole Medin | What It Actually Takes to Succeed With AI in 2027 (Get Ready Now) | coleam00/Archon, dynamous-community/archon-software-factory, walidboulanouar/freefall | https://www.youtube.com/watch?v=y8nmX6CG4CM
+- 2026-12-18 | Jack Roberts | Dear ChatGPT, I Replaced SkyDive… 100% Local | walidboulanouar/freefall | https://www.youtube.com/watch?v=iX0Aly05eNs
 - 2026-12-18 | Jack Roberts | This Free GitHub Repo Fixes Claude's Average Ideas | mankidev/antialgorithm | https://www.youtube.com/watch?v=CX-8UwttDUc
 - 2026-12-17 | Beau Johnson | 5 Free GitHub Repos That Let Claude Code Design Like a Pro | dembrandt/dembrandt, dickwu/apple-design-skill, erkamyaman/unslop-anything, nextlevelbuilder/ui-ux-pro-max-skill | https://www.youtube.com/watch?v=xkMx46uf_jo
 - 2026-12-17 | Jack Roberts | Stop Making 'AI Slop' Websites: 3 Free Claude Plugins | meta/astryx, nutlope/hallmark | https://www.youtube.com/watch?v=wZ--Gz_VqK0
@@ -398,7 +402,3 @@ Format: date | channel | title | repos in description | URL. Link Scout: pick th
 - 2026-10-01 | Jack Roberts | This ChatGPT Skill Replaced My YouTube Manager | Jakeschincariol/chatgpt-youtube-agent-skill | https://www.youtube.com/watch?v=cA20fxEp128
 - 2026-10-01 | Duncan Rogoff | Learn Claude Code | 5 new GitHub agent repos to install with Claude | - | https://www.youtube.com/watch?v=J0-ao388MYM
 - 2026-10-01 | Matt Penny | Applied AI | Stop Editing CapCut Manually! This AI Workflow Edits ENTIRE Videos For You | matt-j-penny/capcut-kit | https://www.youtube.com/watch?v=2EuH5O_K06M
-- 2026-09-30 | Jack Roberts | This ChatGPT Plugin Replaced My Video Editor | - | https://www.youtube.com/watch?v=sRfKYwapit4
-- 2026-09-30 | Cole Medin | The BEST Jev Use Cases for AI Coding (Absolute Game Changers) | browser-use/jev-ultrafast, shitianfang/jev-use | https://www.youtube.com/watch?v=qwnJJMNGwgY
-- 2026-09-30 | Jack Roberts | Claude Code + TinyFish = Unlimited FREE Scraping | - | https://www.youtube.com/watch?v=qqRo3vwAoPw
-- 2026-09-30 | 100x Engineers | 11 free Claude skills that run your LinkedIn | - | https://www.youtube.com/watch?v=digXr16EWrc
