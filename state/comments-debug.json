@@ -16,7 +16,6 @@
   "canLike",
   "canPin",
   "isLiked",
-  "isPinned",
-  "repliesHasMore"
+  "isPinned"
  ]
 }
