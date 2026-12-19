@@ -328,14 +328,16 @@ def schedule():
 def publish():   # backwards compatible name
     sweep(); schedule()
 
-def ttnow(pid):
-    """Owner asked for one TikTok post right now: publish plan post <pid> to TikTok in ~4 minutes (same CTA slide and caption as the schedule)."""
-    done = load("state/zernio-done.json", {}); tid = pid + "-tt"
+def ttnow(pid, hhmm=None):
+    """Owner asked for one TikTok post right now: publish plan post <pid> to TikTok in ~4 minutes (same CTA slide and caption as the schedule).
+    ttretry:<pid>@HH:MM = a TikTok post that FAILED (checked via zernio-status) goes again today at HH:MM ET under key <pid>-tt-r."""
+    done = load("state/zernio-done.json", {}); tid = pid + "-tt" + ("-r" if hhmm else "")
     if tid in done: print("already on TikTok:", tid); return
     acc = {x.get("platform"): (x.get("_id") or x.get("id")) for x in call("GET", "/accounts").get("accounts", [])}
     p = next((x for f in glob.glob("plan-zernio/%s-*.json" % pid[:10]) for x in load(f, {"posts": []})["posts"] if x["id"] == pid), None)
     if not (p and acc.get("tiktok")) or p.get("funnel"): print("not found / no tiktok / funnel post"); sys.exit(1)
     at = (now_et().replace(tzinfo=None) + datetime.timedelta(minutes=4)).strftime("%Y-%m-%dT%H:%M:00")
+    if hhmm: at = now_et().strftime("%Y-%m-%d") + "T" + hhmm + ":00"
     cta_img, cta_line = tt_cta(p, sum(1 for k in done if k.endswith("-tt")))
     desc = tt_desc(p, cta_line)
     res = call("POST", "/posts", {"content": p["caption"].split("\n")[0][:88], "mediaItems": media(p)[:9] + [{"type": "image", "url": cta_img}],
@@ -347,4 +349,5 @@ def ttnow(pid):
     done[tid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done); print("tiktok now:", tid, at, done[tid]["zernio"])
 
 if sys.argv[1].startswith("ttnow:"): ttnow(sys.argv[1].split(":", 1)[1])
+elif sys.argv[1].startswith("ttretry:"): ttnow(*sys.argv[1].split(":", 1)[1].split("@"))
 else: {"sweep": sweep, "schedule": schedule, "publish": publish}[sys.argv[1]]()
