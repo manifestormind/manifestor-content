@@ -34,5 +34,11 @@
   "pinned": true,
   "pin_tries": 2,
   "visible": true
+ },
+ "7720806099879742753": {
+  "comment": "7720700831548326689",
+  "pinned": true,
+  "pin_tries": 1,
+  "visible": false
  }
 }
