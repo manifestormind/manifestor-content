@@ -1,0 +1,43 @@
+{
+ "name": "v3-05-tender-nolm",
+ "mood": "emotional",
+ "file": "music/v2/v3-05-tender-nolm.mp3",
+ "score": 0.86,
+ "metrics": {
+  "hook_db": -11.9,
+  "build_db": 7.0,
+  "peak_pos": 0.0,
+  "noise_flatness": 0.158
+ },
+ "seed": 0,
+ "all": [
+  [
+   0.86,
+   {
+    "hook_db": -11.9,
+    "build_db": 7.0,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.158
+   }
+  ],
+  [
+   0.18,
+   {
+    "hook_db": -6.1,
+    "build_db": 4.0,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.039
+   }
+  ],
+  [
+   -0.67,
+   {
+    "hook_db": -5.4,
+    "build_db": 4.9,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.13
+   }
+  ]
+ ],
+ "status": "pending"
+}

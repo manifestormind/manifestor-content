@@ -1,0 +1,43 @@
+{
+ "name": "v3-11-midnight-nolm",
+ "mood": "emotional",
+ "file": "music/v2/v3-11-midnight-nolm.mp3",
+ "score": 4.37,
+ "metrics": {
+  "hook_db": -10.7,
+  "build_db": 10.8,
+  "peak_pos": 0.0,
+  "noise_flatness": 0.171
+ },
+ "seed": 1,
+ "all": [
+  [
+   4.37,
+   {
+    "hook_db": -10.7,
+    "build_db": 10.8,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.171
+   }
+  ],
+  [
+   -0.62,
+   {
+    "hook_db": -8.4,
+    "build_db": 6.1,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.187
+   }
+  ],
+  [
+   -2.03,
+   {
+    "hook_db": -3.9,
+    "build_db": 3.5,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.126
+   }
+  ]
+ ],
+ "status": "pending"
+}

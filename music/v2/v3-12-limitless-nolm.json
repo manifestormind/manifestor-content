@@ -1,0 +1,43 @@
+{
+ "name": "v3-12-limitless-nolm",
+ "mood": "inspiring",
+ "file": "music/v2/v3-12-limitless-nolm.mp3",
+ "score": 14.22,
+ "metrics": {
+  "hook_db": -15.1,
+  "build_db": 13.8,
+  "peak_pos": 0.55,
+  "noise_flatness": 0.031
+ },
+ "seed": 0,
+ "all": [
+  [
+   14.22,
+   {
+    "hook_db": -15.1,
+    "build_db": 13.8,
+    "peak_pos": 0.55,
+    "noise_flatness": 0.031
+   }
+  ],
+  [
+   4.3,
+   {
+    "hook_db": -3.8,
+    "build_db": 8.7,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.072
+   }
+  ],
+  [
+   -2.22,
+   {
+    "hook_db": -2.0,
+    "build_db": 2.2,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.073
+   }
+  ]
+ ],
+ "status": "pending"
+}
