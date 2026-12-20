@@ -188,14 +188,35 @@ def tt_video(items, key):
         time.sleep(20)
     return "https://raw.githubusercontent.com/manifestormind/manifestor-content/main/" + out
 
+# Owner 12/20: every TikTok post needs a strong, fitting sound (cinematic / emotional / piano / calm-uplifting; never comical, kids, EDM, rap).
+# Source: TikTok's own Commercial Music Library trending chart (state/tt-cml.json, refreshed daily by tt-music.yml) -> licensed for business use.
+import re as _re
+TT_OK = _re.compile(r"piano|string|cinematic|movie|film|ambient|emotional|wish|solitude|dream|hope|calm|heart|sky|light|time|myself|father|maybe|yours|acoustic|transparent|sunset|journey|rise|soul", _re.I)
+TT_BAD = _re.compile(r"comical|vacuum|kid|child|infant|techno|edm|hip ?hop|rap|reggae|karaoke|picnic|jogging|youtuber|christmas|merry|cafe|fashion|house|bass|ragtime|ukulele|distribution|heartbreak|shadow|thief|strange|explore|实验|怪しい|逃げ|强迫|禁止|不安|未知|waltz|dance|party|club|sucking|buzz", _re.I)
+def tt_track(key):
+    tracks = load("state/tt-cml.json", {}).get("tracks", [])
+    block = [l.strip().lower() for l in open("state/audio-block.txt")] if os.path.exists("state/audio-block.txt") else []
+    ok = [t for t in tracks if TT_OK.search(t.get("name", "")) and not TT_BAD.search(t.get("name", "") + " " + " ".join(t.get("genres", [])))
+          and not set(t.get("genres", [])) & {"HIP_HOP/RAP", "TRAP_RAP", "LATIN", "TROPICAL_HOUSE", "CHILDHOOD", "ELECTRONIC", "ROCK", "COUNTRY", "JAZZ"}
+          and t.get("name", "").lower() not in block]
+    if not ok: return None
+    used = load("state/tt-music-used.json", {})
+    t = sorted(ok, key=lambda t: (used.get(t["name"], ""), t.get("rank", 999)))[0]
+    used[t["name"]] = key; save("state/tt-music-used.json", used)
+    return t
+
 def tt_post_body(title, items, desc, key):
     if tt_photo_mode() == "photo":
         return {"content": title, "mediaItems": items, "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True,
             "media_type": "photo", "photo_cover_index": 0, "description": desc, "auto_add_music": True,
             "content_preview_confirmed": True, "express_consent_given": True}}
-    return {"content": desc[:2100], "mediaItems": [{"type": "video", "url": tt_video(items, key)}],
-        "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
-            "content_preview_confirmed": True, "express_consent_given": True}}
+    ts = {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
+          "content_preview_confirmed": True, "express_consent_given": True}
+    t = tt_track(key)
+    if t:
+        ts["musicSoundInfo"] = {"musicSoundId": (t.get("clip") or {}).get("id") or t["id"], "musicSoundVolume": 80}
+        print("tiktok sound:", t["name"], "-", t.get("artist", ""))
+    return {"content": desc[:2100], "mediaItems": [{"type": "video", "url": tt_video(items, key)}], "tiktokSettings": ts}
 
 def media_feed(p, ch):
     """IG/FB feed: a carousel with room for it ends with the 'Comment LETTER' slide when its caption carries the LETTER line."""
@@ -365,7 +386,7 @@ def publish():   # backwards compatible name
 def ttnow(pid, hhmm=None):
     """Owner asked for one TikTok post right now: publish plan post <pid> to TikTok in ~4 minutes (same CTA slide and caption as the schedule).
     ttretry:<pid>@HH:MM = a TikTok post that FAILED (checked via zernio-status) goes again today at HH:MM ET under key <pid>-tt-r."""
-    done = load("state/zernio-done.json", {}); tid = pid + "-tt" + (("-r" if tt_photo_mode() == "photo" else "-rv") if hhmm else "")
+    done = load("state/zernio-done.json", {}); tid = pid + "-tt" + (("-r" if tt_photo_mode() == "photo" else "-rm") if hhmm else "")
     if tid in done: print("already on TikTok:", tid); return
     acc = {x.get("platform"): (x.get("_id") or x.get("id")) for x in call("GET", "/accounts").get("accounts", [])}
     p = next((x for f in glob.glob("plan-zernio/%s-*.json" % pid[:10]) for x in load(f, {"posts": []})["posts"] if x["id"] == pid), None)
@@ -380,6 +401,11 @@ def ttnow(pid, hhmm=None):
     if "_error" in res: print("tiktok fail", res["_error"], res["_body"][:300]); sys.exit(1)
     done[tid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done); print("tiktok now:", tid, at, done[tid]["zernio"])
 
-if sys.argv[1].startswith("ttnow:"): ttnow(sys.argv[1].split(":", 1)[1])
+def ttdelete(ids):
+    for i in ids.split(","):
+        r = call("DELETE", "/posts/" + i); print("delete", i, "ok" if "_error" not in r else r)
+
+if sys.argv[1].startswith("ttdelete:"): ttdelete(sys.argv[1].split(":", 1)[1])
+elif sys.argv[1].startswith("ttnow:"): ttnow(sys.argv[1].split(":", 1)[1])
 elif sys.argv[1].startswith("ttretry:"): ttnow(*sys.argv[1].split(":", 1)[1].split("@"))
 else: {"sweep": sweep, "schedule": schedule, "publish": publish}[sys.argv[1]]()
