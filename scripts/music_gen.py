@@ -38,7 +38,7 @@ cands = []
 for k in range(seeds):
     t0 = time.time()
     params = GenerationParams(caption=p["caption"], lyrics=p["structure"], instrumental=True, duration=p.get("duration", 60),
-                              bpm=p.get("bpm"), keyscale=p.get("key", ""), inference_steps=50, guidance_scale=7.0, shift=3.0,
+                              bpm=p.get("bpm"), keyscale=p.get("key", ""), inference_steps=40, guidance_scale=7.0, shift=3.0,
                               thinking=llm is not None, use_cot_metas=False, use_cot_caption=False, use_cot_language=False,
                               seed=1000 * k + 7)
     r = generate_music(dit, llm, params, GenerationConfig(batch_size=1, audio_format="wav"), save_dir=f"/tmp/out/{name}-{k}")
