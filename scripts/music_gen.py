@@ -22,7 +22,7 @@ for p in todo:
     r = generate_music(dit, None, params, GenerationConfig(batch_size=1, audio_format="wav"), save_dir=out)
     if not r.success: print("FAIL", p["name"], r.error); continue
     src = r.audios[0]["path"]; dst = f"music/{p['name']}.mp3"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", "afade=t=in:d=0.5,loudnorm=I=-14:TP=-1.5:LRA=11", "-b:a", "192k", dst], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", "afade=t=in:d=0.5,areverse,afade=t=in:d=2.5,areverse,loudnorm=I=-14:TP=-1.5:LRA=11", "-b:a", "192k", dst], check=True)
     lib.append({"name": p["name"], "mood": p["mood"], "caption": p["caption"], "file": dst, "status": "pending", "seconds": round(time.time() - t0)})
     json.dump(lib, open("music/library.json", "w"), indent=1)
     print("OK", p["name"], round(time.time() - t0), "s")
