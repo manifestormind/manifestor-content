@@ -1,28 +1,55 @@
-"""Original instrumental music for MANIFESTOR MIND with ACE-Step 1.5 (MIT licence, commercial use allowed).
-Owner 12/20/2026 (approved): own instrumental tracks in the style/mood of top cinematic composers (Hans Zimmer-like epic, Einaudi-like piano,
-ambient), no vocals; batch approved weekly in Telegram. Runs on a CPU GitHub runner (DiT-only, turbo, 8 steps).
-Usage: python music_gen.py <out_dir> <n>  -> next prompts from music/prompts.json not yet in music/library.json."""
-import os, sys, json, time, subprocess
+"""MANIFESTOR MIND original instrumental music, v2 (owner 12/20/2026: v1 had no energy, no build, hiss -> must grade like top cinematic scores).
+ACE-Step 1.5 (MIT, commercial use allowed). Quality settings: SFT model, 50 diffusion steps, CFG 7, LM planner ("thinking") for structure,
+section tags that force a dynamic arc, 3 seeds per prompt -> automatic scoring (build in dB, dynamic range, noise floor) -> best one is mastered.
+Usage: python music_gen.py <prompt name> <seeds>   (one prompt per CI job; the workflow runs prompts in parallel)."""
+import os, sys, json, time, subprocess, glob
+import numpy as np, soundfile as sf
 ACE = os.environ.get("ACE_DIR", "ace"); sys.path.insert(0, ACE)
 from acestep.handler import AceStepHandler
 from acestep.inference import GenerationParams, GenerationConfig, generate_music
-out, n = sys.argv[1], int(sys.argv[2])
-os.makedirs(out, exist_ok=True)
-prompts = json.load(open("music/prompts.json"))
-lib = json.load(open("music/library.json")) if os.path.exists("music/library.json") else []
-have = {x["name"] for x in lib}
-todo = [p for p in prompts if p["name"] not in have][:n]
+name, seeds = sys.argv[1], int(sys.argv[2])
+p = next(x for x in json.load(open("music/prompts.json")) if x["name"] == name)
+CK = os.path.join(ACE, "checkpoints")
 dit = AceStepHandler()
-print(dit.initialize_service(project_root=ACE, config_path="acestep-v15-turbo", device="cpu"))
-for p in todo:
+print(dit.initialize_service(project_root=ACE, config_path="acestep-v15-sft", device="cpu"))
+llm = None
+try:
+    from acestep.llm_inference import LLMHandler
+    llm = LLMHandler(); print(llm.initialize(checkpoint_dir=CK, lm_model_path="acestep-5Hz-lm-1.7B", backend="pt", device="cpu"))
+except Exception as e:
+    print("LM off:", e); llm = None
+
+def score(path):
+    y, sr = sf.read(path, always_2d=True); y = y.mean(1)
+    sec = [y[i:i + sr] for i in range(0, len(y) - sr, sr)]
+    rms = np.array([20 * np.log10(np.sqrt(np.mean(s ** 2)) + 1e-9) for s in sec])
+    n = len(rms); start = rms[: max(2, n // 4)].mean(); peak = np.sort(rms)[-max(3, n // 6):].mean()
+    build = peak - start                                   # how much it grows (want 6-14 dB)
+    peak_pos = int(np.argmax(np.convolve(rms, np.ones(5) / 5, "same"))) / n   # climax late = good (0.55-0.9)
+    quiet = sec[int(np.argmin(rms))]
+    spec = np.abs(np.fft.rfft(quiet * np.hanning(len(quiet)))) + 1e-12
+    flat = float(np.exp(np.mean(np.log(spec))) / np.mean(spec))  # high = noise-like hiss in the quietest second
+    s = min(build, 14) - max(0, build - 18) + (3 if 0.5 <= peak_pos <= 0.92 else -3) - 20 * flat
+    return round(float(s), 2), {"build_db": round(float(build), 1), "peak_pos": round(peak_pos, 2), "noise_flatness": round(flat, 3)}
+
+cands = []
+for k in range(seeds):
     t0 = time.time()
-    params = GenerationParams(caption=p["caption"], lyrics="[Instrumental]", instrumental=True, duration=p.get("duration", 40),
-                              bpm=p.get("bpm"), inference_steps=8, thinking=False, use_cot_metas=False, use_cot_caption=False,
-                              use_cot_language=False, seed=p.get("seed", -1))
-    r = generate_music(dit, None, params, GenerationConfig(batch_size=1, audio_format="wav"), save_dir=out)
-    if not r.success: print("FAIL", p["name"], r.error); continue
-    src = r.audios[0]["path"]; dst = f"music/{p['name']}.mp3"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", "afade=t=in:d=0.5,areverse,afade=t=in:d=2.5,areverse,loudnorm=I=-14:TP=-1.5:LRA=11", "-b:a", "192k", dst], check=True)
-    lib.append({"name": p["name"], "mood": p["mood"], "caption": p["caption"], "file": dst, "status": "pending", "seconds": round(time.time() - t0)})
-    json.dump(lib, open("music/library.json", "w"), indent=1)
-    print("OK", p["name"], round(time.time() - t0), "s")
+    params = GenerationParams(caption=p["caption"], lyrics=p["structure"], instrumental=True, duration=p.get("duration", 60),
+                              bpm=p.get("bpm"), keyscale=p.get("key", ""), inference_steps=50, guidance_scale=7.0, shift=3.0,
+                              thinking=llm is not None, use_cot_metas=False, use_cot_caption=False, use_cot_language=False,
+                              seed=1000 * k + 7)
+    r = generate_music(dit, llm, params, GenerationConfig(batch_size=1, audio_format="wav"), save_dir=f"/tmp/out/{name}-{k}")
+    if not r.success: print("FAIL", k, r.error); continue
+    sc, m = score(r.audios[0]["path"]); cands.append((sc, m, r.audios[0]["path"], k))
+    print("cand", k, sc, m, round(time.time() - t0), "s")
+if not cands: sys.exit(1)
+cands.sort(reverse=True); sc, m, src, k = cands[0]
+os.makedirs("music/v2", exist_ok=True); dst = f"music/v2/{name}.mp3"
+# light mastering: remove rumble + hiss, gentle glue compression, fades, -14 LUFS (social standard)
+chain = ("highpass=f=32,afftdn=nf=-32:tn=1,lowpass=f=17500,acompressor=threshold=-18dB:ratio=2:attack=20:release=250:makeup=2,"
+         "afade=t=in:d=0.4,areverse,afade=t=in:d=3,areverse,loudnorm=I=-14:TP=-1.0:LRA=14")
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", chain, "-ar", "48000", "-b:a", "256k", dst], check=True)
+json.dump({"name": name, "mood": p["mood"], "file": dst, "score": sc, "metrics": m, "seed": k, "all": [[c[0], c[1]] for c in cands],
+           "status": "pending"}, open(f"music/v2/{name}.json", "w"), indent=1)
+print("BEST", name, sc, m)

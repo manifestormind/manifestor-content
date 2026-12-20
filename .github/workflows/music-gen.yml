@@ -2,13 +2,13 @@ name: music-gen
 on:
   workflow_dispatch:
     inputs:
-      n: {default: "2"}
-concurrency: music-gen
+      prompts: {default: '["v2-01-rise","v2-02-time","v2-03-becoming","v2-04-first-light","v2-05-the-shift","v2-06-quiet-power"]'}
+      seeds: {default: "3"}
 jobs:
-  run:
+  gen:
     runs-on: ubuntu-latest
-    timeout-minutes: 330
-    permissions: {contents: write}
+    timeout-minutes: 340
+    strategy: {fail-fast: false, matrix: {prompt: "${{ fromJSON(inputs.prompts) }}"}}
     steps:
       - uses: actions/checkout@v4
       - name: free disk
@@ -20,17 +20,27 @@ jobs:
           sudo apt-get install -y -qq ffmpeg >/dev/null
           git clone -q --depth 1 https://github.com/ace-step/ACE-Step-1.5.git ace
           pip install -q torch torchaudio torchvision --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "transformers>=4.51.0,<4.58.0" "diffusers>=0.37.0" scipy soundfile loguru einops "accelerate>=1.12.0" diskcache numba vector-quantize-pytorch torchcodec "torchao>=0.16.0,<0.17.0" toml modelscope pytorch-wavelets pywavelets huggingface_hub peft matplotlib typer-slim
+          pip install -q "transformers>=4.51.0,<4.58.0" "diffusers>=0.37.0" scipy soundfile loguru einops "accelerate>=1.12.0" diskcache numba vector-quantize-pytorch torchcodec "torchao>=0.16.0,<0.17.0" toml modelscope pytorch-wavelets pywavelets huggingface_hub peft matplotlib typer-slim numpy
       - name: cache models
         uses: actions/cache@v4
-        with: {path: ace/checkpoints, key: ace-step-v15-main-1}
+        with: {path: ace/checkpoints, key: ace-step-v15-main-sft-1}
       - name: download models
-        run: cd ace && (python -m acestep.model_downloader || true) && du -sh checkpoints/* || true
+        run: cd ace && (python -m acestep.model_downloader || true) && (python -m acestep.model_downloader --model acestep-v15-sft || true) && du -sh checkpoints/* || true
       - name: generate
-        env: {ACE_DIR: ace, ACESTEP_INIT_LLM: "false"}
-        run: python scripts/music_gen.py /tmp/out ${{ inputs.n }}
-      - name: commit
-        if: always()
-        run: |
+        env: {ACE_DIR: ace}
+        run: python scripts/music_gen.py ${{ matrix.prompt }} ${{ inputs.seeds }}
+      - uses: actions/upload-artifact@v4
+        with: {name: "${{ matrix.prompt }}", path: "music/v2/${{ matrix.prompt }}.*"}
+  commit:
+    needs: gen
+    if: always()
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: art}
+      - run: |
+          mkdir -p music/v2; find art -type f -exec cp {} music/v2/ \; ; ls music/v2
           git config user.name "manifestor-bot"; git config user.email "bot@users.noreply.github.com"
-          git add music; git diff --cached --quiet || { git commit -qm "music: new original tracks"; git pull -q --rebase -X theirs && git push -q; }
+          git add music; git diff --cached --quiet || { git commit -qm "music v2: graded tracks"; git pull -q --rebase -X theirs && git push -q; }
