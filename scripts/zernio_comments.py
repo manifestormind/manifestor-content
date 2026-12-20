@@ -44,13 +44,17 @@ for row in rows:
     for cm in (c.get("comments") or c.get("data") or []):
         cid = cm.get("id") or cm.get("commentId") or cm.get("_id"); text = (cm.get("text") or cm.get("message") or "").strip()
         author = cm.get("from") or cm.get("author") or {}
-        if plat == "instagram": dbg.setdefault("ig_recent", []).append([cid, (author.get("username") or author.get("name") or "") if isinstance(author, dict) else "", text[:160], seen.get(cid, "new")])
         if not cid or cid in seen: continue
         if (author.get("id") if isinstance(author, dict) else None) in ours or cm.get("isOwn") or cm.get("fromOwner"): seen[cid] = "own"; continue
         # 12/20/2026 owner: a real comment that only MENTIONS "letter" (e.g. a brand's comment on IG) must get a human reply, never silence.
         # Native automation is assumed only when the comment is basically just the keyword (max 3 words).
         short_kw = KW.search(text) and len(re.findall(r"[A-Za-z']+", text)) <= 3
         if short_kw and (row.get("platform") == "tiktok" or (letter_native and re.search(r"\bletters?\b", text, re.I))):
+            if plat == "instagram":   # owner 12/20: the DM is invisible to others; always answer publicly too, so nobody sees silence
+                x = call("POST", f"/inbox/comments/{pid}", {"accountId": aid, "commentId": cid,
+                    "message": "Just sent it to your DMs 🤍 If you don't see it, check your message requests."})
+                if "_error" in x: print("ig public reply fail", x["_error"]); continue
+                pub += 1
             seen[cid] = "native"; continue  # Zernio account-wide automation answers within seconds (TikTok public reply / Instagram DM)
         if short_kw and (pid in native or str(row.get('platformPostId') or '') in native):
             seen[cid] = "native"; continue  # instant native DM already handles this post
