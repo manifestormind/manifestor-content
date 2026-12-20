@@ -362,8 +362,9 @@ def schedule():
                 desc = tt_desc(p, "Printable journals and kits: manifestormind.com")[:2100]
                 res = call("POST", "/posts", {"content": desc, "mediaItems": [{"type": "video", "url": p["media_url"]}],
                     "platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}],
-                    "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
-                        "content_preview_confirmed": True, "express_consent_given": True},
+                    "tiktokSettings": dict({"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
+                        "content_preview_confirmed": True, "express_consent_given": True}, **({"musicSoundInfo": {"musicSoundId": (_t.get("clip") or {}).get("id") or _t["id"],
+                        "musicSoundVolume": 80, "videoOriginalSoundVolume": 0}} if (_t := tt_track(vid)) else {})),
                     "scheduledFor": at, "timezone": TZ})
                 if "_error" in res: print("tiktok video fail", p["id"], res["_error"], res["_body"][:200])
                 else: done[vid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done); log.append(f"{at[5:7]}/{at[8:10]} {at[11:16]} TikTok video")
