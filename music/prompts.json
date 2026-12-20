@@ -1,0 +1,10 @@
+[
+ {"name": "mm-01-first-light", "mood": "uplifting", "bpm": 72, "duration": 40, "caption": "cinematic emotional piano and soft strings in the style of Ludovico Einaudi, slow build, warm and hopeful, goosebumps, felt piano, gentle swell, no drums, instrumental"},
+ {"name": "mm-02-becoming", "mood": "epic", "bpm": 80, "duration": 40, "caption": "epic cinematic orchestral score in the style of Hans Zimmer, deep low strings ostinato, big brass swells, taiko hits at the climax, rising emotional crescendo, goosebumps, instrumental"},
+ {"name": "mm-03-quiet-certainty", "mood": "calm", "bpm": 64, "duration": 40, "caption": "minimal ambient piano in the style of Max Richter, calm and intimate, long reverb, soft pad, reflective, peaceful night, instrumental"},
+ {"name": "mm-04-interstellar-heart", "mood": "epic", "bpm": 70, "duration": 40, "caption": "cosmic cinematic organ and strings in the style of Hans Zimmer Interstellar, ticking pulse, slow majestic build, awe and wonder, instrumental"},
+ {"name": "mm-05-golden-hour", "mood": "uplifting", "bpm": 90, "duration": 40, "caption": "uplifting neo-classical piano and cello in the style of Olafur Arnalds, bright, optimistic, light pulse, modern cinematic, instrumental"},
+ {"name": "mm-06-inner-voice", "mood": "calm", "bpm": 60, "duration": 40, "caption": "ethereal ambient textures in the style of Brian Eno, slow evolving pad, distant piano notes, meditative, deep calm, instrumental"},
+ {"name": "mm-07-new-chapter", "mood": "inspiring", "bpm": 96, "duration": 40, "caption": "modern emotional cinematic trailer music, piano ostinato, soaring strings, subtle pulse, motivational, goosebumps, instrumental"},
+ {"name": "mm-08-the-shift", "mood": "epic", "bpm": 85, "duration": 40, "caption": "dark to light cinematic score in the style of Hans Zimmer Inception, deep braams, heroic strings, transformation, powerful climax, instrumental"}
+]

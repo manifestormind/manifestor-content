@@ -1,0 +1,36 @@
+name: music-gen
+on:
+  workflow_dispatch:
+    inputs:
+      n: {default: "2"}
+concurrency: music-gen
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+      - name: free disk
+        run: sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache/CodeQL; df -h / | tail -1
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: install ACE-Step (CPU)
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          git clone -q --depth 1 https://github.com/ace-step/ACE-Step-1.5.git ace
+          pip install -q torch torchaudio torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "transformers>=4.51.0,<4.58.0" "diffusers>=0.37.0" scipy soundfile loguru einops "accelerate>=1.12.0" diskcache numba vector-quantize-pytorch torchcodec "torchao>=0.16.0,<0.17.0" toml modelscope pytorch-wavelets pywavelets huggingface_hub peft matplotlib typer-slim
+      - name: cache models
+        uses: actions/cache@v4
+        with: {path: ace/checkpoints, key: ace-step-v15-main-1}
+      - name: download models
+        run: cd ace && (python -m acestep.model_downloader || true) && du -sh checkpoints/* || true
+      - name: generate
+        env: {ACE_DIR: ace, ACESTEP_INIT_LLM: "false"}
+        run: python scripts/music_gen.py /tmp/out ${{ inputs.n }}
+      - name: commit
+        if: always()
+        run: |
+          git config user.name "manifestor-bot"; git config user.email "bot@users.noreply.github.com"
+          git add music; git diff --cached --quiet || { git commit -qm "music: new original tracks"; git pull -q --rebase -X theirs && git push -q; }
