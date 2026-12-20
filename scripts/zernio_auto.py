@@ -4,7 +4,7 @@
 Times (owner 12/10: people are on phones in the evening): 07:30, 11:30, 14:00, 18:30, 20:30, 22:00 ET; Stories 09:30 and 21:15 ET.
 Tomorrow is scheduled only after the Kritik approved it (state/critic/<date>.ok) or after 20:00 ET as a fallback.
 Music: IG reels get a Meta-library track that FITS THE NICHE (uplifting/calm queries first, trending list only last, block-filtered; heavy/988 topics calm), no track repeat within 60 days, no artist twice within 14 days (state/used-audio.json)."""
-import os, sys, json, glob, random, datetime, urllib.request, urllib.parse, urllib.error
+import os, sys, json, glob, random, datetime, time, urllib.request, urllib.parse, urllib.error
 sys.path.insert(0, os.path.dirname(__file__))
 KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"; TZ = "America/New_York"
 SLOTS = ["07:30", "09:30", "11:30", "14:00", "16:00", "18:30", "20:30", "22:00"]  # 7th slot added 12/16 for SYSTEM v5 (up to 7 IG/day)
@@ -160,6 +160,43 @@ TT_LETTER = "Comment LETTER for a free printable letter from your future self." 
 def tt_desc(p, cta_line):
     return (p["caption"].replace("Comment GUIDE", "Follow for more") + "\n\nFollow for one small shift a day. " + TT_LETTER + " " + cta_line)[:3900]
 
+# 12/20/2026: Zernio reports TikTok is rejecting PUBLIC photo posts (TikTok-side issue). Until state/tt-photo-mode.txt says "photo",
+# every TikTok slideshow is rendered into a silent MP4 (3.5 s per slide, 1080x1920, cream padding) and posted as a video (videos publish fine).
+def tt_photo_mode():
+    try: return open("state/tt-photo-mode.txt").read().strip()
+    except Exception: return "video"
+
+def tt_video(items, key):
+    import subprocess, tempfile, urllib.request
+    os.makedirs("media/tt", exist_ok=True); out = f"media/tt/{key}.mp4"
+    if not os.path.exists(out):
+        tmp = tempfile.mkdtemp(); parts = []
+        for i, it in enumerate(items):
+            f = f"{tmp}/{i:02d}.jpg"; urllib.request.urlretrieve(it["url"], f)
+            seg = f"{tmp}/{i:02d}.mp4"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-t", "3.5", "-i", f, "-vf",
+                "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:color=0xF7F1E6,format=yuv420p,fps=30",
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", seg], check=True)
+            parts.append(seg)
+        lst = f"{tmp}/list.txt"; open(lst, "w").write("".join(f"file '{x}'\n" for x in parts))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", out], check=True)
+        subprocess.run(["git", "config", "user.name", "manifestor-bot"]); subprocess.run(["git", "config", "user.email", "bot@users.noreply.github.com"])
+        subprocess.run(["git", "add", out]); subprocess.run(["git", "commit", "-qm", "tiktok slideshow video " + key])
+        for _ in range(4):
+            if subprocess.run(["git", "pull", "-q", "--rebase", "-X", "theirs"]).returncode == 0 and subprocess.run(["git", "push", "-q"]).returncode == 0: break
+            subprocess.run(["git", "rebase", "--abort"]); time.sleep(7)
+        time.sleep(20)
+    return "https://raw.githubusercontent.com/manifestormind/manifestor-content/main/" + out
+
+def tt_post_body(title, items, desc, key):
+    if tt_photo_mode() == "photo":
+        return {"content": title, "mediaItems": items, "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True,
+            "media_type": "photo", "photo_cover_index": 0, "description": desc, "auto_add_music": True,
+            "content_preview_confirmed": True, "express_consent_given": True}}
+    return {"content": desc[:2100], "mediaItems": [{"type": "video", "url": tt_video(items, key)}],
+        "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
+            "content_preview_confirmed": True, "express_consent_given": True}}
+
 def media_feed(p, ch):
     """IG/FB feed: a carousel with room for it ends with the 'Comment LETTER' slide when its caption carries the LETTER line."""
     m = media(p)
@@ -291,12 +328,9 @@ def schedule():
                 cta_img, cta_line = tt_cta(p, sum(1 for k in done if k.endswith("-tt")))
                 desc = tt_desc(p, cta_line)
                 items = media(p)[:9] + [{"type": "image", "url": cta_img}]
-                res = call("POST", "/posts", {"content": title, "mediaItems": items,
-                    "platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}],
-                    "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "media_type": "photo",
-                        "photo_cover_index": 0, "description": desc, "auto_add_music": True,
-                        "content_preview_confirmed": True, "express_consent_given": True},
-                    "scheduledFor": at, "timezone": TZ})
+                body = tt_post_body(title, items, desc, tid)
+                body.update({"platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}], "scheduledFor": at, "timezone": TZ})
+                res = call("POST", "/posts", body)
                 if "_error" in res: print("tiktok fail", p["id"], res["_error"], res["_body"][:200]); tg(f"⚠️ TikTok {p['id']} sa nepodarilo naplánovať (skúsim pri ďalšom behu)."); continue
                 done[tid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done)
                 log.append(f"{at[5:7]}/{at[8:10]} {at[11:16]} TikTok {'slideshow' if p.get('type') == 'carousel' else 'citát'}")
@@ -331,7 +365,7 @@ def publish():   # backwards compatible name
 def ttnow(pid, hhmm=None):
     """Owner asked for one TikTok post right now: publish plan post <pid> to TikTok in ~4 minutes (same CTA slide and caption as the schedule).
     ttretry:<pid>@HH:MM = a TikTok post that FAILED (checked via zernio-status) goes again today at HH:MM ET under key <pid>-tt-r."""
-    done = load("state/zernio-done.json", {}); tid = pid + "-tt" + ("-r" if hhmm else "")
+    done = load("state/zernio-done.json", {}); tid = pid + "-tt" + (("-r" if tt_photo_mode() == "photo" else "-rv") if hhmm else "")
     if tid in done: print("already on TikTok:", tid); return
     acc = {x.get("platform"): (x.get("_id") or x.get("id")) for x in call("GET", "/accounts").get("accounts", [])}
     p = next((x for f in glob.glob("plan-zernio/%s-*.json" % pid[:10]) for x in load(f, {"posts": []})["posts"] if x["id"] == pid), None)
@@ -340,11 +374,9 @@ def ttnow(pid, hhmm=None):
     if hhmm: at = now_et().strftime("%Y-%m-%d") + "T" + hhmm + ":00"
     cta_img, cta_line = tt_cta(p, sum(1 for k in done if k.endswith("-tt")))
     desc = tt_desc(p, cta_line)
-    res = call("POST", "/posts", {"content": p["caption"].split("\n")[0][:88], "mediaItems": media(p)[:9] + [{"type": "image", "url": cta_img}],
-        "platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}],
-        "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "media_type": "photo", "photo_cover_index": 0,
-            "description": desc, "auto_add_music": True, "content_preview_confirmed": True, "express_consent_given": True},
-        "scheduledFor": at, "timezone": TZ})
+    body = tt_post_body(p["caption"].split("\n")[0][:88], media(p)[:9] + [{"type": "image", "url": cta_img}], desc, tid)
+    body.update({"platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}], "scheduledFor": at, "timezone": TZ})
+    res = call("POST", "/posts", body)
     if "_error" in res: print("tiktok fail", res["_error"], res["_body"][:300]); sys.exit(1)
     done[tid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done); print("tiktok now:", tid, at, done[tid]["zernio"])
 
