@@ -44,6 +44,7 @@ for row in rows:
     for cm in (c.get("comments") or c.get("data") or []):
         cid = cm.get("id") or cm.get("commentId") or cm.get("_id"); text = (cm.get("text") or cm.get("message") or "").strip()
         author = cm.get("from") or cm.get("author") or {}
+        if plat == "instagram": dbg.setdefault("ig_recent", []).append([cid, (author.get("username") or author.get("name") or "") if isinstance(author, dict) else "", text[:160], seen.get(cid, "new")])
         if not cid or cid in seen: continue
         if (author.get("id") if isinstance(author, dict) else None) in ours or cm.get("isOwn") or cm.get("fromOwner"): seen[cid] = "own"; continue
         # 12/20/2026 owner: a real comment that only MENTIONS "letter" (e.g. a brand's comment on IG) must get a human reply, never silence.
