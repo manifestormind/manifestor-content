@@ -1,0 +1,23 @@
+{
+ "name": "v2-04-first-light",
+ "mood": "emotional",
+ "file": "music/v2/v2-04-first-light.mp3",
+ "score": 16.64,
+ "metrics": {
+  "build_db": 16.2,
+  "peak_pos": 0.86,
+  "noise_flatness": 0.018
+ },
+ "seed": 0,
+ "all": [
+  [
+   16.64,
+   {
+    "build_db": 16.2,
+    "peak_pos": 0.86,
+    "noise_flatness": 0.018
+   }
+  ]
+ ],
+ "status": "pending"
+}

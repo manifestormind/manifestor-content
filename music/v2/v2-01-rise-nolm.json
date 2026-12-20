@@ -1,0 +1,23 @@
+{
+ "name": "v2-01-rise-nolm",
+ "mood": "epic",
+ "file": "music/v2/v2-01-rise-nolm.mp3",
+ "score": 13.77,
+ "metrics": {
+  "build_db": 13.7,
+  "peak_pos": 0.8,
+  "noise_flatness": 0.145
+ },
+ "seed": 0,
+ "all": [
+  [
+   13.77,
+   {
+    "build_db": 13.7,
+    "peak_pos": 0.8,
+    "noise_flatness": 0.145
+   }
+  ]
+ ],
+ "status": "pending"
+}

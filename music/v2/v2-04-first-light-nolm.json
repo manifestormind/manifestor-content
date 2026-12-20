@@ -1,0 +1,23 @@
+{
+ "name": "v2-04-first-light-nolm",
+ "mood": "emotional",
+ "file": "music/v2/v2-04-first-light-nolm.mp3",
+ "score": 15.04,
+ "metrics": {
+  "build_db": 12.9,
+  "peak_pos": 0.73,
+  "noise_flatness": 0.042
+ },
+ "seed": 0,
+ "all": [
+  [
+   15.04,
+   {
+    "build_db": 12.9,
+    "peak_pos": 0.73,
+    "noise_flatness": 0.042
+   }
+  ]
+ ],
+ "status": "pending"
+}
