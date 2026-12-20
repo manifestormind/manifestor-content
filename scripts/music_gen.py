@@ -37,7 +37,8 @@ def score(path):
     return round(float(s), 2), {"hook_db": round(float(early), 1), "build_db": round(float(build), 1), "peak_pos": round(peak_pos, 2), "noise_flatness": round(flat, 3)}
 
 cands = []
-for k in range(seeds):
+ks = [int(os.environ["FORCE_K"])] if os.environ.get("FORCE_K") else range(seeds)
+for k in ks:
     t0 = time.time()
     params = GenerationParams(caption=p["caption"], lyrics=p["structure"], instrumental=True, duration=p.get("duration", 60),
                               bpm=p.get("bpm"), keyscale=p.get("key", ""), inference_steps=40, guidance_scale=7.0, shift=3.0,
@@ -54,6 +55,15 @@ os.makedirs("music/v2", exist_ok=True); tag = "" if os.environ.get("USE_LM", "1"
 chain = ("highpass=f=32,afftdn=nf=-32:tn=1,lowpass=f=17500,acompressor=threshold=-18dB:ratio=2:attack=20:release=250:makeup=2,"
          "afade=t=in:d=0.4,areverse,afade=t=in:d=3,areverse,loudnorm=I=-14:TP=-1.0:LRA=14")
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", chain, "-ar", "48000", "-b:a", "256k", dst], check=True)
+if os.environ.get("KEEP_RAW") == "1":   # owner 12/20: background grain/noise -> keep raw + cleaner master variants for A/B
+    os.makedirs("music/raw", exist_ok=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-c:a", "flac", f"music/raw/{name}.flac"], check=True)
+    tail = "afade=t=in:d=0.05,areverse,afade=t=in:d=3,areverse,loudnorm=I=-14:TP=-1.0:LRA=14"
+    V = {"A-clean": "highpass=f=30,lowpass=f=16000,equalizer=f=9500:t=h:w=6000:g=-3,acompressor=threshold=-18dB:ratio=2:attack=25:release=300:makeup=2," + tail,
+         "B-smooth": "highpass=f=30,lowpass=f=13500,equalizer=f=7500:t=h:w=6000:g=-4,acompressor=threshold=-18dB:ratio=2:attack=25:release=300:makeup=2,aecho=0.8:0.6:60|120:0.18|0.10," + tail,
+         "C-denoise": "highpass=f=30,afftdn=nr=8:nf=-45:tn=0,lowpass=f=15000,equalizer=f=9000:t=h:w=6000:g=-2,acompressor=threshold=-18dB:ratio=2:attack=25:release=300:makeup=2," + tail}
+    for v, c in V.items():
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", c, "-ar", "48000", "-b:a", "320k", f"music/v2/{name}-{v}.mp3"], check=True)
 json.dump({"name": name, "mood": p["mood"], "file": dst, "score": sc, "metrics": m, "seed": k, "all": [[c[0], c[1]] for c in cands],
            "status": "pending"}, open(f"music/v2/{name}.json", "w"), indent=1)
 print("BEST", name, sc, m)
