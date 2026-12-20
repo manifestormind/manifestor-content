@@ -52,8 +52,8 @@ if not cands: sys.exit(1)
 cands.sort(reverse=True); sc, m, src, k = cands[0]
 os.makedirs("music/v2", exist_ok=True); tag = "" if os.environ.get("USE_LM", "1") == "1" else "-nolm"; name = name + tag; dst = f"music/v2/{name}.mp3"
 # light mastering: remove rumble + hiss, gentle glue compression, fades, -14 LUFS (social standard)
-chain = ("highpass=f=32,afftdn=nf=-32:tn=1,lowpass=f=17500,acompressor=threshold=-18dB:ratio=2:attack=20:release=250:makeup=2,"
-         "afade=t=in:d=0.4,areverse,afade=t=in:d=3,areverse,loudnorm=I=-14:TP=-1.0:LRA=14")
+chain = ("highpass=f=30,lowpass=f=16000,equalizer=f=9500:t=h:w=6000:g=-3,acompressor=threshold=-18dB:ratio=2:attack=25:release=300:makeup=2,"
+         "afade=t=in:d=0.05,areverse,afade=t=in:d=3,areverse,loudnorm=I=-14:TP=-1.0:LRA=14")  # standard master A-clean (12/20)
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", chain, "-ar", "48000", "-b:a", "256k", dst], check=True)
 if os.environ.get("KEEP_RAW") == "1":   # owner 12/20: background grain/noise -> keep raw + cleaner master variants for A/B
     os.makedirs("music/raw", exist_ok=True)
