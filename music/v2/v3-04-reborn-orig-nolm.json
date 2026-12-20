@@ -1,0 +1,52 @@
+{
+ "name": "v3-04-reborn-orig-nolm",
+ "mood": "epic",
+ "file": "music/v2/v3-04-reborn-orig-nolm.mp3",
+ "score": 3.1,
+ "metrics": {
+  "hook_db": -12.6,
+  "build_db": 8.2,
+  "peak_pos": 0.0,
+  "noise_flatness": 0.105
+ },
+ "seed": 0,
+ "all": [
+  [
+   3.1,
+   {
+    "hook_db": -12.6,
+    "build_db": 8.2,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.105
+   }
+  ],
+  [
+   3.08,
+   {
+    "hook_db": -6.5,
+    "build_db": 6.5,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.023
+   }
+  ],
+  [
+   1.36,
+   {
+    "hook_db": -10.2,
+    "build_db": 7.2,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.142
+   }
+  ],
+  [
+   -2.84,
+   {
+    "hook_db": -6.1,
+    "build_db": 4.8,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.233
+   }
+  ]
+ ],
+ "status": "pending"
+}
