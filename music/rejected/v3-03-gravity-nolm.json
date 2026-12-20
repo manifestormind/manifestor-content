@@ -2,28 +2,40 @@
  "name": "v3-03-gravity-nolm",
  "mood": "epic",
  "file": "music/v2/v3-03-gravity-nolm.mp3",
- "score": 2.06,
+ "score": 2.94,
  "metrics": {
-  "build_db": 7.7,
-  "peak_pos": 0.28,
-  "noise_flatness": 0.133
+  "hook_db": -32.2,
+  "build_db": 15.8,
+  "peak_pos": 0.48,
+  "noise_flatness": 0.003
  },
- "seed": 0,
+ "seed": 2,
  "all": [
   [
-   2.06,
+   2.94,
    {
-    "build_db": 7.7,
-    "peak_pos": 0.28,
-    "noise_flatness": 0.133
+    "hook_db": -32.2,
+    "build_db": 15.8,
+    "peak_pos": 0.48,
+    "noise_flatness": 0.003
    }
   ],
   [
-   -1.69,
+   -1.7,
    {
-    "build_db": 5.2,
+    "hook_db": -15.3,
+    "build_db": 5.5,
+    "peak_pos": 0.21,
+    "noise_flatness": 0.111
+   }
+  ],
+  [
+   -2.15,
+   {
+    "hook_db": -3.8,
+    "build_db": 2.7,
     "peak_pos": 0.0,
-    "noise_flatness": 0.193
+    "noise_flatness": 0.09
    }
   ]
  ],

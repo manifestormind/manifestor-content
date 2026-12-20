@@ -1,7 +1,7 @@
 {
- "name": "v3-12-limitless-nolm",
+ "name": "v3-12-limitless",
  "mood": "inspiring",
- "file": "music/v2/v3-12-limitless-nolm.mp3",
+ "file": "music/v3/v3-12-limitless.mp3",
  "score": 14.22,
  "metrics": {
   "hook_db": -15.1,
@@ -39,5 +39,6 @@
    }
   ]
  ],
- "status": "pending"
+ "status": "pending",
+ "climax_sec": 9.5
 }

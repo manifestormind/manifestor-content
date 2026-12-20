@@ -2,28 +2,40 @@
  "name": "v3-12-limitless-nolm",
  "mood": "inspiring",
  "file": "music/v2/v3-12-limitless-nolm.mp3",
- "score": 2.79,
+ "score": 14.22,
  "metrics": {
-  "build_db": 8.5,
-  "peak_pos": 0.0,
-  "noise_flatness": 0.135
+  "hook_db": -15.1,
+  "build_db": 13.8,
+  "peak_pos": 0.55,
+  "noise_flatness": 0.031
  },
  "seed": 0,
  "all": [
   [
-   2.79,
+   14.22,
    {
-    "build_db": 8.5,
-    "peak_pos": 0.0,
-    "noise_flatness": 0.135
+    "hook_db": -15.1,
+    "build_db": 13.8,
+    "peak_pos": 0.55,
+    "noise_flatness": 0.031
    }
   ],
   [
-   -0.56,
+   4.3,
    {
-    "build_db": 4.7,
+    "hook_db": -3.8,
+    "build_db": 8.7,
     "peak_pos": 0.0,
-    "noise_flatness": 0.113
+    "noise_flatness": 0.072
+   }
+  ],
+  [
+   -2.22,
+   {
+    "hook_db": -2.0,
+    "build_db": 2.2,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.073
    }
   ]
  ],
