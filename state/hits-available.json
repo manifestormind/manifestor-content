@@ -245,9 +245,75 @@
    "title": "Corinne Bailey Rae - Put Your Records On Voceux",
    "artist": "voceux.voceux",
    "type": "original_sound"
+  },
+  {
+   "id": "289986653293273",
+   "title": "Sunday Best - Surfaces",
+   "artist": "joejuneandmae",
+   "type": "original_sound"
+  },
+  {
+   "id": "154104853514462",
+   "title": "Edward Sharpe & The Magnetic Zeros - Home (Matthew",
+   "artist": "fuccsidd",
+   "type": "original_sound"
+  },
+  {
+   "id": "209174112030728",
+   "title": "vance joy - riptide (rammor remix)",
+   "artist": "rammor",
+   "type": "original_sound"
+  },
+  {
+   "id": "678187005325150",
+   "title": "Ho Hey - The Lumineers",
+   "artist": "cruzrojajuventud",
+   "type": "original_sound"
   }
  ],
  "money": [
+  {
+   "id": "556082942889002",
+   "title": "Michael Bublé - Feeling Good",
+   "artist": "beautifuldestinations",
+   "type": "original_sound"
+  },
+  {
+   "id": "552133525960578",
+   "title": "Feeling Good - Nina Simone x @aprilkae.nyc",
+   "artist": "aprilkae",
+   "type": "original_sound"
+  },
+  {
+   "id": "4224828844430768",
+   "title": "Good as hell- Lizzo",
+   "artist": "theemwalimurachel",
+   "type": "original_sound"
+  },
+  {
+   "id": "491869286050051",
+   "title": "Spandau Ballet - Gold Voceux",
+   "artist": "voceux.voceux",
+   "type": "original_sound"
+  },
+  {
+   "id": "642916667155384",
+   "title": "Hall Of Fame - The Script ft. will.i.am",
+   "artist": "musicaemreelss",
+   "type": "original_sound"
+  },
+  {
+   "id": "764966592795226",
+   "title": "Classic MKTO",
+   "artist": "jeunesse_de_montcherand",
+   "type": "original_sound"
+  },
+  {
+   "id": "398198963166567",
+   "title": "On Top Of The World • Imagine Dragons",
+   "artist": "firebreathers.arg",
+   "type": "original_sound"
+  },
   {
    "id": "1716259542338768",
    "title": "Walking On Sunshine - Katrina And The Waves",
@@ -257,9 +323,63 @@
  ],
  "motivation": [
   {
+   "id": "642916667155384",
+   "title": "Hall Of Fame - The Script ft. will.i.am",
+   "artist": "musicaemreelss",
+   "type": "original_sound"
+  },
+  {
+   "id": "307863038055357",
+   "title": "Run Boy Run (Instrumental) - Woodkid",
+   "artist": "fcgoaofficial",
+   "type": "original_sound"
+  },
+  {
    "id": "354553290259617",
    "title": "Unstoppable - Sia",
    "artist": "realmovieproducoes",
+   "type": "original_sound"
+  },
+  {
+   "id": "522136669776874",
+   "title": "Fight Song by Rachel Platten",
+   "artist": "_let.me.heal.you_",
+   "type": "original_sound"
+  },
+  {
+   "id": "28126782790293552",
+   "title": "Rise - Katy Perry",
+   "artist": "sophiadreamrain",
+   "type": "original_sound"
+  },
+  {
+   "id": "170987159329042",
+   "title": "Time - Hans Zimmer",
+   "artist": "rollofcinema",
+   "type": "original_sound"
+  },
+  {
+   "id": "271619868995493",
+   "title": "Cornfield Chase (Hans Zimmer)",
+   "artist": "rabanmusik",
+   "type": "original_sound"
+  },
+  {
+   "id": "247346638128556",
+   "title": "Aerosmith - Dream On",
+   "artist": "_alessandraliu",
+   "type": "original_sound"
+  },
+  {
+   "id": "333244196517818",
+   "title": "Eye of the Tiger x Survivor",
+   "artist": "joshuahhernandez_",
+   "type": "original_sound"
+  },
+  {
+   "id": "233712342788764",
+   "title": "Titanium • David Guetta",
+   "artist": "eliasneves_dpt",
    "type": "original_sound"
   }
  ],
@@ -271,17 +391,65 @@
    "type": "original_sound"
   },
   {
+   "id": "1716259542338768",
+   "title": "Walking On Sunshine - Katrina And The Waves",
+   "artist": "babygirlgia_777",
+   "type": "original_sound"
+  },
+  {
+   "id": "209174112030728",
+   "title": "vance joy - riptide (rammor remix)",
+   "artist": "rammor",
+   "type": "original_sound"
+  },
+  {
+   "id": "678187005325150",
+   "title": "Ho Hey - The Lumineers",
+   "artist": "cruzrojajuventud",
+   "type": "original_sound"
+  },
+  {
    "id": "398198963166567",
    "title": "On Top Of The World • Imagine Dragons",
    "artist": "firebreathers.arg",
+   "type": "original_sound"
+  },
+  {
+   "id": "522998233784099",
+   "title": "The Head And The Heart - Rivers And Roads",
+   "artist": "mkbilllboard",
    "type": "original_sound"
   }
  ],
  "calm": [
   {
+   "id": "1259309996209517",
+   "title": "Marconi Union - Weightless Pt1",
+   "artist": "marconiunion",
+   "type": "original_sound"
+  },
+  {
+   "id": "138419082610069",
+   "title": "Ludovico Einaudi - Experience",
+   "artist": "samyula",
+   "type": "original_sound"
+  },
+  {
    "id": "191254392883409",
    "title": "Clair de Lune - Claude Debussy",
    "artist": "beautifuldestinations",
+   "type": "original_sound"
+  },
+  {
+   "id": "236787565968783",
+   "title": "Erik Satie - Gymnopedie No.1",
+   "artist": "minds.in.the.water",
+   "type": "original_sound"
+  },
+  {
+   "id": "186989097656486",
+   "title": "Nuvole Bianche - Ludovico Einaudi",
+   "artist": "uncoverlb",
    "type": "original_sound"
   },
   {
@@ -294,6 +462,30 @@
    "id": "26286635827680937",
    "title": "Saturn - Sleeping At Last",
    "artist": "academbrella",
+   "type": "original_sound"
+  },
+  {
+   "id": "26914000371572049",
+   "title": "Lights Are On (Instrumental) - Edith Whiskers",
+   "artist": "tobyshome",
+   "type": "original_sound"
+  },
+  {
+   "id": "25857829527189634",
+   "title": "green to blue - Aurenth",
+   "artist": "odysseyml",
+   "type": "original_sound"
+  },
+  {
+   "id": "237549341986049",
+   "title": "øneheart x reidenshi - snowfall",
+   "artist": "music_producer_memes",
+   "type": "original_sound"
+  },
+  {
+   "id": "28556771570664143",
+   "title": "Layanari - take care of yourself",
+   "artist": "aliumeart",
    "type": "original_sound"
   }
  ]
