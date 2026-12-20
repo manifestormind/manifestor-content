@@ -1,0 +1,18 @@
+[
+ {
+  "name": "mm-01-first-light",
+  "mood": "uplifting",
+  "caption": "cinematic emotional piano and soft strings in the style of Ludovico Einaudi, slow build, warm and hopeful, goosebumps, felt piano, gentle swell, no drums, instrumental",
+  "file": "music/mm-01-first-light.mp3",
+  "status": "pending",
+  "seconds": 276
+ },
+ {
+  "name": "mm-02-becoming",
+  "mood": "epic",
+  "caption": "epic cinematic orchestral score in the style of Hans Zimmer, deep low strings ostinato, big brass swells, taiko hits at the climax, rising emotional crescendo, goosebumps, instrumental",
+  "file": "music/mm-02-becoming.mp3",
+  "status": "pending",
+  "seconds": 271
+ }
+]
