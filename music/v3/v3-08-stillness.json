@@ -1,0 +1,54 @@
+{
+ "name": "v3-08-stillness",
+ "mood": "calm",
+ "file": "music/v3/v3-08-stillness.mp3",
+ "score": 13.53,
+ "metrics": {
+  "hook_db": -14.9,
+  "build_db": 13.9,
+  "peak_pos": 0.86,
+  "noise_flatness": 0.068
+ },
+ "seed": 0,
+ "all": [
+  [
+   13.53,
+   {
+    "hook_db": -14.9,
+    "build_db": 13.9,
+    "peak_pos": 0.86,
+    "noise_flatness": 0.068
+   }
+  ],
+  [
+   6.54,
+   {
+    "hook_db": -24.0,
+    "build_db": 13.2,
+    "peak_pos": 0.52,
+    "noise_flatness": 0.085
+   }
+  ],
+  [
+   0.76,
+   {
+    "hook_db": -5.7,
+    "build_db": 4.2,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.02
+   }
+  ],
+  [
+   -6.88,
+   {
+    "hook_db": -45.9,
+    "build_db": 29.6,
+    "peak_pos": 0.76,
+    "noise_flatness": 0.212
+   }
+  ]
+ ],
+ "status": "pending",
+ "climax_sec": 15.5,
+ "master": "A-clean"
+}
