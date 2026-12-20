@@ -14,5 +14,53 @@
   "file": "music/mm-02-becoming.mp3",
   "status": "pending",
   "seconds": 271
+ },
+ {
+  "name": "mm-03-quiet-certainty",
+  "mood": "calm",
+  "caption": "minimal ambient piano in the style of Max Richter, calm and intimate, long reverb, soft pad, reflective, peaceful night, instrumental",
+  "file": "music/mm-03-quiet-certainty.mp3",
+  "status": "pending",
+  "seconds": 230
+ },
+ {
+  "name": "mm-04-interstellar-heart",
+  "mood": "epic",
+  "caption": "cosmic cinematic organ and strings in the style of Hans Zimmer Interstellar, ticking pulse, slow majestic build, awe and wonder, instrumental",
+  "file": "music/mm-04-interstellar-heart.mp3",
+  "status": "pending",
+  "seconds": 201
+ },
+ {
+  "name": "mm-05-golden-hour",
+  "mood": "uplifting",
+  "caption": "uplifting neo-classical piano and cello in the style of Olafur Arnalds, bright, optimistic, light pulse, modern cinematic, instrumental",
+  "file": "music/mm-05-golden-hour.mp3",
+  "status": "pending",
+  "seconds": 196
+ },
+ {
+  "name": "mm-06-inner-voice",
+  "mood": "calm",
+  "caption": "ethereal ambient textures in the style of Brian Eno, slow evolving pad, distant piano notes, meditative, deep calm, instrumental",
+  "file": "music/mm-06-inner-voice.mp3",
+  "status": "pending",
+  "seconds": 206
+ },
+ {
+  "name": "mm-07-new-chapter",
+  "mood": "inspiring",
+  "caption": "modern emotional cinematic trailer music, piano ostinato, soaring strings, subtle pulse, motivational, goosebumps, instrumental",
+  "file": "music/mm-07-new-chapter.mp3",
+  "status": "pending",
+  "seconds": 205
+ },
+ {
+  "name": "mm-08-the-shift",
+  "mood": "epic",
+  "caption": "dark to light cinematic score in the style of Hans Zimmer Inception, deep braams, heroic strings, transformation, powerful climax, instrumental",
+  "file": "music/mm-08-the-shift.mp3",
+  "status": "pending",
+  "seconds": 197
  }
 ]
