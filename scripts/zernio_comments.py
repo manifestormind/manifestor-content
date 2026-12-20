@@ -46,11 +46,14 @@ for row in rows:
         author = cm.get("from") or cm.get("author") or {}
         if not cid or cid in seen: continue
         if (author.get("id") if isinstance(author, dict) else None) in ours or cm.get("isOwn") or cm.get("fromOwner"): seen[cid] = "own"; continue
-        if KW.search(text) and (row.get("platform") == "tiktok" or (letter_native and re.search(r"\bletters?\b", text, re.I))):
+        # 12/20/2026 owner: a real comment that only MENTIONS "letter" (e.g. a brand's comment on IG) must get a human reply, never silence.
+        # Native automation is assumed only when the comment is basically just the keyword (max 3 words).
+        short_kw = KW.search(text) and len(re.findall(r"[A-Za-z']+", text)) <= 3
+        if short_kw and (row.get("platform") == "tiktok" or (letter_native and re.search(r"\bletters?\b", text, re.I))):
             seen[cid] = "native"; continue  # Zernio account-wide automation answers within seconds (TikTok public reply / Instagram DM)
-        if KW.search(text) and (pid in native or str(row.get('platformPostId') or '') in native):
+        if short_kw and (pid in native or str(row.get('platformPostId') or '') in native):
             seen[cid] = "native"; continue  # instant native DM already handles this post
-        if KW.search(text):
+        if short_kw:
             if re.search(r"\bletter\b", text, re.I):
                 m = ("Hi! This is an automatic reply to your comment. Here's your free printable letter from your future self: " + LETTER +
                      "\n\nWrite it tonight, seal it, open it when you need it. 🤍 – MANIFESTOR MIND")
