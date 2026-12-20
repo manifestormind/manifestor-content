@@ -49,8 +49,8 @@
  },
  "7721387175916457249": {
   "comment": "7721309588037436199",
-  "pinned": false,
-  "pin_tries": 1,
-  "visible": false
+  "pinned": true,
+  "pin_tries": 2,
+  "visible": true
  }
 }
