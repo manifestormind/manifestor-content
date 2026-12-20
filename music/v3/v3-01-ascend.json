@@ -27,7 +27,8 @@
    }
   ]
  ],
- "status": "pending",
+ "status": "approved",
  "climax_sec": 13.0,
- "duration": 30.0
+ "duration": 30.0,
+ "approved": "2026-12-20 owner"
 }
