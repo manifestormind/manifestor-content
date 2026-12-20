@@ -1,7 +1,7 @@
 {
- "name": "v3-01-ascend-nolm",
+ "name": "v3-01-ascend",
  "mood": "epic",
- "file": "music/v2/v3-01-ascend-nolm.mp3",
+ "file": "music/v3/v3-01-ascend.mp3",
  "score": 16.58,
  "metrics": {
   "build_db": 17.6,
@@ -27,5 +27,7 @@
    }
   ]
  ],
- "status": "pending"
+ "status": "pending",
+ "climax_sec": 13.0,
+ "duration": 30.0
 }

@@ -5,6 +5,7 @@ on:
       prompts: {default: '["v2-01-rise","v2-02-time","v2-03-becoming","v2-04-first-light","v2-05-the-shift","v2-06-quiet-power"]'}
       seeds: {default: "2"}
       lm: {default: '["0"]'}
+      seed_offset: {default: "0"}
 jobs:
   gen:
     runs-on: ubuntu-latest
@@ -28,7 +29,7 @@ jobs:
       - name: download models
         run: cd ace && (python -m acestep.model_downloader || true) && (python -m acestep.model_downloader --model acestep-v15-sft || true) && (python -m acestep.model_downloader --model acestep-5Hz-lm-0.6B || true) && du -sh checkpoints/* || true
       - name: generate
-        env: {ACE_DIR: ace, USE_LM: "${{ matrix.lm }}", ACESTEP_GENERATION_TIMEOUT: "9000"}
+        env: {ACE_DIR: ace, USE_LM: "${{ matrix.lm }}", ACESTEP_GENERATION_TIMEOUT: "9000", SEED_OFFSET: "${{ inputs.seed_offset }}"}
         run: (while true; do free -m | sed -n 2p; sleep 30; done) & python scripts/music_gen.py ${{ matrix.prompt }} ${{ inputs.seeds }}
       - uses: actions/upload-artifact@v4
         with: {name: "${{ matrix.prompt }}-lm${{ matrix.lm }}", path: "music/v2/*"}

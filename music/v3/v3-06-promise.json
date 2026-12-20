@@ -1,7 +1,7 @@
 {
- "name": "v3-06-promise-nolm",
+ "name": "v3-06-promise",
  "mood": "emotional",
- "file": "music/v2/v3-06-promise-nolm.mp3",
+ "file": "music/v3/v3-06-promise.mp3",
  "score": 16.64,
  "metrics": {
   "build_db": 16.4,
@@ -27,5 +27,7 @@
    }
   ]
  ],
- "status": "pending"
+ "status": "pending",
+ "climax_sec": 6.5,
+ "duration": 30.0
 }
