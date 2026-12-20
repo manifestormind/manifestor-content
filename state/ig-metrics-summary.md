@@ -1,4 +1,4 @@
-# Instagram metrics 2026-12-19 (119 posts, last 120 days)
+# Instagram metrics 2026-12-20 (128 posts, last 120 days)
 
 score = views + 10*(saves+shares) + 3*comments
 
@@ -16,37 +16,42 @@ score = views + 10*(saves+shares) + 3*comments
 - 2026-12-11 | 0 views | 
 - 2026-12-10 | 0 views | 
 
-## Last 14 days (2026-12-03 to 2026-12-17, posts at least 2 days old)
-- video: 41 posts, median 4 views, saves+shares 0, best 105 | You said yes. You meant no. Then you spent the evening resenting it.
-- image: 27 posts, median 3 views, saves+shares 0, best 6 | Not after the inbox is empty. Not after the house is clean. The first hour of today can ju
-- carousel: 9 posts, median 5 views, saves+shares 0, best 11 | Stop waiting for proof. Here are 7 small signs you already changed.
+## Last 14 days (2026-12-04 to 2026-12-18, posts at least 2 days old)
+- video: 45 posts, median 4 views, saves+shares 2, best 105 | You said yes. You meant no. Then you spent the evening resenting it.
+- image: 28 posts, median 3 views, saves+shares 0, best 6 | A clear no is a kind no.
+- carousel: 13 posts, median 5 views, saves+shares 0, best 13 | Stop waiting for proof. Here are 7 small signs you already changed.
 
 ## By music track (avg score)
 - Pearl of Wisdom - Lyle Workman: 105 (1 reels)
-- Jack Johnson - Better Together - podarroz_weimaraner: 19 (1 reels)
-- Clair de Lune - Claude Debussy - beautifuldestinations: 19 (1 reels)
-- Cornfield Chase (Hans Zimmer) - rabanmusik: 12 (1 reels)
+- Jack Johnson - Better Together - podarroz_weimaraner: 50 (1 reels)
+- Cornfield Chase (Hans Zimmer) - rabanmusik: 21 (1 reels)
+- Clair de Lune - Claude Debussy - beautifuldestinations: 21 (1 reels)
+- Saturn - Sleeping At Last - academbrella: 20 (1 reels)
 - I'm Happy - Sleeping Lion: 11 (1 reels)
 - Good Times Together - PiNKSHGRFNGR: 11 (1 reels)
 - Lights - Coldfront: 10 (1 reels)
+- Marconi Union - Weightless Pt1 - marconiunion: 9 (1 reels)
 - Trust (Instrumental) - Mike Floss: 9 (1 reels)
 - Dif - Mike Block (Producer): 8 (1 reels)
-- Marconi Union - Weightless Pt1 - marconiunion: 7 (1 reels)
+- Ludovico Einaudi - Experience - samyula: 7 (1 reels)
 - Brilliant - Giulio Cercato: 7 (1 reels)
 - Farolito (Little Star) - Gloria Estefan: 7 (1 reels)
-- Ludovico Einaudi - Experience - samyula: 5 (1 reels)
 - Warm Memories - Vestevent: 5 (1 reels)
 - VOGUE (feat. Tame Impala & FKA Twigs) - Don Toliver: 4 (1 reels)
 - Enya - Only time - natalie.vedeneeva: 3 (1 reels)
+- Bon Iver - Holocene - vincentvolajuvisualartist: 2 (1 reels)
 
-## Outliers (2026-11-17 to 2026-12-17): views >= 3x median of the same type
+## Outliers (2026-11-18 to 2026-12-18): views >= 3x median of the same type
 Use: turn every outlier topic into a SERIES (same moment/feeling, new angle) – Producer + Director.
-- video: median 4 views over 41 posts
-  - 26.2x | 2026-12-13 | 105 views, reach 100 | You said yes. You meant no. Then you spent the evening resenting it. | Pearl of Wisdom - Lyle Workman
-  - 9.0x | 2026-12-06 | 36 views, reach 25 | Most of us wait for big proof before we believe we're changing. Try co | 
-- carousel: median 5 views over 9 posts
-- image: median 3 views over 27 posts
+- video: median 4.5 views over 46 posts
+  - 23.3x | 2026-12-13 | 105 views, reach 100 | You said yes. You meant no. Then you spent the evening resenting it. | Pearl of Wisdom - Lyle Workman
+  - 8.0x | 2026-12-06 | 36 views, reach 25 | Most of us wait for big proof before we believe we're changing. Try co | 
+  - 6.7x | 2026-12-18 | 30 views, reach 22 | Say it once. Then live it. | Jack Johnson - Better Together - podarroz_weimaraner
+  - 4.7x | 2026-12-18 | 21 views, reach 18 | Stop rehearsing the worst case. You've practiced it enough. | Clair de Lune - Claude Debussy - beautifuldestinations
+  - 4.0x | 2026-12-18 | 18 views, reach 11 | Drop the old story tonight. You know the one: it starts with "I always | Cornfield Chase (Hans Zimmer) - rabanmusik
+- carousel: median 5 views over 13 posts
+- image: median 3 views over 28 posts
 
 ## Sends per reach (same window)
-- all posts: 0 shares, 0 saves on 312 accounts reached = 0.0 shares and 0.0 saves per 1,000 reached
-  - 0 shares: no post gave people a reason to send it (aim: 'this is me / this is you' lines)
+- all posts: 2 shares, 0 saves on 388 accounts reached = 5.2 shares and 0.0 saves per 1,000 reached
+  - 91/1k | 2026-12-18 | Say it once. Then live it.
