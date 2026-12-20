@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       prompts: {default: '["v2-01-rise","v2-02-time","v2-03-becoming","v2-04-first-light","v2-05-the-shift","v2-06-quiet-power"]'}
-      seeds: {default: "3"}
-      lm: {default: '["0","1"]'}
+      seeds: {default: "2"}
+      lm: {default: '["0"]'}
 jobs:
   gen:
     runs-on: ubuntu-latest
