@@ -1,1 +1,21 @@
-{}
+{
+ "comment_keys": [
+  "id",
+  "message",
+  "createdTime",
+  "from",
+  "likeCount",
+  "replyCount",
+  "platform",
+  "url",
+  "replies",
+  "isHidden",
+  "canReply",
+  "canDelete",
+  "canHide",
+  "canLike",
+  "canPin",
+  "isLiked",
+  "isPinned"
+ ]
+}
