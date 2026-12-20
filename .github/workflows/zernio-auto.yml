@@ -12,6 +12,8 @@ jobs:
     permissions: {contents: write}
     steps:
       - uses: actions/checkout@v4
+      - name: ffmpeg (TikTok slideshow videos)
+        run: command -v ffmpeg || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
       - name: run
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
