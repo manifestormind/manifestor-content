@@ -1,0 +1,55 @@
+{
+ "name": "v3-11-midnight",
+ "mood": "emotional",
+ "file": "music/v3/v3-11-midnight.mp3",
+ "score": 10.15,
+ "metrics": {
+  "hook_db": -19.0,
+  "build_db": 22.9,
+  "peak_pos": 0.52,
+  "noise_flatness": 0.0
+ },
+ "seed": 0,
+ "all": [
+  [
+   10.15,
+   {
+    "hook_db": -19.0,
+    "build_db": 22.9,
+    "peak_pos": 0.52,
+    "noise_flatness": 0.0
+   }
+  ],
+  [
+   1.5,
+   {
+    "hook_db": -6.6,
+    "build_db": 6.5,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.1
+   }
+  ],
+  [
+   -0.57,
+   {
+    "hook_db": -14.7,
+    "build_db": 7.4,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.147
+   }
+  ],
+  [
+   -2.13,
+   {
+    "hook_db": -7.7,
+    "build_db": 4.2,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.165
+   }
+  ]
+ ],
+ "status": "pending",
+ "climax_sec": 14.5,
+ "note": "accepted after hook penalty removed (cut handles hook)",
+ "master": "A-clean"
+}

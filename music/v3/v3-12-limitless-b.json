@@ -1,0 +1,55 @@
+{
+ "name": "v3-12-limitless-b",
+ "mood": "inspiring",
+ "file": "music/v3/v3-12-limitless-b.mp3",
+ "score": 11.77,
+ "metrics": {
+  "hook_db": -13.5,
+  "build_db": 10.7,
+  "peak_pos": 0.62,
+  "noise_flatness": 0.097
+ },
+ "seed": 1,
+ "all": [
+  [
+   11.77,
+   {
+    "hook_db": -13.5,
+    "build_db": 10.7,
+    "peak_pos": 0.62,
+    "noise_flatness": 0.097
+   }
+  ],
+  [
+   2.89,
+   {
+    "hook_db": -10.1,
+    "build_db": 9.6,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.183
+   }
+  ],
+  [
+   2.34,
+   {
+    "hook_db": -17.0,
+    "build_db": 10.5,
+    "peak_pos": 0.48,
+    "noise_flatness": 0.159
+   }
+  ],
+  [
+   -0.38,
+   {
+    "hook_db": -4.8,
+    "build_db": 6.7,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.203
+   }
+  ]
+ ],
+ "status": "pending",
+ "climax_sec": 10.0,
+ "note": "accepted after hook penalty removed (cut handles hook)",
+ "master": "A-clean"
+}
