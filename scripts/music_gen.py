@@ -13,10 +13,12 @@ CK = os.path.join(ACE, "checkpoints")
 dit = AceStepHandler()
 print(dit.initialize_service(project_root=ACE, config_path="acestep-v15-sft", device="cpu"))
 llm = None
-try:
+if os.environ.get("USE_LM", "1") == "1":
+  try:
+    import torch
     from acestep.llm_inference import LLMHandler
-    llm = LLMHandler(); print(llm.initialize(checkpoint_dir=CK, lm_model_path="acestep-5Hz-lm-0.6B", backend="pt", device="cpu"))
-except Exception as e:
+    llm = LLMHandler(); print(llm.initialize(checkpoint_dir=CK, lm_model_path="acestep-5Hz-lm-0.6B", backend="pt", device="cpu", dtype=torch.bfloat16))
+  except Exception as e:
     print("LM off:", e); llm = None
 
 def score(path):
@@ -45,7 +47,7 @@ for k in range(seeds):
     print("cand", k, sc, m, round(time.time() - t0), "s")
 if not cands: sys.exit(1)
 cands.sort(reverse=True); sc, m, src, k = cands[0]
-os.makedirs("music/v2", exist_ok=True); dst = f"music/v2/{name}.mp3"
+os.makedirs("music/v2", exist_ok=True); tag = "" if os.environ.get("USE_LM", "1") == "1" else "-nolm"; name = name + tag; dst = f"music/v2/{name}.mp3"
 # light mastering: remove rumble + hiss, gentle glue compression, fades, -14 LUFS (social standard)
 chain = ("highpass=f=32,afftdn=nf=-32:tn=1,lowpass=f=17500,acompressor=threshold=-18dB:ratio=2:attack=20:release=250:makeup=2,"
          "afade=t=in:d=0.4,areverse,afade=t=in:d=3,areverse,loudnorm=I=-14:TP=-1.0:LRA=14")

@@ -4,11 +4,12 @@ on:
     inputs:
       prompts: {default: '["v2-01-rise","v2-02-time","v2-03-becoming","v2-04-first-light","v2-05-the-shift","v2-06-quiet-power"]'}
       seeds: {default: "3"}
+      lm: {default: '["0","1"]'}
 jobs:
   gen:
     runs-on: ubuntu-latest
     timeout-minutes: 340
-    strategy: {fail-fast: false, matrix: {prompt: "${{ fromJSON(inputs.prompts) }}"}}
+    strategy: {fail-fast: false, matrix: {prompt: "${{ fromJSON(inputs.prompts) }}", lm: "${{ fromJSON(inputs.lm) }}"}}
     steps:
       - uses: actions/checkout@v4
       - name: free disk
@@ -27,10 +28,10 @@ jobs:
       - name: download models
         run: cd ace && (python -m acestep.model_downloader || true) && (python -m acestep.model_downloader --model acestep-v15-sft || true) && (python -m acestep.model_downloader --model acestep-5Hz-lm-0.6B || true) && du -sh checkpoints/* || true
       - name: generate
-        env: {ACE_DIR: ace}
-        run: python scripts/music_gen.py ${{ matrix.prompt }} ${{ inputs.seeds }}
+        env: {ACE_DIR: ace, USE_LM: "${{ matrix.lm }}"}
+        run: (while true; do free -m | sed -n 2p; sleep 30; done) & python scripts/music_gen.py ${{ matrix.prompt }} ${{ inputs.seeds }}
       - uses: actions/upload-artifact@v4
-        with: {name: "${{ matrix.prompt }}", path: "music/v2/${{ matrix.prompt }}.*"}
+        with: {name: "${{ matrix.prompt }}-lm${{ matrix.lm }}", path: "music/v2/*"}
   commit:
     needs: gen
     if: always()
