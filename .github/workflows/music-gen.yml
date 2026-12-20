@@ -23,9 +23,9 @@ jobs:
           pip install -q "transformers>=4.51.0,<4.58.0" "diffusers>=0.37.0" scipy soundfile loguru einops "accelerate>=1.12.0" diskcache numba vector-quantize-pytorch torchcodec "torchao>=0.16.0,<0.17.0" toml modelscope pytorch-wavelets pywavelets huggingface_hub peft matplotlib typer-slim numpy
       - name: cache models
         uses: actions/cache@v4
-        with: {path: ace/checkpoints, key: ace-step-v15-main-sft-1}
+        with: {path: ace/checkpoints, key: ace-step-v15-main-sft-lm06-1}
       - name: download models
-        run: cd ace && (python -m acestep.model_downloader || true) && (python -m acestep.model_downloader --model acestep-v15-sft || true) && du -sh checkpoints/* || true
+        run: cd ace && (python -m acestep.model_downloader || true) && (python -m acestep.model_downloader --model acestep-v15-sft || true) && (python -m acestep.model_downloader --model acestep-5Hz-lm-0.6B || true) && du -sh checkpoints/* || true
       - name: generate
         env: {ACE_DIR: ace}
         run: python scripts/music_gen.py ${{ matrix.prompt }} ${{ inputs.seeds }}

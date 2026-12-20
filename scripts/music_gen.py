@@ -15,7 +15,7 @@ print(dit.initialize_service(project_root=ACE, config_path="acestep-v15-sft", de
 llm = None
 try:
     from acestep.llm_inference import LLMHandler
-    llm = LLMHandler(); print(llm.initialize(checkpoint_dir=CK, lm_model_path="acestep-5Hz-lm-1.7B", backend="pt", device="cpu"))
+    llm = LLMHandler(); print(llm.initialize(checkpoint_dir=CK, lm_model_path="acestep-5Hz-lm-0.6B", backend="pt", device="cpu"))
 except Exception as e:
     print("LM off:", e); llm = None
 
