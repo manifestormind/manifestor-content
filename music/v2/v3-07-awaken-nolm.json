@@ -1,0 +1,31 @@
+{
+ "name": "v3-07-awaken-nolm",
+ "mood": "inspiring",
+ "file": "music/v2/v3-07-awaken-nolm.mp3",
+ "score": 3.18,
+ "metrics": {
+  "build_db": 7.3,
+  "peak_pos": 0.0,
+  "noise_flatness": 0.058
+ },
+ "seed": 0,
+ "all": [
+  [
+   3.18,
+   {
+    "build_db": 7.3,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.058
+   }
+  ],
+  [
+   0.7,
+   {
+    "build_db": 4.6,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.047
+   }
+  ]
+ ],
+ "status": "pending"
+}

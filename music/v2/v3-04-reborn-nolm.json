@@ -1,0 +1,31 @@
+{
+ "name": "v3-04-reborn-nolm",
+ "mood": "epic",
+ "file": "music/v2/v3-04-reborn-nolm.mp3",
+ "score": 11.52,
+ "metrics": {
+  "build_db": 9.0,
+  "peak_pos": 0.76,
+  "noise_flatness": 0.026
+ },
+ "seed": 1,
+ "all": [
+  [
+   11.52,
+   {
+    "build_db": 9.0,
+    "peak_pos": 0.76,
+    "noise_flatness": 0.026
+   }
+  ],
+  [
+   0.42,
+   {
+    "build_db": 7.5,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.203
+   }
+  ]
+ ],
+ "status": "pending"
+}

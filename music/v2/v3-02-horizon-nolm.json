@@ -1,0 +1,31 @@
+{
+ "name": "v3-02-horizon-nolm",
+ "mood": "uplifting",
+ "file": "music/v2/v3-02-horizon-nolm.mp3",
+ "score": 1.93,
+ "metrics": {
+  "build_db": 7.0,
+  "peak_pos": 0.0,
+  "noise_flatness": 0.105
+ },
+ "seed": 1,
+ "all": [
+  [
+   1.93,
+   {
+    "build_db": 7.0,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.105
+   }
+  ],
+  [
+   -0.84,
+   {
+    "build_db": 4.6,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.121
+   }
+  ]
+ ],
+ "status": "pending"
+}

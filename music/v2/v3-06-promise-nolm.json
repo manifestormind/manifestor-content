@@ -1,0 +1,31 @@
+{
+ "name": "v3-06-promise-nolm",
+ "mood": "emotional",
+ "file": "music/v2/v3-06-promise-nolm.mp3",
+ "score": 16.64,
+ "metrics": {
+  "build_db": 16.4,
+  "peak_pos": 0.52,
+  "noise_flatness": 0.018
+ },
+ "seed": 1,
+ "all": [
+  [
+   16.64,
+   {
+    "build_db": 16.4,
+    "peak_pos": 0.52,
+    "noise_flatness": 0.018
+   }
+  ],
+  [
+   13.56,
+   {
+    "build_db": 18.1,
+    "peak_pos": 0.76,
+    "noise_flatness": 0.166
+   }
+  ]
+ ],
+ "status": "pending"
+}

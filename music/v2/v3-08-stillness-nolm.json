@@ -1,0 +1,31 @@
+{
+ "name": "v3-08-stillness-nolm",
+ "mood": "calm",
+ "file": "music/v2/v3-08-stillness-nolm.mp3",
+ "score": 10.7,
+ "metrics": {
+  "build_db": 15.7,
+  "peak_pos": 0.97,
+  "noise_flatness": 0.015
+ },
+ "seed": 1,
+ "all": [
+  [
+   10.7,
+   {
+    "build_db": 15.7,
+    "peak_pos": 0.97,
+    "noise_flatness": 0.015
+   }
+  ],
+  [
+   3.69,
+   {
+    "build_db": 8.3,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.079
+   }
+  ]
+ ],
+ "status": "pending"
+}

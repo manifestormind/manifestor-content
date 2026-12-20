@@ -1,0 +1,31 @@
+{
+ "name": "v3-01-ascend-nolm",
+ "mood": "epic",
+ "file": "music/v2/v3-01-ascend-nolm.mp3",
+ "score": 16.58,
+ "metrics": {
+  "build_db": 17.6,
+  "peak_pos": 0.62,
+  "noise_flatness": 0.021
+ },
+ "seed": 1,
+ "all": [
+  [
+   16.58,
+   {
+    "build_db": 17.6,
+    "peak_pos": 0.62,
+    "noise_flatness": 0.021
+   }
+  ],
+  [
+   1.5,
+   {
+    "build_db": 11.4,
+    "peak_pos": 0.45,
+    "noise_flatness": 0.343
+   }
+  ]
+ ],
+ "status": "pending"
+}

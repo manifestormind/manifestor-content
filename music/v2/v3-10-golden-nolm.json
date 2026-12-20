@@ -1,0 +1,31 @@
+{
+ "name": "v3-10-golden-nolm",
+ "mood": "uplifting",
+ "file": "music/v2/v3-10-golden-nolm.mp3",
+ "score": 8.81,
+ "metrics": {
+  "build_db": 13.0,
+  "peak_pos": 0.41,
+  "noise_flatness": 0.057
+ },
+ "seed": 1,
+ "all": [
+  [
+   8.81,
+   {
+    "build_db": 13.0,
+    "peak_pos": 0.41,
+    "noise_flatness": 0.057
+   }
+  ],
+  [
+   5.84,
+   {
+    "build_db": 10.8,
+    "peak_pos": 0.41,
+    "noise_flatness": 0.098
+   }
+  ]
+ ],
+ "status": "pending"
+}

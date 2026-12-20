@@ -1,0 +1,31 @@
+{
+ "name": "v3-03-gravity-nolm",
+ "mood": "epic",
+ "file": "music/v2/v3-03-gravity-nolm.mp3",
+ "score": 2.06,
+ "metrics": {
+  "build_db": 7.7,
+  "peak_pos": 0.28,
+  "noise_flatness": 0.133
+ },
+ "seed": 0,
+ "all": [
+  [
+   2.06,
+   {
+    "build_db": 7.7,
+    "peak_pos": 0.28,
+    "noise_flatness": 0.133
+   }
+  ],
+  [
+   -1.69,
+   {
+    "build_db": 5.2,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.193
+   }
+  ]
+ ],
+ "status": "pending"
+}
