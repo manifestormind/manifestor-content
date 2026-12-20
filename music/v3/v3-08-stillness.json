@@ -48,7 +48,8 @@
    }
   ]
  ],
- "status": "pending",
+ "status": "approved",
  "climax_sec": 15.5,
- "master": "A-clean"
+ "master": "A-clean",
+ "decided": "2026-12-21 owner"
 }
