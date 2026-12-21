@@ -41,7 +41,7 @@ ig = next((a for a in accs if a.get("platform") == "instagram"), None)
 if ig:
     iaid = ig.get("_id"); ipr = ig.get("profileId"); ipr = ipr if isinstance(ipr, str) else (ipr or {}).get("_id")
     INAME = "IG LETTER -> free letter DM (instant)"
-    LURL = "https://open.manifestormind.com/?utm_source=instagram&utm_medium=dm&utm_campaign=letter_comment"
+    LURL = "https://open.manifestormind.com/?utm_source=instagram&utm_medium=dm&utm_campaign=letter_comment#sample"
     il = call("GET", "/comment-automations", params={"profileId": ipr})
     ia = il.get("automations") or il.get("data") or (il if isinstance(il, list) else [])
     have = [a for a in ia if a.get("platform") == "instagram" and a.get("name") == INAME]
@@ -52,7 +52,15 @@ if ig:
             "buttons": [{"type": "url", "title": "Get the free letter", "url": LURL}], "linkTracking": False,
             "commentReply": "Sent it to your DMs, {{first_name}} 🤍", "commentReplyVariations": ["Just sent it to your DMs 🤍", "It's in your DMs, {{first_name}} 🤍", "Check your DMs 🤍"], "isActive": True})
         ok = "_error" not in r; print("ig automation created" if ok else "ig automation FAIL %s %s" % (r["_error"], r["_body"][:220]))
-    else: print("ig automation ok" if ok else "ig automation list error")
+    elif have:
+        # Director 12/21/2026: the free form sits low on the sales page -> DM button must jump straight to it (#sample)
+        cur = [b.get("url") for a in have for b in (a.get("buttons") or [])]
+        if LURL not in cur:
+            hid = have[0].get("_id") or have[0].get("id")
+            r = call("PATCH", f"/comment-automations/{hid}", {"buttons": [{"type": "url", "title": "Get the free letter", "url": LURL}]})
+            print("ig automation link updated" if "_error" not in r else "ig automation link update FAIL %s %s" % (r["_error"], r["_body"][:200]))
+        else: print("ig automation ok")
+    else: print("ig automation list error")
     json.dump({"instagram": ok}, open("state/letter-native.json", "w"))
 # ---- 2) first comment + pin ----
 FIRST = ["Want the free printable letter from your future self? Comment LETTER and we'll reply with it 🤍",

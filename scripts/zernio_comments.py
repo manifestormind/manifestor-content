@@ -8,7 +8,7 @@ KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"
 GUIDE = "https://manifestormind.github.io/manifestor-content/free/?utm_source=instagram&utm_medium=dm&utm_campaign=leadmagnet_7day"
 # Director 12/14/2026: only the explicit CTA words, so ordinary comments ("I'm manifesting this") get a human reply, not a DM
 KW = re.compile(r"\b(guide|journal|letter)\b", re.I)
-LETTER = "https://open.manifestormind.com/?utm_source=instagram&utm_medium=dm&utm_campaign=letter_comment"
+LETTER = "https://open.manifestormind.com/?utm_source=instagram&utm_medium=dm&utm_campaign=letter_comment#sample"
 def call(method, path, body=None, params=None):
     u = BASE + path + ("?" + urllib.parse.urlencode(params) if params else "")
     r = urllib.request.Request(u, method=method, data=json.dumps(body).encode() if body else None,
