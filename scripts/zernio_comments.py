@@ -26,6 +26,11 @@ pr = next((a.get("profileId") for a in accs if a.get("profileId")), None)
 profile = pr.get("_id") if isinstance(pr, dict) else pr
 native = load("state/guide-native.json", {}); letter_native = load("state/letter-native.json", {}).get("instagram")
 seen = load("state/comments-seen.json", {}); queue = load("state/comments-queue.json", [])
+# Operator 12/21/2026: our own pinned TikTok CTA comments (tt_comments.py) came back as "new" comments; skip them by id and exact text
+own_ids = {str(v.get("comment")) for v in load("state/tt-first-comment.json", {}).values() if isinstance(v, dict) and v.get("comment")}
+OWN_TEXT = {"Want the free printable letter from your future self? Comment LETTER and we'll reply with it 🤍",
+            "Free printable letter from your future self 🤍 Comment LETTER and we'll reply with where to get it.",
+            "Comment LETTER for the free printable letter from your future self 🤍"}
 r = call("GET", "/inbox/comments", params={"profileId": profile, "limit": 50})
 if "_error" in r:
     print("comments list error", r["_error"], r["_body"]); open("state/comments-status.txt", "w").write(f"error {r['_error']}: {r['_body'][:200]}\n"); raise SystemExit
@@ -45,7 +50,8 @@ for row in rows:
         cid = cm.get("id") or cm.get("commentId") or cm.get("_id"); text = (cm.get("text") or cm.get("message") or "").strip()
         author = cm.get("from") or cm.get("author") or {}
         if not cid or cid in seen: continue
-        if (author.get("id") if isinstance(author, dict) else None) in ours or cm.get("isOwn") or cm.get("fromOwner"): seen[cid] = "own"; continue
+        if (author.get("id") if isinstance(author, dict) else None) in ours or cm.get("isOwn") or cm.get("fromOwner") \
+                or str(cid) in own_ids or text in OWN_TEXT: seen[cid] = "own"; continue
         # 12/20/2026 owner: a real comment that only MENTIONS "letter" (e.g. a brand's comment on IG) must get a human reply, never silence.
         # Native automation is assumed only when the comment is basically just the keyword (max 3 words).
         short_kw = KW.search(text) and len(re.findall(r"[A-Za-z']+", text)) <= 3
