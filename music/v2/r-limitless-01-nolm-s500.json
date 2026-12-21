@@ -1,0 +1,43 @@
+{
+ "name": "r-limitless-01-nolm-s500",
+ "mood": "inspiring",
+ "file": "music/v2/r-limitless-01-nolm-s500.mp3",
+ "score": 15.01,
+ "metrics": {
+  "hook_db": -13.2,
+  "build_db": 12.4,
+  "peak_pos": 0.72,
+  "noise_flatness": 0.021
+ },
+ "seed": 1,
+ "all": [
+  [
+   15.01,
+   {
+    "hook_db": -13.2,
+    "build_db": 12.4,
+    "peak_pos": 0.72,
+    "noise_flatness": 0.021
+   }
+  ],
+  [
+   3.36,
+   {
+    "hook_db": -10.3,
+    "build_db": 9.1,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.135
+   }
+  ],
+  [
+   -0.68,
+   {
+    "hook_db": -10.9,
+    "build_db": 4.3,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.097
+   }
+  ]
+ ],
+ "status": "pending"
+}

@@ -1,0 +1,43 @@
+{
+ "name": "r-stillness-01-nolm-s500",
+ "mood": "calm",
+ "file": "music/v2/r-stillness-01-nolm-s500.mp3",
+ "score": 15.8,
+ "metrics": {
+  "hook_db": -16.3,
+  "build_db": 12.8,
+  "peak_pos": 0.72,
+  "noise_flatness": 0.0
+ },
+ "seed": 2,
+ "all": [
+  [
+   15.8,
+   {
+    "hook_db": -16.3,
+    "build_db": 12.8,
+    "peak_pos": 0.72,
+    "noise_flatness": 0.0
+   }
+  ],
+  [
+   7.79,
+   {
+    "hook_db": -13.3,
+    "build_db": 10.8,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.0
+   }
+  ],
+  [
+   -1.53,
+   {
+    "hook_db": -7.7,
+    "build_db": 4.0,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.129
+   }
+  ]
+ ],
+ "status": "pending"
+}

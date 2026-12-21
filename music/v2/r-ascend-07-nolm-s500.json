@@ -1,0 +1,43 @@
+{
+ "name": "r-ascend-07-nolm-s500",
+ "mood": "epic",
+ "file": "music/v2/r-ascend-07-nolm-s500.mp3",
+ "score": 15.66,
+ "metrics": {
+  "hook_db": -25.3,
+  "build_db": 18.7,
+  "peak_pos": 0.59,
+  "noise_flatness": 0.034
+ },
+ "seed": 0,
+ "all": [
+  [
+   15.66,
+   {
+    "hook_db": -25.3,
+    "build_db": 18.7,
+    "peak_pos": 0.59,
+    "noise_flatness": 0.034
+   }
+  ],
+  [
+   9.94,
+   {
+    "hook_db": -18.5,
+    "build_db": 13.0,
+    "peak_pos": 0.41,
+    "noise_flatness": 0.001
+   }
+  ],
+  [
+   7.55,
+   {
+    "hook_db": -16.5,
+    "build_db": 13.7,
+    "peak_pos": 0.45,
+    "noise_flatness": 0.158
+   }
+  ]
+ ],
+ "status": "pending"
+}
