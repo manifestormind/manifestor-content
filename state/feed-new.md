@@ -1,27 +1,34 @@
-# Watchlist feed (2026-12-20 16:59 UTC)
+# Watchlist feed (2026-12-21 16:53 UTC)
 
 ## NEW items (not processed yet)
-- [YouTube] Profi reklama cez AI za 2,70€! 🔥 (ChatGPT + Muse VIDEO 2) | https://www.youtube.com/watch?v=uCwPJ0K4Xnc | 2026-12-20 | source: https://youtube.com/@zaujalo-ma
-- [YouTube] I Tested 7 Github Repos the FBI Wishes It Could Ban | https://www.youtube.com/watch?v=xrNpxpGz_os | 2026-12-20 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] Anthropic's Engineers Don't Build AI Agents (Here's What They Build Instead) | https://www.youtube.com/watch?v=28E5K1O9byQ | 2026-12-19 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
-- [YouTube] Seedance 2.6 Just Dropped and It's MIND-BLOWING | https://www.youtube.com/watch?v=GjS984Ys39U | 2026-12-20 | source: https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A
-- [YouTube] People Are Using Claude Widgets For Wild Things Now | https://www.youtube.com/watch?v=SPuPYJ-NQDI | 2026-12-20 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
-- [YouTube] 8, 16 or 24 GB of RAM? The Free AI Model for Each #shorts | https://www.youtube.com/shorts/UcjJUCGWROY | 2026-12-19 | source: https://www.youtube.com/channel/UCNopx-2tlNE1f9ovoIHub4g
-- [YouTube] Two 20-year-olds are building robots to replant forests | https://www.youtube.com/watch?v=Z3VhrZJ2M3Q | 2026-12-20 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] Everything new in Claude this month | https://www.youtube.com/watch?v=KM40iaIkzPY | 2026-12-19 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] CLAT Paper by AI - Explained with Solutions for Government | https://www.youtube.com/shorts/CULA7n6VL5Y | 2026-12-20 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
-- [YouTube] How to improve pattern-finding and cognition skills in the AI era? | https://www.youtube.com/shorts/g85X0L8Wzzc | 2026-12-20 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
-- [YouTube] Turn Health Reports into 3D Explainer for Patients | https://www.youtube.com/shorts/jyoXzivC0Xk | 2026-12-20 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
-- [YouTube] OpenAI Is SO Back | https://www.youtube.com/shorts/tHN9PTdXl9Y | 2026-12-19 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] Why I Skipped the 19 GB Muse Glimmer 1.5 Download on My Mac | https://www.youtube.com/shorts/aLHaPfwzbHQ | 2026-12-20 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] How a Typo Found NASA’s Parachutes in Context Mode | https://www.youtube.com/shorts/s7b3uZQtcOk | 2026-12-20 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Can My Old Roborock E4 Pick Up One Toy? TidyBot Simulation | https://www.youtube.com/shorts/Jwx0qfl75mw | 2026-12-19 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Why This AI Robot Couldn’t Stay Still | https://www.youtube.com/shorts/AJ8yT8-odLI | 2026-12-19 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] 20 Insane Things People Built With GPT Astra This Month | https://www.youtube.com/watch?v=IV13LzDqxzM | 2026-12-19 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Kling 4.5 Just Changed Animation FOREVER (Full Workflow) | https://www.youtube.com/watch?v=GsHo_hkB6qI | 2026-12-19 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] Claude Can Now Make Anime Like a Pro | https://www.youtube.com/shorts/q12UQCkd5nM | 2026-12-19 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] Dokáže dnes AI skutečně dělat YouTube videa za VÁS? (Muse Video 2) | https://www.youtube.com/watch?v=sIfTzjJNG8c | 2026-12-19 | source: https://youtube.com/@cr8automations
-- [YouTube] The Best Way to Actually Learn APIs | https://www.youtube.com/shorts/qRih-iamYvU | 2026-12-20 | source: https://youtube.com/@techwithtim
+- [YouTube] AI novinky týždňa: 6 vecí, ktoré treba vedieť | https://www.youtube.com/shorts/0HaL9YG5RnM | 2026-12-20 | source: https://youtube.com/@kamilaujesky
+- [YouTube] AI ovláda celý tvoj počítač hlasom | https://www.youtube.com/shorts/M0H903JaxIM | 2026-12-20 | source: https://youtube.com/@kamilaujesky
+- [YouTube] AI video, ktoré zmení celý videopriemysel | https://www.youtube.com/watch?v=xzztel4TVI0 | 2026-12-20 | source: https://youtube.com/@kamilaujesky
+- [YouTube] AI uhádla PIN z videa. Je ten tvoj v bezpečí? | https://www.youtube.com/shorts/Ye3famYD0oc | 2026-12-20 | source: https://youtube.com/@kamilaujesky
+- [YouTube] This Voice Agent Can Have Natural Conversations (See Why) | https://www.youtube.com/shorts/yHx0w2YPVzQ | 2026-12-21 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] Games As Benchmarks: Astra, Fable, and Deepseek PLAY RUNESCAPE | https://www.youtube.com/watch?v=FNYRLqo2o64 | 2026-12-21 | source: https://www.youtube.com/@indydevdan
+- [YouTube] How I'd Learn Claude Code (If I Could Start Over) | https://www.youtube.com/watch?v=f3REhXOigG4 | 2026-12-20 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] 16 Teams Using Google DeepMind AI to Save the Planet 🌍 | https://www.youtube.com/shorts/U2ta1RbQcHI | 2026-12-21 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
+- [YouTube] GPT-6.3 Astra + Muse Video 2 Is the New AI Video King | https://www.youtube.com/watch?v=sp5tVtJovRk | 2026-12-21 | source: https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A
+- [YouTube] 12 Insane Claude Themes Blowing Up Right Now (i wish someone showed me these sooner) | https://www.youtube.com/watch?v=eQ9Kl8JMtCY | 2026-12-21 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
+- [YouTube] Text the AI on Your Home Computer From Your Phone #shorts | https://www.youtube.com/shorts/JAan7_vmWUw | 2026-12-20 | source: https://www.youtube.com/channel/UCNopx-2tlNE1f9ovoIHub4g
+- [YouTube] Fix all your hardwares with AI without any restrictions | https://www.youtube.com/watch?v=FntunNiosRg | 2026-12-20 | source: https://www.youtube.com/channel/UCNopx-2tlNE1f9ovoIHub4g
+- [YouTube] OpenAI Agents Marry & Make a "Daughter" | https://www.youtube.com/shorts/KpfroD-WEyg | 2026-12-21 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] Personal Finance AI Manager with GPT Astra 6.3 with Prompt | https://www.youtube.com/shorts/0PI9Oii_1fw | 2026-12-21 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] I Wasn’t Ready for the New DeepSeek | https://www.youtube.com/shorts/CAPh_-Gnkuw | 2026-12-21 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] He Invented Rageprompting | https://www.youtube.com/shorts/VvZ-uSAjBcA | 2026-12-21 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] I Tried to Save a Cup of Coffee in an AI-Built Rage Room | https://www.youtube.com/shorts/s37g5BRB7e4 | 2026-12-21 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] 20 Insane Games People Built With AI in 2026 | https://www.youtube.com/watch?v=Ki7M1TCIagU | 2026-12-21 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Hermes Agent Restored My Cart Button. Did It Keep the New Price? | https://www.youtube.com/shorts/-o3j6jLc78A | 2026-12-21 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] How 284 Fans Made an Ocean Above an Orchestra | https://www.youtube.com/shorts/wpJ-YbCkFcI | 2026-12-20 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Is the AI Singularity Already Happening Inside Anthropic? | https://www.youtube.com/watch?v=FEjgpG0uSrE | 2026-12-20 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Stop Making 'AI Slop' Apps: The Unslop Skill | https://www.youtube.com/shorts/Sfu7MTgofuM | 2026-12-21 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] Takhle si z Clauda můžete udělat vlastního social media managera 👉 #ai #claude | https://www.youtube.com/shorts/Yvhaz2-xEgc | 2026-12-21 | source: https://youtube.com/@cr8automations
+- [YouTube] AI mi natočila televizní reklamu za 550 Kč (Seedance 2.6) | https://www.youtube.com/watch?v=KlDsAFWI7SI | 2026-12-20 | source: https://youtube.com/@cr8automations
+- [YouTube] Claude Video Editing Tutorial: How to Edit Video with Claude AI | https://www.youtube.com/watch?v=Wx1-rpAErzc | 2026-12-20 | source: https://youtube.com/@iamaimaster
+- [YouTube] Before You Buy a PC for Local AI, Watch This | https://www.youtube.com/watch?v=GNAqGXFqCSs | 2026-12-21 | source: https://youtube.com/@techwithtim
+- [YouTube] AI Makes Up Code That Doesn't Exist | https://www.youtube.com/shorts/ByrPORawA9U | 2026-12-21 | source: https://youtube.com/@techwithtim
+- [YouTube] ChatGPT Astra 6.3 Just Changed YouTube Forever | https://www.youtube.com/watch?v=N0ifw1YS7Jc | 2026-12-21 | source: https://youtube.com/@danny_why
 
 ## Instagram profiles (no free feed – owner sends concrete reel links)
 - https://www.instagram.com/hayderdotdev

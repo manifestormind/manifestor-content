@@ -1,9 +1,12 @@
-# YouTube digest (free, YouTube Data API): 18476 videos read, 2362 mention repos or tool keywords
+# YouTube digest (free, YouTube Data API): 18504 videos read, 2365 mention repos or tool keywords
 
 Format: date | channel | title | repos in description | URL. Link Scout: pick the most promising 3-5 per run for a transcript (1 credit each, within the credit cap); everything else is judged from title + repos for free.
 
+- 2026-12-21 | Jack Roberts | Stop Making 'AI Slop' Apps: The Unslop Skill | caru-ini/stack-diagram, heydamir/unslop, patch-gg/pixelfx | https://www.youtube.com/watch?v=Sfu7MTgofuM
 - 2026-12-20 | Nate Herk | AI Automation | I Tested 7 Github Repos the FBI Wishes It Could Ban | GrapheneOS/platform_manifest, mullvad/mullvadvpn-app, mvt-project/mvt, onionshare/onionshare | https://www.youtube.com/watch?v=xrNpxpGz_os
 - 2026-12-20 | The Cutting Edge School | How to improve pattern-finding and cognition skills in the AI era? | - | https://www.youtube.com/watch?v=g85X0L8Wzzc
+- 2026-12-20 | Duncan Rogoff | Learn Claude Code | How I'd Learn Claude Code (If I Could Start Over) | - | https://www.youtube.com/watch?v=f3REhXOigG4
+- 2026-12-20 | Build This Next | Fix all your hardwares with AI without any restrictions | Kuberwastaken/hp-laser-1008a-macos, McArhony/smartthings-samsung-drc-washer, josephspurrier/hello-sense, kunalkhosla/ecoplug-homeassistant | https://www.youtube.com/watch?v=FntunNiosRg
 - 2026-12-19 | Nate Herk | AI Automation | I asked n8n's founder if they panicked because of Claude Code | - | https://www.youtube.com/watch?v=p6BOTeBdMWQ
 - 2026-12-19 | 100x Engineers | Anthropic open-sourced their new programming language 🤯 | - | https://www.youtube.com/watch?v=LSwlXIDdi88
 - 2026-12-19 | AI LABS | Anthropic Just Revealed The Biggest Flaw In Your Claude Code Workflow | - | https://www.youtube.com/watch?v=A7DCx2ZTEWg
@@ -399,6 +402,3 @@ Format: date | channel | title | repos in description | URL. Link Scout: pick th
 - 2026-10-03 | Nate Herk | AI Automation | Claude Code Mods Are Game Changers. This One Saves Me Money. | - | https://www.youtube.com/watch?v=26rQLqoxBHA
 - 2026-10-02 | AI LABS | He Finally 10x Claude Code With This Method | - | https://www.youtube.com/watch?v=qLfSDQ5NGh0
 - 2026-10-02 | Tech With Tim | Why AI Avatars Are Changing Everything (And How to Build One) | techwithtim/realtime-ai-avatar | https://www.youtube.com/watch?v=OtpdA8Ye2OY
-- 2026-10-02 | Nate Herk | AI Automation | Claude Code Mods Are Game Changers. Set Up These 5 NOW. | - | https://www.youtube.com/watch?v=9hetShMMp2s
-- 2026-10-01 | Duncan Rogoff | Learn Claude Code | Get website clients without asking with Claude Code | - | https://www.youtube.com/watch?v=nK2dhLMudv0
-- 2026-10-01 | Jack Roberts | This ChatGPT Skill Replaced My YouTube Manager | Jakeschincariol/chatgpt-youtube-agent-skill | https://www.youtube.com/watch?v=cA20fxEp128

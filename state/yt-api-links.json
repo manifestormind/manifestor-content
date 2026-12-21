@@ -1344,7 +1344,8 @@
  "patch-gg/pixelfx": [
   "https://www.youtube.com/watch?v=7Y656bMpANs",
   "https://www.youtube.com/watch?v=aD9X6Lc3dVk",
-  "https://www.youtube.com/watch?v=kpw6yM3anHs"
+  "https://www.youtube.com/watch?v=kpw6yM3anHs",
+  "https://www.youtube.com/watch?v=Sfu7MTgofuM"
  ],
  "pmndrs/react-three-rapier": [
   "https://www.youtube.com/watch?v=7Y656bMpANs",
@@ -3155,7 +3156,8 @@
   "https://www.youtube.com/watch?v=FbiOr73tRPk"
  ],
  "heydamir/unslop": [
-  "https://www.youtube.com/watch?v=KSRiO_MjPnM"
+  "https://www.youtube.com/watch?v=KSRiO_MjPnM",
+  "https://www.youtube.com/watch?v=Sfu7MTgofuM"
  ],
  "jmanico/grim-prompter": [
   "https://www.youtube.com/watch?v=pm0LHz8kMgM"
@@ -4292,5 +4294,23 @@
  ],
  "veracrypt/VeraCrypt": [
   "https://www.youtube.com/watch?v=xrNpxpGz_os"
+ ],
+ "Kuberwastaken/hp-laser-1008a-macos": [
+  "https://www.youtube.com/watch?v=FntunNiosRg"
+ ],
+ "McArhony/smartthings-samsung-drc-washer": [
+  "https://www.youtube.com/watch?v=FntunNiosRg"
+ ],
+ "josephspurrier/hello-sense": [
+  "https://www.youtube.com/watch?v=FntunNiosRg"
+ ],
+ "kunalkhosla/ecoplug-homeassistant": [
+  "https://www.youtube.com/watch?v=FntunNiosRg"
+ ],
+ "simondo/unsure-hub": [
+  "https://www.youtube.com/watch?v=FntunNiosRg"
+ ],
+ "caru-ini/stack-diagram": [
+  "https://www.youtube.com/watch?v=Sfu7MTgofuM"
  ]
 }
