@@ -7,7 +7,7 @@ import os, re, json, urllib.request, urllib.parse, urllib.error
 T = os.environ.get("FB_PAGE_TOKEN"); P = os.environ.get("FB_PAGE_ID") or "1388556527676541"
 G = "https://graph.facebook.com/v26.0"
 KW = re.compile(r"\b(guide|journal|free|letter)\b", re.I)
-REPLY = "Thank you 🤍 Here's a free printable letter from your future self: type open.manifestormind.com into your browser."
+REPLY = "Thank you 🤍 Here's a free printable letter from your future self: type open.manifestormind.com/free into your browser."
 def api(path, data=None, method="GET"):
     q = {"access_token": T}
     if method == "GET" and data: q.update(data)

@@ -19,10 +19,10 @@ tt = next((a for a in accs if a.get("platform") == "tiktok"), None)
 if not tt: print("no tiktok account"); raise SystemExit
 aid = tt.get("_id"); prof = tt.get("profileId"); prof = prof if isinstance(prof, str) else (prof or {}).get("_id")
 NAME = "TikTok LETTER -> free letter (public reply)"
-REPLY = ["Here you go 🤍 Type open.manifestormind.com into your browser. The letter is free and ready to print.",
-         "Yours 🤍 It's at open.manifestormind.com (type it into your browser). Free, printable, takes one evening.",
-         "Sent with love 🤍 Free printable letter: open.manifestormind.com – type it into your browser.",
-         "Here it is 🤍 open.manifestormind.com – type it into your browser for the free letter from your future self."]
+REPLY = ["Here you go 🤍 Type open.manifestormind.com/free into your browser. The letter is free and ready to print.",
+         "Yours 🤍 It's at open.manifestormind.com/free (type it into your browser). Free, printable, takes one evening.",
+         "Sent with love 🤍 Free printable letter: open.manifestormind.com/free – type it into your browser.",
+         "Here it is 🤍 open.manifestormind.com/free – type it into your browser for the free letter from your future self."]
 # ---- 1) automation ----
 lst = call("GET", "/comment-automations", params={"profileId": prof})
 autos = lst.get("automations") or lst.get("data") or (lst if isinstance(lst, list) else [])
@@ -41,7 +41,7 @@ ig = next((a for a in accs if a.get("platform") == "instagram"), None)
 if ig:
     iaid = ig.get("_id"); ipr = ig.get("profileId"); ipr = ipr if isinstance(ipr, str) else (ipr or {}).get("_id")
     INAME = "IG LETTER -> free letter DM (instant)"
-    LURL = "https://open.manifestormind.com/?utm_source=instagram&utm_medium=dm&utm_campaign=letter_comment#sample"
+    LURL = "https://open.manifestormind.com/free/?utm_source=instagram&utm_medium=dm&utm_campaign=letter_comment"
     il = call("GET", "/comment-automations", params={"profileId": ipr})
     ia = il.get("automations") or il.get("data") or (il if isinstance(il, list) else [])
     have = [a for a in ia if a.get("platform") == "instagram" and a.get("name") == INAME]

@@ -8,7 +8,7 @@ KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"
 GUIDE = "https://manifestormind.github.io/manifestor-content/free/?utm_source=instagram&utm_medium=dm&utm_campaign=leadmagnet_7day"
 # Director 12/14/2026: only the explicit CTA words, so ordinary comments ("I'm manifesting this") get a human reply, not a DM
 KW = re.compile(r"\b(guide|journal|letter)\b", re.I)
-LETTER = "https://open.manifestormind.com/?utm_source=instagram&utm_medium=dm&utm_campaign=letter_comment#sample"
+LETTER = "https://open.manifestormind.com/free/?utm_source=instagram&utm_medium=dm&utm_campaign=letter_comment"
 def call(method, path, body=None, params=None):
     u = BASE + path + ("?" + urllib.parse.urlencode(params) if params else "")
     r = urllib.request.Request(u, method=method, data=json.dumps(body).encode() if body else None,
@@ -74,7 +74,7 @@ for row in rows:
             x = call("POST", f"/inbox/comments/{pid}/{cid}/private-reply", {"accountId": aid, "message": m})
             ok = "_error" not in x; dm += ok
             call("POST", f"/inbox/comments/{pid}", {"accountId": aid, "commentId": cid,
-                 "message": "Sent it to your DMs 🤍" if ok else "Our DM didn't go through. Type open.manifestormind.com into your browser for the free letter 🤍"}); pub += 1
+                 "message": "Sent it to your DMs 🤍" if ok else "Our DM didn't go through. Type open.manifestormind.com/free into your browser for the free letter 🤍"}); pub += 1
             seen[cid] = "keyword-dm" if ok else "keyword-public"
         else:
             queue.append({"postId": pid, "accountId": aid, "commentId": cid, "platform": plat, "text": text[:400]}); seen[cid] = "queued"; q += 1

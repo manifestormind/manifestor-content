@@ -175,7 +175,7 @@ def tt_cta(p, n):
                 return BASE_IMG + "tt-cta-p-%s.jpg" % key, "The whole practice on paper: %s. Printable PDF at manifestormind.com" % name
         mode = 2
     if mode == 2: return BASE_IMG + "tt-cta-shop.jpg", "Printable journals and kits: manifestormind.com"
-    return BASE_IMG + "tt-cta-letter.jpg", "Or type open.manifestormind.com into your browser."
+    return BASE_IMG + "tt-cta-letter.jpg", "Or type open.manifestormind.com/free into your browser."
 
 TT_LETTER = "Comment LETTER for a free printable letter from your future self."   # owner 12/18: keyword CTA on TikTok too (Zernio auto-replies publicly)
 def tt_desc(p, cta_line):
