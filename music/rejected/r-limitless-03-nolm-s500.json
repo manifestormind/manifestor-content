@@ -1,7 +1,7 @@
 {
  "name": "r-limitless-03-nolm-s500",
  "mood": "inspiring",
- "file": "music/v2/r-limitless-03-nolm-s500.mp3",
+ "file": "music/rejected/r-limitless-03-nolm-s500.mp3",
  "score": 6.0,
  "metrics": {
   "hook_db": -13.0,
@@ -39,5 +39,5 @@
    }
   ]
  ],
- "status": "pending"
+ "status": "rejected"
 }

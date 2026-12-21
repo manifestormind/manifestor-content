@@ -1,7 +1,7 @@
 {
  "name": "r-stillness-02-nolm-s500",
  "mood": "calm",
- "file": "music/v2/r-stillness-02-nolm-s500.mp3",
+ "file": "music/rejected/r-stillness-02-nolm-s500.mp3",
  "score": 13.4,
  "metrics": {
   "hook_db": -19.9,
@@ -39,5 +39,5 @@
    }
   ]
  ],
- "status": "pending"
+ "status": "rejected"
 }

@@ -1,7 +1,7 @@
 {
  "name": "r-limitless-02-nolm-s500",
  "mood": "inspiring",
- "file": "music/v2/r-limitless-02-nolm-s500.mp3",
+ "file": "music/v3/r-limitless-02-nolm-s500.mp3",
  "score": 12.76,
  "metrics": {
   "hook_db": -22.7,
@@ -39,5 +39,9 @@
    }
   ]
  ],
- "status": "pending"
+ "status": "pending",
+ "family": "Limitless",
+ "climax_sec": 8.5,
+ "duration": 30.0,
+ "master": "A-clean"
 }

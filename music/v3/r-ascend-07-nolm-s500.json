@@ -1,7 +1,7 @@
 {
  "name": "r-ascend-07-nolm-s500",
  "mood": "epic",
- "file": "music/v2/r-ascend-07-nolm-s500.mp3",
+ "file": "music/v3/r-ascend-07-nolm-s500.mp3",
  "score": 15.66,
  "metrics": {
   "hook_db": -25.3,
@@ -39,5 +39,9 @@
    }
   ]
  ],
- "status": "pending"
+ "status": "pending",
+ "family": "Ascend",
+ "climax_sec": 10.0,
+ "duration": 30.0,
+ "master": "A-clean"
 }

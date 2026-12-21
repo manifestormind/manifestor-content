@@ -1,7 +1,7 @@
 {
  "name": "r-ascend-03-nolm-s500",
  "mood": "epic",
- "file": "music/v2/r-ascend-03-nolm-s500.mp3",
+ "file": "music/rejected/r-ascend-03-nolm-s500.mp3",
  "score": 7.38,
  "metrics": {
   "hook_db": -26.4,
@@ -39,5 +39,5 @@
    }
   ]
  ],
- "status": "pending"
+ "status": "rejected"
 }

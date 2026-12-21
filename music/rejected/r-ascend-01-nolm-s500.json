@@ -1,7 +1,7 @@
 {
  "name": "r-ascend-01-nolm-s500",
  "mood": "epic",
- "file": "music/v2/r-ascend-01-nolm-s500.mp3",
+ "file": "music/rejected/r-ascend-01-nolm-s500.mp3",
  "score": 16.39,
  "metrics": {
   "hook_db": -29.5,
@@ -39,5 +39,10 @@
    }
   ]
  ],
- "status": "pending"
+ "status": "rejected",
+ "family": "Ascend",
+ "climax_sec": 1.0,
+ "duration": 30.0,
+ "master": "A-clean",
+ "reject_reason": "loudness curve 75 dB at second 1 then slowly falls - no build-up (owner rule: must build)"
 }
