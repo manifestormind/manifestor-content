@@ -9,6 +9,27 @@ sys.path.insert(0, os.path.dirname(__file__))
 KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"; TZ = "America/New_York"
 SLOTS = ["07:30", "09:30", "11:30", "14:00", "16:00", "18:30", "20:30", "22:00"]  # 7th slot added 12/16 for SYSTEM v5 (up to 7 IG/day)
 STORY_SLOTS = ["09:30", "21:15"]
+# Owner 12/21/2026 (records/data/decisions.csv "funnel"): Instagram max 3 posts/day, quality over volume. state/ig-cap.txt holds the cap.
+# Posts over the cap are NOT deleted: they stay in plan-zernio and still feed TikTok; only Instagram skips them. Facebook unchanged.
+CAP_SLOTS = ["09:30", "14:00", "20:30"]
+def ig_cap():
+    try: return int(open("state/ig-cap.txt").read().split()[0])
+    except Exception: return 99
+def ig_keep(mine, done, cap):
+    """Keep at most `cap` IG posts of a day: already scheduled first, then one reel, one carousel (v5 first), one more reel/carousel."""
+    if len(mine) <= cap: return mine
+    keep = [p for p in mine if p["id"] in done][:cap]
+    rest = [p for p in mine if p not in keep]
+    # E-04 series reels (-s1) and v5 text carousels first; carousel-made reels (v5r, repeats of a carousel) last
+    rest.sort(key=lambda p: 0 if ("-s1" in p["id"] or (p.get("type") == "carousel" and p.get("system") == "v5")) else 2 if "v5r" in p["id"] else 1)
+    for want in ("reel", "carousel", "reel", "carousel", "image"):
+        if len(keep) >= cap: break
+        nxt = next((p for p in rest if p.get("type") == want and p not in keep), None)
+        if nxt: keep.append(nxt)
+    for p in rest:
+        if len(keep) >= cap: break
+        if p not in keep: keep.append(p)
+    return [p for p in mine if p in keep]
 
 def call(method, path, body=None, params=None):
     u = BASE + path + ("?" + urllib.parse.urlencode(params) if params else "")
@@ -281,9 +302,13 @@ def schedule():
             if not acc.get(ch): print("no account", ch); continue
             if ch == "facebook" and os.environ.get("FB_PAGE_TOKEN"): print("facebook -> fb_direct.py"); continue   # option A 12/16/2026
             mine = [p for p in posts if p.get("channel") == ch]
+            slots = SLOTS
+            if ch == "instagram" and len(mine) > ig_cap():
+                kept = ig_keep(mine, done, ig_cap()); print("ig cap", day, "held for IG (TikTok still uses them):", [p["id"] for p in mine if p not in kept])
+                mine = kept; slots = CAP_SLOTS if len(mine) <= len(CAP_SLOTS) else SLOTS
             for i, p in enumerate(mine):
                 if p["id"] in done: continue
-                hhmm = SLOTS[i] if i < len(SLOTS) else SLOTS[-1]
+                hhmm = slots[i] if i < len(slots) else slots[-1]
                 at, moved = when(day, hhmm, now, late); late += moved
                 psd = {}
                 if ch == "facebook" and p.get("type") == "reel": psd = {"contentType": "reel", "title": (p.get("title") or "")[:90]}
@@ -327,7 +352,7 @@ def schedule():
                 save("state/zernio-done.json", done); save("state/used-audio.json", used)
                 log.append(f"{at[5:7]}/{at[8:10]} {at[11:16]} {'IG' if ch == 'instagram' else 'FB'} {p.get('type')}" + (f" 🎵 {title}" if title else ""))
         # Stories: the day's first two IG reels, re-shared as Stories (no caption, no link sticker via API)
-        reels = [p for p in posts if p.get("channel") == "instagram" and p.get("type") == "reel"][:2]
+        reels = [p for p in posts if p.get("channel") == "instagram" and p.get("type") == "reel" and (len([q for q in posts if q.get("channel") == "instagram"]) <= ig_cap() or p in ig_keep([q for q in posts if q.get("channel") == "instagram"], done, ig_cap()))][:2]
         # TikTok (owner 12/16/2026): every IG text carousel also goes to TikTok as a photo post with TikTok's automatic music.
         # Idle until a TikTok account is connected in Zernio. Max 4 a day (TikTok business cap is 15 photo posts / 24 h).
         if acc.get("tiktok"):
