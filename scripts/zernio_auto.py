@@ -184,6 +184,10 @@ def tt_desc(p, cta_line):
 # 12/22/2026: photo posts work again (live test), so state/tt-photo-mode.txt = photo; tt_watch() falls back to video if TikTok rejects one.
 # 12/20/2026: Zernio reports TikTok is rejecting PUBLIC photo posts (TikTok-side issue). Until state/tt-photo-mode.txt says "photo",
 # every TikTok slideshow is rendered into a silent MP4 (3.5 s per slide, 1080x1920, cream padding) and posted as a video (videos publish fine).
+def load_txt(f):
+    try: return open(f).read().strip()
+    except Exception: return ""
+
 def tt_photo_mode():
     try: return open("state/tt-photo-mode.txt").read().strip()
     except Exception: return "video"
@@ -411,7 +415,8 @@ def schedule():
                 if "_error" in res: print("tiktok fail", p["id"], res["_error"], res["_body"][:200]); tg(f"⚠️ TikTok {p['id']} sa nepodarilo naplánovať (skúsim pri ďalšom behu)."); continue
                 done[tid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done)
                 log.append(f"{at[5:7]}/{at[8:10]} {at[11:16]} TikTok {'slideshow' if p.get('type') == 'carousel' else 'citát'}")
-        if acc.get("tiktok") and reels:   # TikTok video test: 1 a day, 19:30 ET (records/data/decisions.csv 2026-12-18)
+        # state/tt-video.txt = off: no TikTok videos until the owner has approved the new calm tracks (12/22: our epic tracks = "5 of 10")
+        if acc.get("tiktok") and reels and load_txt("state/tt-video.txt") != "off":   # TikTok video test: 1 a day, 19:30 ET (records/data/decisions.csv 2026-12-18)
             p = reels[0]; vid = p["id"] + "-ttv"
             if vid not in done:
                 at, moved = when(day, "19:30", now, late); late += moved
