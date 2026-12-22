@@ -1,6 +1,6 @@
-# TikTok metrics 2026-12-21 (14 posts)
+# TikTok metrics 2026-12-22 (19 posts)
 
-total views 3985, median 138.5, likes 110, saves 22, shares 7
+total views 4264, median 93, likes 116, saves 22, shares 7
 
 ## Top 5 (make more like these)
 - 2026-12-17T15:31 | 678 views, 40 likes, 7 saves | Stop waiting for proof. Here are 7 small signs you already changed. Big proof rarely shows
@@ -10,18 +10,18 @@ total views 3985, median 138.5, likes 110, saves 22, shares 7
 - 2026-12-18T15:31 | 593 views, 15 likes, 6 saves | What to put on a vision board when you don't know what you want yet. Start with a feeling 
 
 ## Bottom 5
-- 2026-12-20T22:36 | 90 views | Gratitude prompts for a heavy day  the kind that don't ask you to fake it. One thing that 
-- 2026-12-20T18:06 | 88 views | In 2027  I'm no longer available for shrinking so other people feel comfortable. Or for ch
-- 2026-12-21T00:31 | 86 views | You typed it. Deleted it. Typed it again. And it's 11:40 p.m. If a message takes five draf
+- 2026-12-21T22:31 | 70 views | Dear 2027: a letter you can write tonight  in about ten minutes. Date it December 31  2027
 - 2026-12-20T00:31 | 38 views | Don't explain your "no." A short sentence is enough. "No  I can't make it." "No  that does
-- 2026-12-21T02:36 | 35 views | Read it slowly before you open your banking app today. Say it once  let one breath out  th
+- 2026-12-22T00:36 | 32 views | Getting through today counts  even if that's all you did. Not every day is for progress. S
+- 2026-12-22T00:30 | 27 views | December 21 is the longest night of the year in the Northern Hemisphere. Tonight  write do
+- 2026-12-21T18:01 | 0 views | Money feels different when you stop checking it in fear. Four days before Christmas is a g
 
 ## By posting hour (UTC, avg views)
-- 00: 248 (3)
-- 02: 35 (1)
+- 00: 162 (5)
+- 02: 86 (1)
 - 14: 95 (1)
-- 15: 636 (2)
-- 18: 132 (2)
+- 15: 455 (3)
+- 18: 88 (3)
 - 20: 103 (1)
-- 22: 132 (2)
+- 22: 111 (3)
 - 23: 604 (2)
