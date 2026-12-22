@@ -1,0 +1,43 @@
+{
+ "name": "a-03-nolm-s200",
+ "mood": "gratitude",
+ "file": "music/v2/a-03-nolm-s200.mp3",
+ "score": 5.22,
+ "metrics": {
+  "spread_db": 7.1,
+  "zcr": 1317,
+  "hook_db": -6.7,
+  "noise_flatness": 0.0
+ },
+ "seed": 0,
+ "all": [
+  [
+   5.22,
+   {
+    "spread_db": 7.1,
+    "zcr": 1317,
+    "hook_db": -6.7,
+    "noise_flatness": 0.0
+   }
+  ],
+  [
+   2.4,
+   {
+    "spread_db": 9.1,
+    "zcr": 933,
+    "hook_db": -11.1,
+    "noise_flatness": 0.116
+   }
+  ],
+  [
+   -11.21,
+   {
+    "spread_db": 16.4,
+    "zcr": 1243,
+    "hook_db": -22.5,
+    "noise_flatness": 0.206
+   }
+  ]
+ ],
+ "status": "pending"
+}
