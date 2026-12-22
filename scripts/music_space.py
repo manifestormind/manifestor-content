@@ -37,6 +37,7 @@ for n in names:
                           param_15=p.get("duration", 60), param_16=2, param_30="flac", param_38=False, api_name="/generation_wrapper")
             for a in audios(r):
                 s, m = score(a); cands.append((s, a, m)); print(n, k, s, m)
+            if not audios(r): print("RAW", str(r)[:1500])
             print("time", round(time.time() - t), "files", len(audios(r)))
         except Exception as e:
             print("FAIL", n, k, type(e).__name__, str(e)[:300]); fails += 1
