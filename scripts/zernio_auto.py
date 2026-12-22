@@ -444,7 +444,7 @@ def ttnow(pid, hhmm=None):
     done = load("state/zernio-done.json", {}); tid = pid + "-tt" + (("-r" if tt_photo_mode() == "photo" else "-rm") if hhmm else "")
     if tid in done: print("already on TikTok:", tid); return
     acc = {x.get("platform"): (x.get("_id") or x.get("id")) for x in call("GET", "/accounts").get("accounts", [])}
-    p = next((x for f in glob.glob("plan-zernio/%s-*.json" % pid[:10]) for x in load(f, {"posts": []})["posts"] if x["id"] == pid), None)
+    p = next((x for f in sorted(glob.glob("plan-zernio/*.json"))[-40:] for x in load(f, {"posts": []})["posts"] if x["id"] == pid), None)
     if not (p and acc.get("tiktok")) or p.get("funnel"): print("not found / no tiktok / funnel post"); sys.exit(1)
     at = (now_et().replace(tzinfo=None) + datetime.timedelta(minutes=4)).strftime("%Y-%m-%dT%H:%M:00")
     if hhmm: at = now_et().strftime("%Y-%m-%d") + "T" + hhmm + ":00"
