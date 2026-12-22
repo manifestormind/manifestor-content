@@ -1,0 +1,25 @@
+{
+ "name": "a-02-xl-nolm-s100",
+ "mood": "worth",
+ "file": "music/v2/a-02-xl-nolm-s100.mp3",
+ "score": -6.49,
+ "metrics": {
+  "spread_db": 11.5,
+  "zcr": 1113,
+  "hook_db": -21.2,
+  "noise_flatness": 0.232
+ },
+ "seed": 0,
+ "all": [
+  [
+   -6.49,
+   {
+    "spread_db": 11.5,
+    "zcr": 1113,
+    "hook_db": -21.2,
+    "noise_flatness": 0.232
+   }
+  ]
+ ],
+ "status": "pending"
+}
