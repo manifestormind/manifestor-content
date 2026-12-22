@@ -32,6 +32,10 @@ def score(path):
     spec = np.abs(np.fft.rfft(quiet * np.hanning(len(quiet)))) + 1e-12
     flat = float(np.exp(np.mean(np.log(spec))) / np.mean(spec))  # high = noise-like hiss in the quietest second
     early = rms[:2].mean() - rms.max()              # first 2 s must not be near-silent (owner 12/20: hook in second one)
+    if p.get("style") == "steady":   # owner 12/22: the sound of the first 6 TikTok posts (73-83 BPM, sparse, dark, even level); measured, not guessed
+        zcr = float(np.mean(np.abs(np.diff(np.sign(y))) > 0) * sr)   # 600-1100 crossings/s in the two reference tracks = dark and warm
+        spread = float(np.percentile(rms, 90) - np.percentile(rms, 15))
+        return round(12 - 0.8 * spread - max(0, zcr - 1100) / 200 - max(0, -12 - early) * 0.5 - 20 * flat, 2), {"spread_db": round(spread, 1), "zcr": round(zcr), "hook_db": round(float(early), 1), "noise_flatness": round(flat, 3)}
     s = min(build, 14)  # hook is solved at the cut (Producer starts at a strong moment), not penalized here
     s = s - max(0, build - 18) + (3 if 0.5 <= peak_pos <= 0.92 else -3) - 20 * flat
     return round(float(s), 2), {"hook_db": round(float(early), 1), "build_db": round(float(build), 1), "peak_pos": round(peak_pos, 2), "noise_flatness": round(flat, 3)}
