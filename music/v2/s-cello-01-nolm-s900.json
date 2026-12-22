@@ -1,0 +1,43 @@
+{
+ "name": "s-cello-01-nolm-s900",
+ "mood": "worth",
+ "file": "music/v2/s-cello-01-nolm-s900.mp3",
+ "score": 1.46,
+ "metrics": {
+  "spread_db": 11.6,
+  "zcr": 848,
+  "hook_db": -7.0,
+  "noise_flatness": 0.063
+ },
+ "seed": 1,
+ "all": [
+  [
+   1.46,
+   {
+    "spread_db": 11.6,
+    "zcr": 848,
+    "hook_db": -7.0,
+    "noise_flatness": 0.063
+   }
+  ],
+  [
+   -2.22,
+   {
+    "spread_db": 12.1,
+    "zcr": 951,
+    "hook_db": -7.2,
+    "noise_flatness": 0.226
+   }
+  ],
+  [
+   -7.43,
+   {
+    "spread_db": 22.9,
+    "zcr": 976,
+    "hook_db": -7.5,
+    "noise_flatness": 0.056
+   }
+  ]
+ ],
+ "status": "pending"
+}

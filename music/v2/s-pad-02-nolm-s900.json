@@ -1,0 +1,43 @@
+{
+ "name": "s-pad-02-nolm-s900",
+ "mood": "calm",
+ "file": "music/v2/s-pad-02-nolm-s900.mp3",
+ "score": 1.46,
+ "metrics": {
+  "spread_db": 9.1,
+  "zcr": 750,
+  "hook_db": -5.6,
+  "noise_flatness": 0.161
+ },
+ "seed": 1,
+ "all": [
+  [
+   1.46,
+   {
+    "spread_db": 9.1,
+    "zcr": 750,
+    "hook_db": -5.6,
+    "noise_flatness": 0.161
+   }
+  ],
+  [
+   -7.44,
+   {
+    "spread_db": 23.7,
+    "zcr": 452,
+    "hook_db": -0.5,
+    "noise_flatness": 0.024
+   }
+  ],
+  [
+   -8.33,
+   {
+    "spread_db": 18.6,
+    "zcr": 1090,
+    "hook_db": -15.4,
+    "noise_flatness": 0.187
+   }
+  ]
+ ],
+ "status": "pending"
+}

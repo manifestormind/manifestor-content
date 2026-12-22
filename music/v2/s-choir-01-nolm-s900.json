@@ -1,0 +1,43 @@
+{
+ "name": "s-choir-01-nolm-s900",
+ "mood": "manifest",
+ "file": "music/v2/s-choir-01-nolm-s900.mp3",
+ "score": 5.4,
+ "metrics": {
+  "spread_db": 8.2,
+  "zcr": 1060,
+  "hook_db": -6.4,
+  "noise_flatness": 0.0
+ },
+ "seed": 1,
+ "all": [
+  [
+   5.4,
+   {
+    "spread_db": 8.2,
+    "zcr": 1060,
+    "hook_db": -6.4,
+    "noise_flatness": 0.0
+   }
+  ],
+  [
+   5.05,
+   {
+    "spread_db": 6.8,
+    "zcr": 884,
+    "hook_db": -8.5,
+    "noise_flatness": 0.076
+   }
+  ],
+  [
+   2.52,
+   {
+    "spread_db": 8.7,
+    "zcr": 1078,
+    "hook_db": -5.9,
+    "noise_flatness": 0.126
+   }
+  ]
+ ],
+ "status": "pending"
+}

@@ -1,0 +1,43 @@
+{
+ "name": "s-felt-01-nolm-s900",
+ "mood": "worth",
+ "file": "music/v2/s-felt-01-nolm-s900.mp3",
+ "score": -1.05,
+ "metrics": {
+  "spread_db": 14.3,
+  "zcr": 551,
+  "hook_db": -4.4,
+  "noise_flatness": 0.082
+ },
+ "seed": 2,
+ "all": [
+  [
+   -1.05,
+   {
+    "spread_db": 14.3,
+    "zcr": 551,
+    "hook_db": -4.4,
+    "noise_flatness": 0.082
+   }
+  ],
+  [
+   -1.17,
+   {
+    "spread_db": 16.1,
+    "zcr": 561,
+    "hook_db": -9.3,
+    "noise_flatness": 0.013
+   }
+  ],
+  [
+   -19.86,
+   {
+    "spread_db": 33.7,
+    "zcr": 1000,
+    "hook_db": -15.4,
+    "noise_flatness": 0.16
+   }
+  ]
+ ],
+ "status": "pending"
+}
