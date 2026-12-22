@@ -1,0 +1,47 @@
+{
+ "name": "c-03-nolm-s400",
+ "mood": "love",
+ "file": "music/v2/c-03-nolm-s400.mp3",
+ "score": 0.72,
+ "metrics": {
+  "spread_db": 10.4,
+  "zcr": 754,
+  "hook_db": -4.5,
+  "noise_floor": -46.2,
+  "noise_flatness": 0.146
+ },
+ "seed": 1,
+ "all": [
+  [
+   0.72,
+   {
+    "spread_db": 10.4,
+    "zcr": 754,
+    "hook_db": -4.5,
+    "noise_floor": -46.2,
+    "noise_flatness": 0.146
+   }
+  ],
+  [
+   -7.28,
+   {
+    "spread_db": 6.7,
+    "zcr": 1200,
+    "hook_db": -6.4,
+    "noise_floor": -40.5,
+    "noise_flatness": 0.67
+   }
+  ],
+  [
+   -8.17,
+   {
+    "spread_db": 9.5,
+    "zcr": 978,
+    "hook_db": -3.6,
+    "noise_floor": -40.0,
+    "noise_flatness": 0.63
+   }
+  ]
+ ],
+ "status": "pending"
+}

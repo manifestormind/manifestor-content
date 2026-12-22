@@ -1,0 +1,47 @@
+{
+ "name": "c-04-nolm-s400",
+ "mood": "gratitude",
+ "file": "music/v2/c-04-nolm-s400.mp3",
+ "score": 3.11,
+ "metrics": {
+  "spread_db": 9.3,
+  "zcr": 1013,
+  "hook_db": -8.5,
+  "noise_floor": -45.9,
+  "noise_flatness": 0.073
+ },
+ "seed": 2,
+ "all": [
+  [
+   3.11,
+   {
+    "spread_db": 9.3,
+    "zcr": 1013,
+    "hook_db": -8.5,
+    "noise_floor": -45.9,
+    "noise_flatness": 0.073
+   }
+  ],
+  [
+   0.34,
+   {
+    "spread_db": 10.4,
+    "zcr": 1130,
+    "hook_db": -3.6,
+    "noise_floor": -46.5,
+    "noise_flatness": 0.158
+   }
+  ],
+  [
+   -15.47,
+   {
+    "spread_db": 6.1,
+    "zcr": 1283,
+    "hook_db": -8.3,
+    "noise_floor": -36.3,
+    "noise_flatness": 1.084
+   }
+  ]
+ ],
+ "status": "pending"
+}

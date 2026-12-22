@@ -1,0 +1,47 @@
+{
+ "name": "c-05-nolm-s400",
+ "mood": "manifest",
+ "file": "music/v2/c-05-nolm-s400.mp3",
+ "score": -14.95,
+ "metrics": {
+  "spread_db": 11.9,
+  "zcr": 1262,
+  "hook_db": -5.2,
+  "noise_floor": -38.2,
+  "noise_flatness": 0.832
+ },
+ "seed": 2,
+ "all": [
+  [
+   -14.95,
+   {
+    "spread_db": 11.9,
+    "zcr": 1262,
+    "hook_db": -5.2,
+    "noise_floor": -38.2,
+    "noise_flatness": 0.832
+   }
+  ],
+  [
+   -17.92,
+   {
+    "spread_db": 15.1,
+    "zcr": 1316,
+    "hook_db": -23.6,
+    "noise_floor": -42.5,
+    "noise_flatness": 0.549
+   }
+  ],
+  [
+   -22.71,
+   {
+    "spread_db": 9.9,
+    "zcr": 1123,
+    "hook_db": -20.8,
+    "noise_floor": -36.5,
+    "noise_flatness": 1.113
+   }
+  ]
+ ],
+ "status": "pending"
+}
