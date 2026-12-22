@@ -10,8 +10,9 @@ from acestep.inference import GenerationParams, GenerationConfig, generate_music
 name, seeds = sys.argv[1], int(sys.argv[2])
 p = next(x for x in json.load(open("music/prompts.json")) if x["name"] == name)
 CK = os.path.join(ACE, "checkpoints")
+MODEL = os.environ.get("ACE_MODEL") or "acestep-v15-sft"; TURBO = "turbo" in MODEL
 dit = AceStepHandler()
-print(dit.initialize_service(project_root=ACE, config_path="acestep-v15-sft", device="cpu"))
+print(dit.initialize_service(project_root=ACE, config_path=MODEL, device="cpu"))
 llm = None
 if os.environ.get("USE_LM", "1") == "1":
   try:
@@ -45,7 +46,7 @@ ks = [int(os.environ["FORCE_K"])] if os.environ.get("FORCE_K") else range(seeds)
 for k in ks:
     t0 = time.time()
     params = GenerationParams(caption=p["caption"], lyrics=p["structure"], instrumental=True, duration=p.get("duration", 60),
-                              bpm=p.get("bpm"), keyscale=p.get("key", ""), inference_steps=40, guidance_scale=7.0, shift=3.0,
+                              bpm=p.get("bpm"), keyscale=p.get("key", ""), inference_steps=8 if TURBO else 40, guidance_scale=1.0 if TURBO else 7.0, shift=3.0,
                               thinking=llm is not None, use_cot_metas=False, use_cot_caption=False, use_cot_language=False,
                               seed=1000 * k + 7 + int(os.environ.get("SEED_OFFSET", "0")))
     r = generate_music(dit, llm, params, GenerationConfig(batch_size=1, audio_format="wav"), save_dir=f"/tmp/out/{name}-{k}")
@@ -54,7 +55,7 @@ for k in ks:
     print("cand", k, sc, m, round(time.time() - t0), "s")
 if not cands: sys.exit(1)
 cands.sort(reverse=True); sc, m, src, k = cands[0]
-os.makedirs("music/v2", exist_ok=True); tag = "" if os.environ.get("USE_LM", "1") == "1" else "-nolm"; name = name + tag + "-s" + os.environ.get("SEED_OFFSET", "0"); dst = f"music/v2/{name}.mp3"
+os.makedirs("music/v2", exist_ok=True); tag = ("-xl" if "xl" in MODEL else "") + ("" if os.environ.get("USE_LM", "1") == "1" else "-nolm"); name = name + tag + "-s" + os.environ.get("SEED_OFFSET", "0"); dst = f"music/v2/{name}.mp3"
 # light mastering: remove rumble + hiss, gentle glue compression, fades, -14 LUFS (social standard)
 chain = ("highpass=f=30,lowpass=f=16000,equalizer=f=9500:t=h:w=6000:g=-3,acompressor=threshold=-18dB:ratio=2:attack=25:release=300:makeup=2,"
          "afade=t=in:d=0.05,areverse,afade=t=in:d=3,areverse,loudnorm=I=-14:TP=-1.0:LRA=14")  # standard master A-clean (12/20)

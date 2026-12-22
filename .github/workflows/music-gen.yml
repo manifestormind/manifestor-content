@@ -10,6 +10,7 @@ on:
       seed_offset: {default: "0"}
       force_k: {default: ""}
       keep_raw: {default: "0"}
+      model: {default: "acestep-v15-sft"}
 jobs:
   gen:
     runs-on: ubuntu-latest
@@ -29,11 +30,16 @@ jobs:
           pip install -q "transformers>=4.51.0,<4.58.0" "diffusers>=0.37.0" scipy soundfile loguru einops "accelerate>=1.12.0" diskcache numba vector-quantize-pytorch torchcodec "torchao>=0.16.0,<0.17.0" toml modelscope pytorch-wavelets pywavelets huggingface_hub peft matplotlib typer-slim numpy
       - name: cache models
         uses: actions/cache@v4
-        with: {path: ace/checkpoints, key: ace-step-v15-main-sft-lm06-1}
+        with: {path: ace/checkpoints, key: "ace-${{ inputs.model || 'acestep-v15-sft' }}-1", restore-keys: "${{ (inputs.model || 'acestep-v15-sft') == 'acestep-v15-sft' && 'ace-step-v15-main-sft-lm06-1' || 'none' }}"}
+      - name: XL model on a 16 GB runner (half precision + swap)
+        if: contains(inputs.model, 'xl')
+        run: |
+          sudo swapoff -a; sudo rm -f /mnt/sw; (sudo fallocate -l 20G /mnt/sw || sudo fallocate -l 20G /sw) ; f=$([ -f /mnt/sw ] && echo /mnt/sw || echo /sw); sudo chmod 600 $f; sudo mkswap $f; sudo swapon $f; free -g
+          sed -i 's/self.dtype = torch.bfloat16 if resolved_device == "xpu" else torch.float32/self.dtype = torch.bfloat16/' ace/acestep/core/generation/handler/init_service_orchestrator.py; grep -n "self.dtype = torch.bfloat16" ace/acestep/core/generation/handler/init_service_orchestrator.py; lscpu | grep -E "Model name|bf16|amx" | cut -c1-120
       - name: download models
-        run: cd ace && (python -m acestep.model_downloader || true) && (python -m acestep.model_downloader --model acestep-v15-sft || true) && (python -m acestep.model_downloader --model acestep-5Hz-lm-0.6B || true) && du -sh checkpoints/* || true
+        run: cd ace && (python -m acestep.model_downloader || true) && (python -m acestep.model_downloader --model ${{ inputs.model || 'acestep-v15-sft' }} || true) && (python -m acestep.model_downloader --model acestep-5Hz-lm-0.6B || true) && du -sh checkpoints/* || true
       - name: generate
-        env: {ACE_DIR: ace, USE_LM: "${{ matrix.lm }}", ACESTEP_GENERATION_TIMEOUT: "9000", SEED_OFFSET: "${{ inputs.seed_offset || github.run_number }}", FORCE_K: "${{ inputs.force_k }}", KEEP_RAW: "${{ inputs.keep_raw }}"}
+        env: {ACE_DIR: ace, USE_LM: "${{ matrix.lm }}", ACESTEP_GENERATION_TIMEOUT: "9000", SEED_OFFSET: "${{ inputs.seed_offset || github.run_number }}", FORCE_K: "${{ inputs.force_k }}", KEEP_RAW: "${{ inputs.keep_raw }}", ACE_MODEL: "${{ inputs.model }}"}
         run: (while true; do free -m | sed -n 2p; sleep 30; done) & python scripts/music_gen.py ${{ matrix.prompt }} ${{ inputs.seeds || 3 }}
       - uses: actions/upload-artifact@v4
         with: {name: "${{ matrix.prompt }}-lm${{ matrix.lm }}-${{ github.run_number }}", path: "music/v2/*"}
