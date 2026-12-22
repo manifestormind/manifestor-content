@@ -1,1 +1,1 @@
-read ok, 43 threads, 0 new queued; replies sent 3, waiting 0 (posted by the Apps Script within 30 min)
+read ok, 43 threads, 0 new queued; replies sent 0, waiting 0 (posted by the Apps Script within 30 min)
