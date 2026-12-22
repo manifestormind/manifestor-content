@@ -1,6 +1,38 @@
 {
  "posts": [
   {
+   "id": "2026-12-28-pm-th1-ig",
+   "channel": "instagram",
+   "type": "reel",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-28-th1.mp4",
+   "cover_url": "",
+   "title": "",
+   "caption": "You're allowed to want more.\n\nAnd still love what you have. Wanting a bigger life isn't an insult to this one.\n\nTry it as one sentence: \"I love ___, and I want ___.\"\n\nFinish it in the comments. No explaining needed.\n\n#selfworth #growth #permission #iam #manifestormind",
+   "tags": "",
+   "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=triple_hook&utm_content=2026-12-28-pm-th1-ig",
+   "board_id": "",
+   "alt_text": "",
+   "synthetic": "false",
+   "th": true,
+   "experiment": "E-11"
+  },
+  {
+   "id": "2026-12-28-pm-th1-fb",
+   "channel": "facebook",
+   "type": "reel",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-28-th1.mp4",
+   "cover_url": "",
+   "title": "You're allowed to want more.",
+   "caption": "You're allowed to want more.\n\nAnd still love what you have. Wanting a bigger life isn't an insult to this one.\n\nTry it as one sentence: \"I love ___, and I want ___.\"\n\nFinish it in the comments. No explaining needed.\n\n#selfworth #growth #permission #iam #manifestormind",
+   "tags": "",
+   "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=triple_hook&utm_content=2026-12-28-pm-th1-fb",
+   "board_id": "",
+   "alt_text": "",
+   "synthetic": "false",
+   "th": true,
+   "experiment": "E-11"
+  },
+  {
    "id": "2026-12-28-pm-classic-01-fb",
    "channel": "facebook",
    "type": "image",

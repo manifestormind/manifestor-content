@@ -1,6 +1,38 @@
 {
  "posts": [
   {
+   "id": "2026-12-24-pm-th1-ig",
+   "channel": "instagram",
+   "type": "reel",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-24-th1.mp4",
+   "cover_url": "",
+   "title": "",
+   "caption": "You're not behind. You're tired.\n\nYou held it together at work, at home, in the group chat, and in the car before you walked in. Nobody clapped, because nobody saw.\n\nSo tonight, one thing less. Leave a dish. Sit down first. Let it be enough.\n\nWhat's one thing you're putting down tonight?\n\n#selfworth #permissiontorest #christmaseve #gentlereminder #manifestormind",
+   "tags": "",
+   "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=triple_hook&utm_content=2026-12-24-pm-th1-ig",
+   "board_id": "",
+   "alt_text": "",
+   "synthetic": "false",
+   "th": true,
+   "experiment": "E-11"
+  },
+  {
+   "id": "2026-12-24-pm-th1-fb",
+   "channel": "facebook",
+   "type": "reel",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-24-th1.mp4",
+   "cover_url": "",
+   "title": "You're not behind. You're tired.",
+   "caption": "You're not behind. You're tired.\n\nYou held it together at work, at home, in the group chat, and in the car before you walked in. Nobody clapped, because nobody saw.\n\nSo tonight, one thing less. Leave a dish. Sit down first. Let it be enough.\n\nWhat's one thing you're putting down tonight?\n\n#selfworth #permissiontorest #christmaseve #gentlereminder #manifestormind",
+   "tags": "",
+   "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=triple_hook&utm_content=2026-12-24-pm-th1-fb",
+   "board_id": "",
+   "alt_text": "",
+   "synthetic": "false",
+   "th": true,
+   "experiment": "E-11"
+  },
+  {
    "id": "2026-12-24-pm-01",
    "channel": "instagram",
    "type": "reel",

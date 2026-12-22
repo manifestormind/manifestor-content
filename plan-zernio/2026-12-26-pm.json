@@ -1,6 +1,38 @@
 {
  "posts": [
   {
+   "id": "2026-12-26-pm-th1-ig",
+   "channel": "instagram",
+   "type": "reel",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-26-th1.mp4",
+   "cover_url": "",
+   "title": "",
+   "caption": "You just smiled at your phone. Tell them why.\n\nA photo, a dumb joke, a voice note that ran two minutes too long. Someone made your day and has no idea.\n\nWrite back one line: \"This made me smile, thank you.\"\n\nTag the person who does this to you most.\n\n#friendship #smalljoys #gratitude #kindness #manifestormind",
+   "tags": "",
+   "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=triple_hook&utm_content=2026-12-26-pm-th1-ig",
+   "board_id": "",
+   "alt_text": "",
+   "synthetic": "false",
+   "th": true,
+   "experiment": "E-11"
+  },
+  {
+   "id": "2026-12-26-pm-th1-fb",
+   "channel": "facebook",
+   "type": "reel",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-26-th1.mp4",
+   "cover_url": "",
+   "title": "You just smiled at your phone. Tell them why.",
+   "caption": "You just smiled at your phone. Tell them why.\n\nA photo, a dumb joke, a voice note that ran two minutes too long. Someone made your day and has no idea.\n\nWrite back one line: \"This made me smile, thank you.\"\n\nTag the person who does this to you most.\n\n#friendship #smalljoys #gratitude #kindness #manifestormind",
+   "tags": "",
+   "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=triple_hook&utm_content=2026-12-26-pm-th1-fb",
+   "board_id": "",
+   "alt_text": "",
+   "synthetic": "false",
+   "th": true,
+   "experiment": "E-11"
+  },
+  {
    "id": "2026-12-26-pm-01",
    "channel": "instagram",
    "type": "reel",

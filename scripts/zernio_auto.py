@@ -19,6 +19,8 @@ def ig_keep(mine, done, cap):
     """Keep at most `cap` IG posts of a day: already scheduled first, then one reel, one carousel (v5 first), one more reel/carousel."""
     if len(mine) <= cap: return mine
     keep = [p for p in mine if p["id"] in done][:cap]
+    # E-11 (owner A-0023): the day's Triple Hook post always keeps its place, so test and normal posts run on the same days
+    keep += [p for p in mine if p.get("th") and p not in keep][:max(0, cap - len(keep))]
     rest = [p for p in mine if p not in keep]
     # E-04 series reels (-s1) and v5 text carousels first; carousel-made reels (v5r, repeats of a carousel) last
     rest.sort(key=lambda p: 0 if ("-s1" in p["id"] or (p.get("type") == "carousel" and p.get("system") == "v5")) else 2 if "v5r" in p["id"] else 1)
@@ -392,7 +394,7 @@ def schedule():
         # Idle until a TikTok account is connected in Zernio. Max 4 a day (TikTok business cap is 15 photo posts / 24 h).
         if acc.get("tiktok"):
             # Owner 12/18: TikTok mix = text slideshows first, then single quote slides (image posts), 4 a day, all photo mode (TikTok music)
-            ig = [p for p in posts if p.get("channel") == "instagram" and not p.get("funnel")]
+            ig = [p for p in posts if p.get("channel") == "instagram" and not p.get("funnel") and not p.get("th")]   # Triple Hook never goes to TikTok (A-0023)
             car = [p for p in ig if p.get("type") == "carousel"]
             cands = car[:3] + [p for p in ig if p.get("type") == "image"] + car[3:]
             # weekdays 10:30/13:00/17:30/21:30 ET; Sat+Sun the first slot moves to 09:00 (Buffer 2026: weekend mornings are TikTok's strongest window)
@@ -416,8 +418,9 @@ def schedule():
                 done[tid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done)
                 log.append(f"{at[5:7]}/{at[8:10]} {at[11:16]} TikTok {'slideshow' if p.get('type') == 'carousel' else 'citát'}")
         # state/tt-video.txt = off: no TikTok videos until the owner has approved the new calm tracks (12/22: our epic tracks = "5 of 10")
-        if acc.get("tiktok") and reels and load_txt("state/tt-video.txt") != "off":   # TikTok video test: 1 a day, 19:30 ET (records/data/decisions.csv 2026-12-18)
-            p = reels[0]; vid = p["id"] + "-ttv"
+        reels_tt = [r for r in reels if not r.get("th")]
+        if acc.get("tiktok") and reels_tt and load_txt("state/tt-video.txt") != "off":   # TikTok video test: 1 a day, 19:30 ET (records/data/decisions.csv 2026-12-18)
+            p = reels_tt[0]; vid = p["id"] + "-ttv"
             if vid not in done:
                 at, moved = when(day, "19:30", now, late); late += moved
                 desc = tt_desc(p, "Printable journals and kits: manifestormind.com")[:2100]

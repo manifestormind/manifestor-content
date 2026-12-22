@@ -1,6 +1,38 @@
 {
  "posts": [
   {
+   "id": "2026-12-29-pm-th1-ig",
+   "channel": "instagram",
+   "type": "reel",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-29-th1.mp4",
+   "cover_url": "",
+   "title": "",
+   "caption": "You already know the answer.\n\nYou've asked three friends and one search bar. Notice which reply made you relax, and which one made you argue. That's information.\n\nYou don't have to do the whole thing today. Do the smallest piece.\n\nSave this for the next time you open the poll in your head.\n\n#selftrust #intuition #decisions #personalgrowth #manifestormind",
+   "tags": "",
+   "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=triple_hook&utm_content=2026-12-29-pm-th1-ig",
+   "board_id": "",
+   "alt_text": "",
+   "synthetic": "false",
+   "th": true,
+   "experiment": "E-11"
+  },
+  {
+   "id": "2026-12-29-pm-th1-fb",
+   "channel": "facebook",
+   "type": "reel",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-29-th1.mp4",
+   "cover_url": "",
+   "title": "You already know the answer.",
+   "caption": "You already know the answer.\n\nYou've asked three friends and one search bar. Notice which reply made you relax, and which one made you argue. That's information.\n\nYou don't have to do the whole thing today. Do the smallest piece.\n\nSave this for the next time you open the poll in your head.\n\n#selftrust #intuition #decisions #personalgrowth #manifestormind",
+   "tags": "",
+   "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=triple_hook&utm_content=2026-12-29-pm-th1-fb",
+   "board_id": "",
+   "alt_text": "",
+   "synthetic": "false",
+   "th": true,
+   "experiment": "E-11"
+  },
+  {
    "id": "2026-12-29-pm-01",
    "channel": "instagram",
    "type": "reel",

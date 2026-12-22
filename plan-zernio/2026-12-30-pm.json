@@ -1,6 +1,38 @@
 {
  "posts": [
   {
+   "id": "2026-12-30-pm-th1-ig",
+   "channel": "instagram",
+   "type": "reel",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-30-th1.mp4",
+   "cover_url": "",
+   "title": "",
+   "caption": "Don't write a new you for January.\n\nWrite to the one who got you here. The one who made the call, canceled the plan, started over in March.\n\nOne page: \"Thank you for...\" and keep going until it's true.\n\nSave this for tomorrow night.\n\n#newyear #lettertomyself #futureself #journaling #manifestormind",
+   "tags": "",
+   "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=triple_hook&utm_content=2026-12-30-pm-th1-ig",
+   "board_id": "",
+   "alt_text": "",
+   "synthetic": "false",
+   "th": true,
+   "experiment": "E-11"
+  },
+  {
+   "id": "2026-12-30-pm-th1-fb",
+   "channel": "facebook",
+   "type": "reel",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-30-th1.mp4",
+   "cover_url": "",
+   "title": "Don't write a new you for January.",
+   "caption": "Don't write a new you for January.\n\nWrite to the one who got you here. The one who made the call, canceled the plan, started over in March.\n\nOne page: \"Thank you for...\" and keep going until it's true.\n\nSave this for tomorrow night.\n\n#newyear #lettertomyself #futureself #journaling #manifestormind",
+   "tags": "",
+   "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=triple_hook&utm_content=2026-12-30-pm-th1-fb",
+   "board_id": "",
+   "alt_text": "",
+   "synthetic": "false",
+   "th": true,
+   "experiment": "E-11"
+  },
+  {
    "id": "2026-12-30-pm-01",
    "channel": "instagram",
    "type": "reel",
