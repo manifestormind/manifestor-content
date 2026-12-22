@@ -80,7 +80,7 @@ for row in rows:
             queue.append({"postId": pid, "accountId": aid, "commentId": cid, "platform": plat, "text": text[:400]}); seen[cid] = "queued"; q += 1
 out = load("state/replies-out.json", []); left = []
 for x in out:
-    if x.get("platform") == "facebook_direct": left.append(x); continue   # posted by fb_comments.py
+    if x.get("platform") in ("facebook_direct", "youtube"): left.append(x); continue   # posted by fb_comments.py / the YouTube Apps Script
     if x.get("sent"): continue
     res = call("POST", f"/inbox/comments/{x['postId']}", {"accountId": x["accountId"], "commentId": x["commentId"], "message": x["message"][:600]})
     if "_error" in res: left.append(x); print("reply fail", res["_error"])

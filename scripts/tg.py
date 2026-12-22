@@ -46,7 +46,7 @@ def commands():
         raw = (m.get("text") or "").strip(); t = raw.lower(); arg = raw.split(None, 1)[1].strip() if " " in raw else ""
         # plain "ano"/"nie" typed as a REPLY to an approval message -> same as /ano A-00xx (owner 12/14/2026: a typed "Ano" was lost)
         if t.strip(" .!") in ("ano", "áno", "nie", "ok", "súhlasím", "suhlasim") and not t.startswith("/"):
-            rid = re.search(r"A-\d{4}", ((m.get("reply_to_message") or {}).get("text") or ""))
+            rid = re.search(r"MAIL-\w+|A-\d{4}", ((m.get("reply_to_message") or {}).get("text") or ""))
             if rid: raw = ("/nie " if t.startswith("nie") else "/ano ") + rid.group(0); t = raw.lower(); arg = raw.split(None, 1)[1]
             else:
                 send("Nevidím, ku ktorému návrhu to patrí. Klikni na tlačidlo pod návrhom, alebo odpovedz priamo na správu s návrhom (Reply), alebo napíš /ano A-0001."); continue
