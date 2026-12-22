@@ -33,7 +33,7 @@ for n in names:
     for k in range(N):
         try:
             t = time.time()
-            r = c.predict(param_4=p["caption"], param_5="[Instrumental]\n\n" + p["structure"], param_6=p["bpm"], param_7=p["key"], param_10=8, param_12=True, param_13="-1",
+            r = c.predict(simple_query_input="", selected_model="acestep-v15-xl-turbo", generation_mode="custom", param_14=None, param_17=None, param_18="", param_47=None, param_4=p["caption"], param_5="[Instrumental]\n\n" + p["structure"], param_6=p["bpm"], param_7=p["key"], param_10=8, param_12=True, param_13="-1",
                           param_15=p.get("duration", 60), param_16=2, param_30="flac", param_38=False, api_name="/generation_wrapper")
             for a in audios(r):
                 s, m = score(a); cands.append((s, a, m)); print(n, k, s, m)
