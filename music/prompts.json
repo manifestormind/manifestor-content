@@ -473,5 +473,93 @@
   "caption": "Slow piano notes over a very soft wordless synth choir pad, spacious, nocturnal, full of longing and hope. Slow, sparse and even from the first note to the last: no build, no climax, no drums, no trailer sound. Dark, warm, muted tone, soft high end, close and intimate recording with long natural reverb. The melody starts in the first second. Emotional, bittersweet and hopeful background music for a quiet spoken story. No vocals, no noise, no bells, no whistles, no playful or comic sounds.",
   "structure": "[Theme - one simple memorable melody, slow, intimate]\n\n[Theme repeats - same volume, one soft layer added]\n\n[Theme - same calm level, open ending]",
   "family": "steady"
+ },
+ {
+  "name": "f-flute-01",
+  "mood": "calm",
+  "bpm": 60,
+  "key": "C minor",
+  "duration": 40,
+  "style": "steady",
+  "caption": "Meditative ambient piece led by a soft low wooden flute playing a slow, singing, original melody with long notes and natural breath, over warm sustained synth pads and very quiet low strings. Modal, suspended harmony. No drums, no beat, no build and no climax: the level stays calm and even, with slow breathing swells. Warm, soft, close sound with a long natural cathedral-like reverb, gentle high end. The melody enters within the first two seconds. Peaceful, tender, comforting, a little nostalgic, quietly emotional. Instrumental, no vocals, no noise, no bird sounds, no playful or comic sounds.",
+  "structure": "[Theme - slow singing melody over warm pads]\n\n[Theme answers itself - long notes, soft breath]\n\n[Theme returns - same calm level, open peaceful ending]",
+  "family": "flute"
+ },
+ {
+  "name": "f-flute-02",
+  "mood": "worth",
+  "bpm": 58,
+  "key": "D minor",
+  "duration": 40,
+  "style": "steady",
+  "caption": "Tender alto flute melody with long held notes and small expressive bends, over a deep warm pad and sparse felt piano chords, spacious and consoling. No drums, no beat, no build and no climax: the level stays calm and even, with slow breathing swells. Warm, soft, close sound with a long natural cathedral-like reverb, gentle high end. The melody enters within the first two seconds. Peaceful, tender, comforting, a little nostalgic, quietly emotional. Instrumental, no vocals, no noise, no bird sounds, no playful or comic sounds.",
+  "structure": "[Theme - slow singing melody over warm pads]\n\n[Theme answers itself - long notes, soft breath]\n\n[Theme returns - same calm level, open peaceful ending]",
+  "family": "flute"
+ },
+ {
+  "name": "f-flute-03",
+  "mood": "gratitude",
+  "bpm": 62,
+  "key": "G minor",
+  "duration": 40,
+  "style": "steady",
+  "caption": "Breathy bamboo flute melody, simple and memorable, over soft string ensemble and warm drone, feeling of sunrise and relief. No drums, no beat, no build and no climax: the level stays calm and even, with slow breathing swells. Warm, soft, close sound with a long natural cathedral-like reverb, gentle high end. The melody enters within the first two seconds. Peaceful, tender, comforting, a little nostalgic, quietly emotional. Instrumental, no vocals, no noise, no bird sounds, no playful or comic sounds.",
+  "structure": "[Theme - slow singing melody over warm pads]\n\n[Theme answers itself - long notes, soft breath]\n\n[Theme returns - same calm level, open peaceful ending]",
+  "family": "flute"
+ },
+ {
+  "name": "f-flute-04",
+  "mood": "manifest",
+  "bpm": 60,
+  "key": "C minor",
+  "duration": 40,
+  "style": "steady",
+  "caption": "Native-style wooden flute with long reverb over evolving ambient pads and a soft harp arpeggio, dreamlike and peaceful. No drums, no beat, no build and no climax: the level stays calm and even, with slow breathing swells. Warm, soft, close sound with a long natural cathedral-like reverb, gentle high end. The melody enters within the first two seconds. Peaceful, tender, comforting, a little nostalgic, quietly emotional. Instrumental, no vocals, no noise, no bird sounds, no playful or comic sounds.",
+  "structure": "[Theme - slow singing melody over warm pads]\n\n[Theme answers itself - long notes, soft breath]\n\n[Theme returns - same calm level, open peaceful ending]",
+  "family": "flute"
+ },
+ {
+  "name": "f-duduk-01",
+  "mood": "love",
+  "bpm": 56,
+  "key": "A minor",
+  "duration": 40,
+  "style": "steady",
+  "caption": "Warm duduk playing a slow, tender, original melody over soft low strings and pad, intimate and deeply emotional but calm. No drums, no beat, no build and no climax: the level stays calm and even, with slow breathing swells. Warm, soft, close sound with a long natural cathedral-like reverb, gentle high end. The melody enters within the first two seconds. Peaceful, tender, comforting, a little nostalgic, quietly emotional. Instrumental, no vocals, no noise, no bird sounds, no playful or comic sounds.",
+  "structure": "[Theme - slow singing melody over warm pads]\n\n[Theme answers itself - long notes, soft breath]\n\n[Theme returns - same calm level, open peaceful ending]",
+  "family": "flute"
+ },
+ {
+  "name": "f-cello-01",
+  "mood": "worth",
+  "bpm": 60,
+  "key": "D minor",
+  "duration": 40,
+  "style": "steady",
+  "caption": "Solo cello singing a slow, original melody with long bows over warm ambient pads and a faint flute answering, consoling and serene. No drums, no beat, no build and no climax: the level stays calm and even, with slow breathing swells. Warm, soft, close sound with a long natural cathedral-like reverb, gentle high end. The melody enters within the first two seconds. Peaceful, tender, comforting, a little nostalgic, quietly emotional. Instrumental, no vocals, no noise, no bird sounds, no playful or comic sounds.",
+  "structure": "[Theme - slow singing melody over warm pads]\n\n[Theme answers itself - long notes, soft breath]\n\n[Theme returns - same calm level, open peaceful ending]",
+  "family": "flute"
+ },
+ {
+  "name": "f-violin-01",
+  "mood": "love",
+  "bpm": 60,
+  "key": "C minor",
+  "duration": 40,
+  "style": "steady",
+  "caption": "Soft solo violin, played gently with little vibrato, slow original melody over warm pads and quiet felt piano, peaceful and moving. No drums, no beat, no build and no climax: the level stays calm and even, with slow breathing swells. Warm, soft, close sound with a long natural cathedral-like reverb, gentle high end. The melody enters within the first two seconds. Peaceful, tender, comforting, a little nostalgic, quietly emotional. Instrumental, no vocals, no noise, no bird sounds, no playful or comic sounds.",
+  "structure": "[Theme - slow singing melody over warm pads]\n\n[Theme answers itself - long notes, soft breath]\n\n[Theme returns - same calm level, open peaceful ending]",
+  "family": "flute"
+ },
+ {
+  "name": "f-harp-01",
+  "mood": "gratitude",
+  "bpm": 64,
+  "key": "F major",
+  "duration": 40,
+  "style": "steady",
+  "caption": "Slow harp and soft flute duet over warm string pads, light, soothing and hopeful. No drums, no beat, no build and no climax: the level stays calm and even, with slow breathing swells. Warm, soft, close sound with a long natural cathedral-like reverb, gentle high end. The melody enters within the first two seconds. Peaceful, tender, comforting, a little nostalgic, quietly emotional. Instrumental, no vocals, no noise, no bird sounds, no playful or comic sounds.",
+  "structure": "[Theme - slow singing melody over warm pads]\n\n[Theme answers itself - long notes, soft breath]\n\n[Theme returns - same calm level, open peaceful ending]",
+  "family": "flute"
  }
 ]
