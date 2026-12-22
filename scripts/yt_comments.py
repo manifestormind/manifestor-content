@@ -43,7 +43,7 @@ if cid_ and sec and rt:
     except Exception as e:
         status.append("oauth error " + type(e).__name__)
 def answered(cid):
-    # the Google Apps Script "MANIFESTOR YouTube replies" (brand account, every 30 min) posts the replies; here we only confirm them
+    # the Google Apps Script "MANIFESTOR odpovede YouTube" (brand account, every 30 min) posts the replies; here we only confirm them
     try:
         r = get("comments", part="snippet", parentId=cid, maxResults=100)
         return any((i["snippet"].get("authorChannelId") or {}).get("value") == CH for i in r.get("items", []))
