@@ -6,7 +6,7 @@ Never prints secrets. Stores only comment ids and text (public)."""
 import os, re, json, urllib.request, urllib.parse, urllib.error
 T = os.environ.get("FB_PAGE_TOKEN"); P = os.environ.get("FB_PAGE_ID") or "1388556527676541"
 G = "https://graph.facebook.com/v26.0"
-KW = re.compile(r"\b(guide|journal|free|letter)\b", re.I)
+KW = re.compile(r"\b(guide|journal|free|freebie|gift|link|letters?|leter|lettr|lettre)\b", re.I)
 REPLY = "Thank you 🤍 Here's a free printable letter from your future self: type open.manifestormind.com/free into your browser."
 def api(path, data=None, method="GET"):
     q = {"access_token": T}
@@ -32,7 +32,7 @@ for p in posts.get("data", []):
         cid = c["id"]; key = "fb:" + cid; text = (c.get("message") or "").strip()
         if key in seen: continue
         if (c.get("from") or {}).get("id") == P: seen[key] = "own"; continue
-        if KW.search(text):
+        if KW.search(text) and len(re.findall(r"[A-Za-z']+", text)) <= 3 and not re.search(r"(free will|set free|be free|break free|feel free)", text, re.I):   # "I feel so free today" is a real comment, not a request
             r = api(f"/{cid}/comments", {"message": REPLY}, "POST")
             seen[key] = "keyword-public" if "_error" not in r else "keyword-fail"; pub += "_error" not in r
             if "_error" in r: print("reply fail", r["_error"], r["_msg"])

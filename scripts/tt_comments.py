@@ -24,6 +24,15 @@ REPLY = ["Here you go 🤍 Type open.manifestormind.com/free into your browser. 
          "Sent with love 🤍 Free printable letter: open.manifestormind.com/free – type it into your browser.",
          "Here it is 🤍 open.manifestormind.com/free – type it into your browser for the free letter from your future self."]
 # ---- 1) automation ----
+# owner 12/22/2026: LETTER and FREE must both work. No typoTolerance: "better" is one letter away from "letter" and would trigger it.
+KEYS = ["letter", "letters", "leter", "lettr", "lettre", "free", "freebie", "gift", "link"]
+EXCL = ["comment letter", "feel free", "feel so free", "feels free", "set free", "set me free", "sets you free", "set you free", "be free", "being free", "free from", "i am free", "i'm free", "im free", "free myself", "break free", "free will"]
+def sync(a, want):
+    """bring an existing automation to the wanted settings"""
+    diff = {k: v for k, v in want.items() if (sorted(a.get(k) or []) != sorted(v) if isinstance(v, list) else a.get(k) != v)}
+    if not diff: return "ok"
+    r = call("PATCH", "/comment-automations/%s" % (a.get("id") or a.get("_id")), diff)
+    return "updated " + ",".join(diff) if "_error" not in r else "update FAIL %s %s" % (r["_error"], r["_body"][:200])
 lst = call("GET", "/comment-automations", params={"profileId": prof})
 autos = lst.get("automations") or lst.get("data") or (lst if isinstance(lst, list) else [])
 if "_error" in lst: print("list automations", lst["_error"], lst["_body"][:120]); autos = []
@@ -32,10 +41,10 @@ for a in mine:
     if a.get("name") != NAME:
         d = call("DELETE", "/comment-automations/%s" % (a.get("id") or a.get("_id"))); print("removed old automation", a.get("name"), d.get("_error", "ok"))
 if not any(a.get("name") == NAME for a in mine):
-    r = call("POST", "/comment-automations", {"profileId": prof, "accountId": aid, "name": NAME, "keywords": ["letter", "letters"], "matchMode": "word",
-        "typoTolerance": True, "excludeKeywords": ["comment letter"], "commentReply": REPLY[0], "commentReplyVariations": REPLY[1:], "isActive": True})
+    r = call("POST", "/comment-automations", {"profileId": prof, "accountId": aid, "name": NAME, "keywords": KEYS + ["guide", "journal"], "matchMode": "word",
+        "typoTolerance": False, "excludeKeywords": EXCL, "commentReply": REPLY[0], "commentReplyVariations": REPLY[1:], "isActive": True})
     print("automation created" if "_error" not in r else "automation FAIL %s %s" % (r["_error"], r["_body"][:200]))
-else: print("automation ok")
+else: print("automation", sync(next(a for a in mine if a.get("name") == NAME), {"keywords": KEYS + ["guide", "journal"], "excludeKeywords": EXCL, "typoTolerance": False}))
 # ---- 1b) Instagram: account-wide LETTER automation = instant DM with a button (owner 12/18: replies must not wait for the 3-hourly poll) ----
 ig = next((a for a in accs if a.get("platform") == "instagram"), None)
 if ig:
@@ -47,12 +56,13 @@ if ig:
     have = [a for a in ia if a.get("platform") == "instagram" and a.get("name") == INAME]
     ok = bool(have)
     if not have and "_error" not in il:
-        r = call("POST", "/comment-automations", {"profileId": ipr, "accountId": iaid, "name": INAME, "keywords": ["letter", "letters"], "matchMode": "word", "typoTolerance": True,
+        r = call("POST", "/comment-automations", {"profileId": ipr, "accountId": iaid, "name": INAME, "keywords": KEYS, "excludeKeywords": EXCL, "matchMode": "word", "typoTolerance": False, "alsoMatchInDms": True,
             "dmMessage": "Hi {{first_name}}! This is an automatic reply to your comment. Here's your free printable letter from your future self.\n\nWrite it tonight, seal it, open it when you need it. 🤍 – MANIFESTOR MIND",
             "buttons": [{"type": "url", "title": "Get the free letter", "url": LURL}], "linkTracking": False,
             "commentReply": "Sent it to your DMs, {{first_name}} 🤍", "commentReplyVariations": ["Just sent it to your DMs 🤍", "It's in your DMs, {{first_name}} 🤍", "Check your DMs 🤍"], "isActive": True})
         ok = "_error" not in r; print("ig automation created" if ok else "ig automation FAIL %s %s" % (r["_error"], r["_body"][:220]))
     elif have:
+        print("ig automation", sync(have[0], {"keywords": KEYS, "excludeKeywords": EXCL, "typoTolerance": False, "alsoMatchInDms": True}))
         # Director 12/21/2026: the free form sits low on the sales page -> DM button must jump straight to it (#sample)
         cur = [b.get("url") for a in have for b in (a.get("buttons") or [])]
         if LURL not in cur:

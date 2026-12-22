@@ -7,7 +7,8 @@ import os, json, re, urllib.request, urllib.parse, urllib.error, uuid
 KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"
 GUIDE = "https://manifestormind.github.io/manifestor-content/free/?utm_source=instagram&utm_medium=dm&utm_campaign=leadmagnet_7day"
 # Director 12/14/2026: only the explicit CTA words, so ordinary comments ("I'm manifesting this") get a human reply, not a DM
-KW = re.compile(r"\b(guide|journal|letter)\b", re.I)
+KW = re.compile(r"\b(guide|journal|letters?|leter|lettr|lettre|free|freebie|gift|link)\b", re.I)
+LET = re.compile(r"\b(letters?|leter|lettr|lettre|free|freebie|gift|link)\b", re.I)   # same words as KEYS in tt_comments.py
 LETTER = "https://open.manifestormind.com/free/?utm_source=instagram&utm_medium=dm&utm_campaign=letter_comment"
 def call(method, path, body=None, params=None):
     u = BASE + path + ("?" + urllib.parse.urlencode(params) if params else "")
@@ -54,8 +55,8 @@ for row in rows:
                 or str(cid) in own_ids or text in OWN_TEXT: seen[cid] = "own"; continue
         # 12/20/2026 owner: a real comment that only MENTIONS "letter" (e.g. a brand's comment on IG) must get a human reply, never silence.
         # Native automation is assumed only when the comment is basically just the keyword (max 3 words).
-        short_kw = KW.search(text) and len(re.findall(r"[A-Za-z']+", text)) <= 3
-        if short_kw and (row.get("platform") == "tiktok" or (letter_native and re.search(r"\bletters?\b", text, re.I))):
+        short_kw = KW.search(text) and len(re.findall(r"[A-Za-z']+", text)) <= 3 and not re.search(r"(free will|set free|be free|break free|feel free)", text, re.I)
+        if short_kw and (row.get("platform") == "tiktok" or (letter_native and LET.search(text))):
             if plat == "instagram":   # owner 12/20: the DM is invisible to others; always answer publicly too, so nobody sees silence
                 x = call("POST", f"/inbox/comments/{pid}", {"accountId": aid, "commentId": cid,
                     "message": "Just sent it to your DMs 🤍 If you don't see it, check your message requests."})
@@ -65,7 +66,7 @@ for row in rows:
         if short_kw and (pid in native or str(row.get('platformPostId') or '') in native):
             seen[cid] = "native"; continue  # instant native DM already handles this post
         if short_kw:
-            if re.search(r"\bletter\b", text, re.I):
+            if LET.search(text):
                 m = ("Hi! This is an automatic reply to your comment. Here's your free printable letter from your future self: " + LETTER +
                      "\n\nWrite it tonight, seal it, open it when you need it. 🤍 – MANIFESTOR MIND")
             else:

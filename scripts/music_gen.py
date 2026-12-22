@@ -36,7 +36,10 @@ def score(path):
     if p.get("style") == "steady":   # owner 12/22: the sound of the first 6 TikTok posts (73-83 BPM, sparse, dark, even level); measured, not guessed
         zcr = float(np.mean(np.abs(np.diff(np.sign(y))) > 0) * sr)   # 600-1100 crossings/s in the two reference tracks = dark and warm
         spread = float(np.percentile(rms, 90) - np.percentile(rms, 15))
-        return round(12 - 0.8 * spread - max(0, zcr - 1100) / 200 - max(0, -12 - early) * 0.5 - 20 * flat, 2), {"spread_db": round(spread, 1), "zcr": round(zcr), "hook_db": round(float(early), 1), "noise_flatness": round(flat, 3)}
+        N = 8192; w = np.hanning(N); F = np.array([np.abs(np.fft.rfft(y[i:i + N] * w)) ** 2 for i in range(sr * 3, len(y) - N - sr * 5, N)]); fr = np.fft.rfftfreq(N, 1 / sr)
+        b = (fr >= 1000) & (fr < 4000); floor = float(10 * np.log10(np.percentile(F[:, b], 20, axis=1).mean() * b.sum() / np.median(F.sum(1)) + 1e-12))
+        flat = flat + max(0, floor + 46) / 10   # owner 12/22: "it hisses": noise bed louder than -46 dB between the notes = out (XL turbo -35, clean SFT -48 to -58)
+        return round(12 - 0.8 * spread - max(0, zcr - 1100) / 200 - max(0, -12 - early) * 0.5 - 20 * flat, 2), {"spread_db": round(spread, 1), "zcr": round(zcr), "hook_db": round(float(early), 1), "noise_floor": round(floor, 1), "noise_flatness": round(flat, 3)}
     s = min(build, 14)  # hook is solved at the cut (Producer starts at a strong moment), not penalized here
     s = s - max(0, build - 18) + (3 if 0.5 <= peak_pos <= 0.92 else -3) - 20 * flat
     return round(float(s), 2), {"hook_db": round(float(early), 1), "build_db": round(float(build), 1), "peak_pos": round(peak_pos, 2), "noise_flatness": round(flat, 3)}

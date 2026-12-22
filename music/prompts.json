@@ -649,5 +649,93 @@
   "family": "aura",
   "caption": "Dreamlike healing ambient. A soft duduk and a flute share one melody above deep warm pads, slow strings and a gentle harp; night sky, safety, stillness. Full, rich, layered cinematic arrangement, several instruments always sounding together, never a solo instrument. No drums, no percussion, no beat. The level stays warm and even, no trailer build. Deep soft low end, silky highs, very long lush reverb, wide stereo, polished professional studio production like a top meditation and worship-ambient release. Goosebumps, inner peace, comfort, hope, tenderness, tears of relief. Instrumental, no vocals, no noise.",
   "structure": "[Intro - the melody enters at once over the full warm bed]\n\n[Theme - flowing singing melody, strings answer]\n\n[Theme - richer harmony, same calm level]\n\n[Outro - open, peaceful ending]"
+ },
+ {
+  "name": "c-01",
+  "mood": "calm",
+  "bpm": 70,
+  "key": "C minor",
+  "duration": 60,
+  "style": "steady",
+  "family": "clean",
+  "caption": "Native American flute melody over warm soft strings and gentle felt piano chords. Crystal clear, clean studio recording, silent background, no hiss, no tape noise, no vinyl, no wind sound. Soft, tender, peaceful, with slow natural gradation: more instruments join gently, then it opens and calms. Long smooth transitions, warm lush reverb, emotional, soothing. No drums, no percussion. Instrumental.",
+  "structure": "[Intro - melody from the first second, soft]\n\n[Theme - piano and strings join]\n\n[Theme - fuller, emotional, gentle rise]\n\n[Outro - calm, open ending]"
+ },
+ {
+  "name": "c-02",
+  "mood": "worth",
+  "bpm": 72,
+  "key": "D minor",
+  "duration": 60,
+  "style": "steady",
+  "family": "clean",
+  "caption": "Irish low whistle melody with soft piano arpeggios and slow violins answering. Crystal clear, clean studio recording, silent background, no hiss, no tape noise, no vinyl, no wind sound. Soft, tender, peaceful, with slow natural gradation: more instruments join gently, then it opens and calms. Long smooth transitions, warm lush reverb, emotional, soothing. No drums, no percussion. Instrumental.",
+  "structure": "[Intro - melody from the first second, soft]\n\n[Theme - piano and strings join]\n\n[Theme - fuller, emotional, gentle rise]\n\n[Outro - calm, open ending]"
+ },
+ {
+  "name": "c-03",
+  "mood": "love",
+  "bpm": 70,
+  "key": "A minor",
+  "duration": 60,
+  "style": "steady",
+  "family": "clean",
+  "caption": "Tender solo violin melody over soft piano and warm string pads. Crystal clear, clean studio recording, silent background, no hiss, no tape noise, no vinyl, no wind sound. Soft, tender, peaceful, with slow natural gradation: more instruments join gently, then it opens and calms. Long smooth transitions, warm lush reverb, emotional, soothing. No drums, no percussion. Instrumental.",
+  "structure": "[Intro - melody from the first second, soft]\n\n[Theme - piano and strings join]\n\n[Theme - fuller, emotional, gentle rise]\n\n[Outro - calm, open ending]"
+ },
+ {
+  "name": "c-04",
+  "mood": "gratitude",
+  "bpm": 74,
+  "key": "G major",
+  "duration": 60,
+  "style": "steady",
+  "family": "clean",
+  "caption": "Wooden flute and piano duet over soft warm strings, hopeful and bright. Crystal clear, clean studio recording, silent background, no hiss, no tape noise, no vinyl, no wind sound. Soft, tender, peaceful, with slow natural gradation: more instruments join gently, then it opens and calms. Long smooth transitions, warm lush reverb, emotional, soothing. No drums, no percussion. Instrumental.",
+  "structure": "[Intro - melody from the first second, soft]\n\n[Theme - piano and strings join]\n\n[Theme - fuller, emotional, gentle rise]\n\n[Outro - calm, open ending]"
+ },
+ {
+  "name": "c-05",
+  "mood": "manifest",
+  "bpm": 72,
+  "key": "E minor",
+  "duration": 60,
+  "style": "steady",
+  "family": "clean",
+  "caption": "Emotional cinematic piano theme, strings and a distant flute join one after another. Crystal clear, clean studio recording, silent background, no hiss, no tape noise, no vinyl, no wind sound. Soft, tender, peaceful, with slow natural gradation: more instruments join gently, then it opens and calms. Long smooth transitions, warm lush reverb, emotional, soothing. No drums, no percussion. Instrumental.",
+  "structure": "[Intro - melody from the first second, soft]\n\n[Theme - piano and strings join]\n\n[Theme - fuller, emotional, gentle rise]\n\n[Outro - calm, open ending]"
+ },
+ {
+  "name": "c-06",
+  "mood": "motivation",
+  "bpm": 78,
+  "key": "C major",
+  "duration": 60,
+  "style": "steady",
+  "family": "clean",
+  "caption": "Gentle inspiring piano pattern, warm cello line, strings rising softly like a motivational story. Crystal clear, clean studio recording, silent background, no hiss, no tape noise, no vinyl, no wind sound. Soft, tender, peaceful, with slow natural gradation: more instruments join gently, then it opens and calms. Long smooth transitions, warm lush reverb, emotional, soothing. No drums, no percussion. Instrumental.",
+  "structure": "[Intro - melody from the first second, soft]\n\n[Theme - piano and strings join]\n\n[Theme - fuller, emotional, gentle rise]\n\n[Outro - calm, open ending]"
+ },
+ {
+  "name": "c-07",
+  "mood": "identity",
+  "bpm": 68,
+  "key": "F minor",
+  "duration": 60,
+  "style": "steady",
+  "family": "clean",
+  "caption": "Native American flute and cello conversation over deep warm pads and sparse piano. Crystal clear, clean studio recording, silent background, no hiss, no tape noise, no vinyl, no wind sound. Soft, tender, peaceful, with slow natural gradation: more instruments join gently, then it opens and calms. Long smooth transitions, warm lush reverb, emotional, soothing. No drums, no percussion. Instrumental.",
+  "structure": "[Intro - melody from the first second, soft]\n\n[Theme - piano and strings join]\n\n[Theme - fuller, emotional, gentle rise]\n\n[Outro - calm, open ending]"
+ },
+ {
+  "name": "c-08",
+  "mood": "sleep",
+  "bpm": 66,
+  "key": "A minor",
+  "duration": 60,
+  "style": "steady",
+  "family": "clean",
+  "caption": "Celtic whistle lullaby over harp and soft strings, moonlit and calm. Crystal clear, clean studio recording, silent background, no hiss, no tape noise, no vinyl, no wind sound. Soft, tender, peaceful, with slow natural gradation: more instruments join gently, then it opens and calms. Long smooth transitions, warm lush reverb, emotional, soothing. No drums, no percussion. Instrumental.",
+  "structure": "[Intro - melody from the first second, soft]\n\n[Theme - piano and strings join]\n\n[Theme - fuller, emotional, gentle rise]\n\n[Outro - calm, open ending]"
  }
 ]

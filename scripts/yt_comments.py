@@ -6,6 +6,9 @@
 import os, json, re, urllib.request, urllib.parse, urllib.error
 K = os.environ.get("YT_API_KEY", ""); CH = os.environ.get("YT_CHANNEL_ID", "UCIRJaBfMVejAxZ9pgGp91nA")
 API = "https://www.googleapis.com/youtube/v3/"
+KW = re.compile(r"\b(guide|journal|free|freebie|gift|link|letters?|leter|lettr|lettre)\b", re.I)
+YTR = ["Here you go 🤍 The free printable letter is at open.manifestormind.com/free", "Yours 🤍 open.manifestormind.com/free. It's free, printable, and takes one evening.",
+       "Of course 🤍 Your free letter from your future self: open.manifestormind.com/free"]
 def load(f, d):
     try: return json.load(open(f))
     except Exception: return d
@@ -24,6 +27,10 @@ if K:
             if cid in seen or (s.get("authorChannelId") or {}).get("value") == CH: continue
             ours = [x for x in (t.get("replies") or {}).get("comments", []) if (x["snippet"].get("authorChannelId") or {}).get("value") == CH]
             if ours: seen[cid] = "answered"; continue
+            txt = s.get("textOriginal", "")
+            if KW.search(txt) and len(re.findall(r"[A-Za-z']+", txt)) <= 3 and not re.search(r"(free will|set free|be free|break free|feel free)", txt, re.I):   # LETTER / FREE = answered without waiting for the agent
+                o = load("state/replies-out.json", []); o.append({"platform": "youtube", "postId": s.get("videoId"), "commentId": cid, "reply": YTR[len(seen) % len(YTR)]}); save("state/replies-out.json", o)
+                seen[cid] = "keyword"; new += 1; continue
             queue.append({"postId": s.get("videoId"), "commentId": cid, "platform": "youtube", "text": s.get("textOriginal", "")[:400],
                           "url": f"https://www.youtube.com/watch?v={s.get('videoId')}&lc={cid}"})
             seen[cid] = "queued"; new += 1
