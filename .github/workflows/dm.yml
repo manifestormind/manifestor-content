@@ -1,0 +1,25 @@
+name: dm
+on:
+  workflow_dispatch:
+    inputs: {debug: {default: "0"}}
+  schedule:
+    - cron: "22,52 * * * *"
+concurrency: dm
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pynacl==1.5.0 && python3 scripts/dm_bridge.py
+        env:
+          DEBUG: ${{ inputs.debug }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - run: |
+          git config user.name "manifestor-bot"; git config user.email "bot@users.noreply.github.com"
+          git add state/dm-*; git diff --cached --quiet && exit 0; git commit -qm "dm (encrypted)"
+          for i in 1 2 3 4; do git pull -q --rebase && git push -q && exit 0; sleep $((i*5)); done; exit 1
