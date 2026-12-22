@@ -561,5 +561,93 @@
   "caption": "Slow harp and soft flute duet over warm string pads, light, soothing and hopeful. No drums, no beat, no build and no climax: the level stays calm and even, with slow breathing swells. Warm, soft, close sound with a long natural cathedral-like reverb, gentle high end. The melody enters within the first two seconds. Peaceful, tender, comforting, a little nostalgic, quietly emotional. Instrumental, no vocals, no noise, no bird sounds, no playful or comic sounds.",
   "structure": "[Theme - slow singing melody over warm pads]\n\n[Theme answers itself - long notes, soft breath]\n\n[Theme returns - same calm level, open peaceful ending]",
   "family": "flute"
+ },
+ {
+  "name": "a-01",
+  "mood": "calm",
+  "bpm": 60,
+  "key": "C minor",
+  "duration": 60,
+  "style": "steady",
+  "family": "aura",
+  "caption": "Deeply emotional ambient healing music. An expressive wooden flute sings a memorable long melody with ornaments and breath, floating over a huge warm bed of evolving synth pads, soft string ensemble, a low cello drone and distant felt piano notes. Full, rich, layered cinematic arrangement, several instruments always sounding together, never a solo instrument. No drums, no percussion, no beat. The level stays warm and even, no trailer build. Deep soft low end, silky highs, very long lush reverb, wide stereo, polished professional studio production like a top meditation and worship-ambient release. Goosebumps, inner peace, comfort, hope, tenderness, tears of relief. Instrumental, no vocals, no noise.",
+  "structure": "[Intro - the melody enters at once over the full warm bed]\n\n[Theme - flowing singing melody, strings answer]\n\n[Theme - richer harmony, same calm level]\n\n[Outro - open, peaceful ending]"
+ },
+ {
+  "name": "a-02",
+  "mood": "worth",
+  "bpm": 58,
+  "key": "D minor",
+  "duration": 60,
+  "style": "steady",
+  "family": "aura",
+  "caption": "Spiritual cinematic ambient. A soulful Irish low whistle plays a tender unforgettable melody over shimmering pads, slow violins and violas in harmony, and soft piano chords; the strings answer the whistle. Full, rich, layered cinematic arrangement, several instruments always sounding together, never a solo instrument. No drums, no percussion, no beat. The level stays warm and even, no trailer build. Deep soft low end, silky highs, very long lush reverb, wide stereo, polished professional studio production like a top meditation and worship-ambient release. Goosebumps, inner peace, comfort, hope, tenderness, tears of relief. Instrumental, no vocals, no noise.",
+  "structure": "[Intro - the melody enters at once over the full warm bed]\n\n[Theme - flowing singing melody, strings answer]\n\n[Theme - richer harmony, same calm level]\n\n[Outro - open, peaceful ending]"
+ },
+ {
+  "name": "a-03",
+  "mood": "gratitude",
+  "bpm": 62,
+  "key": "A minor",
+  "duration": 60,
+  "style": "steady",
+  "family": "aura",
+  "caption": "Heavenly ambient worship pad music. A gentle bansuri flute melody, warm analog pads, choir-like airy textures, slow string swells and a soft harp glimmer, like sunrise after a hard night. Full, rich, layered cinematic arrangement, several instruments always sounding together, never a solo instrument. No drums, no percussion, no beat. The level stays warm and even, no trailer build. Deep soft low end, silky highs, very long lush reverb, wide stereo, polished professional studio production like a top meditation and worship-ambient release. Goosebumps, inner peace, comfort, hope, tenderness, tears of relief. Instrumental, no vocals, no noise.",
+  "structure": "[Intro - the melody enters at once over the full warm bed]\n\n[Theme - flowing singing melody, strings answer]\n\n[Theme - richer harmony, same calm level]\n\n[Outro - open, peaceful ending]"
+ },
+ {
+  "name": "a-04",
+  "mood": "manifest",
+  "bpm": 60,
+  "key": "E minor",
+  "duration": 60,
+  "style": "steady",
+  "family": "aura",
+  "caption": "Epic yet quiet meditation music. A native American flute melody with natural echo, deep drone, wide string orchestra held softly, ethereal pads and sparse piano; vast, sacred, peaceful. Full, rich, layered cinematic arrangement, several instruments always sounding together, never a solo instrument. No drums, no percussion, no beat. The level stays warm and even, no trailer build. Deep soft low end, silky highs, very long lush reverb, wide stereo, polished professional studio production like a top meditation and worship-ambient release. Goosebumps, inner peace, comfort, hope, tenderness, tears of relief. Instrumental, no vocals, no noise.",
+  "structure": "[Intro - the melody enters at once over the full warm bed]\n\n[Theme - flowing singing melody, strings answer]\n\n[Theme - richer harmony, same calm level]\n\n[Outro - open, peaceful ending]"
+ },
+ {
+  "name": "a-05",
+  "mood": "love",
+  "bpm": 56,
+  "key": "G minor",
+  "duration": 60,
+  "style": "steady",
+  "family": "aura",
+  "caption": "Intimate emotional ambient. An alto flute and a cello play a slow duet, answering each other over lush warm pads and soft strings; bittersweet, consoling, beautiful chord changes. Full, rich, layered cinematic arrangement, several instruments always sounding together, never a solo instrument. No drums, no percussion, no beat. The level stays warm and even, no trailer build. Deep soft low end, silky highs, very long lush reverb, wide stereo, polished professional studio production like a top meditation and worship-ambient release. Goosebumps, inner peace, comfort, hope, tenderness, tears of relief. Instrumental, no vocals, no noise.",
+  "structure": "[Intro - the melody enters at once over the full warm bed]\n\n[Theme - flowing singing melody, strings answer]\n\n[Theme - richer harmony, same calm level]\n\n[Outro - open, peaceful ending]"
+ },
+ {
+  "name": "a-06",
+  "mood": "motivation",
+  "bpm": 64,
+  "key": "F minor",
+  "duration": 60,
+  "style": "steady",
+  "family": "aura",
+  "caption": "Uplifting peaceful cinematic ambient. A flute melody rises gently over warm pads, soft piano arpeggio and a full string section; hopeful, determined, serene. Full, rich, layered cinematic arrangement, several instruments always sounding together, never a solo instrument. No drums, no percussion, no beat. The level stays warm and even, no trailer build. Deep soft low end, silky highs, very long lush reverb, wide stereo, polished professional studio production like a top meditation and worship-ambient release. Goosebumps, inner peace, comfort, hope, tenderness, tears of relief. Instrumental, no vocals, no noise.",
+  "structure": "[Intro - the melody enters at once over the full warm bed]\n\n[Theme - flowing singing melody, strings answer]\n\n[Theme - richer harmony, same calm level]\n\n[Outro - open, peaceful ending]"
+ },
+ {
+  "name": "a-07",
+  "mood": "identity",
+  "bpm": 60,
+  "key": "C minor",
+  "duration": 60,
+  "style": "steady",
+  "family": "aura",
+  "caption": "Modal suspended-harmony ambient. A breathy flute improvises a singing melody with small bends, over a thick bed of warm pads, low strings and subtle glassy textures; weightless, timeless, healing. Full, rich, layered cinematic arrangement, several instruments always sounding together, never a solo instrument. No drums, no percussion, no beat. The level stays warm and even, no trailer build. Deep soft low end, silky highs, very long lush reverb, wide stereo, polished professional studio production like a top meditation and worship-ambient release. Goosebumps, inner peace, comfort, hope, tenderness, tears of relief. Instrumental, no vocals, no noise.",
+  "structure": "[Intro - the melody enters at once over the full warm bed]\n\n[Theme - flowing singing melody, strings answer]\n\n[Theme - richer harmony, same calm level]\n\n[Outro - open, peaceful ending]"
+ },
+ {
+  "name": "a-08",
+  "mood": "sleep",
+  "bpm": 54,
+  "key": "D minor",
+  "duration": 60,
+  "style": "steady",
+  "family": "aura",
+  "caption": "Dreamlike healing ambient. A soft duduk and a flute share one melody above deep warm pads, slow strings and a gentle harp; night sky, safety, stillness. Full, rich, layered cinematic arrangement, several instruments always sounding together, never a solo instrument. No drums, no percussion, no beat. The level stays warm and even, no trailer build. Deep soft low end, silky highs, very long lush reverb, wide stereo, polished professional studio production like a top meditation and worship-ambient release. Goosebumps, inner peace, comfort, hope, tenderness, tears of relief. Instrumental, no vocals, no noise.",
+  "structure": "[Intro - the melody enters at once over the full warm bed]\n\n[Theme - flowing singing melody, strings answer]\n\n[Theme - richer harmony, same calm level]\n\n[Outro - open, peaceful ending]"
  }
 ]
