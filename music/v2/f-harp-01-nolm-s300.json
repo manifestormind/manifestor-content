@@ -1,0 +1,43 @@
+{
+ "name": "f-harp-01-nolm-s300",
+ "mood": "gratitude",
+ "file": "music/v2/f-harp-01-nolm-s300.mp3",
+ "score": 5.13,
+ "metrics": {
+  "spread_db": 5.5,
+  "zcr": 867,
+  "hook_db": -3.1,
+  "noise_flatness": 0.124
+ },
+ "seed": 0,
+ "all": [
+  [
+   5.13,
+   {
+    "spread_db": 5.5,
+    "zcr": 867,
+    "hook_db": -3.1,
+    "noise_flatness": 0.124
+   }
+  ],
+  [
+   0.22,
+   {
+    "spread_db": 8.0,
+    "zcr": 966,
+    "hook_db": -5.4,
+    "noise_flatness": 0.268
+   }
+  ],
+  [
+   -0.86,
+   {
+    "spread_db": 10.2,
+    "zcr": 1651,
+    "hook_db": -4.2,
+    "noise_flatness": 0.099
+   }
+  ]
+ ],
+ "status": "pending"
+}

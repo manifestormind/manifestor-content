@@ -1,0 +1,43 @@
+{
+ "name": "f-flute-03-nolm-s300",
+ "mood": "gratitude",
+ "file": "music/v2/f-flute-03-nolm-s300.mp3",
+ "score": 2.16,
+ "metrics": {
+  "spread_db": 9.3,
+  "zcr": 856,
+  "hook_db": -3.6,
+  "noise_flatness": 0.121
+ },
+ "seed": 1,
+ "all": [
+  [
+   2.16,
+   {
+    "spread_db": 9.3,
+    "zcr": 856,
+    "hook_db": -3.6,
+    "noise_flatness": 0.121
+   }
+  ],
+  [
+   1.29,
+   {
+    "spread_db": 10.1,
+    "zcr": 1060,
+    "hook_db": -4.1,
+    "noise_flatness": 0.133
+   }
+  ],
+  [
+   0.13,
+   {
+    "spread_db": 11.9,
+    "zcr": 723,
+    "hook_db": -12.3,
+    "noise_flatness": 0.112
+   }
+  ]
+ ],
+ "status": "pending"
+}

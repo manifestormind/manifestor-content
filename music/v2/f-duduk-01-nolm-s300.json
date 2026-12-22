@@ -1,0 +1,43 @@
+{
+ "name": "f-duduk-01-nolm-s300",
+ "mood": "love",
+ "file": "music/v2/f-duduk-01-nolm-s300.mp3",
+ "score": 6.73,
+ "metrics": {
+  "spread_db": 5.7,
+  "zcr": 679,
+  "hook_db": -3.1,
+  "noise_flatness": 0.036
+ },
+ "seed": 1,
+ "all": [
+  [
+   6.73,
+   {
+    "spread_db": 5.7,
+    "zcr": 679,
+    "hook_db": -3.1,
+    "noise_flatness": 0.036
+   }
+  ],
+  [
+   6.37,
+   {
+    "spread_db": 5.1,
+    "zcr": 718,
+    "hook_db": -5.7,
+    "noise_flatness": 0.079
+   }
+  ],
+  [
+   4.45,
+   {
+    "spread_db": 8.4,
+    "zcr": 788,
+    "hook_db": -9.4,
+    "noise_flatness": 0.042
+   }
+  ]
+ ],
+ "status": "pending"
+}

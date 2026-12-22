@@ -1,0 +1,43 @@
+{
+ "name": "f-violin-01-nolm-s300",
+ "mood": "love",
+ "file": "music/v2/f-violin-01-nolm-s300.mp3",
+ "score": 4.05,
+ "metrics": {
+  "spread_db": 9.2,
+  "zcr": 648,
+  "hook_db": -7.5,
+  "noise_flatness": 0.031
+ },
+ "seed": 2,
+ "all": [
+  [
+   4.05,
+   {
+    "spread_db": 9.2,
+    "zcr": 648,
+    "hook_db": -7.5,
+    "noise_flatness": 0.031
+   }
+  ],
+  [
+   2.98,
+   {
+    "spread_db": 10.9,
+    "zcr": 821,
+    "hook_db": -6.4,
+    "noise_flatness": 0.016
+   }
+  ],
+  [
+   2.45,
+   {
+    "spread_db": 10.6,
+    "zcr": 904,
+    "hook_db": -9.6,
+    "noise_flatness": 0.054
+   }
+  ]
+ ],
+ "status": "pending"
+}

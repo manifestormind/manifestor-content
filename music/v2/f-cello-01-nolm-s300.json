@@ -1,0 +1,43 @@
+{
+ "name": "f-cello-01-nolm-s300",
+ "mood": "worth",
+ "file": "music/v2/f-cello-01-nolm-s300.mp3",
+ "score": 8.31,
+ "metrics": {
+  "spread_db": 4.6,
+  "zcr": 926,
+  "hook_db": -3.9,
+  "noise_flatness": 0.001
+ },
+ "seed": 0,
+ "all": [
+  [
+   8.31,
+   {
+    "spread_db": 4.6,
+    "zcr": 926,
+    "hook_db": -3.9,
+    "noise_flatness": 0.001
+   }
+  ],
+  [
+   -0.86,
+   {
+    "spread_db": 9.2,
+    "zcr": 983,
+    "hook_db": -11.0,
+    "noise_flatness": 0.276
+   }
+  ],
+  [
+   -1.1,
+   {
+    "spread_db": 14.6,
+    "zcr": 890,
+    "hook_db": -12.2,
+    "noise_flatness": 0.067
+   }
+  ]
+ ],
+ "status": "pending"
+}

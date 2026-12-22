@@ -1,0 +1,43 @@
+{
+ "name": "f-flute-04-nolm-s300",
+ "mood": "manifest",
+ "file": "music/v2/f-flute-04-nolm-s300.mp3",
+ "score": 2.9,
+ "metrics": {
+  "spread_db": 8.7,
+  "zcr": 630,
+  "hook_db": -3.2,
+  "noise_flatness": 0.108
+ },
+ "seed": 1,
+ "all": [
+  [
+   2.9,
+   {
+    "spread_db": 8.7,
+    "zcr": 630,
+    "hook_db": -3.2,
+    "noise_flatness": 0.108
+   }
+  ],
+  [
+   0.13,
+   {
+    "spread_db": 11.3,
+    "zcr": 1043,
+    "hook_db": -2.6,
+    "noise_flatness": 0.142
+   }
+  ],
+  [
+   -3.51,
+   {
+    "spread_db": 15.5,
+    "zcr": 674,
+    "hook_db": -6.0,
+    "noise_flatness": 0.157
+   }
+  ]
+ ],
+ "status": "pending"
+}
