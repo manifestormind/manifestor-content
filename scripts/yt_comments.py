@@ -42,8 +42,15 @@ if cid_ and sec and rt:
             {"client_id": cid_, "client_secret": sec, "refresh_token": rt, "grant_type": "refresh_token"}).encode()), timeout=60))["access_token"]
     except Exception as e:
         status.append("oauth error " + type(e).__name__)
+def answered(cid):
+    # the Google Apps Script "MANIFESTOR YouTube replies" (brand account, every 30 min) posts the replies; here we only confirm them
+    try:
+        r = get("comments", part="snippet", parentId=cid, maxResults=100)
+        return any((i["snippet"].get("authorChannelId") or {}).get("value") == CH for i in r.get("items", []))
+    except urllib.error.HTTPError as e: return e.code == 404
 for x in out:
     if x.get("platform") != "youtube": left.append(x); continue
+    if K and answered(x["commentId"]): seen[x["commentId"]] = "answered"; sent += 1; continue
     if not tok: left.append(x); continue
     body = json.dumps({"snippet": {"parentId": x["commentId"], "textOriginal": x["reply"]}}).encode()
     try:
@@ -53,6 +60,6 @@ for x in out:
     except urllib.error.HTTPError as e:
         x["error"] = e.code; left.append(x)
 waiting = sum(1 for x in left if x.get("platform") == "youtube")
-status.append(f"replies sent {sent}, waiting {waiting}" + ("" if tok else " (no OAuth yet: replies cannot be posted)"))
+status.append(f"replies sent {sent}, waiting {waiting}" + ("" if tok else " (posted by the Apps Script within 30 min)"))
 open("state/comments-status-yt.txt", "w").write("; ".join(status) + "\n"); print("; ".join(status))
 save("state/replies-out.json", left); save("state/comments-seen.json", seen); save("state/comments-queue.json", queue[-200:])
