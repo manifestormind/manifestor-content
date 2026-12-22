@@ -181,6 +181,7 @@ TT_LETTER = "Comment LETTER for a free printable letter from your future self." 
 def tt_desc(p, cta_line):
     return (p["caption"].replace("Comment GUIDE", "Follow for more") + "\n\nFollow for one small shift a day. " + TT_LETTER + " " + cta_line)[:3900]
 
+# 12/22/2026: photo posts work again (live test), so state/tt-photo-mode.txt = photo; tt_watch() falls back to video if TikTok rejects one.
 # 12/20/2026: Zernio reports TikTok is rejecting PUBLIC photo posts (TikTok-side issue). Until state/tt-photo-mode.txt says "photo",
 # every TikTok slideshow is rendered into a silent MP4 (3.5 s per slide, 1080x1920, cream padding) and posted as a video (videos publish fine).
 def tt_photo_mode():
@@ -260,8 +261,8 @@ def tt_reel(url, key, text):
         src = tempfile.mkdtemp() + "/v.mp4"; urllib.request.urlretrieve(url, src); tt_mix(src, out, tt_track(key, text)); return tt_push(out, key)
     return "https://raw.githubusercontent.com/manifestormind/manifestor-content/main/" + out
 
-def tt_post_body(title, items, desc, key):
-    if tt_photo_mode() == "photo":
+def tt_post_body(title, items, desc, key, video=False):
+    if tt_photo_mode() == "photo" and not video:
         return {"content": title, "mediaItems": items, "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True,
             "media_type": "photo", "photo_cover_index": 0, "description": desc, "auto_add_music": True,
             "content_preview_confirmed": True, "express_consent_given": True}}
@@ -435,8 +436,31 @@ def schedule():
     if log: tg("🗓 Naplánované (dátum a čas USA, východ):\n" + "\n".join(sorted(log)[:30]))
     print("\n".join(log) or "nothing new")
 
+def tt_watch():
+    """Photo mode = TikTok adds the music (the sound the owner likes, 12/22). If TikTok rejects a photo post again, the same post goes out as a video
+    with our own approved track, once, under key <id>-f."""
+    done = load("state/zernio-done.json", {}); now = now_et().replace(tzinfo=None); acc = None
+    for k, v in list(done.items()):
+        if not k.endswith("-tt") or k + "-f" in done or not v.get("at"): continue
+        age = (now - datetime.datetime.fromisoformat(v["at"])).total_seconds() / 3600
+        if not 0.2 < age < 20: continue
+        r = call("GET", "/posts/" + v["zernio"]); p = r.get("post") or r
+        if str(p.get("status", "")).lower() != "failed": continue
+        pid = k[:-3]; post = next((x for f in sorted(glob.glob("plan-zernio/*.json"))[-40:] for x in load(f, {"posts": []})["posts"] if x["id"] == pid), None)
+        if not post: continue
+        acc = acc or {x.get("platform"): (x.get("_id") or x.get("id")) for x in call("GET", "/accounts").get("accounts", [])}
+        cta_img, cta_line = tt_cta(post, sum(1 for q in done if q.endswith("-tt"))); at = (now + datetime.timedelta(minutes=10)).strftime("%Y-%m-%dT%H:%M:00")
+        body = tt_post_body(post["caption"].split("\n")[0][:88], media(post)[:9] + [{"type": "image", "url": cta_img}], tt_desc(post, cta_line), k + "-f", video=True)
+        body.update({"platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}], "scheduledFor": at, "timezone": TZ})
+        res = call("POST", "/posts", body)
+        if "_error" in res: print("tt_watch fail", k, res["_error"]); continue
+        done[k + "-f"] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done)
+        print("tt_watch: photo rejected -> video", k); tg("⚠️ TikTok odmietol foto príspevok, ide ako video s našou hudbou: " + pid)
+
 def publish():   # backwards compatible name
     sweep(); schedule()
+    try: tt_watch()
+    except Exception as e: print("tt_watch error", e)
 
 def ttnow(pid, hhmm=None):
     """Owner asked for one TikTok post right now: publish plan post <pid> to TikTok in ~4 minutes (same CTA slide and caption as the schedule).
