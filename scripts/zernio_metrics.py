@@ -87,6 +87,10 @@ try:
             by = {}
             for x in trows: by.setdefault(x["published"][11:13], []).append(x["views"])
             T += ["", "## By posting hour (UTC, avg views)"] + [f"- {h}: {sum(q)/len(q):.0f} ({len(q)})" for h, q in sorted(by.items())]
+            try:  # Scout 12/22: save/share/like rates against reference targets; the summary must never break
+                from tt_scorecard import section as scorecard; T += scorecard(trows)
+            except Exception as e:
+                T += ["", f"(scorecard skipped: {type(e).__name__})"]
             open("state/tiktok-metrics-summary.md", "w").write("\n".join(T) + "\n")
         print("tiktok posts:", len(trows))
 except Exception as e:
