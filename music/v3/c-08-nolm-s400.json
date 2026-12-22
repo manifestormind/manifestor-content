@@ -1,0 +1,55 @@
+{
+ "name": "c-08-nolm-s400",
+ "mood": "sleep",
+ "file": "music/v3/c-08-nolm-s400.mp3",
+ "score": 3.16,
+ "metrics": {
+  "spread_db": 9.5,
+  "zcr": 1345,
+  "hook_db": -4.3,
+  "noise_floor": -49.0,
+  "noise_flatness": 0.0
+ },
+ "seed": 1,
+ "all": [
+  [
+   3.16,
+   {
+    "spread_db": 9.5,
+    "zcr": 1345,
+    "hook_db": -4.3,
+    "noise_floor": -49.0,
+    "noise_flatness": 0.0
+   }
+  ],
+  [
+   -2.62,
+   {
+    "spread_db": 12.5,
+    "zcr": 809,
+    "hook_db": -13.7,
+    "noise_floor": -46.0,
+    "noise_flatness": 0.19
+   }
+  ],
+  [
+   -11.28,
+   {
+    "spread_db": 15.7,
+    "zcr": 1137,
+    "hook_db": -12.0,
+    "noise_floor": -43.0,
+    "noise_flatness": 0.525
+   }
+  ]
+ ],
+ "status": "approved",
+ "approved": "2026-12-22 owner (tracks 1-4)",
+ "channels": [
+  "facebook",
+  "youtube"
+ ],
+ "duration": 60,
+ "play_from": 0,
+ "play_to": 58
+}

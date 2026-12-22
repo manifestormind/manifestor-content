@@ -215,7 +215,7 @@ def tt_video(items, key, text):
 TT_MOOD = {"calm": ["calm", "inspiring"], "love": ["calm", "inspiring"], "gratitude": ["calm", "inspiring"], "worth": ["calm", "inspiring"],
            "money": ["epic", "inspiring"], "motivation": ["epic", "inspiring"], "manifest": ["inspiring", "epic"], "uplifting": ["inspiring", "epic"]}
 def tt_track(key, text):
-    tracks = [j for j in (load(f, {}) for f in sorted(glob.glob("music/v3/*.json"))) if j.get("status") == "approved" and os.path.exists(j.get("file", ""))]
+    tracks = [j for j in (load(f, {}) for f in sorted(glob.glob("music/v3/*.json"))) if j.get("status") == "approved" and "facebook" not in j.get("channels", []) and os.path.exists(j.get("file", ""))]   # tracks with channels = FB/YT only
     heavy = any(w in text.lower() for w in HEAVY)
     want = ["calm"] if heavy else TT_MOOD[mood_of(text)]
     ok = [t for t in tracks if t["mood"] in want]

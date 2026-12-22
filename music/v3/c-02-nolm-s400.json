@@ -1,0 +1,55 @@
+{
+ "name": "c-02-nolm-s400",
+ "mood": "worth",
+ "file": "music/v3/c-02-nolm-s400.mp3",
+ "score": 2.46,
+ "metrics": {
+  "spread_db": 10.0,
+  "zcr": 1002,
+  "hook_db": -4.1,
+  "noise_floor": -47.4,
+  "noise_flatness": 0.075
+ },
+ "seed": 2,
+ "all": [
+  [
+   2.46,
+   {
+    "spread_db": 10.0,
+    "zcr": 1002,
+    "hook_db": -4.1,
+    "noise_floor": -47.4,
+    "noise_flatness": 0.075
+   }
+  ],
+  [
+   -4.61,
+   {
+    "spread_db": 10.0,
+    "zcr": 863,
+    "hook_db": -12.8,
+    "noise_floor": -42.8,
+    "noise_flatness": 0.409
+   }
+  ],
+  [
+   -18.33,
+   {
+    "spread_db": 10.8,
+    "zcr": 1449,
+    "hook_db": -2.7,
+    "noise_floor": -36.8,
+    "noise_flatness": 0.997
+   }
+  ]
+ ],
+ "status": "approved",
+ "approved": "2026-12-22 owner (tracks 1-4)",
+ "channels": [
+  "facebook",
+  "youtube"
+ ],
+ "duration": 60,
+ "play_from": 0,
+ "play_to": 58
+}

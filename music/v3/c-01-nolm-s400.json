@@ -1,0 +1,55 @@
+{
+ "name": "c-01-nolm-s400",
+ "mood": "calm",
+ "file": "music/v3/c-01-nolm-s400.mp3",
+ "score": 1.49,
+ "metrics": {
+  "spread_db": 7.5,
+  "zcr": 1300,
+  "hook_db": -0.9,
+  "noise_floor": -47.3,
+  "noise_flatness": 0.176
+ },
+ "seed": 1,
+ "all": [
+  [
+   1.49,
+   {
+    "spread_db": 7.5,
+    "zcr": 1300,
+    "hook_db": -0.9,
+    "noise_floor": -47.3,
+    "noise_flatness": 0.176
+   }
+  ],
+  [
+   -1.73,
+   {
+    "spread_db": 15.2,
+    "zcr": 1066,
+    "hook_db": -11.3,
+    "noise_floor": -50.5,
+    "noise_flatness": 0.078
+   }
+  ],
+  [
+   -26.66,
+   {
+    "spread_db": 7.0,
+    "zcr": 1341,
+    "hook_db": -9.9,
+    "noise_floor": -32.2,
+    "noise_flatness": 1.592
+   }
+  ]
+ ],
+ "status": "approved",
+ "approved": "2026-12-22 owner (tracks 1-4)",
+ "channels": [
+  "facebook",
+  "youtube"
+ ],
+ "duration": 60,
+ "play_from": 0,
+ "play_to": 58
+}
