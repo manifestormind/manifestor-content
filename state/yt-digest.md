@@ -1,8 +1,14 @@
-# YouTube digest (free, YouTube Data API): 18504 videos read, 2365 mention repos or tool keywords
+# YouTube digest (free, YouTube Data API): 18537 videos read, 2371 mention repos or tool keywords
 
 Format: date | channel | title | repos in description | URL. Link Scout: pick the most promising 3-5 per run for a transcript (1 credit each, within the credit cap); everything else is judged from title + repos for free.
 
+- 2026-12-22 | Jack Roberts | 10 Free GitHub Repos You Need Before 2027 (Grab These Now) | NVIDIA/SkillSpector, affaan-m/ECC, anthropics/skills, cathrynlavery/diagram-design | https://www.youtube.com/watch?v=qu5nxtE4AUg
+- 2026-12-22 | AI LABS | Meta Just Released The Greatest Claude Code Workflow Ever | - | https://www.youtube.com/watch?v=ljZqAFnEtDM
+- 2026-12-21 | Jack Roberts | I Taught GPT-6.3 to CLONE Any Viral Editing Style (FREE Skill) | - | https://www.youtube.com/watch?v=Yr_U-o5_LUM
 - 2026-12-21 | Jack Roberts | Stop Making 'AI Slop' Apps: The Unslop Skill | caru-ini/stack-diagram, heydamir/unslop, patch-gg/pixelfx | https://www.youtube.com/watch?v=Sfu7MTgofuM
+- 2026-12-21 | Beau Johnson | 5 GitHub Repos Blowing Up This Week | AlexsJones/llmfit, Leonxlnx/cinetic, d2lang/d2, juliangarnier/anime | https://www.youtube.com/watch?v=LX1aQs88TTE
+- 2026-12-21 | Cole Medin | THIS Is What Separates Great AI Agents From Bad Ones (Agent Experience) | coleam00/skills | https://www.youtube.com/watch?v=LUknbl8bMIQ
+- 2026-12-21 | Greg Isenberg | Most Valuable Skill of 2027: Using GitHub + AI Agents | - | https://www.youtube.com/watch?v=JUw0z5xuh14
 - 2026-12-20 | Nate Herk | AI Automation | I Tested 7 Github Repos the FBI Wishes It Could Ban | GrapheneOS/platform_manifest, mullvad/mullvadvpn-app, mvt-project/mvt, onionshare/onionshare | https://www.youtube.com/watch?v=xrNpxpGz_os
 - 2026-12-20 | The Cutting Edge School | How to improve pattern-finding and cognition skills in the AI era? | - | https://www.youtube.com/watch?v=g85X0L8Wzzc
 - 2026-12-20 | Duncan Rogoff | Learn Claude Code | How I'd Learn Claude Code (If I Could Start Over) | - | https://www.youtube.com/watch?v=f3REhXOigG4
@@ -396,9 +402,3 @@ Format: date | channel | title | repos in description | URL. Link Scout: pick th
 - 2026-10-05 | Jay E | RoboNuggets | Anthropic Just Revealed 10 NEW Rules for Claude Skills | - | https://www.youtube.com/watch?v=VQyYzLJ6xos
 - 2026-10-05 | Tech With Tim | What Actually Makes Claude Code Smart | - | https://www.youtube.com/watch?v=BwUNZPfOeCQ
 - 2026-10-05 | Tech With Tim | These Skills Are Worth More Than Ever | - | https://www.youtube.com/watch?v=1gHEWetDx6U
-- 2026-10-04 | Zaujaloma AI | Naučím ťa motion grafiky v Claude 🔥 (+SKILL zadarmo!) | - | https://www.youtube.com/watch?v=lsp03iFBLFc
-- 2026-10-04 | 100x Engineers | Make Claude Code build better websites | - | https://www.youtube.com/watch?v=TduPBWDRw8s
-- 2026-10-03 | Matěj Polívka | Jak jsem z Claude Code udělal JARVISE (A vy můžete taky) | matej-polivka/ai-zamestnanec | https://www.youtube.com/watch?v=BeWT211DfEs
-- 2026-10-03 | Nate Herk | AI Automation | Claude Code Mods Are Game Changers. This One Saves Me Money. | - | https://www.youtube.com/watch?v=26rQLqoxBHA
-- 2026-10-02 | AI LABS | He Finally 10x Claude Code With This Method | - | https://www.youtube.com/watch?v=qLfSDQ5NGh0
-- 2026-10-02 | Tech With Tim | Why AI Avatars Are Changing Everything (And How to Build One) | techwithtim/realtime-ai-avatar | https://www.youtube.com/watch?v=OtpdA8Ye2OY
