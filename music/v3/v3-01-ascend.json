@@ -31,5 +31,7 @@
  "climax_sec": 13.0,
  "duration": 30.0,
  "approved": "2026-12-20 owner",
- "master": "A-clean (owner 12/20: Claude picks)"
+ "master": "A-clean (owner 12/20: Claude picks)",
+ "play_from": 1,
+ "play_to": 24
 }

@@ -44,5 +44,7 @@
  "climax_sec": 9.0,
  "duration": 30.0,
  "master": "A-clean",
- "approved": "2026-12-21 owner (all 5)"
+ "approved": "2026-12-21 owner (all 5)",
+ "play_from": 1,
+ "play_to": 26
 }

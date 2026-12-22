@@ -41,5 +41,7 @@
  ],
  "status": "approved",
  "climax_sec": 9.5,
- "approved": "2026-12-20 owner"
+ "approved": "2026-12-20 owner",
+ "play_from": 0,
+ "play_to": 21
 }

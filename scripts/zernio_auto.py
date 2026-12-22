@@ -187,9 +187,9 @@ def tt_photo_mode():
     try: return open("state/tt-photo-mode.txt").read().strip()
     except Exception: return "video"
 
-def tt_video(items, key):
+def tt_video(items, key, text):
     import subprocess, tempfile, urllib.request
-    os.makedirs("media/tt", exist_ok=True); out = f"media/tt/{key}.mp4"
+    os.makedirs("media/tt", exist_ok=True); out = f"media/tt/{key}-own.mp4"
     if not os.path.exists(out):
         tmp = tempfile.mkdtemp(); parts = []
         for i, it in enumerate(items):
@@ -200,31 +200,65 @@ def tt_video(items, key):
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", seg], check=True)
             parts.append(seg)
         lst = f"{tmp}/list.txt"; open(lst, "w").write("".join(f"file '{x}'\n" for x in parts))
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", out], check=True)
-        subprocess.run(["git", "config", "user.name", "manifestor-bot"]); subprocess.run(["git", "config", "user.email", "bot@users.noreply.github.com"])
-        subprocess.run(["git", "add", out]); subprocess.run(["git", "commit", "-qm", "tiktok slideshow video " + key])
-        for _ in range(4):
-            if subprocess.run(["git", "pull", "-q", "--rebase", "-X", "theirs"]).returncode == 0 and subprocess.run(["git", "push", "-q"]).returncode == 0: break
-            subprocess.run(["git", "rebase", "--abort"]); time.sleep(7)
-        time.sleep(20)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", tmp + "/silent.mp4"], check=True)
+        tt_mix(tmp + "/silent.mp4", out, tt_track(key, text)); return tt_push(out, key)
     return "https://raw.githubusercontent.com/manifestormind/manifestor-content/main/" + out
 
-# Owner 12/20: every TikTok post needs a strong, fitting sound (cinematic / emotional / piano / calm-uplifting; never comical, kids, EDM, rap).
-# Source: TikTok's own Commercial Music Library trending chart (state/tt-cml.json, refreshed daily by tt-music.yml) -> licensed for business use.
-import re as _re
-TT_OK = _re.compile(r"piano|string|cinematic|movie|film|ambient|emotional|wish|solitude|dream|hope|calm|heart|sky|light|time|myself|father|maybe|yours|acoustic|transparent|sunset|journey|rise|soul", _re.I)
-TT_BAD = _re.compile(r"comical|vacuum|kid|child|infant|techno|edm|hip ?hop|rap|reggae|karaoke|picnic|jogging|youtuber|christmas|merry|cafe|fashion|house|bass|ragtime|ukulele|distribution|heartbreak|shadow|thief|strange|explore|实验|怪しい|逃げ|强迫|禁止|不安|未知|waltz|dance|party|club|sucking|buzz", _re.I)
-def tt_track(key):
-    tracks = load("state/tt-cml.json", {}).get("tracks", [])
-    block = [l.strip().lower() for l in open("state/audio-block.txt")] if os.path.exists("state/audio-block.txt") else []
-    ok = [t for t in tracks if TT_OK.search(t.get("name", "")) and not TT_BAD.search(t.get("name", "") + " " + " ".join(t.get("genres", [])))
-          and not set(t.get("genres", [])) & {"HIP_HOP/RAP", "TRAP_RAP", "LATIN", "TROPICAL_HOUSE", "CHILDHOOD", "ELECTRONIC", "ROCK", "COUNTRY", "JAZZ"}
-          and t.get("name", "").lower() not in block]
-    if not ok: return None
-    used = load("state/tt-music-used.json", {})
-    t = sorted(ok, key=lambda t: (used.get(t["name"], ""), t.get("rank", 999)))[0]
-    used[t["name"]] = key; save("state/tt-music-used.json", used)
+# Owner 12/22/2026: the trending library picks sounded "like a circus" (they were chosen by track NAME, nobody had heard them). TikTok now gets ONLY our own
+# instrumental tracks with status "approved" (music/v3/*.json, approved by the owner by ear), mixed into the video file. No library sound, no fallback:
+# without an approved track the post is not made.
+TT_MOOD = {"calm": ["calm", "inspiring"], "love": ["calm", "inspiring"], "gratitude": ["calm", "inspiring"], "worth": ["calm", "inspiring"],
+           "money": ["epic", "inspiring"], "motivation": ["epic", "inspiring"], "manifest": ["inspiring", "epic"], "uplifting": ["inspiring", "epic"]}
+def tt_track(key, text):
+    tracks = [j for j in (load(f, {}) for f in sorted(glob.glob("music/v3/*.json"))) if j.get("status") == "approved" and os.path.exists(j.get("file", ""))]
+    heavy = any(w in text.lower() for w in HEAVY)
+    want = ["calm"] if heavy else TT_MOOD[mood_of(text)]
+    ok = [t for t in tracks if t["mood"] in want]
+    if not ok: raise RuntimeError("no approved own track for " + key)
+    used = load("state/tt-own-music.json", {})
+    last = max(used, key=lambda n: used[n].get("n", 0), default=None)
+    ok = [t for t in ok if t["name"] != last] or ok          # never the same track twice in a row
+    # least recently used first; on a tie the better fitting mood
+    t = sorted(ok, key=lambda t: (used.get(t["name"], {}).get("n", 0), want.index(t["mood"])))[0]
+    used[t["name"]] = {"n": max([v.get("n", 0) for v in used.values()] or [0]) + 1, "post": key}; save("state/tt-own-music.json", used)
     return t
+
+def tt_mix(silent, out, t):
+    """video + own track: strong start (no quiet intro), climax in the last third of short videos, seamless repeat for long ones, -14 LUFS."""
+    import subprocess
+    def dur(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True, check=True).stdout)
+    n = dur(silent); beg, end = float(t.get("play_from", 0)), float(t["play_to"])
+    if n <= end - beg:
+        off = min(max(beg, float(t.get("climax_sec", 10)) - 0.7 * n), end - n)
+        ins = ["-ss", str(off), "-t", str(n), "-i", t["file"]]; fc = "[1:a]anull[m]"
+    else:
+        k = int(n // (end - beg - 2)) + 1
+        ins = ["-ss", str(beg), "-t", str(end - beg), "-i", t["file"]] * k; fc = ""; prev = "1:a"
+        for i in range(2, k + 1): fc += f"[{prev}][{i}:a]acrossfade=d=2:c1=tri:c2=tri[x{i}];"; prev = f"x{i}"
+        fc += f"[{prev}]atrim=0:{n}[m]"
+    fc += f";[m]loudnorm=I=-14:TP=-1.5:LRA=11,afade=t=in:d=0.15,afade=t=out:st={max(0, n - 1.5)}:d=1.5,aresample=48000[o]"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, *ins, "-filter_complex", fc, "-map", "0:v", "-map", "[o]",
+        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", str(n), "-movflags", "+faststart", out], check=True)
+    a = float(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=duration", "-of", "csv=p=0", out], capture_output=True, text=True, check=True).stdout)
+    if a < n - 0.3: os.remove(out); raise RuntimeError(f"music shorter than the video: {a} < {n}")
+
+def tt_push(out, key):
+    import subprocess
+    subprocess.run(["git", "config", "user.name", "manifestor-bot"]); subprocess.run(["git", "config", "user.email", "bot@users.noreply.github.com"])
+    subprocess.run(["git", "add", out]); subprocess.run(["git", "commit", "-qm", "tiktok video " + key])
+    for _ in range(4):
+        if subprocess.run(["git", "pull", "-q", "--rebase", "--autostash", "-X", "theirs"]).returncode == 0 and subprocess.run(["git", "push", "-q"]).returncode == 0: break
+        subprocess.run(["git", "rebase", "--abort"]); time.sleep(7)
+    time.sleep(20)
+    return "https://raw.githubusercontent.com/manifestormind/manifestor-content/main/" + out
+
+def tt_reel(url, key, text):
+    """the day's reel with one of our own tracks instead of its original sound"""
+    import tempfile, urllib.request
+    os.makedirs("media/tt", exist_ok=True); out = f"media/tt/{key}-own.mp4"
+    if not os.path.exists(out):
+        src = tempfile.mkdtemp() + "/v.mp4"; urllib.request.urlretrieve(url, src); tt_mix(src, out, tt_track(key, text)); return tt_push(out, key)
+    return "https://raw.githubusercontent.com/manifestormind/manifestor-content/main/" + out
 
 def tt_post_body(title, items, desc, key):
     if tt_photo_mode() == "photo":
@@ -233,11 +267,7 @@ def tt_post_body(title, items, desc, key):
             "content_preview_confirmed": True, "express_consent_given": True}}
     ts = {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
           "content_preview_confirmed": True, "express_consent_given": True}
-    t = tt_track(key)
-    if t:
-        ts["musicSoundInfo"] = {"musicSoundId": (t.get("clip") or {}).get("id") or t["id"], "musicSoundVolume": 80}
-        print("tiktok sound:", t["name"], "-", t.get("artist", ""))
-    return {"content": desc[:2100], "mediaItems": [{"type": "video", "url": tt_video(items, key)}], "tiktokSettings": ts}
+    return {"content": desc[:2100], "mediaItems": [{"type": "video", "url": tt_video(items, key, desc.split("\n\nFollow for one small shift")[0])}], "tiktokSettings": ts}
 
 def media_feed(p, ch):
     """IG/FB feed: a carousel with room for it ends with the 'Comment LETTER' slide when its caption carries the LETTER line."""
@@ -385,11 +415,10 @@ def schedule():
             if vid not in done:
                 at, moved = when(day, "19:30", now, late); late += moved
                 desc = tt_desc(p, "Printable journals and kits: manifestormind.com")[:2100]
-                res = call("POST", "/posts", {"content": desc, "mediaItems": [{"type": "video", "url": p["media_url"]}],
+                res = call("POST", "/posts", {"content": desc, "mediaItems": [{"type": "video", "url": tt_reel(p["media_url"], vid, p["caption"])}],
                     "platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}],
-                    "tiktokSettings": dict({"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
-                        "content_preview_confirmed": True, "express_consent_given": True}, **({"musicSoundInfo": {"musicSoundId": (_t.get("clip") or {}).get("id") or _t["id"],
-                        "musicSoundVolume": 80, "videoOriginalSoundVolume": 0}} if (_t := tt_track(vid)) else {})),
+                    "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
+                        "content_preview_confirmed": True, "express_consent_given": True},
                     "scheduledFor": at, "timezone": TZ})
                 if "_error" in res: print("tiktok video fail", p["id"], res["_error"], res["_body"][:200])
                 else: done[vid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done); log.append(f"{at[5:7]}/{at[8:10]} {at[11:16]} TikTok video")
