@@ -1,0 +1,43 @@
+{
+ "name": "a-04-xl-nolm-s300",
+ "mood": "manifest",
+ "file": "music/v2/a-04-xl-nolm-s300.mp3",
+ "score": 1.91,
+ "metrics": {
+  "spread_db": 7.4,
+  "zcr": 954,
+  "hook_db": -9.2,
+  "noise_flatness": 0.208
+ },
+ "seed": 0,
+ "all": [
+  [
+   1.91,
+   {
+    "spread_db": 7.4,
+    "zcr": 954,
+    "hook_db": -9.2,
+    "noise_flatness": 0.208
+   }
+  ],
+  [
+   1.02,
+   {
+    "spread_db": 6.8,
+    "zcr": 923,
+    "hook_db": -4.9,
+    "noise_flatness": 0.276
+   }
+  ],
+  [
+   -0.37,
+   {
+    "spread_db": 6.3,
+    "zcr": 962,
+    "hook_db": -9.0,
+    "noise_flatness": 0.368
+   }
+  ]
+ ],
+ "status": "pending"
+}

@@ -1,0 +1,43 @@
+{
+ "name": "a-03-xl-nolm-s300",
+ "mood": "gratitude",
+ "file": "music/v2/a-03-xl-nolm-s300.mp3",
+ "score": 3.73,
+ "metrics": {
+  "spread_db": 5.6,
+  "zcr": 933,
+  "hook_db": -9.6,
+  "noise_flatness": 0.191
+ },
+ "seed": 2,
+ "all": [
+  [
+   3.73,
+   {
+    "spread_db": 5.6,
+    "zcr": 933,
+    "hook_db": -9.6,
+    "noise_flatness": 0.191
+   }
+  ],
+  [
+   -1.6,
+   {
+    "spread_db": 9.8,
+    "zcr": 952,
+    "hook_db": -15.8,
+    "noise_flatness": 0.193
+   }
+  ],
+  [
+   -4.65,
+   {
+    "spread_db": 8.4,
+    "zcr": 1213,
+    "hook_db": -18.2,
+    "noise_flatness": 0.313
+   }
+  ]
+ ],
+ "status": "pending"
+}

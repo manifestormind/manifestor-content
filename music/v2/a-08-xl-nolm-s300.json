@@ -1,0 +1,43 @@
+{
+ "name": "a-08-xl-nolm-s300",
+ "mood": "sleep",
+ "file": "music/v2/a-08-xl-nolm-s300.mp3",
+ "score": 6.15,
+ "metrics": {
+  "spread_db": 4.6,
+  "zcr": 871,
+  "hook_db": -8.2,
+  "noise_flatness": 0.107
+ },
+ "seed": 0,
+ "all": [
+  [
+   6.15,
+   {
+    "spread_db": 4.6,
+    "zcr": 871,
+    "hook_db": -8.2,
+    "noise_flatness": 0.107
+   }
+  ],
+  [
+   -0.77,
+   {
+    "spread_db": 12.4,
+    "zcr": 1073,
+    "hook_db": -11.5,
+    "noise_flatness": 0.144
+   }
+  ],
+  [
+   -2.22,
+   {
+    "spread_db": 8.0,
+    "zcr": 1145,
+    "hook_db": -17.3,
+    "noise_flatness": 0.248
+   }
+  ]
+ ],
+ "status": "pending"
+}
