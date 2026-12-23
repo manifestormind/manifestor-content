@@ -277,10 +277,18 @@ def tt_reel(url, key, text):
         src = tempfile.mkdtemp() + "/v.mp4"; urllib.request.urlretrieve(url, src); tt_mix(src, out, tt_track(key, text)); return tt_push(out, key)
     return "https://raw.githubusercontent.com/manifestormind/manifestor-content/main/" + out
 
+def tt_sound(key):
+    """Owner 12/23/2026: auto_add_music put a talking man under our quotes (sound "Motivate For Free", 12/22 and 12/23). Photo posts now get a fixed track
+    from state/tt-sounds.json (approved by the owner by ear), least used first, via musicSoundInfo (docs.zernio.com/platforms/tiktok/fields: works for photos)."""
+    d = load("state/tt-sounds.json", {"sounds": []}); ok = [x for x in d["sounds"] if x.get("status") == "approved"]
+    if not ok: raise RuntimeError("no approved TikTok sound")
+    t = min(ok, key=lambda x: x.get("n", 0)); t["n"] = t.get("n", 0) + 1; t["last"] = key; save("state/tt-sounds.json", d)
+    return t["id"]
+
 def tt_post_body(title, items, desc, key, video=False):
     if tt_photo_mode() == "photo" and not video:
         return {"content": title, "mediaItems": items, "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True,
-            "media_type": "photo", "photo_cover_index": 0, "description": desc, "auto_add_music": True,
+            "media_type": "photo", "photo_cover_index": 0, "description": desc, "musicSoundInfo": {"musicSoundId": tt_sound(key)},
             "content_preview_confirmed": True, "express_consent_given": True}}
     ts = {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
           "content_preview_confirmed": True, "express_consent_given": True}
@@ -458,7 +466,7 @@ def schedule():
     print("\n".join(log) or "nothing new")
 
 def tt_watch():
-    """Photo mode = TikTok adds the music (the sound the owner likes, 12/22). If TikTok rejects a photo post again, the same post goes out as a video
+    """Photo mode = a fixed approved track (state/tt-sounds.json). If TikTok rejects a photo post again, the same post goes out as a video
     with our own approved track, once, under key <id>-f."""
     done = load("state/zernio-done.json", {}); now = now_et().replace(tzinfo=None); acc = None
     for k, v in list(done.items()):

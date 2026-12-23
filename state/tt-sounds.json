@@ -1,0 +1,7 @@
+{
+ "note": "TikTok house sounds (owner 12/22 + 12/23/2026: the music of the first posts). Only tracks the owner approved by ear. id = TikTok sound id (= clip.id in the Commercial Music Library list). Never auto_add_music: it picked a talking voice.",
+ "sounds": [
+  {"id": "7439402529097893889", "title": "Emotion", "artist": "Adryan Chevalier", "status": "approved", "from": "first post 12/18 18:03 UTC", "n": 0},
+  {"id": "7434902214206998544", "title": "Motivational Story", "artist": "Carla bxd", "status": "approved", "from": "first posts 12/17 23:37 and 23:57 UTC", "n": 0}
+ ]
+}
