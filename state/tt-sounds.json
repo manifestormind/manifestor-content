@@ -1,5 +1,5 @@
 {
- "note": "TikTok house sounds (owner 12/22 + 12/23/2026: the music of the first posts). Only tracks the owner approved by ear. id = TikTok sound id (= clip.id in the Commercial Music Library list). Never auto_add_music: it picked a talking voice.",
+ "note": "TikTok house sounds (owner 12/22 + 12/23/2026: the music of the first posts). Only tracks the owner approved (first two by ear, ten more on 12/23 from the measured list). id = TikTok sound id (= clip.id in the Commercial Music Library list). Never auto_add_music: it picked a talking voice.",
  "sounds": [
   {
    "id": "7439402529097893889",
@@ -18,6 +18,86 @@
    "from": "first posts 12/17 23:37 and 23:57 UTC",
    "n": 3,
    "last": "2026-12-24-pm-c1-ig-tt"
+  },
+  {
+   "id": "7231997808928032770",
+   "title": "Boundless Worship",
+   "artist": "Josué Novais Piano Worship",
+   "status": "approved",
+   "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
+   "n": 3
+  },
+  {
+   "id": "7520203274689923088",
+   "title": "Hygge life Instrumental",
+   "artist": "Marko Topa",
+   "status": "approved",
+   "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
+   "n": 3
+  },
+  {
+   "id": "7663100854963488784",
+   "title": "Peace",
+   "artist": "Ember",
+   "status": "approved",
+   "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
+   "n": 3
+  },
+  {
+   "id": "7537711045398267905",
+   "title": "The Fade Between Words",
+   "artist": "Night Loop Music & Nuvyn",
+   "status": "approved",
+   "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
+   "n": 3
+  },
+  {
+   "id": "7436195813770430481",
+   "title": "Forgiveness (Instrumental)",
+   "artist": "Chris Dupont",
+   "status": "approved",
+   "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
+   "n": 3
+  },
+  {
+   "id": "7314223228346501122",
+   "title": "A New Hope",
+   "artist": "DYVN",
+   "status": "approved",
+   "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
+   "n": 3
+  },
+  {
+   "id": "7437199130570967057",
+   "title": "In the Touch of Silence",
+   "artist": "Aghata Ashanti",
+   "status": "approved",
+   "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
+   "n": 3
+  },
+  {
+   "id": "7352974498029979649",
+   "title": "Unmatched Joy",
+   "artist": "Atomica Music",
+   "status": "approved",
+   "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
+   "n": 3
+  },
+  {
+   "id": "7707690533858543668",
+   "title": "Extraordinary Flute",
+   "artist": "vozes da natureza & Paiakan Spirit",
+   "status": "approved",
+   "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
+   "n": 3
+  },
+  {
+   "id": "7021288336270559234",
+   "title": "A gentle piano that feels fantastic and quiet(1103103)",
+   "artist": "Sumochi",
+   "status": "approved",
+   "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
+   "n": 3
   }
  ]
 }
