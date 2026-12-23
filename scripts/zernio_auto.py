@@ -152,7 +152,16 @@ def caption(p, ch):
     # Instagram: no raw link (not clickable there; "link in bio" lives in the caption text). Facebook: link appended.
     # Kritik 12/12: append only if the caption does not already carry the link (FB captions often end with it -> was posted twice)
     c = with_cta(p["caption"], ch, p) if ch in LETTER_CTA else p["caption"]
-    return c + ("\n\n" + p["link"] if p.get("link") and ch == "facebook" and p["link"] not in c else "")
+    link = p.get("link")
+    if not link or ch != "facebook" or link in c: return c
+    return c + "\n\n" + free_letter_link(link)
+HOME_LINK = ("https://manifestormind.com/?", "https://manifestormind.com?")
+def free_letter_link(link):
+    """RUNBOOK 3 VOLUME+FUNNEL (owner 12/21): one free offer everywhere. A plain shop-homepage link on Facebook goes to the free letter
+    page instead (same UTM, so GA still shows the post). Product links (E-06) stay as they are."""
+    if link.startswith(HOME_LINK):
+        return "Free printable letter: https://open.manifestormind.com/free/?" + link.split("?", 1)[1]
+    return link
 
 BASE_IMG = "https://manifestormind.github.io/manifestor-content/media/img/"
 
