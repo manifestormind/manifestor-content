@@ -1,0 +1,801 @@
+{
+ "unique": 1386,
+ "candidates": [
+  {
+   "id": "6925906478394804225",
+   "title": "■ News News-Drone-IT-AI(963995)",
+   "artist": "ImoKenpi-Dou",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 5,
+   "zcr": 814,
+   "spread": 1.8,
+   "start": -2.7,
+   "hits": 1.43,
+   "vocal": 0.007
+  },
+  {
+   "id": "6839352212800407553",
+   "title": "[Live Performance] Satie, Gymnopédie No.1(817087)",
+   "artist": "arachang",
+   "genres": [
+    "EASY_LISTENING"
+   ],
+   "countries": 1,
+   "zcr": 863,
+   "spread": 6.7,
+   "start": -9.4,
+   "hits": 1.1,
+   "vocal": 0.0
+  },
+  {
+   "id": "7021288336270559234",
+   "title": "A gentle piano that feels fantastic and quiet(1103103)",
+   "artist": "Sumochi",
+   "genres": [
+    "EASY_LISTENING"
+   ],
+   "countries": 1,
+   "zcr": 934,
+   "spread": 7.5,
+   "start": -2.3,
+   "hits": 1.1,
+   "vocal": 0.001
+  },
+  {
+   "id": "7287080694411446274",
+   "title": "Experimento",
+   "artist": "Sebastian Escofet",
+   "genres": [
+    "ELECTRONIC"
+   ],
+   "countries": 1,
+   "zcr": 899,
+   "spread": 3.3,
+   "start": -2.8,
+   "hits": 1.93,
+   "vocal": 0.007
+  },
+  {
+   "id": "7179672501755054082",
+   "title": "You Next to Me (Lofi)",
+   "artist": "Muspace Lofi",
+   "genres": [
+    "CHILLOUT",
+    "ELECTRONIC"
+   ],
+   "countries": 2,
+   "zcr": 974,
+   "spread": 2.1,
+   "start": -2.8,
+   "hits": 2.08,
+   "vocal": 0.002
+  },
+  {
+   "id": "7231997808928032770",
+   "title": "Boundless Worship",
+   "artist": "Josué Novais Piano Worship",
+   "genres": [
+    "EASY_LISTENING"
+   ],
+   "countries": 2,
+   "zcr": 732,
+   "spread": 10.1,
+   "start": -2.5,
+   "hits": 0.53,
+   "vocal": 0.001
+  },
+  {
+   "id": "6817472741495539713",
+   "title": "Refreshing and transparent acoustic music",
+   "artist": "Yusuke Shimizu",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 5,
+   "zcr": 883,
+   "spread": 1.3,
+   "start": -0.6,
+   "hits": 2.38,
+   "vocal": 0.001
+  },
+  {
+   "id": "6817542313946908674",
+   "title": "Dark Electronica Songs",
+   "artist": "Josh",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 1,
+   "zcr": 697,
+   "spread": 5.2,
+   "start": -5.9,
+   "hits": 1.27,
+   "vocal": 0.046
+  },
+  {
+   "id": "6839362801664788481",
+   "title": "Adult romantic piano love song(130117)",
+   "artist": "Bapak Uchida",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 1,
+   "zcr": 1066,
+   "spread": 1.8,
+   "start": -2.3,
+   "hits": 1.95,
+   "vocal": 0.007
+  },
+  {
+   "id": "7417720346835093521",
+   "title": "보고싶다",
+   "artist": "JJUNE",
+   "genres": [
+    "EASY_LISTENING"
+   ],
+   "countries": 2,
+   "zcr": 759,
+   "spread": 3.4,
+   "start": -2.3,
+   "hits": 1.75,
+   "vocal": 0.001
+  },
+  {
+   "id": "7436195813770430481",
+   "title": "Forgiveness (Instrumental)",
+   "artist": "Chris Dupont",
+   "genres": [
+    "POP",
+    "INDIE_POP"
+   ],
+   "countries": 2,
+   "zcr": 526,
+   "spread": 2.0,
+   "start": -0.8,
+   "hits": 1.45,
+   "vocal": 0.01
+  },
+  {
+   "id": "6925461514044311554",
+   "title": "Relaxing daily life Piano, xylophone, recorder(947214)",
+   "artist": "Shinnosuke Shibata",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 1,
+   "zcr": 633,
+   "spread": 2.3,
+   "start": -2.1,
+   "hits": 1.7,
+   "vocal": 0.008
+  },
+  {
+   "id": "7136208598335031297",
+   "title": "Margaret",
+   "artist": "Muspace Lofi",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 4,
+   "zcr": 949,
+   "spread": 4.1,
+   "start": -3.1,
+   "hits": 1.98,
+   "vocal": 0.001
+  },
+  {
+   "id": "7707690533858543668",
+   "title": "Extraordinary Flute",
+   "artist": "vozes da natureza & Paiakan Spirit",
+   "genres": [
+    "EASY_LISTENING"
+   ],
+   "countries": 2,
+   "zcr": 728,
+   "spread": 3.8,
+   "start": -9.2,
+   "hits": 1.73,
+   "vocal": 0.001
+  },
+  {
+   "id": "7489131565101844481",
+   "title": "Cut Hack",
+   "artist": "Bruno Boe",
+   "genres": [
+    "ELECTRONIC"
+   ],
+   "countries": 2,
+   "zcr": 763,
+   "spread": 0.2,
+   "start": -0.5,
+   "hits": 2.42,
+   "vocal": 0.089
+  },
+  {
+   "id": "7537711045398267905",
+   "title": "The Fade Between Words",
+   "artist": "Night Loop Music & Nuvyn",
+   "genres": [
+    "ELECTRONIC"
+   ],
+   "countries": 2,
+   "zcr": 534,
+   "spread": 3.4,
+   "start": -0.1,
+   "hits": 1.32,
+   "vocal": 0.001
+  },
+  {
+   "id": "7428725624708401168",
+   "title": "Devour",
+   "artist": "Haunt Me",
+   "genres": [
+    "ELECTRONIC"
+   ],
+   "countries": 1,
+   "zcr": 1017,
+   "spread": 0.7,
+   "start": -0.4,
+   "hits": 2.4,
+   "vocal": 0.108
+  },
+  {
+   "id": "7520203274689923088",
+   "title": "Hygge life Instrumental",
+   "artist": "Marko Topa",
+   "genres": [
+    "EASY_LISTENING"
+   ],
+   "countries": 1,
+   "zcr": 856,
+   "spread": 3.5,
+   "start": -0.6,
+   "hits": 2.12,
+   "vocal": 0.001
+  },
+  {
+   "id": "7221171431303677953",
+   "title": "Feeling Blue (Lofi)",
+   "artist": "Muspace Lofi",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 1,
+   "zcr": 804,
+   "spread": 1.9,
+   "start": -1.3,
+   "hits": 2.27,
+   "vocal": 0.001
+  },
+  {
+   "id": "7496462636009506833",
+   "title": "I Have Forgiven You - Instrumental Version",
+   "artist": "FRM! & A1EPH",
+   "genres": [
+    "ELECTRONIC",
+    "TRANCE"
+   ],
+   "countries": 1,
+   "zcr": 1071,
+   "spread": 4.5,
+   "start": -9.6,
+   "hits": 1.65,
+   "vocal": 0.019
+  },
+  {
+   "id": "7365684511588124688",
+   "title": "180",
+   "artist": "Bastián",
+   "genres": [
+    "ELECTRONIC"
+   ],
+   "countries": 1,
+   "zcr": 725,
+   "spread": 0.6,
+   "start": -1.2,
+   "hits": 2.33,
+   "vocal": 0.045
+  },
+  {
+   "id": "7376340295489325073",
+   "title": "Drive",
+   "artist": "The Epic Motivation",
+   "genres": [
+    "ELECTRONIC"
+   ],
+   "countries": 3,
+   "zcr": 629,
+   "spread": 1.2,
+   "start": -3.9,
+   "hits": 2.0,
+   "vocal": 0.006
+  },
+  {
+   "id": "7199643668767049729",
+   "title": "The Other Girl",
+   "artist": "2050",
+   "genres": [
+    "ELECTRONIC"
+   ],
+   "countries": 1,
+   "zcr": 635,
+   "spread": 2.9,
+   "start": -10.6,
+   "hits": 1.8,
+   "vocal": 0.02
+  },
+  {
+   "id": "7114694722626521089",
+   "title": "Merry Go Round",
+   "artist": "Muspace Lofi",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 2,
+   "zcr": 776,
+   "spread": 4.4,
+   "start": -4.8,
+   "hits": 1.93,
+   "vocal": 0.001
+  },
+  {
+   "id": "7424975686148622337",
+   "title": "Orange Sun (Lofi)",
+   "artist": "The Machinist Beats",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 1,
+   "zcr": 865,
+   "spread": 2.8,
+   "start": -1.3,
+   "hits": 2.48,
+   "vocal": 0.006
+  },
+  {
+   "id": "7145468306848221185",
+   "title": "No One Heard",
+   "artist": "Muspace Lofi",
+   "genres": [
+    "EASY_LISTENING"
+   ],
+   "countries": 1,
+   "zcr": 931,
+   "spread": 3.1,
+   "start": -0.7,
+   "hits": 2.45,
+   "vocal": 0.001
+  },
+  {
+   "id": "7315740140126685185",
+   "title": "under the snowy sky",
+   "artist": "のる",
+   "genres": [
+    "EASY_LISTENING"
+   ],
+   "countries": 1,
+   "zcr": 893,
+   "spread": 5.0,
+   "start": -7.2,
+   "hits": 2.2,
+   "vocal": 0.001
+  },
+  {
+   "id": "7352974498029979649",
+   "title": "Unmatched Joy",
+   "artist": "Atomica Music",
+   "genres": [
+    "EASY_LISTENING"
+   ],
+   "countries": 1,
+   "zcr": 761,
+   "spread": 2.0,
+   "start": -1.6,
+   "hits": 2.38,
+   "vocal": 0.001
+  },
+  {
+   "id": "7247797625088641026",
+   "title": "Unmatched Joy",
+   "artist": "Atomica Music",
+   "genres": [
+    "EASY_LISTENING"
+   ],
+   "countries": 1,
+   "zcr": 759,
+   "spread": 2.0,
+   "start": -1.6,
+   "hits": 2.38,
+   "vocal": 0.001
+  },
+  {
+   "id": "7210844368276555778",
+   "title": "Accompaniment to heartwarming and moving scenes(1405807)",
+   "artist": "harryfaoki",
+   "genres": [
+    "EASY_LISTENING"
+   ],
+   "countries": 1,
+   "zcr": 1151,
+   "spread": 3.0,
+   "start": -2.5,
+   "hits": 2.02,
+   "vocal": 0.002
+  },
+  {
+   "id": "7437199130570967057",
+   "title": "In the Touch of Silence",
+   "artist": "Aghata Ashanti",
+   "genres": [
+    "EASY_LISTENING"
+   ],
+   "countries": 1,
+   "zcr": 1033,
+   "spread": 5.2,
+   "start": -10.1,
+   "hits": 1.95,
+   "vocal": 0.01
+  },
+  {
+   "id": "6817312739740878849",
+   "title": "Error (message, notification, stop) _02",
+   "artist": "gunsou",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 7,
+   "zcr": 1902,
+   "spread": 0.0,
+   "start": 0.0,
+   "hits": 0.65,
+   "vocal": 0.015
+  },
+  {
+   "id": "7530993998602143745",
+   "title": "Moonlit Glen",
+   "artist": "The Whisper Celtic Harp",
+   "genres": [
+    "EASY_LISTENING"
+   ],
+   "countries": 1,
+   "zcr": 706,
+   "spread": 5.7,
+   "start": -19.8,
+   "hits": 1.73,
+   "vocal": 0.001
+  },
+  {
+   "id": "7454650422579972097",
+   "title": "The Best - Instrumental",
+   "artist": "Sam Ock",
+   "genres": [
+    "ELECTRONIC"
+   ],
+   "countries": 1,
+   "zcr": 591,
+   "spread": 5.6,
+   "start": -2.5,
+   "hits": 1.5,
+   "vocal": 0.001
+  },
+  {
+   "id": "6817463885277169666",
+   "title": "Suspicious, slow and simple song",
+   "artist": "Kohrogi",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 1,
+   "zcr": 737,
+   "spread": 6.6,
+   "start": -4.7,
+   "hits": 1.7,
+   "vocal": 0.001
+  },
+  {
+   "id": "7663100854963488784",
+   "title": "Peace",
+   "artist": "Ember",
+   "genres": [
+    "EASY_LISTENING"
+   ],
+   "countries": 1,
+   "zcr": 768,
+   "spread": 8.4,
+   "start": -10.1,
+   "hits": 1.48,
+   "vocal": 0.002
+  },
+  {
+   "id": "7042267274182395906",
+   "title": "Sad old Pavan of England, Piano(1159232)",
+   "artist": "Dai Hentai Fujishima",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 3,
+   "zcr": 928,
+   "spread": 6.9,
+   "start": -2.1,
+   "hits": 2.02,
+   "vocal": 0.002
+  },
+  {
+   "id": "7140540075267491842",
+   "title": "Chocolate",
+   "artist": "Muspace Lofi",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 1,
+   "zcr": 1004,
+   "spread": 2.7,
+   "start": -2.4,
+   "hits": 2.55,
+   "vocal": 0.001
+  },
+  {
+   "id": "6925911154694817794",
+   "title": "Nursery rhyme \"Hometown / Furusato\" Guitar solo(956694)",
+   "artist": "MITU",
+   "genres": [
+    "EASY_LISTENING"
+   ],
+   "countries": 1,
+   "zcr": 789,
+   "spread": 8.1,
+   "start": -0.8,
+   "hits": 1.65,
+   "vocal": 0.002
+  },
+  {
+   "id": "7454646744090494993",
+   "title": "Rollercoaster - Instrumental",
+   "artist": "Sam Ock",
+   "genres": [
+    "POP"
+   ],
+   "countries": 1,
+   "zcr": 956,
+   "spread": 3.2,
+   "start": -1.2,
+   "hits": 2.62,
+   "vocal": 0.001
+  },
+  {
+   "id": "7314223228346501122",
+   "title": "A New Hope",
+   "artist": "DYVN",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 1,
+   "zcr": 1068,
+   "spread": 5.2,
+   "start": -1.9,
+   "hits": 2.02,
+   "vocal": 0.002
+  },
+  {
+   "id": "7096254326296807426",
+   "title": "Days Gone",
+   "artist": "SadGlad Music",
+   "genres": [
+    "EASY_LISTENING"
+   ],
+   "countries": 1,
+   "zcr": 1139,
+   "spread": 3.9,
+   "start": -1.3,
+   "hits": 2.08,
+   "vocal": 0.001
+  },
+  {
+   "id": "6925488233220573186",
+   "title": "Live music accompaniment, mysterious tragic orchestra(945704)",
+   "artist": "With Joy",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 1,
+   "zcr": 975,
+   "spread": 5.6,
+   "start": -8.9,
+   "hits": 2.23,
+   "vocal": 0.004
+  },
+  {
+   "id": "7501402289933191184",
+   "title": "Spider-Man in the Multiverse",
+   "artist": "Leonardo Travensoli",
+   "genres": [
+    "ALTERNATIVE/INDIE"
+   ],
+   "countries": 1,
+   "zcr": 741,
+   "spread": 1.4,
+   "start": -1.1,
+   "hits": 2.73,
+   "vocal": 0.001
+  },
+  {
+   "id": "7168570548426016770",
+   "title": "Presents from Santa Claus",
+   "artist": "Muspace Lofi",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 8,
+   "zcr": 981,
+   "spread": 3.5,
+   "start": 0.0,
+   "hits": 2.58,
+   "vocal": 0.06
+  },
+  {
+   "id": "7315927658475374593",
+   "title": "逃げた実験体",
+   "artist": "キュス",
+   "genres": [
+    "POP"
+   ],
+   "countries": 1,
+   "zcr": 429,
+   "spread": 1.2,
+   "start": -0.1,
+   "hits": 2.0,
+   "vocal": 0.007
+  },
+  {
+   "id": "7510295174360090640",
+   "title": "Drip Drop - Instrumental",
+   "artist": "CALL​ ME​ WINNER",
+   "genres": [
+    "ALTERNATIVE/INDIE"
+   ],
+   "countries": 1,
+   "zcr": 810,
+   "spread": 3.3,
+   "start": -0.8,
+   "hits": 2.62,
+   "vocal": 0.001
+  },
+  {
+   "id": "7319566653754689538",
+   "title": "forgot your name",
+   "artist": "c152",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 1,
+   "zcr": 797,
+   "spread": 1.0,
+   "start": -3.6,
+   "hits": 2.98,
+   "vocal": 0.063
+  },
+  {
+   "id": "7089114549265106945",
+   "title": "Urban and calm pop music(1228842)",
+   "artist": "poco moon",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 1,
+   "zcr": 973,
+   "spread": 5.4,
+   "start": -2.7,
+   "hits": 2.33,
+   "vocal": 0.001
+  },
+  {
+   "id": "6930293400907876353",
+   "title": "WAVE 16bit 44.1khz(968354)",
+   "artist": "ImoKenpi-Dou",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 1,
+   "zcr": 1114,
+   "spread": 2.6,
+   "start": -5.3,
+   "hits": 2.45,
+   "vocal": 0.001
+  },
+  {
+   "id": "7255405688661493761",
+   "title": "Military Tension",
+   "artist": "Steve Ralph",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 1,
+   "zcr": 1165,
+   "spread": 2.8,
+   "start": -5.4,
+   "hits": 2.3,
+   "vocal": 0.001
+  },
+  {
+   "id": "7494093792338561041",
+   "title": "smezir 2 (Mega Slowed)",
+   "artist": "ilyhiryu",
+   "genres": [
+    "ELECTRONIC",
+    "TECHNO"
+   ],
+   "countries": 1,
+   "zcr": 886,
+   "spread": 4.9,
+   "start": -5.2,
+   "hits": 2.6,
+   "vocal": 0.001
+  },
+  {
+   "id": "7325129132525455361",
+   "title": "Chill-out pop with a refreshing floating feeling.(1518633)",
+   "artist": "Kazuoki Fujita",
+   "genres": [
+    "ELECTRONIC"
+   ],
+   "countries": 1,
+   "zcr": 782,
+   "spread": 7.4,
+   "start": -8.4,
+   "hits": 1.93,
+   "vocal": 0.086
+  },
+  {
+   "id": "7221312697249531906",
+   "title": "Stargazing (Slowed + Reverb)",
+   "artist": "Marcelo De Carvalho",
+   "genres": [
+    "EXPERIMENTAL"
+   ],
+   "countries": 1,
+   "zcr": 775,
+   "spread": 8.0,
+   "start": -8.8,
+   "hits": 1.82,
+   "vocal": 0.001
+  },
+  {
+   "id": "6773561594551994369",
+   "title": "In Disguise",
+   "artist": "Jon Björk",
+   "genres": [
+    "ALL"
+   ],
+   "countries": 1,
+   "zcr": 767,
+   "spread": 8.0,
+   "start": 0.0,
+   "hits": 1.82,
+   "vocal": 0.001
+  }
+ ],
+ "vocal_or_failed": [
+  [
+   "Let the sky fall",
+   0.24
+  ],
+  [
+   "Love You",
+   0.632
+  ],
+  [
+   "I Love You Mom",
+   0.477
+  ],
+  [
+   "To Love Me",
+   0.148
+  ],
+  [
+   "I Liked Today",
+   0.557
+  ]
+ ]
+}
