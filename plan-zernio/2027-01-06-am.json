@@ -1,0 +1,61 @@
+{
+  "date": "2027-01-06",
+  "slot": "am",
+  "posts": [
+    {
+      "id": "2027-01-06-am-e07-tt",
+      "channel": "tiktok",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-06-am-e07-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Read this slowly. Day 13, for the one who was told she's too much.\n\nYou were never too much. The room was small. You're someone who takes up her whole chair.\n\nDay 14 is tomorrow. Who should read this one next?\n\n#readthisslowly #identityshift #selfworth #gentlereminders #manifestormind",
+      "tags": "",
+      "link": "",
+      "board_id": "",
+      "alt_text": "7 cream paper text slides: Read this slowly. Day 13 for the one who was told she's too much / You were never too much. The room was small. / You can laugh at your real volume. / You don't have to shrink the story to make it easier to hear. / You can love people who love a quieter you, and still be loud. / You're someone who takes up her whole chair. / Day 14 tomorrow.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-06-am-e07-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-06-am-e07-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-06-am-e07-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-06-am-e07-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-06-am-e07-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-06-am-e07-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-06-am-e07-s07.jpg"
+      ],
+      "series": "E-07",
+      "episode": 13
+    },
+    {
+      "id": "2027-01-06-am-s1-ig",
+      "channel": "instagram",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-06-am-s1.mp4",
+      "cover_url": "",
+      "title": "",
+      "caption": "Stop announcing it. Start it.\n\nTelling people can feel so good that the starting gets postponed. Give it ten minutes today, keep it to yourself and let them notice in March.\n\nSave this for your ten minutes. What are you starting quietly?\n\nA reflection practice, not a promise of results.\n\n#quietgoals #juststart #identityshift #newyeargoals #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=v4_series&utm_content=2027-01-06-am-s1-ig",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false",
+      "variant_of": "2026-12-18-am-v1"
+    },
+    {
+      "id": "2027-01-06-am-s1-fb",
+      "channel": "facebook",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-06-am-s1.mp4",
+      "cover_url": "",
+      "title": "Stop announcing it. Start it.",
+      "caption": "Stop announcing it. Start it.\n\nTelling people can feel so good that the starting gets postponed. Give it ten minutes today, keep it to yourself and let them notice in March.\n\nSave this for your ten minutes. What are you starting quietly?\n\nA reflection practice, not a promise of results.\n\n#quietgoals #juststart #identityshift #newyeargoals #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=v4_series&utm_content=2027-01-06-am-s1-fb",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false",
+      "variant_of": "2026-12-18-am-v1"
+    }
+  ]
+}

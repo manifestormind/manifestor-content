@@ -344,6 +344,7 @@ def schedule():
             if ch == "instagram" and len(mine) > ig_cap():
                 kept = ig_keep(mine, done, ig_cap()); print("ig cap", day, "held for IG (TikTok still uses them):", [p["id"] for p in mine if p not in kept])
                 mine = kept; slots = CAP_SLOTS if len(mine) <= len(CAP_SLOTS) else SLOTS
+            elif ch == "instagram" and len(mine) <= len(CAP_SLOTS): slots = CAP_SLOTS   # Producer 12/23: a plan written as 3 posts gets the same three times (E-08), not 07:30/09:30/11:30
             for i, p in enumerate(mine):
                 if p["id"] in done: continue
                 hhmm = slots[i] if i < len(slots) else slots[-1]
@@ -397,7 +398,9 @@ def schedule():
             # Owner 12/18: TikTok mix = text slideshows first, then single quote slides (image posts), 4 a day, all photo mode (TikTok music)
             ig = [p for p in posts if p.get("channel") == "instagram" and not p.get("funnel") and not p.get("th")]   # Triple Hook never goes to TikTok (A-0023)
             car = [p for p in ig if p.get("type") == "carousel"]
-            cands = car[:3] + [p for p in ig if p.get("type") == "image"] + car[3:]
+            # 12/23/2026 (E-07, director-2026-12-21 §6.2): posts with channel "tiktok" are TikTok-only (series "Read this slowly · Day N", extra slideshows, quotes) and go first
+            only = [p for p in posts if p.get("channel") == "tiktok"]
+            cands = only + car[:3] + [p for p in ig if p.get("type") == "image"] + car[3:]
             # weekdays 10:30/13:00/17:30/21:30 ET; Sat+Sun the first slot moves to 09:00 (Buffer 2026: weekend mornings are TikTok's strongest window)
             SL = ["09:00" if datetime.date.fromisoformat(day).weekday() >= 5 else "10:30", "13:00", "17:30", "21:30"]
             taken = {(done.get(p["id"] + "-tt") or {}).get("at", "")[11:16] for p in cands if (done.get(p["id"] + "-tt") or {}).get("at", "").startswith(day)}

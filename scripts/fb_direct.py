@@ -10,6 +10,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 PAGE, TOKEN = os.environ.get("FB_PAGE_ID") or "1388556527676541", os.environ.get("FB_PAGE_TOKEN")
 V = "v26.0"; G = f"https://graph.facebook.com/{V}"; ET = ZoneInfo("America/New_York")
 SLOTS = ["07:30", "09:30", "11:30", "14:00", "16:00", "18:30", "20:30", "22:00"]
+SLOTS4 = ["07:30", "11:30", "16:00", "20:30"]   # Producer 12/23: days with up to 4 posts are spread over the whole day
 
 
 def api(path, data=None, method="POST", base=G, headers=None):
@@ -143,7 +144,7 @@ def main():
             if p["id"] in done: continue
             if key(text(p)) in seen:
                 done[p["id"]] = {"fb": "dup-skip", "at": day}; save("state/zernio-done.json", done); print("skip, already on page:", p["id"]); continue
-            t = datetime.datetime.strptime(f"{day} {SLOTS[min(i, len(SLOTS) - 1)]}", "%Y-%m-%d %H:%M")
+            t = datetime.datetime.strptime(f"{day} {(SLOTS4 if len(mine) <= 4 else SLOTS)[min(i, len(SLOTS) - 1)]}", "%Y-%m-%d %H:%M")
             if t < now + datetime.timedelta(minutes=15): t = now + datetime.timedelta(minutes=20 + 20 * late); late += 1
             ts = int(t.replace(tzinfo=ET).timestamp())
             pid, r = publish(p, ts)

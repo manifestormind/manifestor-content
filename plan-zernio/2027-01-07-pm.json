@@ -1,0 +1,87 @@
+{
+  "date": "2027-01-07",
+  "slot": "pm",
+  "posts": [
+    {
+      "id": "2027-01-07-pm-v1-ig",
+      "channel": "instagram",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-07-pm-v1.mp4",
+      "cover_url": "",
+      "title": "",
+      "caption": "Begin on a Thursday.\n\nAn ordinary weekday is where most real beginnings happen. There's no countdown and nobody is watching, so you're free to do it badly for ten minutes.\n\nWhat are you beginning today?\n\nA reflection practice, not a promise of results.\n\n#begintoday #identityshift #smallsteps #newhabits #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=v4_series&utm_content=2027-01-07-pm-v1-ig",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false",
+      "variant_of": "2026-12-18-am-v1"
+    },
+    {
+      "id": "2027-01-07-pm-v1-fb",
+      "channel": "facebook",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-07-pm-v1.mp4",
+      "cover_url": "",
+      "title": "Begin on a Thursday.",
+      "caption": "Begin on a Thursday.\n\nAn ordinary weekday is where most real beginnings happen. There's no countdown and nobody is watching, so you're free to do it badly for ten minutes.\n\nWhat are you beginning today?\n\nA reflection practice, not a promise of results.\n\n#begintoday #identityshift #smallsteps #newhabits #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=v4_series&utm_content=2027-01-07-pm-v1-fb",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false",
+      "variant_of": "2026-12-18-am-v1"
+    },
+    {
+      "id": "2027-01-07-pm-b1-fb",
+      "channel": "facebook",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-07-pm-b1.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "What would you wear, order and say if nobody had to be impressed?\n\nAnswer fast. The first answer usually sounds the most like you.\n\nTell us one of the three.\n\n#authenticity #selfworth #journalprompts #identityshift #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=v4_bookpage&utm_content=2027-01-07-pm-b1-fb",
+      "board_id": "",
+      "alt_text": "Text on dark espresso: What would you wear, order and say if nobody had to be impressed?",
+      "synthetic": "false"
+    },
+    {
+      "id": "2027-01-07-pm-t1-tt",
+      "channel": "tiktok",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-07-pm-t1-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Before you quit the new habit, ask it these questions.\n\nWeek one is where most good ideas get dropped, usually over one missed day. Shrink it before you bury it.\n\nWhich question got you?\n\n#newhabits #habitbuilding #newyeargoals #selftrust #manifestormind",
+      "tags": "",
+      "link": "",
+      "board_id": "",
+      "alt_text": "7 cream paper text slides: Before you quit the new habit, ask it these questions. / Did I miss it once, or did I decide I'm someone who misses it? / Is it too hard, or is it at the wrong time of day? / What's the version I could do sick? Two pages becomes two lines. That's still the habit. / Who told me it had to be every single day? / If a friend was on day 7, what would I tell her? / Now do the two-minute version. We'll wait.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-07-pm-t1-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-07-pm-t1-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-07-pm-t1-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-07-pm-t1-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-07-pm-t1-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-07-pm-t1-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-07-pm-t1-s07.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-07-pm-b1-tt",
+      "channel": "tiktok",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-07-pm-b1.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "What would you wear, order and say if nobody had to be impressed?\n\nAnswer fast. The first answer usually sounds the most like you.\n\nTell us one of the three.\n\n#authenticity #selfworth #journalprompts #identityshift #manifestormind",
+      "tags": "",
+      "link": "",
+      "board_id": "",
+      "alt_text": "Text on dark espresso: What would you wear, order and say if nobody had to be impressed?",
+      "synthetic": "false"
+    }
+  ]
+}

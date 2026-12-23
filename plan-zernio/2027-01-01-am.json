@@ -107,6 +107,31 @@
       "board_id": "",
       "alt_text": "Book page: Day one. One clear intention. That's enough.",
       "synthetic": "false"
+    },
+    {
+      "id": "2027-01-01-am-e07-tt",
+      "channel": "tiktok",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-am-e07-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Read this slowly. Day 8, for a very quiet first day.\n\nYou don't have to feel new by breakfast. You're someone who begins gently and keeps going.\n\nDay 9 is tomorrow. Who should read this one next?\n\n#readthisslowly #identityshift #selfworth #gentlereminders #manifestormind",
+      "tags": "",
+      "link": "",
+      "board_id": "",
+      "alt_text": "7 dark espresso text slides: Read this slowly. Day 8 for a very quiet first day / You don't have to feel new by breakfast. / You can start with one line, in pencil. / You already know the word for this year. It keeps coming back. / You're not behind. It's been a few hours. / You're someone who begins gently and keeps going. / Day 9 tomorrow.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-am-e07-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-am-e07-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-am-e07-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-am-e07-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-am-e07-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-am-e07-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-01-am-e07-s07.jpg"
+      ],
+      "series": "E-07",
+      "episode": 8
     }
   ]
 }

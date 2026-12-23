@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-02",
+  "slot": "pm",
+  "posts": [
+    {
+      "id": "2027-01-02-pm-th1-ig",
+      "channel": "instagram",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-02-th1.mp4",
+      "cover_url": "",
+      "title": "",
+      "caption": "Day two counts more than day one.\n\nDay one comes with fireworks, group chats and a clean notebook. Day two is you, the sink and the thing you said you'd do. That's the day that turns it into yours.\n\nWhat's the small thing you're doing again today?\n\n#newyear2027 #daytwo #smallhabits #selftrust #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=triple_hook&utm_content=2027-01-02-pm-th1-ig",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false",
+      "th": true,
+      "experiment": "E-11"
+    },
+    {
+      "id": "2027-01-02-pm-th1-fb",
+      "channel": "facebook",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-02-th1.mp4",
+      "cover_url": "",
+      "title": "Day two counts more than day one.",
+      "caption": "Day two counts more than day one.\n\nDay one comes with fireworks, group chats and a clean notebook. Day two is you, the sink and the thing you said you'd do. That's the day that turns it into yours.\n\nWhat's the small thing you're doing again today?\n\n#newyear2027 #daytwo #smallhabits #selftrust #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=triple_hook&utm_content=2027-01-02-pm-th1-fb",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false",
+      "th": true,
+      "experiment": "E-11"
+    },
+    {
+      "id": "2027-01-02-pm-b1-fb",
+      "channel": "facebook",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-02-pm-b1.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Be the friend you keep hoping will text first.\n\nPick one name. Send \"thinking of you, no need to reply.\" It takes nine seconds.\n\nWho's getting yours today?\n\n#friendship #kindness #smallsteps #intention #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=v4_bookpage&utm_content=2027-01-02-pm-b1-fb",
+      "board_id": "",
+      "alt_text": "Text on cream paper: Be the friend you keep hoping will text first.",
+      "synthetic": "false"
+    },
+    {
+      "id": "2027-01-02-pm-t1-tt",
+      "channel": "tiktok",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-02-pm-t1-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "May 2027 be gentle with you.\n\nA small wish list for the year. Which line is yours?\n\nA wish, not a promise.\n\n#newyear2027 #affirmations #manifestation #blessings #manifestormind",
+      "tags": "",
+      "link": "",
+      "board_id": "",
+      "alt_text": "7 dark espresso text slides: May 2027 be gentle with you. / May your phone light up with the good kind of news. / May you stop rehearsing arguments that never happen. / May the money come in before the worry does. / May someone save you a seat before you ask. / May you look in the mirror in December and like who's there. / Send this to someone who deserves a gentle year.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-02-pm-t1-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-02-pm-t1-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-02-pm-t1-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-02-pm-t1-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-02-pm-t1-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-02-pm-t1-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-02-pm-t1-s07.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-02-pm-b1-tt",
+      "channel": "tiktok",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-02-pm-b1.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Be the friend you keep hoping will text first.\n\nPick one name. Send \"thinking of you, no need to reply.\" It takes nine seconds.\n\nWho's getting yours today?\n\n#friendship #kindness #smallsteps #intention #manifestormind",
+      "tags": "",
+      "link": "",
+      "board_id": "",
+      "alt_text": "Text on cream paper: Be the friend you keep hoping will text first.",
+      "synthetic": "false"
+    }
+  ]
+}

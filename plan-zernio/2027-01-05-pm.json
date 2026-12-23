@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-05",
+  "slot": "pm",
+  "posts": [
+    {
+      "id": "2027-01-05-pm-th1-ig",
+      "channel": "instagram",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-05-th1.mp4",
+      "cover_url": "",
+      "title": "",
+      "caption": "You changed. You're allowed to.\n\nSome people met you three versions ago and keep writing to that address. You can be kind to them and still answer as who you are now.\n\nWhat would the old you have said yes to?\n\n#identityshift #selfconcept #outgrowing #boundaries #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=triple_hook&utm_content=2027-01-05-pm-th1-ig",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false",
+      "th": true,
+      "experiment": "E-11"
+    },
+    {
+      "id": "2027-01-05-pm-th1-fb",
+      "channel": "facebook",
+      "type": "reel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-05-th1.mp4",
+      "cover_url": "",
+      "title": "You changed. You're allowed to.",
+      "caption": "You changed. You're allowed to.\n\nSome people met you three versions ago and keep writing to that address. You can be kind to them and still answer as who you are now.\n\nWhat would the old you have said yes to?\n\n#identityshift #selfconcept #outgrowing #boundaries #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=triple_hook&utm_content=2027-01-05-pm-th1-fb",
+      "board_id": "",
+      "alt_text": "",
+      "synthetic": "false",
+      "th": true,
+      "experiment": "E-11"
+    },
+    {
+      "id": "2027-01-05-pm-b1-fb",
+      "channel": "facebook",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-05-pm-b1.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Get dressed like the invitation already came.\n\nAssumption can be this small: the good shirt, your shoulders back, an evening left open.\n\nWhat would you wear?\n\n#lawofassumption #livingintheend #selfconcept #intention #manifestormind",
+      "tags": "",
+      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=v4_bookpage&utm_content=2027-01-05-pm-b1-fb",
+      "board_id": "",
+      "alt_text": "Text on dark espresso: Get dressed like the invitation already came.",
+      "synthetic": "false"
+    },
+    {
+      "id": "2027-01-05-pm-t1-tt",
+      "channel": "tiktok",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-05-pm-t1-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Vision board words nobody else will have.\n\nA big word is hard to picture. A window seat isn't. Swap one of yours for something you could actually film.\n\nWhat's your swap?\n\n#visionboard #2027visionboard #visionboardwords #manifestation #manifestormind",
+      "tags": "",
+      "link": "",
+      "board_id": "",
+      "alt_text": "7 cream paper text slides: Vision board words nobody else will have. / Instead of “travel”: “window seat.” / Instead of “love”: “he saved me the last bite.” / Instead of “success”: “done by 5.” / Instead of “health”: “stairs, no drama.” / Instead of “money”: “I opened the bill right away.” / Your turn. Swap one boring word and tell us.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-05-pm-t1-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-05-pm-t1-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-05-pm-t1-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-05-pm-t1-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-05-pm-t1-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-05-pm-t1-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-05-pm-t1-s07.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-05-pm-b1-tt",
+      "channel": "tiktok",
+      "type": "image",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-05-pm-b1.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Get dressed like the invitation already came.\n\nAssumption can be this small: the good shirt, your shoulders back, an evening left open.\n\nWhat would you wear?\n\n#lawofassumption #livingintheend #selfconcept #intention #manifestormind",
+      "tags": "",
+      "link": "",
+      "board_id": "",
+      "alt_text": "Text on dark espresso: Get dressed like the invitation already came.",
+      "synthetic": "false"
+    }
+  ]
+}

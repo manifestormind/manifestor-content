@@ -105,6 +105,31 @@
       "board_id": "",
       "alt_text": "Book page: Not everything that ended was a loss.",
       "synthetic": "false"
+    },
+    {
+      "id": "2026-12-29-am-e07-tt",
+      "channel": "tiktok",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-am-e07-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Read this slowly. Day 5, for the one who does it all.\n\nYou remember everyone's birthday. Who remembers your coffee order? You're someone who receives, too.\n\nDay 6 is tomorrow. Which line do you want to keep?\n\n#readthisslowly #identityshift #selfworth #gentlereminders #manifestormind",
+      "tags": "",
+      "link": "",
+      "board_id": "",
+      "alt_text": "7 cream paper text slides: Read this slowly. Day 5 for the one who does it all / You remember everyone's birthday. Who remembers your coffee order? / You can ask for help before you're angry. / You are more than what you get done. / You can let someone do it a little worse than you. / You're someone who receives, too. / Day 6 tomorrow.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-am-e07-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-am-e07-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-am-e07-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-am-e07-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-am-e07-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-am-e07-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-29-am-e07-s07.jpg"
+      ],
+      "series": "E-07",
+      "episode": 5
     }
   ]
 }

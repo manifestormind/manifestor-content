@@ -101,6 +101,31 @@
       "board_id": "",
       "alt_text": "Book page: Peace is a choice you make again every morning.",
       "synthetic": "false"
+    },
+    {
+      "id": "2026-12-30-am-e07-tt",
+      "channel": "tiktok",
+      "type": "carousel",
+      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-am-e07-s01.jpg",
+      "cover_url": "",
+      "title": "",
+      "caption": "Read this slowly. Day 6, for what this year taught you.\n\nYou learned who calls back. Keep that. You're taking the lesson and leaving the shame.\n\nDay 7 is tomorrow. Which one did you need to hear today?\n\n#readthisslowly #identityshift #selfworth #gentlereminders #manifestormind",
+      "tags": "",
+      "link": "",
+      "board_id": "",
+      "alt_text": "7 dark espresso text slides: Read this slowly. Day 6 for what this year taught you / You learned who calls back. Keep that. / You learned your no didn't end the world. / You outgrew a room you once begged to be in. / You handled a day you were sure you couldn't. / You're taking the lesson and leaving the shame. / Day 7 tomorrow.",
+      "synthetic": "false",
+      "media_urls": [
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-am-e07-s01.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-am-e07-s02.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-am-e07-s03.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-am-e07-s04.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-am-e07-s05.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-am-e07-s06.jpg",
+        "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-am-e07-s07.jpg"
+      ],
+      "series": "E-07",
+      "episode": 6
     }
   ]
 }
