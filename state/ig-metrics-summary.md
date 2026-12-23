@@ -1,4 +1,4 @@
-# Instagram metrics 2026-12-22 (145 posts, last 120 days)
+# Instagram metrics 2026-12-23 (154 posts, last 120 days)
 
 score = views + 10*(saves+shares) + 3*comments
 
@@ -16,13 +16,13 @@ score = views + 10*(saves+shares) + 3*comments
 - 2026-12-11 | 0 views | 
 - 2026-12-10 | 0 views | 
 
-## Last 14 days (2026-12-06 to 2026-12-20, posts at least 2 days old)
-- video: 52 posts, median 4 views, saves+shares 3, best 105 | You said yes. You meant no. Then you spent the evening resenting it.
-- image: 29 posts, median 3 views, saves+shares 0, best 6 | Love that's right for you won't make you guess where you stand.
-- carousel: 18 posts, median 4 views, saves+shares 0, best 13 | Stop waiting for proof. Here are 7 small signs you already changed.
+## Last 14 days (2026-12-07 to 2026-12-21, posts at least 2 days old)
+- video: 54 posts, median 4 views, saves+shares 3, best 150 | They haven't texted back  and your mind is already writing the ending.
+- image: 29 posts, median 4 views, saves+shares 0, best 7 | Someone asks about your job at dinner  the table goes quiet  and you start explaining your
+- carousel: 21 posts, median 4 views, saves+shares 0, best 13 | Stop waiting for proof. Here are 7 small signs you already changed.
 
 ## By music track (avg score)
-- Erik Satie - Gymnopedie No.1 - minds.in.the.water: 145 (1 reels)
+- Erik Satie - Gymnopedie No.1 - minds.in.the.water: 150 (1 reels)
 - Pearl of Wisdom - Lyle Workman: 105 (1 reels)
 - Jack Johnson - Better Together - podarroz_weimaraner: 50 (1 reels)
 - Mystery of Love (From CMBYN) by Sufjan Stevens - humansofcinema: 44 (1 reels)
@@ -44,20 +44,22 @@ score = views + 10*(saves+shares) + 3*comments
 - Warm Memories - Vestevent: 5 (1 reels)
 - VOGUE (feat. Tame Impala & FKA Twigs) - Don Toliver: 4 (1 reels)
 - Enya - Only time - natalie.vedeneeva: 3 (1 reels)
+- Time - Hans Zimmer - rollofcinema: 2 (1 reels)
+- Feeling Good - Nina Simone x @aprilkae.nyc - aprilkae: 2 (1 reels)
 
-## Outliers (2026-11-20 to 2026-12-20): views >= 3x median of the same type
+## Outliers (2026-11-21 to 2026-12-21): views >= 3x median of the same type
 Use: turn every outlier topic into a SERIES (same moment/feeling, new angle) – Producer + Director.
-- video: median 4.5 views over 54 posts
+- video: median 4.5 views over 58 posts
+  - 33.3x | 2026-12-21 | 150 views, reach 110 | They haven't texted back  and your mind is already writing the ending. | Erik Satie - Gymnopedie No.1 - minds.in.the.water
   - 23.3x | 2026-12-13 | 105 views, reach 100 | You said yes. You meant no. Then you spent the evening resenting it. | Pearl of Wisdom - Lyle Workman
   - 9.8x | 2026-12-20 | 44 views, reach 39 | You typed it. Deleted it. Typed it again. And it's 11:40 p.m. | Mystery of Love (From CMBYN) by Sufjan Stevens - humansofcinema
   - 8.0x | 2026-12-06 | 36 views, reach 25 | Most of us wait for big proof before we believe we're changing. Try co | 
   - 6.7x | 2026-12-18 | 30 views, reach 22 | Say it once. Then live it. | Jack Johnson - Better Together - podarroz_weimaraner
-  - 4.7x | 2026-12-18 | 21 views, reach 18 | Stop rehearsing the worst case. You've practiced it enough. | Clair de Lune - Claude Debussy - beautifuldestinations
-- carousel: median 4 views over 18 posts
+- carousel: median 4 views over 21 posts
   - 3.2x | 2026-12-17 | 13 views, reach 4 | Stop waiting for proof. Here are 7 small signs you already changed. | 
-- image: median 3 views over 32 posts
+- image: median 3 views over 34 posts
 
 ## Sends per reach (same window)
-- all posts: 3 shares, 0 saves on 459 accounts reached = 6.5 shares and 0.0 saves per 1,000 reached
+- all posts: 3 shares, 0 saves on 586 accounts reached = 5.1 shares and 0.0 saves per 1,000 reached
   - 143/1k | 2026-12-19 | Don't explain your "no." A short sentence is enough.
   - 91/1k | 2026-12-18 | Say it once. Then live it.
