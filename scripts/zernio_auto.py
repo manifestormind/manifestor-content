@@ -277,18 +277,34 @@ def tt_reel(url, key, text):
         src = tempfile.mkdtemp() + "/v.mp4"; urllib.request.urlretrieve(url, src); tt_mix(src, out, tt_track(key, text)); return tt_push(out, key)
     return "https://raw.githubusercontent.com/manifestormind/manifestor-content/main/" + out
 
-def tt_sound(key):
+def tt_sound(key, safe=False):
     """Owner 12/23/2026: auto_add_music put a talking man under our quotes (sound "Motivate For Free", 12/22 and 12/23). Photo posts now get a fixed track
     from state/tt-sounds.json (approved by the owner by ear), least used first, via musicSoundInfo (docs.zernio.com/platforms/tiktok/fields: works for photos)."""
     d = load("state/tt-sounds.json", {"sounds": []}); ok = [x for x in d["sounds"] if x.get("status") == "approved"]
+    if safe: ok = [x for x in ok if x.get("proven")] or ok[:2]      # 12/24: a retry only uses a track TikTok has already published for us
     if not ok: raise RuntimeError("no approved TikTok sound")
-    t = min(ok, key=lambda x: x.get("n", 0)); t["n"] = t.get("n", 0) + 1; t["last"] = key; save("state/tt-sounds.json", d)
+    t = min(ok, key=lambda x: x.get("n", 0)); t["n"] = t.get("n", 0) + 1; t["last"] = key
+    by = d.setdefault("by", {}); by[key] = t["id"]
+    for k in list(by)[:-300]: by.pop(k)
+    save("state/tt-sounds.json", d)
     return t["id"]
 
-def tt_post_body(title, items, desc, key, video=False):
+def tt_sound_result(key, published):
+    """12/24/2026: known songs from the Commercial Music Library are licensed per region and TikTok only says no at publish time.
+    published -> the track is proven; failed with a track that was never proven -> the track is rejected and never picked again. Returns True when the track got rejected."""
+    d = load("state/tt-sounds.json", {"sounds": []}); sid = (d.get("by") or {}).get(key)
+    t = next((x for x in d["sounds"] if x["id"] == sid), None)
+    if not t: return False
+    if published:
+        if t.get("proven"): return False
+        t["proven"] = True; save("state/tt-sounds.json", d); return False
+    if t.get("proven"): return False
+    t["status"] = "rejected"; t["rejected"] = now_et().strftime("%m/%d/%Y"); save("state/tt-sounds.json", d); return True
+
+def tt_post_body(title, items, desc, key, video=False, safe=False):
     if tt_photo_mode() == "photo" and not video:
         return {"content": title, "mediaItems": items, "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True,
-            "media_type": "photo", "photo_cover_index": 0, "description": desc, "musicSoundInfo": {"musicSoundId": tt_sound(key)},
+            "media_type": "photo", "photo_cover_index": 0, "description": desc, "musicSoundInfo": {"musicSoundId": tt_sound(key, safe)},
             "content_preview_confirmed": True, "express_consent_given": True}}
     ts = {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
           "content_preview_confirmed": True, "express_consent_given": True}
@@ -474,17 +490,21 @@ def tt_watch():
         age = (now - datetime.datetime.fromisoformat(v["at"])).total_seconds() / 3600
         if not 0.2 < age < 20: continue
         r = call("GET", "/posts/" + v["zernio"]); p = r.get("post") or r
-        if str(p.get("status", "")).lower() != "failed": continue
+        st = str(p.get("status", "")).lower()
+        if st == "published": tt_sound_result(k, True)
+        if st != "failed": continue
+        bad_track = tt_sound_result(k, False)      # an unproven (new) track: drop it and send the same photo post with a proven one
         pid = k[:-3]; post = next((x for f in sorted(glob.glob("plan-zernio/*.json"))[-40:] for x in load(f, {"posts": []})["posts"] if x["id"] == pid), None)
         if not post: continue
         acc = acc or {x.get("platform"): (x.get("_id") or x.get("id")) for x in call("GET", "/accounts").get("accounts", [])}
         cta_img, cta_line = tt_cta(post, sum(1 for q in done if q.endswith("-tt"))); at = (now + datetime.timedelta(minutes=10)).strftime("%Y-%m-%dT%H:%M:00")
-        body = tt_post_body(post["caption"].split("\n")[0][:88], media(post)[:9] + [{"type": "image", "url": cta_img}], tt_desc(post, cta_line), k + "-f", video=True)
+        body = tt_post_body(post["caption"].split("\n")[0][:88], media(post)[:9] + [{"type": "image", "url": cta_img}], tt_desc(post, cta_line), k + "-f", video=not bad_track, safe=True)
         body.update({"platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}], "scheduledFor": at, "timezone": TZ})
         res = call("POST", "/posts", body)
         if "_error" in res: print("tt_watch fail", k, res["_error"]); continue
         done[k + "-f"] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done)
-        print("tt_watch: photo rejected -> video", k); tg("⚠️ TikTok odmietol foto príspevok, ide ako video s našou hudbou: " + pid)
+        print("tt_watch: photo rejected ->", "photo with a proven track" if bad_track else "video", k)
+        tg(("⚠️ TikTok odmietol novú skladbu, vyradil som ju a príspevok ide znova s overenou hudbou: " if bad_track else "⚠️ TikTok odmietol foto príspevok, ide ako video s našou hudbou: ") + pid)
 
 def publish():   # backwards compatible name
     sweep(); schedule()

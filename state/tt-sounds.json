@@ -1,5 +1,5 @@
 {
- "note": "TikTok house sounds (owner 12/22 + 12/23/2026: the music of the first posts). Only tracks the owner approved (first two by ear, ten more on 12/23 from the measured list). id = TikTok sound id (= clip.id in the Commercial Music Library list). Never auto_add_music: it picked a talking voice.",
+ "note": "TikTok house sounds (owner 12/22 + 12/23/2026: the music of the first posts). Only tracks the owner approved (first two by ear, ten more on 12/23 from the measured list). id = TikTok sound id (= clip.id in the Commercial Music Library list). Never auto_add_music: it picked a talking voice. 12/23 evening: tier \"known\" = well-known songs that TikTok flags as commercial (is_commerce_music). Hans Zimmer, Einaudi, M83, Labrinth, The Stranglers are NOT flagged (checked) and cannot be attached. proven = TikTok already published a post of ours with it; a new track that fails is rejected automatically (tt_sound_result).",
  "sounds": [
   {
    "id": "7439402529097893889",
@@ -8,7 +8,9 @@
    "status": "approved",
    "from": "first post 12/18 18:03 UTC",
    "n": 4,
-   "last": "2026-12-24-am-08-tt"
+   "last": "2026-12-24-am-08-tt",
+   "proven": true,
+   "tier": "house"
   },
   {
    "id": "7434902214206998544",
@@ -17,7 +19,9 @@
    "status": "approved",
    "from": "first posts 12/17 23:37 and 23:57 UTC",
    "n": 3,
-   "last": "2026-12-24-pm-c1-ig-tt"
+   "last": "2026-12-24-pm-c1-ig-tt",
+   "proven": true,
+   "tier": "house"
   },
   {
    "id": "7231997808928032770",
@@ -25,7 +29,8 @@
    "artist": "Josué Novais Piano Worship",
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
-   "n": 3
+   "n": 3,
+   "tier": "house"
   },
   {
    "id": "7520203274689923088",
@@ -33,7 +38,8 @@
    "artist": "Marko Topa",
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
-   "n": 3
+   "n": 3,
+   "tier": "house"
   },
   {
    "id": "7663100854963488784",
@@ -41,7 +47,8 @@
    "artist": "Ember",
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
-   "n": 3
+   "n": 3,
+   "tier": "house"
   },
   {
    "id": "7537711045398267905",
@@ -49,7 +56,8 @@
    "artist": "Night Loop Music & Nuvyn",
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
-   "n": 3
+   "n": 3,
+   "tier": "house"
   },
   {
    "id": "7436195813770430481",
@@ -57,7 +65,8 @@
    "artist": "Chris Dupont",
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
-   "n": 3
+   "n": 3,
+   "tier": "house"
   },
   {
    "id": "7314223228346501122",
@@ -65,7 +74,8 @@
    "artist": "DYVN",
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
-   "n": 3
+   "n": 3,
+   "tier": "house"
   },
   {
    "id": "7437199130570967057",
@@ -73,7 +83,8 @@
    "artist": "Aghata Ashanti",
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
-   "n": 3
+   "n": 3,
+   "tier": "house"
   },
   {
    "id": "7352974498029979649",
@@ -81,7 +92,8 @@
    "artist": "Atomica Music",
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
-   "n": 3
+   "n": 3,
+   "tier": "house"
   },
   {
    "id": "7707690533858543668",
@@ -89,7 +101,8 @@
    "artist": "vozes da natureza & Paiakan Spirit",
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
-   "n": 3
+   "n": 3,
+   "tier": "house"
   },
   {
    "id": "7021288336270559234",
@@ -97,7 +110,128 @@
    "artist": "Sumochi",
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
-   "n": 3
+   "n": 3,
+   "tier": "house"
+  },
+  {
+   "id": "6981828410792216577",
+   "title": "Little Things",
+   "artist": "Adrián Berenguer",
+   "status": "approved",
+   "tier": "known",
+   "videos": 11100000,
+   "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
+   "n": 0
+  },
+  {
+   "id": "7473891880482523152",
+   "title": "Sunset Lover",
+   "artist": "Petit Biscuit",
+   "status": "approved",
+   "tier": "known",
+   "videos": 544100,
+   "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
+   "n": 0
+  },
+  {
+   "id": "6981828409060788225",
+   "title": "Tomorrow",
+   "artist": "Adrián Berenguer",
+   "status": "approved",
+   "tier": "known",
+   "videos": 133700,
+   "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
+   "n": 0
+  },
+  {
+   "id": "6928039112595212289",
+   "title": "October",
+   "artist": "Adrián Berenguer",
+   "status": "approved",
+   "tier": "known",
+   "videos": 21200,
+   "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
+   "n": 0
+  },
+  {
+   "id": "7568946607170521089",
+   "title": "Extraordinary Moment",
+   "artist": "Chilløut & D'Michel Leb",
+   "status": "approved",
+   "tier": "known",
+   "videos": 244700,
+   "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
+   "n": 0
+  },
+  {
+   "id": "7686151089847502865",
+   "title": "Spectacular Moment",
+   "artist": "Life Motivation",
+   "status": "approved",
+   "tier": "known",
+   "videos": 689300,
+   "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
+   "n": 0
+  },
+  {
+   "id": "6761759820828641281",
+   "title": "Love Is Gone (Acoustic)",
+   "artist": "SLANDER & Dylan Matthew",
+   "status": "candidate",
+   "tier": "known",
+   "videos": 2300000,
+   "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
+   "n": 0
+  },
+  {
+   "id": "7467591415728801793",
+   "title": "Glow",
+   "artist": "nimino",
+   "status": "candidate",
+   "tier": "known",
+   "videos": 3200000,
+   "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
+   "n": 0
+  },
+  {
+   "id": "6773559951177549826",
+   "title": "Daydreams of Childhood",
+   "artist": "Rachel Meyer",
+   "status": "candidate",
+   "tier": "known",
+   "videos": 180800,
+   "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
+   "n": 0
+  },
+  {
+   "id": "6828629498754254850",
+   "title": "Showed Me How to Heal",
+   "artist": "Victor Lundberg",
+   "status": "candidate",
+   "tier": "known",
+   "videos": 230800,
+   "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
+   "n": 0
+  },
+  {
+   "id": "6741148976331884546",
+   "title": "Kong",
+   "artist": "Bonobo",
+   "status": "candidate",
+   "tier": "known",
+   "videos": 94900,
+   "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
+   "n": 0
+  },
+  {
+   "id": "7454629760867878928",
+   "title": "Can I Have the Day With You (Instrumental)",
+   "artist": "Sam Ock",
+   "status": "candidate",
+   "tier": "known",
+   "videos": 523500,
+   "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
+   "n": 0
   }
  ]
 }
