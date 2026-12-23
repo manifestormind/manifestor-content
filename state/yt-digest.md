@@ -1,9 +1,15 @@
-# YouTube digest (free, YouTube Data API): 18537 videos read, 2371 mention repos or tool keywords
+# YouTube digest (free, YouTube Data API): 18578 videos read, 2377 mention repos or tool keywords
 
 Format: date | channel | title | repos in description | URL. Link Scout: pick the most promising 3-5 per run for a transcript (1 credit each, within the credit cap); everything else is judged from title + repos for free.
 
+- 2026-12-23 | AI Master | FULL Gemini Skills Tutorial for Beginners! (Become a PRO!) | - | https://www.youtube.com/watch?v=wLNNc3BRp8g
+- 2026-12-23 | Duncan Rogoff | Learn Claude Code | This Free Repo Turns Any Website Into an API for Your Agent | - | https://www.youtube.com/watch?v=TGIOojw7szA
 - 2026-12-22 | Jack Roberts | 10 Free GitHub Repos You Need Before 2027 (Grab These Now) | NVIDIA/SkillSpector, affaan-m/ECC, anthropics/skills, cathrynlavery/diagram-design | https://www.youtube.com/watch?v=qu5nxtE4AUg
 - 2026-12-22 | AI LABS | Meta Just Released The Greatest Claude Code Workflow Ever | - | https://www.youtube.com/watch?v=ljZqAFnEtDM
+- 2026-12-22 | Beau Johnson | Glimmer 1.5 vs Qwen4. Which Finishes More Work? | likaixin2000/ScreenSpot-Pro-GUI-Grounding, xlang-ai/OSWorld-V2 | https://www.youtube.com/watch?v=_YW3gg-Stb0
+- 2026-12-22 | Greg Isenberg | Want to use a GitHub repo but don't know how? just ask claude | - | https://www.youtube.com/watch?v=SPEqYSJbp8s
+- 2026-12-22 | Greg Isenberg | Don't know how publish your project to GitHub just ask Claude to do it | - | https://www.youtube.com/watch?v=FD9kC7JXLj4
+- 2026-12-22 | Jack Roberts | This New Claude Sales Agent Can GET You Customers 24/7 | ethanplusai/sellbird | https://www.youtube.com/watch?v=71jLPuTTWzo
 - 2026-12-21 | Jack Roberts | I Taught GPT-6.3 to CLONE Any Viral Editing Style (FREE Skill) | - | https://www.youtube.com/watch?v=Yr_U-o5_LUM
 - 2026-12-21 | Jack Roberts | Stop Making 'AI Slop' Apps: The Unslop Skill | caru-ini/stack-diagram, heydamir/unslop, patch-gg/pixelfx | https://www.youtube.com/watch?v=Sfu7MTgofuM
 - 2026-12-21 | Beau Johnson | 5 GitHub Repos Blowing Up This Week | AlexsJones/llmfit, Leonxlnx/cinetic, d2lang/d2, juliangarnier/anime | https://www.youtube.com/watch?v=LX1aQs88TTE
@@ -396,9 +402,3 @@ Format: date | channel | title | repos in description | URL. Link Scout: pick th
 - 2026-10-07 | Jack Roberts | Turn Any Website into a Video with Claude | JohnHeibel/ClaudeAnimationBase | https://www.youtube.com/watch?v=fwCH6J9QFIU
 - 2026-10-06 | Duncan Rogoff | Learn Claude Code | Train Laya with Claude Code to beat Jev (free) | - | https://www.youtube.com/watch?v=cVewAATSxiA
 - 2026-10-06 | Jack Roberts | This Free GitHub Repo Fixes Your AI Writing | ItsssssJack/SlopMonster | https://www.youtube.com/watch?v=AEcyhoHKuaI
-- 2026-10-05 | Claude | Mods in Claude Code: change how Claude Code works | - | https://www.youtube.com/watch?v=yUuFvL1lK4k
-- 2026-10-05 | AI LABS | Claude Code Features That 90% Don't Know Exist | - | https://www.youtube.com/watch?v=i6Q7bXnWGlM
-- 2026-10-05 | AI Master | Ultimate Claude Code Tutorial: How to Use Claude Code for Beginners in 2026 | - | https://www.youtube.com/watch?v=WdZjoMi6W7Y
-- 2026-10-05 | Jay E | RoboNuggets | Anthropic Just Revealed 10 NEW Rules for Claude Skills | - | https://www.youtube.com/watch?v=VQyYzLJ6xos
-- 2026-10-05 | Tech With Tim | What Actually Makes Claude Code Smart | - | https://www.youtube.com/watch?v=BwUNZPfOeCQ
-- 2026-10-05 | Tech With Tim | These Skills Are Worth More Than Ever | - | https://www.youtube.com/watch?v=1gHEWetDx6U

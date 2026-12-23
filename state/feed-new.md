@@ -1,40 +1,46 @@
-# Watchlist feed (2026-12-22 16:55 UTC)
+# Watchlist feed (2026-12-23 16:55 UTC)
 
 ## NEW items (not processed yet)
-- [YouTube] Claude Opus 5.6 - Ešte lepšia AI od Anthropic! 🔥 | https://www.youtube.com/watch?v=Nm_iX01wJW0 | 2026-12-22 | source: https://youtube.com/@zaujalo-ma
-- [YouTube] AI widget na mobil, ktorý ti spraví Claude | https://www.youtube.com/shorts/IgBhbPfYp1s | 2026-12-22 | source: https://youtube.com/@kamilaujesky
-- [YouTube] AI ti dá feedback na prezentáciu naživo | https://www.youtube.com/shorts/_hNZDXEYRvE | 2026-12-21 | source: https://youtube.com/@kamilaujesky
-- [YouTube] I Tested Opus 5.6. What You Need to Know. | https://www.youtube.com/watch?v=e_7gMyGeM1Q | 2026-12-22 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] Claude Just Revealed How They ACTUALLY Use Opus 5.6 | https://www.youtube.com/watch?v=4dgCIiKzS8Q | 2026-12-22 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] THIS Is What Separates Great AI Agents From Bad Ones (Agent Experience) | https://www.youtube.com/watch?v=LUknbl8bMIQ | 2026-12-21 | source: https://www.youtube.com/@ColeMedin
-- [YouTube] Claude Opus 5.6 and Sonnet 5.6 are GROUNDBREAKING! | https://www.youtube.com/watch?v=GSMXF1i7tus | 2026-12-21 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
-- [YouTube] Anthropic Just Shipped Claude Opus 5.6 (All You Need to Know in 5 Mins) | https://www.youtube.com/watch?v=1zNyVrp4Z1A | 2026-12-22 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
-- [YouTube] OpenAI's AI agents had a wedding 💍 | https://www.youtube.com/shorts/VZ2UWmq9sLU | 2026-12-22 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
-- [YouTube] Opus 5.6 is finally here 🤯 | https://www.youtube.com/shorts/MpqkiL5dUoM | 2026-12-22 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
-- [YouTube] Claude Opus 5.6 vs OpenAI GPT-6.3 Astra Build The Same UI Design (Same Prompt) | https://www.youtube.com/watch?v=80uYQZO9iN8 | 2026-12-22 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
-- [YouTube] Claude Opus 5.6 and Opus 5.5 Build The Same UI Design (Same Prompt) | https://www.youtube.com/watch?v=srHCCmDlVdI | 2026-12-22 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
-- [YouTube] Give a 400 GB AI One Question Before Bed #shorts | https://www.youtube.com/shorts/QlfzYyBP6uk | 2026-12-21 | source: https://www.youtube.com/channel/UCNopx-2tlNE1f9ovoIHub4g
-- [YouTube] How to Use Nano Banana 3 Step by Step (Your Photo Comes Apart Now) | https://www.youtube.com/watch?v=Ngl5W7US8F8 | 2026-12-22 | source: https://www.youtube.com/channel/UCO66zvpQorlNfs_7hFCfmaw
-- [YouTube] Jared Kaplan and Dianne Penn: Building for the next model | https://www.youtube.com/watch?v=pApih-JI1hE | 2026-12-22 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] Mike Krieger x David Rosenthal: What's next for startups | https://www.youtube.com/watch?v=YacP2xlzrlY | 2026-12-21 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] Introducing Claude Opus 5.6 and Claude Sonnet 5.6 | https://www.youtube.com/shorts/hSEQpCT99fA | 2026-12-21 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] Claude Builds a Roti Making Machine Prototype with Opus 5.6 | https://www.youtube.com/shorts/WRoRxiyo4O8 | 2026-12-22 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
-- [YouTube] We’re Further Into the AI Race Than You Think | https://www.youtube.com/shorts/sMg2W7Zg8Eo | 2026-12-22 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] I Got Early Access to Opus 5.6… and I’m Confused | https://www.youtube.com/shorts/vGr-k5-8p_I | 2026-12-21 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used | https://www.youtube.com/watch?v=8uLH3ik23T0 | 2026-12-21 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] Most Valuable Skill of 2027: Using GitHub + AI Agents | https://www.youtube.com/watch?v=JUw0z5xuh14 | 2026-12-21 | source: https://youtube.com/@gregisenberg
-- [YouTube] Does the Park Bench Work in Kimi K3.2 Flash’s Game? | https://www.youtube.com/shorts/v2grXiZ-7tw | 2026-12-22 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Claude Opus 5.6 Solved It. What Did Sonnet Leave Unfixed? | https://www.youtube.com/shorts/LunArpyHSBk | 2026-12-22 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Opus 5.6 Built This Bridge. Switch From GPT-6.3 Astra? | https://www.youtube.com/watch?v=DPUdPytCzzo | 2026-12-21 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] The Cut Movie Scene You Can Play in GPT-Ada’s Game | https://www.youtube.com/shorts/IETkey0dP74 | 2026-12-21 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] 5 GitHub Repos Blowing Up This Week | https://www.youtube.com/watch?v=LX1aQs88TTE | 2026-12-21 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Meta Just Released The Greatest Claude Code Workflow Ever | https://www.youtube.com/watch?v=ljZqAFnEtDM | 2026-12-22 | source: https://www.youtube.com/channel/UCelfWQr9sXVMTvBzviPGlFw
-- [YouTube] 10 Free GitHub Repos You Need Before 2027 (Grab These Now) | https://www.youtube.com/watch?v=qu5nxtE4AUg | 2026-12-22 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] Meta Just Launched a Game-Changer: Muse Video 2 | https://www.youtube.com/shorts/rCK0HSn1ixg | 2026-12-21 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] I Taught GPT-6.3 to CLONE Any Viral Editing Style (FREE Skill) | https://www.youtube.com/watch?v=Yr_U-o5_LUM | 2026-12-21 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] AI Employee Tutorial: How to Set Up Viktor for Your Business | https://www.youtube.com/watch?v=Oyo1YNMqZ70 | 2026-12-22 | source: https://youtube.com/@iamaimaster
-- [YouTube] GoHighLevel Tutorial for Beginners: How to Set Up & Use HighLevel in 2027 | https://www.youtube.com/watch?v=Lk2YTHbz-pg | 2026-12-21 | source: https://youtube.com/@iamaimaster
-- [YouTube] Messy Code Is Actually Good | https://www.youtube.com/shorts/ZiNc2o-RHwo | 2026-12-22 | source: https://youtube.com/@techwithtim
+- [YouTube] AI má nového kráľa. Claude Opus 5.6 dokáže veľké veci #AI #shorts | https://www.youtube.com/shorts/t0trP72yNuI | 2026-12-23 | source: https://youtube.com/@zaujalo-ma
+- [YouTube] Reddit predáva Googlu dáta | https://www.youtube.com/shorts/Ac_SXcAEecQ | 2026-12-22 | source: https://youtube.com/@kamilaujesky
+- [YouTube] AI ti zoberie prácu? Nová správa WEF do roku 2032 | https://www.youtube.com/shorts/rapg-P-7zPo | 2026-12-22 | source: https://youtube.com/@kamilaujesky
+- [YouTube] This Free Repo Turns Any Website Into an API for Your Agent | https://www.youtube.com/shorts/TGIOojw7szA | 2026-12-23 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] 9 Claude Slash Commands, 9 Completely Different Video Styles | https://www.youtube.com/shorts/rNJHWjg7ZZ4 | 2026-12-22 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] The 10 NEW GrokBot Updates to Get You Ahead of 99% in 2027 | https://www.youtube.com/watch?v=AKFSoNp6CQ4 | 2026-12-23 | source: https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+- [YouTube] Can AI really automate 3 to 4 hours of your workday? 👀 | https://www.youtube.com/shorts/DeHAnOWwXpc | 2026-12-23 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
+- [YouTube] I Tested Opus 5.6 vs GPT-6.3 Astra on Motion Graphics & Animations (Raw Results) | https://www.youtube.com/watch?v=XHYVWg4Wu8M | 2026-12-23 | source: https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A
+- [YouTube] Claude Opus 5.6 Changed Web Design Forever! (i wish someone showed me this sooner) | https://www.youtube.com/watch?v=5znfQg2qI4o | 2026-12-22 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
+- [YouTube] A Free AI Chat That Stays on Your Computer #shorts | https://www.youtube.com/shorts/BpPPXRV9i7o | 2026-12-22 | source: https://www.youtube.com/channel/UCNopx-2tlNE1f9ovoIHub4g
+- [YouTube] Why is AI moving so fast? | https://www.youtube.com/watch?v=a3H2yuIFMCg | 2026-12-22 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
+- [YouTube] A Day in The Life of Founder Building a Business | https://www.youtube.com/watch?v=0Q3lLg7ZDRc | 2026-12-23 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] Elon's SpaceX Launch Explained - Life on Mars Finally Possible? | https://www.youtube.com/shorts/P1RksKTb_aE | 2026-12-23 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] How to Stay Valuable as a Video Editor? | https://www.youtube.com/shorts/ZyV6WWdfG5w | 2026-12-23 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] Should We Ban AI for Freshers? | https://www.youtube.com/shorts/iiBqj9Ei_NY | 2026-12-23 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] Will AI Kill Your Creative Career? | https://www.youtube.com/shorts/QXqIjUSbzZ0 | 2026-12-23 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] Did AI Really Predict Where the Roulette Ball Would Land? | https://www.youtube.com/shorts/dQf18Kd9RhM | 2026-12-23 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] OpenAI Gave Its New AI a Piano Lesson | https://www.youtube.com/shorts/SVLbVKZwFkc | 2026-12-22 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] Anthropic Has Crossed the Line | https://www.youtube.com/shorts/Q3uHqRs9xV0 | 2026-12-22 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] 4 Ways I Use Codex Without Writing Code | https://www.youtube.com/shorts/gLkEuE8vud8 | 2026-12-22 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] What the Hell Is Anthropic Doing? | https://www.youtube.com/watch?v=eDYEtCdAZlA | 2026-12-22 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] Do you need to be technical to build an app? | https://www.youtube.com/shorts/AoGPb2Ofdrw | 2026-12-23 | source: https://youtube.com/@gregisenberg
+- [YouTube] Don't know how publish your project to GitHub just ask Claude to do it | https://www.youtube.com/shorts/FD9kC7JXLj4 | 2026-12-22 | source: https://youtube.com/@gregisenberg
+- [YouTube] Want to use a GitHub repo but don't know how? just ask claude | https://www.youtube.com/shorts/SPEqYSJbp8s | 2026-12-22 | source: https://youtube.com/@gregisenberg
+- [YouTube] Open Sourcing is great way to grow your app | https://www.youtube.com/shorts/grV8pLFMx3g | 2026-12-22 | source: https://youtube.com/@gregisenberg
+- [YouTube] How to Analyze Your Instagram with Muse AI (4 Questions to Ask) | https://www.youtube.com/shorts/rfZLRuFdB_A | 2026-12-23 | source: https://youtube.com/@designwithmay
+- [YouTube] The New Way to Make Money With Claude AI at Night in 2027 | https://www.youtube.com/watch?v=MhsTy8BLGv8 | 2026-12-23 | source: https://youtube.com/@patrickdang
+- [YouTube] GPT-Live 1.2 Can Watch You Work. What Does It Miss? | https://www.youtube.com/watch?v=V4rmJEmnzMo | 2026-12-23 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Hardtack’s Offline AI Shows Sources. Here’s What I’d Check | https://www.youtube.com/shorts/c5S0i1rilzQ | 2026-12-23 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] What Did Mistral’s AI Physics Demo Actually Measure? | https://www.youtube.com/shorts/Ew4UiYDcjts | 2026-12-23 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Glimmer 1.5 vs Qwen4. Which Finishes More Work? | https://www.youtube.com/watch?v=_YW3gg-Stb0 | 2026-12-22 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] This New Claude Sales Agent Can GET You Customers 24/7 | https://www.youtube.com/shorts/71jLPuTTWzo | 2026-12-22 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] NOVÁ FUNKCE 3D V CLAUDU JE ŠÍLENOST…. #ai #claude | https://www.youtube.com/shorts/xIpzUP12EE4 | 2026-12-23 | source: https://youtube.com/@cr8automations
+- [YouTube] What Is Claude Duet and How to Use It | https://www.youtube.com/watch?v=MWdV_fCWYQc | 2026-12-23 | source: https://youtube.com/@kevinstratvert
+- [YouTube] FULL Gemini Skills Tutorial for Beginners! (Become a PRO!) | https://www.youtube.com/watch?v=wLNNc3BRp8g | 2026-12-23 | source: https://youtube.com/@iamaimaster
+- [YouTube] Stop Editing Videos Manually! | https://www.youtube.com/shorts/WrUk8BochDo | 2026-12-23 | source: https://youtube.com/@iamaimaster
+- [YouTube] How to Make AI UGC Ads from Product Photos (Video Ad Maker by Photoroom) | https://www.youtube.com/watch?v=zdvpLbbMGwU | 2026-12-22 | source: https://youtube.com/@iamaimaster
+- [YouTube] Astra + Meta Muse 2.0 = INSANE AI Content System | https://www.youtube.com/watch?v=jp0UyvRBFKM | 2026-12-23 | source: https://youtube.com/@techwithtim
+- [YouTube] Stop Pasting Every Error Into AI | https://www.youtube.com/shorts/omQbe1GLVP8 | 2026-12-23 | source: https://youtube.com/@techwithtim
+- [YouTube] I Made Viral NEW Anime Videos Using AI (Tutorial) | https://www.youtube.com/watch?v=UMivjBwEgf0 | 2026-12-23 | source: https://youtube.com/@danny_why
 
 ## Instagram profiles (no free feed – owner sends concrete reel links)
 - https://www.instagram.com/hayderdotdev
