@@ -1,9 +1,18 @@
-# YouTube digest (free, YouTube Data API): 18578 videos read, 2377 mention repos or tool keywords
+# YouTube digest (free, YouTube Data API): 18607 videos read, 2386 mention repos or tool keywords
 
 Format: date | channel | title | repos in description | URL. Link Scout: pick the most promising 3-5 per run for a transcript (1 credit each, within the credit cap); everything else is judged from title + repos for free.
 
+- 2026-12-24 | Jack Roberts | Claude Code Can Actually See & Fix Your Slow WiFi | - | https://www.youtube.com/watch?v=yiKjRHz-oRk
+- 2026-12-24 | Beau Johnson | 5 Free GitHub Repos That Let Claude Code Plan Routes | geopy/geopy, networkx/networkx, python-visualization/folium, shapely/shapely | https://www.youtube.com/watch?v=boUd7mkAGjo
+- 2026-12-24 | Jack Roberts | How to Run Uncensored Local AI for FREE! | p-e-w/heretic | https://www.youtube.com/watch?v=XrP1lWVnEXQ
+- 2026-12-24 | Duncan Rogoff | Learn Claude Code | 25 Claude Code Commands Ranked From Beginner to Deep End | - | https://www.youtube.com/watch?v=VOD4K-6j4bo
+- 2026-12-24 | AI LABS | This GitHub's #1 Trending Tool Just Replaced Every Claude Code Workflow | affaan-m/ECC | https://www.youtube.com/watch?v=PBkk_NYlM38
+- 2026-12-23 | Nate Herk | AI Automation | Stop Building Claude Skills. Run Skill Loops Instead. | - | https://www.youtube.com/watch?v=yZc4JE444FM
 - 2026-12-23 | AI Master | FULL Gemini Skills Tutorial for Beginners! (Become a PRO!) | - | https://www.youtube.com/watch?v=wLNNc3BRp8g
+- 2026-12-23 | Nate Herk | AI Automation | Claude Code's Creator Just Revealed How He ACTUALLY Uses It | - | https://www.youtube.com/watch?v=vtI-k9Zt_LI
 - 2026-12-23 | Duncan Rogoff | Learn Claude Code | This Free Repo Turns Any Website Into an API for Your Agent | - | https://www.youtube.com/watch?v=TGIOojw7szA
+- 2026-12-23 | Nate Herk | AI Automation | Stop Building Claude Skills. Run Skill Loops Instead. | - | https://www.youtube.com/watch?v=79WJ0YNDY6E
+- 2026-12-23 | Nate Herk | AI Automation | How Claude Code's Creator ACTUALLY Uses It | - | https://www.youtube.com/watch?v=-_oJISSTDUU
 - 2026-12-22 | Jack Roberts | 10 Free GitHub Repos You Need Before 2027 (Grab These Now) | NVIDIA/SkillSpector, affaan-m/ECC, anthropics/skills, cathrynlavery/diagram-design | https://www.youtube.com/watch?v=qu5nxtE4AUg
 - 2026-12-22 | AI LABS | Meta Just Released The Greatest Claude Code Workflow Ever | - | https://www.youtube.com/watch?v=ljZqAFnEtDM
 - 2026-12-22 | Beau Johnson | Glimmer 1.5 vs Qwen4. Which Finishes More Work? | likaixin2000/ScreenSpot-Pro-GUI-Grounding, xlang-ai/OSWorld-V2 | https://www.youtube.com/watch?v=_YW3gg-Stb0
@@ -393,12 +402,3 @@ Format: date | channel | title | repos in description | URL. Link Scout: pick th
 - 2026-10-09 | Nate Herk | AI Automation | Grok Bot uses my Claude Code subscription. Here's how. | - | https://www.youtube.com/watch?v=kebGZLyrvZg
 - 2026-10-09 | Jack Roberts | How to Use Claude Design Better Than 99% of People | ItsssssJack/SlopMonster | https://www.youtube.com/watch?v=IYNAyRkUsjI
 - 2026-10-08 | Greg Isenberg | 8 GitHub Repos To Go Viral and Make Money | - | https://www.youtube.com/watch?v=rkK8ZyzYyEA
-- 2026-10-08 | Nate Herk | AI Automation | Anthropic Engineers Just 10x'd Everyone's Claude Code | - | https://www.youtube.com/watch?v=oz2CwrPV2Rg
-- 2026-10-08 | Jay E | RoboNuggets | 9 NEW Claude Mods that can truly change how you work | BayramAnnakov/claude-reflect, JohnnyVizz/claude-kit, anthropics/claude-code-playground, data-goblin/claude-code-filetree | https://www.youtube.com/watch?v=lDrAZ1wAyVs
-- 2026-10-08 | Jack Roberts | The Most Slept-On Claude Skill (Find Skills) | - | https://www.youtube.com/watch?v=LZeyw09U8GM
-- 2026-10-08 | 100x Engineers | Why Anthropic Is Worried About Chinese Open-Source AI | - | https://www.youtube.com/watch?v=9sAYt8900hA
-- 2026-10-08 | Jack Roberts | Supercharge Claude with 3 Pro Motion Libraries | DavidHDev/react-bits, darkroomengineering/lenis, greensock/GSAP | https://www.youtube.com/watch?v=1kikni2u-WI
-- 2026-10-07 | AI LABS | This Just Fixed Your Claude Code Setup's Biggest Flaw | AgriciDaniel/jev-seo, Larkspur-Wang/Jev_steer_or_queue, RiskAverseTech/toolgate, UditAkhourii/quicksilver | https://www.youtube.com/watch?v=jlEMo6Dsh9E
-- 2026-10-07 | Jack Roberts | Turn Any Website into a Video with Claude | JohnHeibel/ClaudeAnimationBase | https://www.youtube.com/watch?v=fwCH6J9QFIU
-- 2026-10-06 | Duncan Rogoff | Learn Claude Code | Train Laya with Claude Code to beat Jev (free) | - | https://www.youtube.com/watch?v=cVewAATSxiA
-- 2026-10-06 | Jack Roberts | This Free GitHub Repo Fixes Your AI Writing | ItsssssJack/SlopMonster | https://www.youtube.com/watch?v=AEcyhoHKuaI

@@ -2431,7 +2431,8 @@
  "affaan-m/ECC": [
   "https://www.youtube.com/watch?v=y2TmTP7qsvU",
   "https://www.youtube.com/watch?v=fwSkYsg66mI",
-  "https://www.youtube.com/watch?v=qu5nxtE4AUg"
+  "https://www.youtube.com/watch?v=qu5nxtE4AUg",
+  "https://www.youtube.com/watch?v=PBkk_NYlM38"
  ],
  "pingdotgg/t3code": [
   "https://www.youtube.com/watch?v=y2TmTP7qsvU"
@@ -3146,7 +3147,8 @@
   "https://www.youtube.com/watch?v=UE9rL6S8Je0"
  ],
  "p-e-w/heretic": [
-  "https://www.youtube.com/watch?v=UE9rL6S8Je0"
+  "https://www.youtube.com/watch?v=UE9rL6S8Je0",
+  "https://www.youtube.com/watch?v=XrP1lWVnEXQ"
  ],
  "tashfeenahmed/freellmapi": [
   "https://www.youtube.com/watch?v=UE9rL6S8Je0",
@@ -4345,5 +4347,20 @@
  ],
  "ethanplusai/sellbird": [
   "https://www.youtube.com/watch?v=71jLPuTTWzo"
+ ],
+ "geopy/geopy": [
+  "https://www.youtube.com/watch?v=boUd7mkAGjo"
+ ],
+ "networkx/networkx": [
+  "https://www.youtube.com/watch?v=boUd7mkAGjo"
+ ],
+ "python-visualization/folium": [
+  "https://www.youtube.com/watch?v=boUd7mkAGjo"
+ ],
+ "shapely/shapely": [
+  "https://www.youtube.com/watch?v=boUd7mkAGjo"
+ ],
+ "tkrajina/gpxpy": [
+  "https://www.youtube.com/watch?v=boUd7mkAGjo"
  ]
 }
