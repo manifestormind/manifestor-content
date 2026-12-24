@@ -200,6 +200,9 @@ def load_txt(f):
     try: return open(f).read().strip()
     except Exception: return ""
 
+def tt_cap():
+    try: return max(1, min(4, int(open("state/tt-cap.txt").read().split()[0])))
+    except Exception: return 4
 def tt_photo_mode():
     try: return open("state/tt-photo-mode.txt").read().strip()
     except Exception: return "video"
@@ -444,6 +447,9 @@ def schedule():
             cands = only + car[:3] + [p for p in ig if p.get("type") == "image"] + car[3:]
             # weekdays 10:30/13:00/17:30/21:30 ET; Sat+Sun the first slot moves to 09:00 (Buffer 2026: weekend mornings are TikTok's strongest window)
             SL = ["09:00" if datetime.date.fromisoformat(day).weekday() >= 5 else "10:30", "13:00", "17:30", "21:30"]
+            # Director 12/24/2026 (E-17, prepared): state/tt-cap.txt = photo posts a day (1-3); no file = 4 as before. cands order decides what stays (TikTok-only posts first).
+            cap = tt_cap()
+            if cap < 4: SL = [SL[0], SL[2], SL[3]][:cap]
             taken = {(done.get(p["id"] + "-tt") or {}).get("at", "")[11:16] for p in cands if (done.get(p["id"] + "-tt") or {}).get("at", "").startswith(day)}
             free = [x for x in SL if x not in taken]      # a post already published earlier (ttnow) does not eat a slot of this day
             tts = list(zip([p for p in cands if p["id"] + "-tt" not in done], free))
