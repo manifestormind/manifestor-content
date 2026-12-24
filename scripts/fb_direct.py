@@ -39,13 +39,23 @@ def tg(text):
 
 
 FB_CTA = "Want a free printable letter from your future self? Comment LETTER and we'll reply with it."
+HOME_LINK = ("https://manifestormind.com/?", "https://manifestormind.com?")
+def free_letter_link(link):
+    """One free offer everywhere (owner 12/21): a plain shop-homepage link goes to the free letter page, same UTM. Product links stay.
+    Fix 12/24: this lived only in zernio_auto.py, which skips Facebook, so it never reached the Page."""
+    if link.startswith(HOME_LINK):
+        return "Free printable letter: https://open.manifestormind.com/free/?" + link.split("?", 1)[1]
+    return link
+
+
 def text(p):
     c = p["caption"]
     if not (p.get("funnel") or "Comment GUIDE" in c or "Comment LETTER" in c):   # owner 12/18: clear comment CTA on every post
         L = c.rstrip().split("\n"); i = len(L)
         while i > 0 and L[i - 1].strip().startswith("#"): i -= 1
         c = "\n".join(L[:i]).rstrip() + "\n\n" + FB_CTA + ("\n\n" + "\n".join(L[i:]) if L[i:] else "")
-    return c + ("\n\n" + p["link"] if p.get("link") and p["link"] not in c else "")
+    link = p.get("link")
+    return c + ("\n\n" + free_letter_link(link) if link and link not in c else "")
 
 
 def publish(p, ts):
