@@ -91,7 +91,7 @@
    "artist": "Ember",
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
-   "n": 3,
+   "n": 4,
    "tier": "house",
    "m": {
     "db": -18.9,
@@ -103,7 +103,8 @@
     "calm",
     "gratitude",
     "worth"
-   ]
+   ],
+   "last": "2026-12-25-am-c1-ig-tt"
   },
   {
    "id": "7537711045398267905",
@@ -277,7 +278,7 @@
    "tier": "known",
    "videos": 544100,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 0,
+   "n": 1,
    "m": {
     "db": -13.3,
     "spread": 8.8,
@@ -288,7 +289,8 @@
     "manifest",
     "love",
     "uplifting"
-   ]
+   ],
+   "last": "2026-12-25-am-v5-ig-tt"
   },
   {
    "id": "6981828409060788225",
@@ -319,7 +321,7 @@
    "tier": "known",
    "videos": 21200,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 0,
+   "n": 2,
    "m": {
     "db": -25.5,
     "spread": 24,
@@ -330,7 +332,8 @@
     "worth",
     "calm",
     "love"
-   ]
+   ],
+   "last": "2026-12-25-pm-c1-ig-tt"
   },
   {
    "id": "7568946607170521089",
@@ -473,6 +476,17 @@
   }
  ],
  "by": {
-  "2026-12-25-am-b1-ig-tt": "6981828410792216577"
+  "2026-12-25-am-b1-ig-tt": "6981828410792216577",
+  "2026-12-25-am-e07-tt-tt": "6928039112595212289",
+  "2026-12-25-am-c1-ig-tt": "7663100854963488784",
+  "2026-12-25-am-v5-ig-tt": "7473891880482523152",
+  "2026-12-25-pm-c1-ig-tt": "6928039112595212289"
+ },
+ "prev": "6928039112595212289",
+ "moodlog": {
+  "2026-12-25-am-e07-tt-tt": "calm",
+  "2026-12-25-am-c1-ig-tt": "calm",
+  "2026-12-25-am-v5-ig-tt": "love",
+  "2026-12-25-pm-c1-ig-tt": "love"
  }
 }
