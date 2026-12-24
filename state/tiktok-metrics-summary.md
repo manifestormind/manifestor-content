@@ -1,6 +1,6 @@
-# TikTok metrics 2026-12-23 (23 posts)
+# TikTok metrics 2026-12-24 (29 posts)
 
-total views 4570, median 92, likes 126, saves 23, shares 7
+total views 5057, median 88, likes 153, saves 29, shares 7
 
 ## Top 5 (make more like these)
 - 2026-12-17T15:31 | 678 views, 40 likes, 7 saves | Stop waiting for proof. Here are 7 small signs you already changed. Big proof rarely shows
@@ -10,20 +10,21 @@ total views 4570, median 92, likes 126, saves 23, shares 7
 - 2026-12-18T15:31 | 593 views, 15 likes, 6 saves | What to put on a vision board when you don't know what you want yet. Start with a feeling 
 
 ## Bottom 5
-- 2026-12-22T00:36 | 82 views | Getting through today counts  even if that's all you did. Not every day is for progress. S
+- 2026-12-24T02:30 | 64 views | Your future self is already grateful you started. The first page counts  even if it's mess
 - 2026-12-20T00:31 | 38 views | Don't explain your "no." A short sentence is enough. "No  I can't make it." "No  that does
-- 2026-12-22T22:31 | 0 views | Thoughts to drop before the new year  so they don't come with you into 2027. "It's too lat
+- 2026-12-22T22:31 | 1 views | Thoughts to drop before the new year  so they don't come with you into 2027. "It's too lat
 - 2026-12-22T15:31 | 0 views | One journal question for each Human Design type: Manifestor  Generator  Manifesting Genera
 - 2026-12-21T18:01 | 0 views | Money feels different when you stop checking it in fear. Four days before Christmas is a g
 
 ## By posting hour (UTC, avg views)
 - 00: 184 (5)
-- 02: 85 (2)
+- 01: 80 (1)
+- 02: 79 (4)
 - 14: 95 (1)
-- 15: 341 (4)
-- 18: 90 (4)
+- 15: 289 (5)
+- 18: 90 (5)
 - 20: 103 (1)
-- 22: 88 (4)
+- 22: 88 (5)
 - 23: 604 (2)
 
 ## Scorecard (posts >= 2 days old with >= 100 views: 8)
