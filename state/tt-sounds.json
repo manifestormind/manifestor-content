@@ -1,5 +1,5 @@
 {
- "note": "TikTok house sounds (owner 12/22 + 12/23/2026: the music of the first posts). Only tracks the owner approved (first two by ear, ten more on 12/23 from the measured list). id = TikTok sound id (= clip.id in the Commercial Music Library list). Never auto_add_music: it picked a talking voice. 12/23 evening: tier \"known\" = well-known songs that TikTok flags as commercial (is_commerce_music). Hans Zimmer, Einaudi, M83, Labrinth, The Stranglers are NOT flagged (checked) and cannot be attached. proven = TikTok already published a post of ours with it; a new track that fails is rejected automatically (tt_sound_result).",
+ "note": "TikTok house sounds (owner 12/22 + 12/23/2026: the music of the first posts). Only tracks the owner approved (first two by ear, ten more on 12/23 from the measured list). id = TikTok sound id (= clip.id in the Commercial Music Library list). Never auto_add_music: it picked a talking voice. 12/23 evening: tier \"known\" = well-known songs that TikTok flags as commercial (is_commerce_music). Hans Zimmer, Einaudi, M83, Labrinth, The Stranglers are NOT flagged (checked) and cannot be attached. proven = TikTok already published a post of ours with it; a new track that fails is rejected automatically (tt_sound_result). 12/24: moods = which post topics the track fits (zernio_auto.mood_of), first = best fit; set from the measured audio (m: loudness dB, dynamic spread dB, brightness zcr/s, onsets/s; 40 s measured in the browser) and the title. Heavy topics only get tracks with \"calm\". The owner's ear overrides: change moods or status here.",
  "sounds": [
   {
    "id": "7439402529097893889",
@@ -10,7 +10,18 @@
    "n": 4,
    "last": "2026-12-24-am-08-tt",
    "proven": true,
-   "tier": "house"
+   "tier": "house",
+   "m": {
+    "db": -18.8,
+    "spread": 5.6,
+    "zcr": 1113,
+    "onsets": 0.85
+   },
+   "moods": [
+    "love",
+    "worth",
+    "calm"
+   ]
   },
   {
    "id": "7434902214206998544",
@@ -21,7 +32,18 @@
    "n": 3,
    "last": "2026-12-24-pm-c1-ig-tt",
    "proven": true,
-   "tier": "house"
+   "tier": "house",
+   "m": {
+    "db": -21.8,
+    "spread": 6.1,
+    "zcr": 572,
+    "onsets": 0.33
+   },
+   "moods": [
+    "worth",
+    "calm",
+    "motivation"
+   ]
   },
   {
    "id": "7231997808928032770",
@@ -30,7 +52,18 @@
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
    "n": 3,
-   "tier": "house"
+   "tier": "house",
+   "m": {
+    "db": -16.5,
+    "spread": 10.2,
+    "zcr": 738,
+    "onsets": 0.5
+   },
+   "moods": [
+    "manifest",
+    "motivation",
+    "gratitude"
+   ]
   },
   {
    "id": "7520203274689923088",
@@ -39,7 +72,18 @@
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
    "n": 3,
-   "tier": "house"
+   "tier": "house",
+   "m": {
+    "db": -16.8,
+    "spread": 5.8,
+    "zcr": 999,
+    "onsets": 0.6
+   },
+   "moods": [
+    "gratitude",
+    "love",
+    "uplifting"
+   ]
   },
   {
    "id": "7663100854963488784",
@@ -48,7 +92,18 @@
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
    "n": 3,
-   "tier": "house"
+   "tier": "house",
+   "m": {
+    "db": -18.9,
+    "spread": 10.8,
+    "zcr": 729,
+    "onsets": 0.95
+   },
+   "moods": [
+    "calm",
+    "gratitude",
+    "worth"
+   ]
   },
   {
    "id": "7537711045398267905",
@@ -57,7 +112,18 @@
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
    "n": 3,
-   "tier": "house"
+   "tier": "house",
+   "m": {
+    "db": -16.1,
+    "spread": 8.3,
+    "zcr": 537,
+    "onsets": 1.02
+   },
+   "moods": [
+    "love",
+    "worth",
+    "calm"
+   ]
   },
   {
    "id": "7436195813770430481",
@@ -66,7 +132,18 @@
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
    "n": 3,
-   "tier": "house"
+   "tier": "house",
+   "m": {
+    "db": -21.7,
+    "spread": 6,
+    "zcr": 469,
+    "onsets": 1.35
+   },
+   "moods": [
+    "calm",
+    "worth",
+    "love"
+   ]
   },
   {
    "id": "7314223228346501122",
@@ -75,7 +152,18 @@
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
    "n": 3,
-   "tier": "house"
+   "tier": "house",
+   "m": {
+    "db": -12.5,
+    "spread": 9.3,
+    "zcr": 1089,
+    "onsets": 1.07
+   },
+   "moods": [
+    "motivation",
+    "money",
+    "uplifting"
+   ]
   },
   {
    "id": "7437199130570967057",
@@ -84,7 +172,18 @@
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
    "n": 3,
-   "tier": "house"
+   "tier": "house",
+   "m": {
+    "db": -20.3,
+    "spread": 8.9,
+    "zcr": 1052,
+    "onsets": 1.52
+   },
+   "moods": [
+    "calm",
+    "manifest",
+    "worth"
+   ]
   },
   {
    "id": "7352974498029979649",
@@ -93,7 +192,18 @@
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
    "n": 3,
-   "tier": "house"
+   "tier": "house",
+   "m": {
+    "db": -20.7,
+    "spread": 7.5,
+    "zcr": 730,
+    "onsets": 1.8
+   },
+   "moods": [
+    "gratitude",
+    "uplifting",
+    "love"
+   ]
   },
   {
    "id": "7707690533858543668",
@@ -102,7 +212,18 @@
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
    "n": 3,
-   "tier": "house"
+   "tier": "house",
+   "m": {
+    "db": -17.5,
+    "spread": 4.8,
+    "zcr": 678,
+    "onsets": 0.45
+   },
+   "moods": [
+    "manifest",
+    "gratitude",
+    "calm"
+   ]
   },
   {
    "id": "7021288336270559234",
@@ -111,7 +232,18 @@
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
    "n": 3,
-   "tier": "house"
+   "tier": "house",
+   "m": {
+    "db": -25.4,
+    "spread": 16.4,
+    "zcr": 991,
+    "onsets": 1.07
+   },
+   "moods": [
+    "calm",
+    "worth",
+    "gratitude"
+   ]
   },
   {
    "id": "6981828410792216577",
@@ -122,7 +254,19 @@
    "videos": 11100000,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
    "n": 1,
-   "last": "2026-12-25-am-b1-ig-tt"
+   "last": "2026-12-25-am-b1-ig-tt",
+   "m": {
+    "db": -22.4,
+    "spread": 8.2,
+    "zcr": 1007,
+    "onsets": 1.4
+   },
+   "moods": [
+    "uplifting",
+    "worth",
+    "gratitude",
+    "love"
+   ]
   },
   {
    "id": "7473891880482523152",
@@ -132,7 +276,18 @@
    "tier": "known",
    "videos": 544100,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 0
+   "n": 0,
+   "m": {
+    "db": -13.3,
+    "spread": 8.8,
+    "zcr": 1141,
+    "onsets": 0.95
+   },
+   "moods": [
+    "manifest",
+    "love",
+    "uplifting"
+   ]
   },
   {
    "id": "6981828409060788225",
@@ -142,7 +297,18 @@
    "tier": "known",
    "videos": 133700,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 0
+   "n": 0,
+   "m": {
+    "db": -15.7,
+    "spread": 6,
+    "zcr": 677,
+    "onsets": 1.27
+   },
+   "moods": [
+    "motivation",
+    "uplifting",
+    "money"
+   ]
   },
   {
    "id": "6928039112595212289",
@@ -152,7 +318,18 @@
    "tier": "known",
    "videos": 21200,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 0
+   "n": 0,
+   "m": {
+    "db": -25.5,
+    "spread": 24,
+    "zcr": 740,
+    "onsets": 0.57
+   },
+   "moods": [
+    "worth",
+    "calm",
+    "love"
+   ]
   },
   {
    "id": "7568946607170521089",
@@ -162,7 +339,18 @@
    "tier": "known",
    "videos": 244700,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 0
+   "n": 0,
+   "m": {
+    "db": -17.2,
+    "spread": 3.4,
+    "zcr": 1073,
+    "onsets": 0
+   },
+   "moods": [
+    "manifest",
+    "motivation",
+    "money"
+   ]
   },
   {
    "id": "7686151089847502865",
@@ -172,7 +360,19 @@
    "tier": "known",
    "videos": 689300,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 0
+   "n": 0,
+   "m": {
+    "db": -21.3,
+    "spread": 7.3,
+    "zcr": 1492,
+    "onsets": 0.6
+   },
+   "moods": [
+    "motivation",
+    "money",
+    "uplifting",
+    "manifest"
+   ]
   },
   {
    "id": "6761759820828641281",
@@ -182,7 +382,13 @@
    "tier": "known",
    "videos": 2300000,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 0
+   "n": 0,
+   "m": {
+    "db": -19.5,
+    "spread": 20.5,
+    "zcr": 1494,
+    "onsets": 0.78
+   }
   },
   {
    "id": "7467591415728801793",
@@ -192,7 +398,13 @@
    "tier": "known",
    "videos": 3200000,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 0
+   "n": 0,
+   "m": {
+    "db": -10.5,
+    "spread": 16,
+    "zcr": 1387,
+    "onsets": 1.4
+   }
   },
   {
    "id": "6773559951177549826",
@@ -202,7 +414,13 @@
    "tier": "known",
    "videos": 180800,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 0
+   "n": 0,
+   "m": {
+    "db": -19,
+    "spread": 14.6,
+    "zcr": 1300,
+    "onsets": 1.63
+   }
   },
   {
    "id": "6828629498754254850",
@@ -212,7 +430,13 @@
    "tier": "known",
    "videos": 230800,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 0
+   "n": 0,
+   "m": {
+    "db": -19.3,
+    "spread": 10,
+    "zcr": 735,
+    "onsets": 0.63
+   }
   },
   {
    "id": "6741148976331884546",
@@ -222,7 +446,13 @@
    "tier": "known",
    "videos": 94900,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 0
+   "n": 0,
+   "m": {
+    "db": -12.8,
+    "spread": 4.9,
+    "zcr": 1404,
+    "onsets": 1.8
+   }
   },
   {
    "id": "7454629760867878928",
@@ -232,7 +462,13 @@
    "tier": "known",
    "videos": 523500,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 0
+   "n": 0,
+   "m": {
+    "db": -12.6,
+    "spread": 5.7,
+    "zcr": 981,
+    "onsets": 0.45
+   }
   }
  ],
  "by": {

@@ -277,13 +277,21 @@ def tt_reel(url, key, text):
         src = tempfile.mkdtemp() + "/v.mp4"; urllib.request.urlretrieve(url, src); tt_mix(src, out, tt_track(key, text)); return tt_push(out, key)
     return "https://raw.githubusercontent.com/manifestormind/manifestor-content/main/" + out
 
-def tt_sound(key, safe=False):
+def tt_sound(key, safe=False, text=""):
     """Owner 12/23/2026: auto_add_music put a talking man under our quotes (sound "Motivate For Free", 12/22 and 12/23). Photo posts now get a fixed track
     from state/tt-sounds.json (approved by the owner by ear), least used first, via musicSoundInfo (docs.zernio.com/platforms/tiktok/fields: works for photos)."""
     d = load("state/tt-sounds.json", {"sounds": []}); ok = [x for x in d["sounds"] if x.get("status") == "approved"]
     if safe: ok = [x for x in ok if x.get("proven")] or ok[:2]      # 12/24: a retry only uses a track TikTok has already published for us
     if not ok: raise RuntimeError("no approved TikTok sound")
-    t = min(ok, key=lambda x: x.get("n", 0)); t["n"] = t.get("n", 0) + 1; t["last"] = key
+    # Owner 12/24/2026: the track must fit the emotion of the post, not just be the next one in line. Topic of the text -> mood (same mood_of as Instagram);
+    # heavy topics -> calm only. Among fitting tracks: least used first, then the better fit (earlier in the track's mood list); never the track of the previous post.
+    mood = "calm" if any(w in text.lower() for w in HEAVY) else mood_of(text)
+    fit = [x for x in ok if mood in (x.get("moods") or [])]
+    prev = d.get("prev"); fit = [x for x in fit if x["id"] != prev] or fit
+    pool = fit or [x for x in ok if x["id"] != prev] or ok
+    t = min(pool, key=lambda x: (x.get("n", 0), (x.get("moods") or [mood]).index(mood) if mood in (x.get("moods") or []) else 9))
+    t["n"] = t.get("n", 0) + 1; t["last"] = key; d["prev"] = t["id"]; d.setdefault("moodlog", {})[key] = mood
+    for k in list(d["moodlog"])[:-300]: d["moodlog"].pop(k)
     by = d.setdefault("by", {}); by[key] = t["id"]
     for k in list(by)[:-300]: by.pop(k)
     save("state/tt-sounds.json", d)
@@ -304,7 +312,7 @@ def tt_sound_result(key, published):
 def tt_post_body(title, items, desc, key, video=False, safe=False):
     if tt_photo_mode() == "photo" and not video:
         return {"content": title, "mediaItems": items, "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True,
-            "media_type": "photo", "photo_cover_index": 0, "description": desc, "musicSoundInfo": {"musicSoundId": tt_sound(key, safe)},
+            "media_type": "photo", "photo_cover_index": 0, "description": desc, "musicSoundInfo": {"musicSoundId": tt_sound(key, safe, title + " " + desc)},
             "content_preview_confirmed": True, "express_consent_given": True}}
     ts = {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
           "content_preview_confirmed": True, "express_consent_given": True}
