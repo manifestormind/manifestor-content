@@ -1,7 +1,8 @@
-# YouTube digest (free, YouTube Data API): 18607 videos read, 2386 mention repos or tool keywords
+# YouTube digest (free, YouTube Data API): 18631 videos read, 2387 mention repos or tool keywords
 
 Format: date | channel | title | repos in description | URL. Link Scout: pick the most promising 3-5 per run for a transcript (1 credit each, within the credit cap); everything else is judged from title + repos for free.
 
+- 2026-12-25 | Jack Roberts | This Free GitHub Repo Turns Claude into Your Instagram Agent | Jakeschincariol/instagram-agent-skill | https://www.youtube.com/watch?v=reY0Q81N6VA
 - 2026-12-24 | Jack Roberts | Claude Code Can Actually See & Fix Your Slow WiFi | - | https://www.youtube.com/watch?v=yiKjRHz-oRk
 - 2026-12-24 | Beau Johnson | 5 Free GitHub Repos That Let Claude Code Plan Routes | geopy/geopy, networkx/networkx, python-visualization/folium, shapely/shapely | https://www.youtube.com/watch?v=boUd7mkAGjo
 - 2026-12-24 | Jack Roberts | How to Run Uncensored Local AI for FREE! | p-e-w/heretic | https://www.youtube.com/watch?v=XrP1lWVnEXQ
@@ -401,4 +402,3 @@ Format: date | channel | title | repos in description | URL. Link Scout: pick th
 - 2026-10-09 | Claude | Getting started with Claude Code Projects | - | https://www.youtube.com/watch?v=omihvjf0A2k
 - 2026-10-09 | Nate Herk | AI Automation | Grok Bot uses my Claude Code subscription. Here's how. | - | https://www.youtube.com/watch?v=kebGZLyrvZg
 - 2026-10-09 | Jack Roberts | How to Use Claude Design Better Than 99% of People | ItsssssJack/SlopMonster | https://www.youtube.com/watch?v=IYNAyRkUsjI
-- 2026-10-08 | Greg Isenberg | 8 GitHub Repos To Go Viral and Make Money | - | https://www.youtube.com/watch?v=rkK8ZyzYyEA
