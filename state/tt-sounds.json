@@ -254,8 +254,8 @@
    "tier": "known",
    "videos": 11100000,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 1,
-   "last": "2026-12-25-am-b1-ig-tt",
+   "n": 3,
+   "last": "2026-12-26-pm-c1-ig-tt",
    "m": {
     "db": -22.4,
     "spread": 8.2,
@@ -343,7 +343,7 @@
    "tier": "known",
    "videos": 244700,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 0,
+   "n": 1,
    "m": {
     "db": -17.2,
     "spread": 3.4,
@@ -354,7 +354,8 @@
     "manifest",
     "motivation",
     "money"
-   ]
+   ],
+   "last": "2026-12-26-am-c1-ig-tt"
   },
   {
    "id": "7686151089847502865",
@@ -364,7 +365,7 @@
    "tier": "known",
    "videos": 689300,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 0,
+   "n": 1,
    "m": {
     "db": -21.3,
     "spread": 7.3,
@@ -376,7 +377,8 @@
     "money",
     "uplifting",
     "manifest"
-   ]
+   ],
+   "last": "2026-12-26-am-v5-ig-tt"
   },
   {
    "id": "6761759820828641281",
@@ -480,13 +482,21 @@
   "2026-12-25-am-e07-tt-tt": "6928039112595212289",
   "2026-12-25-am-c1-ig-tt": "7663100854963488784",
   "2026-12-25-am-v5-ig-tt": "7473891880482523152",
-  "2026-12-25-pm-c1-ig-tt": "6928039112595212289"
+  "2026-12-25-pm-c1-ig-tt": "6928039112595212289",
+  "2026-12-26-am-e07-tt-tt": "6981828410792216577",
+  "2026-12-26-am-c1-ig-tt": "7568946607170521089",
+  "2026-12-26-am-v5-ig-tt": "7686151089847502865",
+  "2026-12-26-pm-c1-ig-tt": "6981828410792216577"
  },
- "prev": "6928039112595212289",
+ "prev": "6981828410792216577",
  "moodlog": {
   "2026-12-25-am-e07-tt-tt": "calm",
   "2026-12-25-am-c1-ig-tt": "calm",
   "2026-12-25-am-v5-ig-tt": "love",
-  "2026-12-25-pm-c1-ig-tt": "love"
+  "2026-12-25-pm-c1-ig-tt": "love",
+  "2026-12-26-am-e07-tt-tt": "worth",
+  "2026-12-26-am-c1-ig-tt": "manifest",
+  "2026-12-26-am-v5-ig-tt": "manifest",
+  "2026-12-26-pm-c1-ig-tt": "gratitude"
  }
 }
