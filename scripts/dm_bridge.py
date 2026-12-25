@@ -1,9 +1,10 @@
 """Direct messages on Instagram (Zernio) and the Facebook Page (Graph API) -> encrypted inbox for the Inbox agent. THIS REPO IS PUBLIC:
 never print or store a message, a name or a user id in the clear. Texts are sealed with state/dm-inbox.pub (private key only in the private repo).
 Answers come back sealed for this job (key derived from our API key) in state/dm-out.json. Only people who wrote to us first get an answer."""
+# FB_MSG_TOKEN (12/25/2026) = Page token with pages_messaging for private messages; publishing keeps FB_PAGE_TOKEN
 import os, sys, json, hashlib, base64, datetime, urllib.request, urllib.parse, urllib.error
 from nacl.public import PrivateKey, PublicKey, SealedBox
-Z, F = os.environ["ZERNIO_API_KEY"], os.environ.get("FB_PAGE_TOKEN"); PAGE = os.environ.get("FB_PAGE_ID") or "1388556527676541"; DEBUG = os.environ.get("DEBUG") == "1"
+Z, F = os.environ["ZERNIO_API_KEY"], (os.environ.get("FB_MSG_TOKEN") or os.environ.get("FB_PAGE_TOKEN")); FTOK = "msg" if os.environ.get("FB_MSG_TOKEN") else "page"; PAGE = os.environ.get("FB_PAGE_ID") or "1388556527676541"; DEBUG = os.environ.get("DEBUG") == "1"
 def load(f, d):
     try: return json.load(open(f))
     except Exception: return d
@@ -44,20 +45,24 @@ for c in L:
 # ---- Facebook Page ----
 if F:
     r = g("GET", f"/{PAGE}/conversations", {"platform": "messenger", "fields": "id,participants,messages.limit(8){id,message,from,created_time}", "limit": 25}); L = r.get("data", [])
-    status.append(f"facebook {r.get('_error', 'ok')} {r.get('_why', '')} conversations {len(L)}")
+    status.append(f"facebook ({FTOK} token) {r.get('_error', 'ok')} {r.get('_why', '')} conversations {len(L)}")
     for c in L:
         key = h("f" + c["id"]); M = list(reversed(c.get("messages", {}).get("data", []))); them = next((p for p in c.get("participants", {}).get("data", []) if p.get("id") != PAGE), {})
         route[key] = ("f", them.get("id"), None)
         if not M or (M[-1].get("from") or {}).get("id") == PAGE: continue
         add("facebook", key, them.get("name"), [{"who": "us" if (x.get("from") or {}).get("id") == PAGE else "them", "text": (x.get("message") or "[attachment]")[:1500], "at": x.get("created_time")} for x in M], M[-1]["id"])
 # ---- answers written by the agent ----
+BLOCKED = ("(#10)", "(#200)", "(#230)", "does not have the permission", "have roles on the app")
 left = []
 for x in out:
     if x.get("done"): continue
     if x["id"] not in route: left.append(x); continue
     kind, cid, aid = route[x["id"]]; text = SealedBox(me).decrypt(base64.b64decode(x["blob"])).decode()
     res = z("POST", f"/inbox/conversations/{cid}/messages", {"accountId": aid, "message": text}) if kind == "z" else g("POST", f"/{PAGE}/messages", None, {"recipient": {"id": cid}, "messaging_type": "RESPONSE", "message": {"text": text}})
-    if "_error" in res: status.append(f"send failed {res['_error']} {res['_why']}"); x["fails"] = x.get("fails", 0) + 1; (left.append(x) if x["fails"] < 5 else tg("⚠️ Odpoveď na súkromnú správu sa nepodarilo odoslať, pozri ju prosím v aplikácii."))
+    if "_error" in res and kind == "f" and any(k in res["_why"] for k in BLOCKED):
+        # Meta lets an app without App Review answer only people who have a role on the app: hand the ready answer to the owner once, do not retry
+        status.append(f"facebook send not allowed by Meta ({res['_error']}); answer handed to Telegram"); tg("💬 Facebook: prišla súkromná správa a odpoveď je pripravená, ale Meta ju našej aplikácii nedovolila odoslať. Odošli ju prosím v schránke stránky Manifestor Mind:\n\n" + text)
+    elif "_error" in res: status.append(f"send failed {res['_error']} {res['_why']}"); x["fails"] = x.get("fails", 0) + 1; (left.append(x) if x["fails"] < 5 else tg("⚠️ Odpoveď na súkromnú správu sa nepodarilo odoslať, pozri ju prosím v aplikácii."))
     else: sent += 1
 save("state/dm-seen.json", seen); save("state/dm-in.json", inbox); save("state/dm-out.json", left)
 status.append(f"new {new}, open {len(inbox)}, sent {sent}"); open("state/dm-status.txt", "w").write("\n".join(status) + "\n"); print("\n".join(status))
