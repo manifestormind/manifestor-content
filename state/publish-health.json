@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-26T10:04",
+ "checked": "2026-12-26T13:26",
  "summary": {
   "instagram": {
-   "due_5d": 23,
-   "published_5d": 14,
+   "due_5d": 22,
+   "published_5d": 13,
    "last_published": "2026-12-22T20:30:00",
    "alarm": true
   },
@@ -35,14 +35,6 @@
   }
  ],
  "posts": [
-  {
-   "id": "2026-12-21-am-01",
-   "channel": "instagram",
-   "at": "2026-12-21T07:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/reel/DhNe7FVh9sp/"
-  },
   {
    "id": "2026-12-21-am-c1-ig",
    "channel": "instagram",
@@ -272,7 +264,7 @@
    "channel": "instagram",
    "at": "2026-12-23T09:30:00",
    "status": "failed",
-   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permission and retry the post.",
    "url": null
   },
   {
@@ -280,7 +272,7 @@
    "channel": "ig-story",
    "at": "2026-12-23T09:30:00",
    "status": "failed",
-   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permission and retry the post.",
    "url": null
   },
   {
@@ -304,7 +296,7 @@
    "channel": "instagram",
    "at": "2026-12-23T14:00:00",
    "status": "failed",
-   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permission and retry the post.",
    "url": null
   },
   {
@@ -320,7 +312,7 @@
    "channel": "instagram",
    "at": "2026-12-23T20:30:00",
    "status": "failed",
-   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permission and retry the post.",
    "url": null
   },
   {
@@ -336,7 +328,7 @@
    "channel": "ig-story",
    "at": "2026-12-23T21:15:00",
    "status": "failed",
-   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permission and retry the post.",
    "url": null
   },
   {
@@ -352,7 +344,7 @@
    "channel": "instagram",
    "at": "2026-12-24T09:30:00",
    "status": "failed",
-   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permission and retry the post.",
    "url": null
   },
   {
@@ -360,7 +352,7 @@
    "channel": "ig-story",
    "at": "2026-12-24T09:30:00",
    "status": "failed",
-   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permission and retry the post.",
    "url": null
   },
   {
@@ -384,7 +376,7 @@
    "channel": "instagram",
    "at": "2026-12-24T14:00:00",
    "status": "failed",
-   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permission and retry the post.",
    "url": null
   },
   {
@@ -400,7 +392,7 @@
    "channel": "instagram",
    "at": "2026-12-24T20:30:00",
    "status": "failed",
-   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permission and retry the post.",
    "url": null
   },
   {
@@ -408,7 +400,7 @@
    "channel": "ig-story",
    "at": "2026-12-24T21:15:00",
    "status": "failed",
-   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permission and retry the post.",
    "url": null
   },
   {
@@ -424,7 +416,7 @@
    "channel": "instagram",
    "at": "2026-12-25T09:30:00",
    "status": "failed",
-   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permission and retry the post.",
    "url": null
   },
   {
@@ -432,7 +424,7 @@
    "channel": "ig-story",
    "at": "2026-12-25T09:30:00",
    "status": "failed",
-   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permission and retry the post.",
    "url": null
   },
   {
@@ -456,7 +448,7 @@
    "channel": "instagram",
    "at": "2026-12-25T14:00:00",
    "status": "failed",
-   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permission and retry the post.",
    "url": null
   },
   {
@@ -472,7 +464,7 @@
    "channel": "instagram",
    "at": "2026-12-25T20:30:00",
    "status": "failed",
-   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permission and retry the post.",
    "url": null
   },
   {
@@ -480,7 +472,7 @@
    "channel": "ig-story",
    "at": "2026-12-25T21:15:00",
    "status": "failed",
-   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permission and retry the post.",
    "url": null
   },
   {

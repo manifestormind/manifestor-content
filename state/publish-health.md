@@ -1,6 +1,6 @@
 # Really published? (last 5 days)
 
-- ALARM instagram: 14 of 23, last 2026-12-22T20:30:00
+- ALARM instagram: 13 of 22, last 2026-12-22T20:30:00
 - ALARM ig-story: 4 of 10, last 2026-12-22T21:15:00
 - ok tiktok: 23 of 24, last 2026-12-25T21:30:00
 
