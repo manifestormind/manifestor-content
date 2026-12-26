@@ -71,7 +71,7 @@
    "artist": "Marko Topa",
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
-   "n": 3,
+   "n": 4,
    "tier": "house",
    "m": {
     "db": -16.8,
@@ -83,7 +83,8 @@
     "gratitude",
     "love",
     "uplifting"
-   ]
+   ],
+   "last": "2026-12-27-am-c1-ig-tt"
   },
   {
    "id": "7663100854963488784",
@@ -279,7 +280,7 @@
    "tier": "known",
    "videos": 544100,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 1,
+   "n": 3,
    "m": {
     "db": -13.3,
     "spread": 8.8,
@@ -291,7 +292,7 @@
     "love",
     "uplifting"
    ],
-   "last": "2026-12-25-am-v5-ig-tt",
+   "last": "2026-12-27-am-v5-ig-tt",
    "proven": true
   },
   {
@@ -323,7 +324,7 @@
    "tier": "known",
    "videos": 21200,
    "from": "Commercial Music Library, is_commerce_music=true checked 12/23/2026 on tiktok.com/music",
-   "n": 2,
+   "n": 3,
    "m": {
     "db": -25.5,
     "spread": 24,
@@ -335,7 +336,7 @@
     "calm",
     "love"
    ],
-   "last": "2026-12-25-pm-c1-ig-tt",
+   "last": "2026-12-27-pm-c1-ig-tt",
    "proven": true
   },
   {
@@ -489,9 +490,13 @@
   "2026-12-26-am-e07-tt-tt": "6981828410792216577",
   "2026-12-26-am-c1-ig-tt": "7568946607170521089",
   "2026-12-26-am-v5-ig-tt": "7686151089847502865",
-  "2026-12-26-pm-c1-ig-tt": "6981828410792216577"
+  "2026-12-26-pm-c1-ig-tt": "6981828410792216577",
+  "2026-12-27-am-e07-tt-tt": "7473891880482523152",
+  "2026-12-27-am-c1-ig-tt": "7520203274689923088",
+  "2026-12-27-am-v5-ig-tt": "7473891880482523152",
+  "2026-12-27-pm-c1-ig-tt": "6928039112595212289"
  },
- "prev": "6981828410792216577",
+ "prev": "6928039112595212289",
  "moodlog": {
   "2026-12-25-am-e07-tt-tt": "calm",
   "2026-12-25-am-c1-ig-tt": "calm",
@@ -500,6 +505,10 @@
   "2026-12-26-am-e07-tt-tt": "worth",
   "2026-12-26-am-c1-ig-tt": "manifest",
   "2026-12-26-am-v5-ig-tt": "manifest",
-  "2026-12-26-pm-c1-ig-tt": "gratitude"
+  "2026-12-26-pm-c1-ig-tt": "gratitude",
+  "2026-12-27-am-e07-tt-tt": "love",
+  "2026-12-27-am-c1-ig-tt": "gratitude",
+  "2026-12-27-am-v5-ig-tt": "love",
+  "2026-12-27-pm-c1-ig-tt": "love"
  }
 }
