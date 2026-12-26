@@ -1,22 +1,22 @@
 {
- "checked": "2026-12-26T13:26",
+ "checked": "2026-12-26T16:05",
  "summary": {
   "instagram": {
    "due_5d": 22,
-   "published_5d": 13,
+   "published_5d": 12,
    "last_published": "2026-12-22T20:30:00",
    "alarm": true
   },
   "ig-story": {
    "due_5d": 10,
-   "published_5d": 4,
+   "published_5d": 3,
    "last_published": "2026-12-22T21:15:00",
    "alarm": true
   },
   "tiktok": {
    "due_5d": 24,
    "published_5d": 23,
-   "last_published": "2026-12-25T21:30:00",
+   "last_published": "2026-12-26T09:00:00",
    "alarm": false
   }
  },
@@ -35,30 +35,6 @@
   }
  ],
  "posts": [
-  {
-   "id": "2026-12-21-am-c1-ig",
-   "channel": "instagram",
-   "at": "2026-12-21T09:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/p/DhNsvIuJfqg/"
-  },
-  {
-   "id": "2026-12-21-am-01-story",
-   "channel": "ig-story",
-   "at": "2026-12-21T09:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/stories/manifestor_mind/4057095245236169980"
-  },
-  {
-   "id": "2026-12-21-am-c1-ig-tt",
-   "channel": "tiktok",
-   "at": "2026-12-21T10:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.tiktok.com/@manifestor_mind/video/7721780371746082081"
-  },
   {
    "id": "2026-12-21-am-v5-ig",
    "channel": "instagram",
@@ -482,6 +458,30 @@
    "status": "published",
    "error": "",
    "url": "https://www.tiktok.com/@manifestor_mind/video/7723434503754026273"
+  },
+  {
+   "id": "2026-12-26-am-e07-tt-tt",
+   "channel": "tiktok",
+   "at": "2026-12-26T09:00:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7723612751267958055"
+  },
+  {
+   "id": "2026-12-26-am-s1-ig",
+   "channel": "instagram",
+   "at": "2026-12-26T09:30:00",
+   "status": "failed",
+   "error": "Instagram refused this post because this connection does not have permission to publish. Reconnect the account, allow publishing content when Instagram asks, then retry the post.",
+   "url": null
+  },
+  {
+   "id": "2026-12-26-am-s1-ig-story",
+   "channel": "ig-story",
+   "at": "2026-12-26T09:30:00",
+   "status": "failed",
+   "error": "Instagram refused this post because this connection does not have permission to publish. Reconnect the account, allow publishing content when Instagram asks, then retry the post.",
+   "url": null
   }
  ]
 }
