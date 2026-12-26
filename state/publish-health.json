@@ -1,0 +1,495 @@
+{
+ "checked": "2026-12-26T10:04",
+ "summary": {
+  "instagram": {
+   "due_5d": 23,
+   "published_5d": 14,
+   "last_published": "2026-12-22T20:30:00",
+   "alarm": true
+  },
+  "ig-story": {
+   "due_5d": 10,
+   "published_5d": 4,
+   "last_published": "2026-12-22T21:15:00",
+   "alarm": true
+  },
+  "tiktok": {
+   "due_5d": 24,
+   "published_5d": 23,
+   "last_published": "2026-12-25T21:30:00",
+   "alarm": false
+  }
+ },
+ "accounts": [
+  {
+   "platform": "instagram",
+   "active": true,
+   "status": null,
+   "error": ""
+  },
+  {
+   "platform": "tiktok",
+   "active": true,
+   "status": null,
+   "error": ""
+  }
+ ],
+ "posts": [
+  {
+   "id": "2026-12-21-am-01",
+   "channel": "instagram",
+   "at": "2026-12-21T07:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/reel/DhNe7FVh9sp/"
+  },
+  {
+   "id": "2026-12-21-am-c1-ig",
+   "channel": "instagram",
+   "at": "2026-12-21T09:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/p/DhNsvIuJfqg/"
+  },
+  {
+   "id": "2026-12-21-am-01-story",
+   "channel": "ig-story",
+   "at": "2026-12-21T09:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/stories/manifestor_mind/4057095245236169980"
+  },
+  {
+   "id": "2026-12-21-am-c1-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-21T10:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7721780371746082081"
+  },
+  {
+   "id": "2026-12-21-am-v5-ig",
+   "channel": "instagram",
+   "at": "2026-12-21T11:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/p/DhN6eMzlIdV/"
+  },
+  {
+   "id": "2026-12-21-am-v5-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-21T13:00:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7721819003324222759"
+  },
+  {
+   "id": "2026-12-21-pm-01",
+   "channel": "instagram",
+   "at": "2026-12-21T14:00:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/reel/DhOL1nniMfq/"
+  },
+  {
+   "id": "2026-12-21-pm-classic-01-ig",
+   "channel": "instagram",
+   "at": "2026-12-21T16:00:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/p/DhOZSm0AOLD/"
+  },
+  {
+   "id": "2026-12-21-pm-c1-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-21T17:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7721888497233186081"
+  },
+  {
+   "id": "2026-12-21-pm-c1-ig",
+   "channel": "instagram",
+   "at": "2026-12-21T18:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/p/DhOqkzzpXug/"
+  },
+  {
+   "id": "2026-12-21-am-01-ttv",
+   "channel": "tiktok",
+   "at": "2026-12-21T19:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7721919368052903207"
+  },
+  {
+   "id": "2026-12-20-pm-b1-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-21T19:36:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7721920732447509799"
+  },
+  {
+   "id": "2026-12-20-pm-b1-ig",
+   "channel": "instagram",
+   "at": "2026-12-21T20:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/p/DhO4KdvpW1G/"
+  },
+  {
+   "id": "2026-12-21-pm-01-story",
+   "channel": "ig-story",
+   "at": "2026-12-21T21:15:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/stories/manifestor_mind/4057449957037624972"
+  },
+  {
+   "id": "2026-12-21-pm-classic-01-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-21T21:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7721949972471598369"
+  },
+  {
+   "id": "2026-12-22-am-01",
+   "channel": "instagram",
+   "at": "2026-12-22T07:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/reel/DhQDud7Jc-9/"
+  },
+  {
+   "id": "2026-12-22-am-08",
+   "channel": "instagram",
+   "at": "2026-12-22T09:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/p/DhQRcakFnnK/"
+  },
+  {
+   "id": "2026-12-22-am-01-story",
+   "channel": "ig-story",
+   "at": "2026-12-22T09:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/stories/manifestor_mind/4057820023766109558"
+  },
+  {
+   "id": "2026-12-22-am-c1-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-22T10:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7722151277135793447"
+  },
+  {
+   "id": "2026-12-22-am-c1-ig",
+   "channel": "instagram",
+   "at": "2026-12-22T11:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/p/DhQfSJ3j5gb/"
+  },
+  {
+   "id": "2026-12-22-am-v5-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-22T13:00:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7722190397002353959"
+  },
+  {
+   "id": "2026-12-22-am-v5-ig",
+   "channel": "instagram",
+   "at": "2026-12-22T14:00:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/p/DhQwgdqJPAr/"
+  },
+  {
+   "id": "2026-12-22-pm-v1-ig",
+   "channel": "instagram",
+   "at": "2026-12-22T16:00:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/reel/DhQ-JK0harS/"
+  },
+  {
+   "id": "2026-12-22-pm-c1-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-22T17:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7722259613139078433"
+  },
+  {
+   "id": "2026-12-22-pm-c1-ig",
+   "channel": "instagram",
+   "at": "2026-12-22T18:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/p/DhRPVsUD6-0/"
+  },
+  {
+   "id": "2026-12-22-am-01-ttv",
+   "channel": "tiktok",
+   "at": "2026-12-22T19:30:00",
+   "status": "?",
+   "error": "HTTP 404",
+   "url": null
+  },
+  {
+   "id": "2026-12-22-pm-b1-ig",
+   "channel": "instagram",
+   "at": "2026-12-22T20:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/p/DhRc8tvjN3z/"
+  },
+  {
+   "id": "2026-12-22-pm-v1-ig-story",
+   "channel": "ig-story",
+   "at": "2026-12-22T21:15:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/stories/manifestor_mind/4058174703240561609"
+  },
+  {
+   "id": "2026-12-22-am-08-tt",
+   "channel": "tiktok",
+   "at": "2026-12-22T21:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7722321298843602209"
+  },
+  {
+   "id": "2026-12-23-am-w1-ig",
+   "channel": "instagram",
+   "at": "2026-12-23T09:30:00",
+   "status": "failed",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "url": null
+  },
+  {
+   "id": "2026-12-23-am-w1-ig-story",
+   "channel": "ig-story",
+   "at": "2026-12-23T09:30:00",
+   "status": "failed",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "url": null
+  },
+  {
+   "id": "2026-12-23-am-c1-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-23T10:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7722522617025989927"
+  },
+  {
+   "id": "2026-12-23-am-v5-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-23T13:00:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7722561498563824935"
+  },
+  {
+   "id": "2026-12-23-am-v5-ig",
+   "channel": "instagram",
+   "at": "2026-12-23T14:00:00",
+   "status": "failed",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "url": null
+  },
+  {
+   "id": "2026-12-23-pm-c1-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-23T17:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7722630687966219553"
+  },
+  {
+   "id": "2026-12-23-pm-01",
+   "channel": "instagram",
+   "at": "2026-12-23T20:30:00",
+   "status": "failed",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "url": null
+  },
+  {
+   "id": "2026-12-25-am-b1-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-23T20:40:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7722679388227079463"
+  },
+  {
+   "id": "2026-12-23-pm-01-story",
+   "channel": "ig-story",
+   "at": "2026-12-23T21:15:00",
+   "status": "failed",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "url": null
+  },
+  {
+   "id": "2026-12-23-am-b1-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-23T21:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7722692315013221671"
+  },
+  {
+   "id": "2026-12-24-am-v1-ig",
+   "channel": "instagram",
+   "at": "2026-12-24T09:30:00",
+   "status": "failed",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "url": null
+  },
+  {
+   "id": "2026-12-24-am-v1-ig-story",
+   "channel": "ig-story",
+   "at": "2026-12-24T09:30:00",
+   "status": "failed",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "url": null
+  },
+  {
+   "id": "2026-12-24-am-c1-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-24T10:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7722893481382808871"
+  },
+  {
+   "id": "2026-12-24-am-v5-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-24T13:00:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7722932420705652007"
+  },
+  {
+   "id": "2026-12-24-am-c1-ig",
+   "channel": "instagram",
+   "at": "2026-12-24T14:00:00",
+   "status": "failed",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "url": null
+  },
+  {
+   "id": "2026-12-24-pm-c1-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-24T17:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7723001702479039777"
+  },
+  {
+   "id": "2026-12-24-pm-th1-ig",
+   "channel": "instagram",
+   "at": "2026-12-24T20:30:00",
+   "status": "failed",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "url": null
+  },
+  {
+   "id": "2026-12-24-pm-th1-ig-story",
+   "channel": "ig-story",
+   "at": "2026-12-24T21:15:00",
+   "status": "failed",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "url": null
+  },
+  {
+   "id": "2026-12-24-am-08-tt",
+   "channel": "tiktok",
+   "at": "2026-12-24T21:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7723063377005677857"
+  },
+  {
+   "id": "2026-12-25-am-v5-ig",
+   "channel": "instagram",
+   "at": "2026-12-25T09:30:00",
+   "status": "failed",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "url": null
+  },
+  {
+   "id": "2026-12-25-pm-th1-ig-story",
+   "channel": "ig-story",
+   "at": "2026-12-25T09:30:00",
+   "status": "failed",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "url": null
+  },
+  {
+   "id": "2026-12-25-am-e07-tt-tt",
+   "channel": "tiktok",
+   "at": "2026-12-25T10:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7723264610274413857"
+  },
+  {
+   "id": "2026-12-25-am-c1-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-25T13:00:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7723303551161732391"
+  },
+  {
+   "id": "2026-12-25-pm-th1-ig",
+   "channel": "instagram",
+   "at": "2026-12-25T14:00:00",
+   "status": "failed",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "url": null
+  },
+  {
+   "id": "2026-12-25-am-v5-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-25T17:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7723372755323850023"
+  },
+  {
+   "id": "2026-12-25-pm-s1-ig",
+   "channel": "instagram",
+   "at": "2026-12-25T20:30:00",
+   "status": "failed",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "url": null
+  },
+  {
+   "id": "2026-12-25-pm-s1-ig-story",
+   "channel": "ig-story",
+   "at": "2026-12-25T21:15:00",
+   "status": "failed",
+   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permissio",
+   "url": null
+  },
+  {
+   "id": "2026-12-25-pm-c1-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-25T21:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7723434503754026273"
+  }
+ ]
+}
