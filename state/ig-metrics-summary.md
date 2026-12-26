@@ -1,4 +1,4 @@
-# Instagram metrics 2026-12-25 (154 posts, last 120 days)
+# Instagram metrics 2026-12-26 (154 posts, last 120 days)
 
 score = views + 10*(saves+shares) + 3*comments
 
@@ -16,9 +16,9 @@ score = views + 10*(saves+shares) + 3*comments
 - 2026-12-11 | 0 views | 
 - 2026-12-10 | 0 views | 
 
-## Last 14 days (2026-12-09 to 2026-12-23, posts at least 2 days old)
-- video: 53 posts, median 3 views, saves+shares 3, best 150 | They haven't texted back  and your mind is already writing the ending.
-- image: 28 posts, median 3.5 views, saves+shares 0, best 7 | Someone asks about your job at dinner  the table goes quiet  and you start explaining your
+## Last 14 days (2026-12-10 to 2026-12-24, posts at least 2 days old)
+- video: 51 posts, median 2 views, saves+shares 3, best 150 | They haven't texted back  and your mind is already writing the ending.
+- image: 26 posts, median 4 views, saves+shares 0, best 7 | Someone asks about your job at dinner  the table goes quiet  and you start explaining your
 - carousel: 24 posts, median 4 views, saves+shares 0, best 13 | Stop waiting for proof. Here are 7 small signs you already changed.
 
 ## By music track (avg score)
@@ -47,7 +47,7 @@ score = views + 10*(saves+shares) + 3*comments
 - Time - Hans Zimmer - rollofcinema: 2 (1 reels)
 - Feeling Good - Nina Simone x @aprilkae.nyc - aprilkae: 2 (1 reels)
 
-## Outliers (2026-11-23 to 2026-12-23): views >= 3x median of the same type
+## Outliers (2026-11-24 to 2026-12-24): views >= 3x median of the same type
 Use: turn every outlier topic into a SERIES (same moment/feeling, new angle) – Producer + Director.
 - video: median 4 views over 61 posts
   - 37.5x | 2026-12-21 | 150 views, reach 110 | They haven't texted back  and your mind is already writing the ending. | Erik Satie - Gymnopedie No.1 - minds.in.the.water

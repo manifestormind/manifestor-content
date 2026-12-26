@@ -1,6 +1,6 @@
-# TikTok metrics 2026-12-25 (33 posts)
+# TikTok metrics 2026-12-26 (37 posts)
 
-total views 5376, median 88, likes 159, saves 29, shares 7
+total views 5718, median 88, likes 174, saves 31, shares 7
 
 ## Top 5 (make more like these)
 - 2026-12-17T15:31 | 678 views, 40 likes, 7 saves | Stop waiting for proof. Here are 7 small signs you already changed. Big proof rarely shows
@@ -10,8 +10,8 @@ total views 5376, median 88, likes 159, saves 29, shares 7
 - 2026-12-17T23:57 | 594 views, 2 likes, 0 saves | Goals tell you what to do. This question tells you who's doing it. Comment your three word
 
 ## Bottom 5
-- 2026-12-25T02:30 | 44 views | Read this once before the day gets busy: "Gratitude is my natural state." Then name one sm
 - 2026-12-20T00:31 | 38 views | Don't explain your "no." A short sentence is enough. "No  I can't make it." "No  that does
+- 2026-12-26T02:30 | 27 views | Dear Santa  this year I'd like a calm inbox  eight hours of sleep  and group chats that do
 - 2026-12-22T22:31 | 1 views | Thoughts to drop before the new year  so they don't come with you into 2027. "It's too lat
 - 2026-12-22T15:31 | 0 views | One journal question for each Human Design type: Manifestor  Generator  Manifesting Genera
 - 2026-12-21T18:01 | 0 views | Money feels different when you stop checking it in fear. Four days before Christmas is a g
@@ -19,12 +19,12 @@ total views 5376, median 88, likes 159, saves 29, shares 7
 ## By posting hour (UTC, avg views)
 - 00: 184 (5)
 - 01: 84 (1)
-- 02: 77 (5)
+- 02: 75 (6)
 - 14: 95 (1)
-- 15: 252 (6)
-- 18: 90 (6)
+- 15: 231 (7)
+- 18: 90 (7)
 - 20: 103 (1)
-- 22: 88 (6)
+- 22: 87 (7)
 - 23: 604 (2)
 
 ## Scorecard (posts >= 2 days old with >= 100 views: 8)
