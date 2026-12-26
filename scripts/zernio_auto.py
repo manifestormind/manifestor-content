@@ -367,6 +367,9 @@ def schedule():
     tomorrow = (now + datetime.timedelta(days=1)).strftime("%Y-%m-%d")
     done = load("state/zernio-done.json", {}); used = load("state/used-audio.json", {})
     acc = {x.get("platform"): (x.get("_id") or x.get("id")) for x in call("GET", "/accounts").get("accounts", [])}
+    # Owner 12/26/2026: no Instagram posts or stories while this file exists (reconnect in progress). TikTok and Facebook go on.
+    # Only the owner's yes after he has SEEN the first post on Instagram removes the file.
+    if os.path.exists("state/ig-paused.txt"): acc.pop("instagram", None); print("instagram paused")
     # state/redo.txt: post ids whose music was wrong -> delete the still-scheduled Zernio post (never a published one), forget it, re-pick a niche track below
     rp = "state/redo.txt"
     if os.path.exists(rp):
