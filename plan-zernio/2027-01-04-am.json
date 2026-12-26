@@ -1,61 +1,66 @@
 {
-  "date": "2027-01-04",
-  "slot": "am",
-  "posts": [
-    {
-      "id": "2027-01-04-am-e07-tt",
-      "channel": "tiktok",
-      "type": "carousel",
-      "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-04-am-e07-s01.jpg",
-      "cover_url": "",
-      "title": "",
-      "caption": "Read this slowly. Day 11, for the first real Monday.\n\nYou can be new at this and still belong in the room. You're someone who walks in like she was invited.\n\nDay 12 is tomorrow. Which one did you need to hear today?\n\n#readthisslowly #identityshift #selfworth #gentlereminders #manifestormind",
-      "tags": "",
-      "link": "",
-      "board_id": "",
-      "alt_text": "7 cream paper text slides: Read this slowly. Day 11 for the first real Monday / You can be new at this and still belong in the room. / You don't have to match everyone's January energy. / You get to answer slowly and still be good at your job. / You can keep one hour that belongs to nobody. / You're someone who walks in like she was invited. / Day 12 tomorrow.",
-      "synthetic": "false",
-      "media_urls": [
-        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-04-am-e07-s01.jpg",
-        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-04-am-e07-s02.jpg",
-        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-04-am-e07-s03.jpg",
-        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-04-am-e07-s04.jpg",
-        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-04-am-e07-s05.jpg",
-        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-04-am-e07-s06.jpg",
-        "https://manifestormind.github.io/manifestor-content/media/img/2027-01-04-am-e07-s07.jpg"
-      ],
-      "series": "E-07",
-      "episode": 11
-    },
-    {
-      "id": "2027-01-04-am-s1-ig",
-      "channel": "instagram",
-      "type": "reel",
-      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-04-am-s1.mp4",
-      "cover_url": "",
-      "title": "",
-      "caption": "Walk into Monday as her.\n\nShe isn't faster than you. She decided who she was before she opened the inbox, and she answers one email at a time from there.\n\nWho's walking in today? Describe her in three words.\n\nA reflection practice, not a promise of results.\n\n#mondaymindset #identityshift #lawofassumption #selfconcept #manifestormind",
-      "tags": "",
-      "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=v4_series&utm_content=2027-01-04-am-s1-ig",
-      "board_id": "",
-      "alt_text": "",
-      "synthetic": "false",
-      "variant_of": "2026-12-18-am-v1"
-    },
-    {
-      "id": "2027-01-04-am-s1-fb",
-      "channel": "facebook",
-      "type": "reel",
-      "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-04-am-s1.mp4",
-      "cover_url": "",
-      "title": "Walk into Monday as her.",
-      "caption": "Walk into Monday as her.\n\nShe isn't faster than you. She decided who she was before she opened the inbox, and she answers one email at a time from there.\n\nWho's walking in today? Describe her in three words.\n\nA reflection practice, not a promise of results.\n\n#mondaymindset #identityshift #lawofassumption #selfconcept #manifestormind",
-      "tags": "",
-      "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=v4_series&utm_content=2027-01-04-am-s1-fb",
-      "board_id": "",
-      "alt_text": "",
-      "synthetic": "false",
-      "variant_of": "2026-12-18-am-v1"
-    }
-  ]
+ "date": "2027-01-04",
+ "slot": "am",
+ "posts": [
+  {
+   "id": "2027-01-04-am-e07-tt",
+   "channel": "tiktok",
+   "type": "carousel",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-04-am-e07-s01.jpg",
+   "cover_url": "",
+   "title": "",
+   "caption": "Read this slowly. Day 11, for the first real Monday.\n\nYou can be new at this and still belong in the room. You're someone who walks in like she was invited.\n\nDay 12 is tomorrow. Which one did you need to hear today?\n\n#readthisslowly #identityshift #selfworth #gentlereminders #manifestormind",
+   "tags": "",
+   "link": "",
+   "board_id": "",
+   "alt_text": "7 cream paper text slides: Read this slowly. Day 11 for the first real Monday / You can be new at this and still belong in the room. / You don't have to match everyone's January energy. / You get to answer slowly and still be good at your job. / You can keep one hour that belongs to nobody. / You're someone who walks in like she was invited. / Day 12 tomorrow.",
+   "synthetic": "false",
+   "media_urls": [
+    "https://manifestormind.github.io/manifestor-content/media/img/2027-01-04-am-e07-s01.jpg",
+    "https://manifestormind.github.io/manifestor-content/media/img/2027-01-04-am-e07-s02.jpg",
+    "https://manifestormind.github.io/manifestor-content/media/img/2027-01-04-am-e07-s03.jpg",
+    "https://manifestormind.github.io/manifestor-content/media/img/2027-01-04-am-e07-s04.jpg",
+    "https://manifestormind.github.io/manifestor-content/media/img/2027-01-04-am-e07-s05.jpg",
+    "https://manifestormind.github.io/manifestor-content/media/img/2027-01-04-am-e07-s06.jpg",
+    "https://manifestormind.github.io/manifestor-content/media/img/2027-01-04-am-e07-s07.jpg"
+   ],
+   "series": "E-07",
+   "episode": 11
+  },
+  {
+   "id": "2027-01-04-nl-chat-ig",
+   "channel": "instagram",
+   "type": "reel",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-04-nl-chat.mp4",
+   "cover_url": "",
+   "title": "",
+   "caption": "It's 2:14 AM and you're typing \"are we okay?\"\n\nPhone down. Water. Sleep. Most silence has a boring reason.\n\nWhat helps you put the phone down?\n\nA reflection tool, not therapy. If you are in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\n#anxiousattachment #overthinking #relationshipanxiety #manifestormind",
+   "tags": "",
+   "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=newlooks&utm_content=2027-01-04-nl-chat-ig",
+   "board_id": "",
+   "alt_text": "",
+   "synthetic": "false",
+   "audio_id": "171733608479520",
+   "audio_title": "Lord Huron ~ The night we met",
+   "audio_artist": "adriana_maria_",
+   "priority": true,
+   "look": "chat"
+  },
+  {
+   "id": "2027-01-04-nl-chat-fb",
+   "channel": "facebook",
+   "type": "reel",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-04-nl-chat.mp4",
+   "cover_url": "",
+   "title": "You at 2:14 AM, typing \"are we okay?\"",
+   "caption": "It's 2:14 AM and you're typing \"are we okay?\"\n\nPhone down. Water. Sleep. Most silence has a boring reason.\n\nWhat helps you put the phone down?\n\nA reflection tool, not therapy. If you are in crisis in the US, call or text 988 (Suicide & Crisis Lifeline).\n\n#anxiousattachment #overthinking #relationshipanxiety #manifestormind",
+   "tags": "",
+   "link": "https://manifestormind.com/products/secure-love-anxious-attachment-workbook-relationship-anxiety-secure-attachment-journal-pdf?utm_source=facebook&utm_medium=social&utm_campaign=newlooks&utm_content=2027-01-04-nl-chat-fb",
+   "board_id": "",
+   "alt_text": "",
+   "synthetic": "false",
+   "priority": true,
+   "look": "chat"
+  }
+ ]
 }

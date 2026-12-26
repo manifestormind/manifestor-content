@@ -20,6 +20,7 @@ def ig_keep(mine, done, cap):
     if len(mine) <= cap: return mine
     keep = [p for p in mine if p["id"] in done][:cap]
     # E-11 (owner A-0023): the day's Triple Hook post always keeps its place, so test and normal posts run on the same days
+    keep += [p for p in mine if p.get("priority") and p not in keep][:max(0, cap - len(keep))]   # owner-approved new looks 12/26/2026 always run
     keep += [p for p in mine if p.get("th") and p not in keep][:max(0, cap - len(keep))]
     rest = [p for p in mine if p not in keep]
     # E-04 series reels (-s1) and v5 text carousels first; carousel-made reels (v5r, repeats of a carousel) last
@@ -421,6 +422,8 @@ def schedule():
                 tries, mood = [None], ""
                 if ch == "instagram" and p.get("type") == "reel":
                     cands, heavy, mood = pick(acc["instagram"], p["caption"], used); tries = cands[:6] or [None]
+                    # Owner 12/26/2026: the plan may name the known song (audio_id/audio_title); the picker above is the fallback
+                    if p.get("audio_id"): tries = [{"audioId": p["audio_id"], "title": p.get("audio_title", ""), "displayArtist": p.get("audio_artist", "")}] + tries
                 res, title, aid = None, "", ""
                 for c in tries:
                     d2 = dict(psd)
@@ -428,6 +431,8 @@ def schedule():
                         aid = str(c.get("audioId") or c.get("audio_id") or c.get("id"))
                         title = f'{c.get("title")} - {c.get("displayArtist") or c.get("display_artist")}'
                         d2["audioConfiguration"] = {"audioId": aid, "audioVolume": 70 if heavy else 85, "videoVolume": 0}
+                        # voice video: the spoken voice stays at full volume, the song runs quietly under it (media_url = version without baked music)
+                        if p.get("voice"): d2["audioConfiguration"].update({"audioVolume": 15, "videoVolume": 100})
                     res = call("POST", "/posts", {"content": caption(p, ch), "mediaItems": media_feed(p, ch),
                         "platforms": [{"platform": ch, "accountId": acc[ch], **({"platformSpecificData": d2} if d2 else {})}],
                         "scheduledFor": at, "timezone": TZ})
@@ -500,7 +505,7 @@ def schedule():
             sid = p["id"] + "-story"
             if sid in done or not acc.get("instagram"): continue
             at, moved = when(day, STORY_SLOTS[j], now, late); late += moved
-            res = call("POST", "/posts", {"content": "", "mediaItems": [{"type": "video", "url": p["media_url"]}],
+            res = call("POST", "/posts", {"content": "", "mediaItems": [{"type": "video", "url": p.get("story_url") or p["media_url"]}],
                 "platforms": [{"platform": "instagram", "accountId": acc["instagram"], "platformSpecificData": {"contentType": "story"}}],
                 "scheduledFor": at, "timezone": TZ})
             if "_error" in res: print("story fail", res["_error"], res["_body"][:160]); continue

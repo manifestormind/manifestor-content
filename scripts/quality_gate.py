@@ -39,7 +39,7 @@ for f in sorted(glob.glob("plan-zernio/*.json")):
                                   "crop=iw:ih*0.2:0:ih*0.4,scale=64:-1,signalstats,metadata=print:key=lavfi.signalstats.YAVG", "-f", "null", "-"],
                                  capture_output=True, text=True)
             mm = re.search(r"YAVG=([0-9.]+)", out.stdout + out.stderr)
-            if mm and float(mm.group(1)) / 255 > THRESH: fails.append(f"{pid}: text zone too bright ({float(mm.group(1))/255:.2f}) - text may be unreadable")
+            if mm and not p.get("dark_text") and float(mm.group(1)) / 255 > THRESH: fails.append(f"{pid}: text zone too bright ({float(mm.group(1))/255:.2f}) - text may be unreadable")
 for path, ids in seen.items():
     kinds = {re.sub(r"-(ig|fb)$", "", i) for i in ids}
     caps = {caps_by_id.get(i) for i in ids}
