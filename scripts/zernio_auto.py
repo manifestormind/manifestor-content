@@ -557,11 +557,25 @@ def ttnow(pid, hhmm=None):
     if "_error" in res: print("tiktok fail", res["_error"], res["_body"][:300]); sys.exit(1)
     done[tid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done); print("tiktok now:", tid, at, done[tid]["zernio"])
 
+def ignow(pid):
+    """One owner-approved Instagram post in ~3 minutes, also while state/ig-paused.txt exists (test after a reconnect). No collaborators, no story."""
+    done = load("state/zernio-done.json", {})
+    if done.get(pid): print("already sent:", pid, done[pid]); return
+    acc = {x.get("platform"): (x.get("_id") or x.get("id")) for x in call("GET", "/accounts").get("accounts", [])}
+    p = next((x for f in sorted(glob.glob("plan-zernio/*.json"))[-60:] for x in load(f, {"posts": []})["posts"] if x["id"] == pid), None)
+    if not (p and acc.get("instagram")) or p.get("channel") != "instagram" or p.get("type") not in ("image", "carousel"): print("not found / wrong type"); sys.exit(1)
+    at = (now_et().replace(tzinfo=None) + datetime.timedelta(minutes=3)).strftime("%Y-%m-%dT%H:%M:00")
+    res = call("POST", "/posts", {"content": caption(p, "instagram"), "mediaItems": media_feed(p, "instagram"),
+        "platforms": [{"platform": "instagram", "accountId": acc["instagram"]}], "scheduledFor": at, "timezone": TZ})
+    if "_error" in res: print("ignow fail", res["_error"], res["_body"][:300]); sys.exit(1)
+    done[pid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done); print("instagram now:", pid, at, done[pid]["zernio"])
+
 def ttdelete(ids):
     for i in ids.split(","):
         r = call("DELETE", "/posts/" + i); print("delete", i, "ok" if "_error" not in r else r)
 
 if sys.argv[1].startswith("ttdelete:"): ttdelete(sys.argv[1].split(":", 1)[1])
+elif sys.argv[1].startswith("ignow:"): ignow(sys.argv[1].split(":", 1)[1])
 elif sys.argv[1].startswith("ttnow:"): ttnow(sys.argv[1].split(":", 1)[1])
 elif sys.argv[1].startswith("ttretry:"): ttnow(*sys.argv[1].split(":", 1)[1].split("@"))
 else: {"sweep": sweep, "schedule": schedule, "publish": publish}[sys.argv[1]]()

@@ -22,7 +22,7 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: python3 scripts/zernio_auto.py "${{ inputs.mode || 'publish' }}"
       - name: facebook direct (Graph API)
-        if: ${{ (inputs.mode || 'publish') != 'sweep' && !startsWith(inputs.mode || 'publish', 'ttnow:') && !startsWith(inputs.mode || 'publish', 'ttretry:') && !startsWith(inputs.mode || 'publish', 'ttdelete:') }}
+        if: ${{ (inputs.mode || 'publish') != 'sweep' && !startsWith(inputs.mode || 'publish', 'ttnow:') && !startsWith(inputs.mode || 'publish', 'ignow:') && !startsWith(inputs.mode || 'publish', 'ttretry:') && !startsWith(inputs.mode || 'publish', 'ttdelete:') }}
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
