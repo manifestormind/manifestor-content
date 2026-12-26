@@ -422,8 +422,10 @@ def schedule():
                 tries, mood = [None], ""
                 if ch == "instagram" and p.get("type") == "reel":
                     cands, heavy, mood = pick(acc["instagram"], p["caption"], used); tries = cands[:6] or [None]
-                    # Owner 12/26/2026: the plan may name the known song (audio_id/audio_title); the picker above is the fallback
-                    if p.get("audio_id"): tries = [{"audioId": p["audio_id"], "title": p.get("audio_title", ""), "displayArtist": p.get("audio_artist", "")}] + tries
+                    # Owner 12/26/2026: the plan may name the song (audio_id/audio_title); the picker above is the fallback.
+                    # Voice videos take ONLY the approved instrumental tracks in state/voice-music.json (no singing, no audio of other Reels), least recently used first.
+                    if p.get("voice"): tries = [{"audioId": v["id"], "title": v["title"], "displayArtist": v["artist"]} for v in sorted(load("state/voice-music.json", {"tracks": []})["tracks"], key=lambda v: str((used.get(v["id"]) or {}).get("date", "")))] or [None]
+                    if p.get("audio_id"): tries = [{"audioId": p["audio_id"], "title": p.get("audio_title", ""), "displayArtist": p.get("audio_artist", "")}] + [c for c in tries if not c or str(c.get("audioId") or c.get("audio_id") or c.get("id")) != p["audio_id"]]
                 res, title, aid = None, "", ""
                 for c in tries:
                     d2 = dict(psd)
@@ -432,7 +434,7 @@ def schedule():
                         title = f'{c.get("title")} - {c.get("displayArtist") or c.get("display_artist")}'
                         d2["audioConfiguration"] = {"audioId": aid, "audioVolume": 70 if heavy else 85, "videoVolume": 0}
                         # voice video: the spoken voice stays at full volume, the song runs quietly under it (media_url = version without baked music)
-                        if p.get("voice"): d2["audioConfiguration"].update({"audioVolume": 15, "videoVolume": 100})
+                        if p.get("voice"): d2["audioConfiguration"].update({"audioVolume": 10, "videoVolume": 100})
                     res = call("POST", "/posts", {"content": caption(p, ch), "mediaItems": media_feed(p, ch),
                         "platforms": [{"platform": ch, "accountId": acc[ch], **({"platformSpecificData": d2} if d2 else {})}],
                         "scheduledFor": at, "timezone": TZ})

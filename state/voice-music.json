@@ -1,0 +1,41 @@
+{
+ "_note": "Owner 12/26/2026: music under a spoken voice as in his avatar project. Instrumental only, about 17 dB under the voice, steady level. Real catalog tracks (audioType music), never audio of other people's Reels. All six approved by the owner there on 12/23-24/2026.",
+ "tracks": [
+  {
+   "id": "984456724611827",
+   "title": "Hope Begins",
+   "artist": "Neon Avenue",
+   "volume": 10
+  },
+  {
+   "id": "1047392007765679",
+   "title": "It Does Pass",
+   "artist": "Magnetic Sirens",
+   "volume": 10
+  },
+  {
+   "id": "1026177633336202",
+   "title": "Memory",
+   "artist": "LAVLO",
+   "volume": 10
+  },
+  {
+   "id": "1367487581578605",
+   "title": "Breathe Again",
+   "artist": "Magnetic Sirens",
+   "volume": 10
+  },
+  {
+   "id": "1811160616915036",
+   "title": "Warm Memories",
+   "artist": "Vestevent",
+   "volume": 10
+  },
+  {
+   "id": "1572672357925513",
+   "title": "Falling Into Calm",
+   "artist": "Afterlight",
+   "volume": 10
+  }
+ ]
+}
