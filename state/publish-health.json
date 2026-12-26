@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-26T16:05",
+ "checked": "2026-12-26T22:05",
  "summary": {
   "instagram": {
-   "due_5d": 22,
-   "published_5d": 12,
-   "last_published": "2026-12-22T20:30:00",
-   "alarm": true
+   "due_5d": 20,
+   "published_5d": 10,
+   "last_published": "2026-12-26T11:27:00",
+   "alarm": false
   },
   "ig-story": {
    "due_5d": 10,
@@ -16,7 +16,7 @@
   "tiktok": {
    "due_5d": 24,
    "published_5d": 23,
-   "last_published": "2026-12-26T09:00:00",
+   "last_published": "2026-12-26T13:00:00",
    "alarm": false
   }
  },
@@ -35,38 +35,6 @@
   }
  ],
  "posts": [
-  {
-   "id": "2026-12-21-am-v5-ig",
-   "channel": "instagram",
-   "at": "2026-12-21T11:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/p/DhN6eMzlIdV/"
-  },
-  {
-   "id": "2026-12-21-am-v5-ig-tt",
-   "channel": "tiktok",
-   "at": "2026-12-21T13:00:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.tiktok.com/@manifestor_mind/video/7721819003324222759"
-  },
-  {
-   "id": "2026-12-21-pm-01",
-   "channel": "instagram",
-   "at": "2026-12-21T14:00:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/reel/DhOL1nniMfq/"
-  },
-  {
-   "id": "2026-12-21-pm-classic-01-ig",
-   "channel": "instagram",
-   "at": "2026-12-21T16:00:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/p/DhOZSm0AOLD/"
-  },
   {
    "id": "2026-12-21-pm-c1-ig-tt",
    "channel": "tiktok",
@@ -482,6 +450,22 @@
    "status": "failed",
    "error": "Instagram refused this post because this connection does not have permission to publish. Reconnect the account, allow publishing content when Instagram asks, then retry the post.",
    "url": null
+  },
+  {
+   "id": "2026-12-26-am-v5-ig",
+   "channel": "instagram",
+   "at": "2026-12-26T11:27:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/p/DhayEnEJe2Q/"
+  },
+  {
+   "id": "2026-12-26-am-c1-ig-tt",
+   "channel": "tiktok",
+   "at": "2026-12-26T13:00:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7723674516404112673"
   }
  ]
 }
