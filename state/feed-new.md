@@ -1,30 +1,22 @@
-# Watchlist feed (2026-12-25 16:48 UTC)
+# Watchlist feed (2026-12-26 16:42 UTC)
 
 ## NEW items (not processed yet)
-- [YouTube] Opus 5.6 Built Me the Same Game at Every Effort Level | https://www.youtube.com/shorts/F3jDSASTx6w | 2026-12-24 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] I Had Opus 5.6 Build Me the Same Game at Every Effort Level | https://www.youtube.com/watch?v=tQfzIHSw2ds | 2026-12-24 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] Give Me 17 minutes and I’ll Make You Disgustingly Good with Opus 5.6 for Faceless Videos | https://www.youtube.com/watch?v=mZ0D2e5ooUA | 2026-12-25 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
-- [YouTube] AI hacker lost to Tetris 🤯 | https://www.youtube.com/shorts/D1l08rAVAxM | 2026-12-25 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
-- [YouTube] Opus 5.6 + Three.js = Ultra-Realistic AI Films (Muse Video 2 Full Tutorial) | https://www.youtube.com/watch?v=l7j-oxpvKDg | 2026-12-25 | source: https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A
-- [YouTube] Claude Opus 5.6 Changed Mobile App Development Forever! (i wish someone showed me this sooner) | https://www.youtube.com/watch?v=WG7qzVgj48g | 2026-12-25 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
-- [YouTube] Claude Opus 5.6 Changed Game Development Forever! (i wish someone showed me this sooner) | https://www.youtube.com/watch?v=Gx2PnA8v0iE | 2026-12-24 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
-- [YouTube] Your Old Laptop Can Help Run a Bigger AI Model #shorts | https://www.youtube.com/shorts/VwlzhmUNh7I | 2026-12-24 | source: https://www.youtube.com/channel/UCNopx-2tlNE1f9ovoIHub4g
-- [YouTube] Build GTA Style Jukebox for House Parties with Astra 6.3 | https://www.youtube.com/shorts/CiUdwEIM4cI | 2026-12-24 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
-- [YouTube] Who Is Local AI Really For? | https://www.youtube.com/shorts/aX4Ci62hHLI | 2026-12-25 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] The New Way to Prompt AI in Under 3 Minutes | https://www.youtube.com/shorts/2iuzNvgB5OY | 2026-12-24 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] Claude Noticed I Forgot to Plug In My Laptop | https://www.youtube.com/shorts/YR6uuStJez8 | 2026-12-24 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] Do the NEW Claude Projects Use More Tokens? | https://www.youtube.com/shorts/qVGSWpFZm9Y | 2026-12-24 | source: https://youtube.com/@designwithmay
-- [YouTube] 5 New Claude AI Side Hustles You Can Do at Night in 2027 | https://www.youtube.com/watch?v=reKz9JfIjTM | 2026-12-25 | source: https://youtube.com/@patrickdang
-- [YouTube] He Built Central Singapore in 3D With Claude. We Tried the Camera | https://www.youtube.com/shorts/7Rdg2nd7do4 | 2026-12-25 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Can You Save 10 Steps in This MiniMax AI Maze? | https://www.youtube.com/shorts/8iTB4HYd0H0 | 2026-12-25 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Why Google Filmed Its Dancing Robots in Rehearsal | https://www.youtube.com/shorts/J4bvTO0mi-Y | 2026-12-24 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] This Free GitHub Repo Turns Claude into Your Instagram Agent | https://www.youtube.com/shorts/reY0Q81N6VA | 2026-12-25 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] Build 3D Cartoon Shorts with Claude | https://www.youtube.com/shorts/lGqDGFVDQlo | 2026-12-25 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] Turn Your Claude Into An AI Marketing Powerhouse | https://www.youtube.com/shorts/7o1WHzA8HJw | 2026-12-24 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] Otestoval jsem nový Opus 5.6 + Muse Video 2 a tohle jsem nečekal... | https://www.youtube.com/watch?v=NlH99HGLf_c | 2026-12-25 | source: https://youtube.com/@cr8automations
-- [YouTube] Local AI Explained - How to Actually Use It | https://www.youtube.com/watch?v=kb2Z0mZryNI | 2026-12-25 | source: https://youtube.com/@techwithtim
-- [YouTube] The Smartest Way to Learn With AI | https://www.youtube.com/shorts/AexOJiv_eJ8 | 2026-12-25 | source: https://youtube.com/@techwithtim
-- [YouTube] this is boring, but it will BLOW UP your channel | https://www.youtube.com/watch?v=7k8SCwaEUo8 | 2026-12-25 | source: https://youtube.com/@danny_why
+- [YouTube] Stop Telling Claude “You’re an Expert” | https://www.youtube.com/shorts/o_ycl56Juzs | 2026-12-26 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] Claude Engineering Lead Explains: How the Top 1% Use Claude | https://www.youtube.com/watch?v=WAgDpy3XecM | 2026-12-26 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] 5 Free GitHub Repos That Turn Claude Into a Motion Designer | https://www.youtube.com/shorts/jVcla275JZY | 2026-12-25 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] India's Steel Runs on Coal. This Startup Wants It to Run on Farm Waste 🌾 | https://www.youtube.com/shorts/2rxlBUlZDCc | 2026-12-26 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
+- [YouTube] GPT-6.3 Astra vs Claude Opus 5.6 Build The Same Cinematic Website (Same Prompt) | https://www.youtube.com/watch?v=NMNJFssD0g4 | 2026-12-26 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
+- [YouTube] Claude Can Say No | https://www.youtube.com/shorts/7bwB0kyoPFU | 2026-12-26 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] Can AI Replace My Video Editors? | https://www.youtube.com/shorts/0rGFaMgK-5w | 2026-12-25 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] You’re Probably Overpaying for AI | https://www.youtube.com/shorts/sjfjJHDqlNU | 2026-12-25 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] This AI Sandworm Game Ate Our Plane Twice | https://www.youtube.com/shorts/GJBRHYEmUUM | 2026-12-26 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Can I Turn Homeschool Into an RPG With AI? | Day 1 Live | https://www.youtube.com/watch?v=6IyATm35Ry0 | 2026-12-26 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] This Guitar App Built With GPT-6.3 Gave a Flat Note a Trophy | https://www.youtube.com/shorts/BFv5eAVBc58 | 2026-12-26 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Why Developers Are Running Mistral 5 Nano on a 3090 | https://www.youtube.com/watch?v=1Ck3ypv1Xxs | 2026-12-25 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] We Scored 900 Without Jumping in This AI Skate Game | https://www.youtube.com/shorts/f8g2mS4FJzg | 2026-12-25 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] The HIDDEN Rules of AI Prompting… Finally Revealed | https://www.youtube.com/watch?v=E6-TqMhkYcI | 2026-12-25 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] Tyhle všechny Video efekty zvládne Claude 👉 | https://www.youtube.com/shorts/AL69H-9WV4c | 2026-12-26 | source: https://youtube.com/@cr8automations
+- [YouTube] Learn to Code in 4 Months | https://www.youtube.com/shorts/g6QZTois7nY | 2026-12-26 | source: https://youtube.com/@techwithtim
 
 ## Instagram profiles (no free feed – owner sends concrete reel links)
 - https://www.instagram.com/hayderdotdev
