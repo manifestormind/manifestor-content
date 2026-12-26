@@ -80,10 +80,11 @@ seen = load("state/tt-first-comment.json", {})
 posts = call("GET", "/inbox/comments", params={"accountId": aid, "platform": "tiktok", "limit": 30})
 rows = posts.get("data") or posts.get("posts") or []
 if "_error" in posts: print("list posts", posts["_error"], posts["_body"][:120])
-new = 0
+new = quiet = 0
 for i, p in enumerate(rows):
     vid = str(p.get("id") or p.get("postId") or "")
     if not vid or vid in seen: continue
+    if "comment letter" not in json.dumps(p, ensure_ascii=False).lower(): quiet += 1; continue   # owner 12/26/2026: own pinned comment only under posts that ask for LETTER
     if new >= 6: break                       # never a burst
     r = call("POST", "/inbox/comments/" + vid, {"accountId": aid, "message": FIRST[(len(seen)) % len(FIRST)]})
     if "_error" in r: print("comment FAIL", vid, r["_error"], r["_body"][:200]); continue
@@ -101,5 +102,5 @@ for vid, v in list(seen.items()):
     v["pin_tries"] = v.get("pin_tries", 0) + 1; v["pinned"] = "_error" not in pin; v["visible"] = bool(ours)
     print("pin retry", vid, "visible" if ours else "not listed (%d comments)" % len(c.get("comments") or []), "ok" if v["pinned"] else "FAIL " + pin["_body"][:260])
 json.dump(seen, open("state/tt-first-comment.json", "w"), indent=1)
-open("state/comments-status-tt.txt", "w").write("ok, %d posts seen, %d first comments total, %d new\n" % (len(rows), len(seen), new))
+open("state/comments-status-tt.txt", "w").write("ok, %d posts seen, %d first comments total, %d new, %d without request\n" % (len(rows), len(seen), new, quiet))
 print("tt: posts", len(rows), "new first comments", new)

@@ -144,6 +144,7 @@ def with_cta(text, ch, p):
     """Owner 12/18/2026: every post must tell people clearly what to comment. One plain line before the hashtags.
     Skipped when the post already asks for a comment keyword or is a funnel post."""
     if p.get("funnel") or "Comment GUIDE" in text or "Comment LETTER" in text: return text
+    if ch == "instagram" and p.get("type") != "carousel": return text   # owner 12/26/2026: no comment request under every post
     lines = text.rstrip().split("\n"); i = len(lines)
     while i > 0 and lines[i - 1].strip().startswith("#"): i -= 1
     head, tags = "\n".join(lines[:i]).rstrip(), "\n".join(lines[i:])
@@ -190,8 +191,18 @@ def tt_cta(p, n):
     return BASE_IMG + "tt-cta-letter.jpg", "Or type open.manifestormind.com/free into your browser."
 
 TT_LETTER = "Comment LETTER for a free printable letter from your future self."   # owner 12/18: keyword CTA on TikTok too (Zernio auto-replies publicly)
+# Owner 12/26/2026 ("1. fix everything, 2. fewer TikToks"): the same request + address under every post reads as spam and can cost reach.
+# Now only every third TikTok post asks (LETTER line + address + last slide + pinned comment); the others are pure content. Metric: median views, 14 posts.
+def tt_asks(n): return n % 3 == 0
 def tt_desc(p, cta_line):
-    return (p["caption"].replace("Comment GUIDE", "Follow for more") + "\n\nFollow for one small shift a day. " + TT_LETTER + " " + cta_line)[:3900]
+    cap = p["caption"].replace("Comment GUIDE", "Follow for more")
+    if not cta_line: return cap[:3900]
+    return (cap + "\n\n" + TT_LETTER + " " + cta_line)[:3900]
+def tt_offer(p, done):
+    """(last slides, caption line) for the next TikTok post; empty when this post does not ask"""
+    n = sum(1 for k in done if k.endswith("-tt"))
+    if not tt_asks(n): return [], ""
+    img, line = tt_cta(p, n // 3); return [{"type": "image", "url": img}], line
 
 # 12/22/2026: photo posts work again (live test), so state/tt-photo-mode.txt = photo; tt_watch() falls back to video if TikTok rejects one.
 # 12/20/2026: Zernio reports TikTok is rejecting PUBLIC photo posts (TikTok-side issue). Until state/tt-photo-mode.txt says "photo",
@@ -459,9 +470,9 @@ def schedule():
                 title = p["caption"].split("\n")[0][:88]
                 # Owner 12/17: TikTok gets hundreds of views but no link -> every post ends with a follow + typed-URL slide and caption line.
                 # state/tiktok-cta.txt = domain shown (manifestormind.com until open.manifestormind.com has HTTPS)
-                cta_img, cta_line = tt_cta(p, sum(1 for k in done if k.endswith("-tt")))
+                last, cta_line = tt_offer(p, done)
                 desc = tt_desc(p, cta_line)
-                items = media(p)[:9] + [{"type": "image", "url": cta_img}]
+                items = media(p)[:9] + last
                 body = tt_post_body(title, items, desc, tid)
                 body.update({"platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}], "scheduledFor": at, "timezone": TZ})
                 res = call("POST", "/posts", body)
@@ -511,8 +522,8 @@ def tt_watch():
         pid = k[:-3]; post = next((x for f in sorted(glob.glob("plan-zernio/*.json"))[-40:] for x in load(f, {"posts": []})["posts"] if x["id"] == pid), None)
         if not post: continue
         acc = acc or {x.get("platform"): (x.get("_id") or x.get("id")) for x in call("GET", "/accounts").get("accounts", [])}
-        cta_img, cta_line = tt_cta(post, sum(1 for q in done if q.endswith("-tt"))); at = (now + datetime.timedelta(minutes=10)).strftime("%Y-%m-%dT%H:%M:00")
-        body = tt_post_body(post["caption"].split("\n")[0][:88], media(post)[:9] + [{"type": "image", "url": cta_img}], tt_desc(post, cta_line), k + "-f", video=not bad_track, safe=True)
+        last, cta_line = tt_offer(post, done); at = (now + datetime.timedelta(minutes=10)).strftime("%Y-%m-%dT%H:%M:00")
+        body = tt_post_body(post["caption"].split("\n")[0][:88], media(post)[:9] + last, tt_desc(post, cta_line), k + "-f", video=not bad_track, safe=True)
         body.update({"platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}], "scheduledFor": at, "timezone": TZ})
         res = call("POST", "/posts", body)
         if "_error" in res: print("tt_watch fail", k, res["_error"]); continue
@@ -535,9 +546,9 @@ def ttnow(pid, hhmm=None):
     if not (p and acc.get("tiktok")) or p.get("funnel"): print("not found / no tiktok / funnel post"); sys.exit(1)
     at = (now_et().replace(tzinfo=None) + datetime.timedelta(minutes=4)).strftime("%Y-%m-%dT%H:%M:00")
     if hhmm: at = now_et().strftime("%Y-%m-%d") + "T" + hhmm + ":00"
-    cta_img, cta_line = tt_cta(p, sum(1 for k in done if k.endswith("-tt")))
+    last, cta_line = tt_offer(p, done)
     desc = tt_desc(p, cta_line)
-    body = tt_post_body(p["caption"].split("\n")[0][:88], media(p)[:9] + [{"type": "image", "url": cta_img}], desc, tid)
+    body = tt_post_body(p["caption"].split("\n")[0][:88], media(p)[:9] + last, desc, tid)
     body.update({"platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}], "scheduledFor": at, "timezone": TZ})
     res = call("POST", "/posts", body)
     if "_error" in res: print("tiktok fail", res["_error"], res["_body"][:300]); sys.exit(1)

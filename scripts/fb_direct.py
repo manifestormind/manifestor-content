@@ -50,7 +50,8 @@ def free_letter_link(link):
 
 def text(p):
     c = p["caption"]
-    if not (p.get("funnel") or "Comment GUIDE" in c or "Comment LETTER" in c):   # owner 12/18: clear comment CTA on every post
+    if p.get("type") == "carousel" and not (p.get("funnel") or "Comment GUIDE" in c or "Comment LETTER" in c):   # 12/26/2026: only carousels ask (Facebook demotes comment requests); others carry the plain link
+        # before 12/26: on every post (owner 12/18)
         L = c.rstrip().split("\n"); i = len(L)
         while i > 0 and L[i - 1].strip().startswith("#"): i -= 1
         c = "\n".join(L[:i]).rstrip() + "\n\n" + FB_CTA + ("\n\n" + "\n".join(L[i:]) if L[i:] else "")
