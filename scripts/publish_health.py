@@ -15,7 +15,7 @@ for k, v in done.items():
     if not datetime.timedelta(minutes=30) < now - at < datetime.timedelta(days=5): continue
     r = get("/posts/" + v["zernio"]); p = r.get("post") or r
     ch = "tiktok" if "-tt" in k else "ig-story" if k.endswith("-story") else "instagram"
-    err = r.get("_error") or " ".join(str(x.get("errorMessage") or x.get("error") or "")[:220] for x in p.get("platforms", []))
+    err = r.get("_error") or " ".join(str(x.get("errorMessage") or x.get("error") or "")[:900] for x in p.get("platforms", []))
     url = next((x.get("platformPostUrl") for x in p.get("platforms", []) if x.get("platformPostUrl")), None)
     rows.append({"id": k, "channel": ch, "at": v["at"], "status": str(p.get("status", "?")), "error": err.strip(), "url": url})
 acc = [{"platform": a.get("platform"), "active": a.get("isActive", a.get("active")), "status": a.get("status"), "error": str(a.get("error") or a.get("lastError") or "")[:200]} for a in get("/accounts").get("accounts", [])]
