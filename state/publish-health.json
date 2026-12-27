@@ -1,21 +1,21 @@
 {
- "checked": "2026-12-26T22:05",
+ "checked": "2026-12-27T04:26",
  "summary": {
   "instagram": {
-   "due_5d": 20,
-   "published_5d": 10,
-   "last_published": "2026-12-26T11:27:00",
+   "due_5d": 19,
+   "published_5d": 9,
+   "last_published": "2026-12-26T20:30:00",
    "alarm": false
   },
   "ig-story": {
    "due_5d": 10,
    "published_5d": 3,
-   "last_published": "2026-12-22T21:15:00",
-   "alarm": true
+   "last_published": "2026-12-26T21:15:00",
+   "alarm": false
   },
   "tiktok": {
-   "due_5d": 24,
-   "published_5d": 23,
+   "due_5d": 20,
+   "published_5d": 19,
    "last_published": "2026-12-26T13:00:00",
    "alarm": false
   }
@@ -35,62 +35,6 @@
   }
  ],
  "posts": [
-  {
-   "id": "2026-12-21-pm-c1-ig-tt",
-   "channel": "tiktok",
-   "at": "2026-12-21T17:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.tiktok.com/@manifestor_mind/video/7721888497233186081"
-  },
-  {
-   "id": "2026-12-21-pm-c1-ig",
-   "channel": "instagram",
-   "at": "2026-12-21T18:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/p/DhOqkzzpXug/"
-  },
-  {
-   "id": "2026-12-21-am-01-ttv",
-   "channel": "tiktok",
-   "at": "2026-12-21T19:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.tiktok.com/@manifestor_mind/video/7721919368052903207"
-  },
-  {
-   "id": "2026-12-20-pm-b1-ig-tt",
-   "channel": "tiktok",
-   "at": "2026-12-21T19:36:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.tiktok.com/@manifestor_mind/video/7721920732447509799"
-  },
-  {
-   "id": "2026-12-20-pm-b1-ig",
-   "channel": "instagram",
-   "at": "2026-12-21T20:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/p/DhO4KdvpW1G/"
-  },
-  {
-   "id": "2026-12-21-pm-01-story",
-   "channel": "ig-story",
-   "at": "2026-12-21T21:15:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/stories/manifestor_mind/4057449957037624972"
-  },
-  {
-   "id": "2026-12-21-pm-classic-01-ig-tt",
-   "channel": "tiktok",
-   "at": "2026-12-21T21:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.tiktok.com/@manifestor_mind/video/7721949972471598369"
-  },
   {
    "id": "2026-12-22-am-01",
    "channel": "instagram",
@@ -466,6 +410,22 @@
    "status": "published",
    "error": "",
    "url": "https://www.tiktok.com/@manifestor_mind/video/7723674516404112673"
+  },
+  {
+   "id": "2026-12-26-pm-th1-ig",
+   "channel": "instagram",
+   "at": "2026-12-26T20:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/reel/DhbwOV4Mtg2/"
+  },
+  {
+   "id": "2026-12-26-pm-th1-ig-story",
+   "channel": "ig-story",
+   "at": "2026-12-26T21:15:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/stories/manifestor_mind/4061073791376201600"
   }
  ]
 }
