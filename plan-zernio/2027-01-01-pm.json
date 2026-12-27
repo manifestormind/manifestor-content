@@ -130,6 +130,43 @@
    "board_id": "",
    "alt_text": "Book page: 2027 is not a test. It's a practice.",
    "synthetic": "false"
+  },
+  {
+   "id": "2027-01-01-nl-bracket-ig",
+   "channel": "instagram",
+   "type": "reel",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-01-nl-bracket-ig.mp4",
+   "cover_url": "",
+   "title": "",
+   "caption": "Sixteen words go in. One gets your 2027.\n\nWrite down every word that pulls at you, then play them two at a time. Keep the one you would miss more. If the winner disappoints you, good. Now you know which word you really wanted.\n\nWhat made your final two?\n\nA reflection practice, not a promise of results. Voice made with AI.\n\n#wordoftheyear #newyear2027 #journalprompts #manifestormind",
+   "tags": "",
+   "link": "https://manifestormind.com/?utm_source=instagram&utm_medium=social&utm_campaign=newlooks&utm_content=2027-01-01-nl-bracket-ig",
+   "board_id": "",
+   "alt_text": "",
+   "synthetic": "false",
+   "audio_id": "984456724611827",
+   "audio_title": "Hope Begins",
+   "audio_artist": "Neon Avenue",
+   "voice": true,
+   "story_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-01-nl-bracket.mp4",
+   "priority": true,
+   "look": "bracket"
+  },
+  {
+   "id": "2027-01-01-nl-bracket-fb",
+   "channel": "facebook",
+   "type": "reel",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-01-nl-bracket.mp4",
+   "cover_url": "",
+   "title": "How to choose your word of the year: the bracket",
+   "caption": "Sixteen words go in. One gets your 2027.\n\nWrite down every word that pulls at you, then play them two at a time. Keep the one you would miss more. If the winner disappoints you, good. Now you know which word you really wanted.\n\nWhat made your final two?\n\nA reflection practice, not a promise of results. Voice made with AI.\n\n#wordoftheyear #newyear2027 #journalprompts #manifestormind",
+   "tags": "",
+   "link": "https://manifestormind.com/?utm_source=facebook&utm_medium=social&utm_campaign=newlooks&utm_content=2027-01-01-nl-bracket-fb",
+   "board_id": "",
+   "alt_text": "",
+   "synthetic": "false",
+   "priority": true,
+   "look": "bracket"
   }
  ]
 }
