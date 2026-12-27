@@ -53,7 +53,7 @@ def day_choice():
                 days.setdefault(name[:10], []).append(p)
     keep = set()
     for d, ps in days.items():
-        rank = lambda p: (-sum(w in (p.get("title") or "").lower() for w in DEMAND), p["id"])
+        rank = lambda p: ("-nl-" not in p["id"], -sum(w in (p.get("title") or "").lower() for w in DEMAND), p["id"])
         links, boards, got = set(), set(), []
         for strict in (2, 1, 0):
             for p in sorted(ps, key=rank):
