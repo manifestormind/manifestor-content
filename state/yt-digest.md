@@ -1,7 +1,13 @@
-# YouTube digest (free, YouTube Data API): 18648 videos read, 2389 mention repos or tool keywords
+# YouTube digest (free, YouTube Data API): 18669 videos read, 2395 mention repos or tool keywords
 
 Format: date | channel | title | repos in description | URL. Link Scout: pick the most promising 3-5 per run for a transcript (1 credit each, within the credit cap); everything else is judged from title + repos for free.
 
+- 2026-12-27 | Duncan Rogoff | Learn Claude Code | Claude Code + Grokbot Is So Good It Feels Illegal | - | https://www.youtube.com/watch?v=h5CjonXNOzs
+- 2026-12-27 | Jack Roberts | Anthropic Just DESTROYED Animation… Insane | cth9191/cpp-motion-guide | https://www.youtube.com/watch?v=BPRrPJpL-fA
+- 2026-12-27 | Jack Roberts | 3 Free Open Source Apps From GitHub (No Subscription Required) | AppFlowy-IO/AppFlowy, upscayl/upscayl, webadderallorg/Recordly | https://www.youtube.com/watch?v=5uaRD2Kvg-g
+- 2026-12-27 | AI LABS | Insane Claude Motion Graphics Skills That Are Blowing Up Right Now | JuneYaooo/rea-video, Leonxlnx/cinetic, Tejashmakwana/motionmaxxing, huypham85/app-3d-video-skill | https://www.youtube.com/watch?v=0ewTWJtsKiE
+- 2026-12-26 | Build This Next | You Can Run Your Own AI Now (Free, 8 GB Is Enough) | AlexsJones/llmfit, Graphify-Labs/graphify, JustVugg/colibri, akitaonrails/ai-memory | https://www.youtube.com/watch?v=fGTqWk502R8
+- 2026-12-26 | Beau Johnson | 20 Insane Things People Built With Claude This Week | SamG-Coder/instar | https://www.youtube.com/watch?v=S9b0t4CShTs
 - 2026-12-25 | Jack Roberts | This Free GitHub Repo Turns Claude into Your Instagram Agent | Jakeschincariol/instagram-agent-skill | https://www.youtube.com/watch?v=reY0Q81N6VA
 - 2026-12-25 | Duncan Rogoff | Learn Claude Code | 5 Free GitHub Repos That Turn Claude Into a Motion Designer | - | https://www.youtube.com/watch?v=jVcla275JZY
 - 2026-12-25 | Beau Johnson | Why Developers Are Running Mistral 5 Nano on a 3090 | V3sr/chonk.cpp | https://www.youtube.com/watch?v=1Ck3ypv1Xxs
@@ -396,9 +402,3 @@ Format: date | channel | title | repos in description | URL. Link Scout: pick th
 - 2026-10-12 | Cole Medin | Is Learning to Build Software Still Worth It with AI? (My Honest Take) | morluto/rea | https://www.youtube.com/watch?v=PMOnd8T7Py0
 - 2026-10-12 | IndyDevDan | Pi Durable PROACTIVE Agents: Jev Triggers My ON-CALL Pi Agent | disler/durable-pi | https://www.youtube.com/watch?v=DNDYYHsypZg
 - 2026-10-12 | Jack Roberts | I Tested the Viral Reverse Engineering Repo (What You Need to Know) | - | https://www.youtube.com/watch?v=8rBiTpcoTrM
-- 2026-10-11 | Jack Roberts | 10 New Github Repos to Make Money in 19 mins | ItsssssJack/SlopMonster, Jakeschincariol/arena-skill, cloudflare/security-audit-skill, morluto/rea | https://www.youtube.com/watch?v=zwQmodmp1To
-- 2026-10-11 | Tech With Tim | The API Skill Every Python Developer Needs | - | https://www.youtube.com/watch?v=enJeKfePoOc
-- 2026-10-11 | Duncan Rogoff | Learn Claude Code | Why Claude ignores your skills | - | https://www.youtube.com/watch?v=bpeBD2eTWi0
-- 2026-10-11 | Nate Herk | AI Automation | I Tried 100+ Github Repos for Claude. These 6 Are the Best | addyosmani/agent-skills, anthropics/claude-plugins-official, apify/apify-mcp-server, blader/humanizer | https://www.youtube.com/watch?v=HhZdNYI4pJs
-- 2026-10-10 | Duncan Rogoff | Learn Claude Code | This Open Source Repo Just Killed EVERY Adobe Product! (free) | - | https://www.youtube.com/watch?v=w-Vasd7QboI
-- 2026-10-09 | Claude | Getting started with Claude Code Projects | - | https://www.youtube.com/watch?v=omihvjf0A2k
