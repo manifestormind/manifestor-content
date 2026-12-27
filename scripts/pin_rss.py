@@ -37,6 +37,34 @@ def slot_time(name):
     return d.replace(hour=h, minute=mi, tzinfo=NY)
 
 
+PER_DAY, CAP_FROM = 5, "2026-12-28"
+DEMAND = ("vision board", "word of the year", "2027", "new year", "january", "369", "anxious attachment", "journal prompts", "law of assumption", "human design", "letter to")
+
+
+def day_choice():
+    days = {}
+    for f in sorted(glob.glob("plan/20*.json")):
+        name = os.path.basename(f)[:-5]
+        t = slot_time(name)
+        if not t or name[:10] < CAP_FROM:
+            continue
+        for p in json.load(open(f)).get("posts", []):
+            if p.get("channel") == "pinterest" and str(p.get("board_id") or "") in BOARDS and p.get("media_url") and (p.get("link") or "").startswith("https://manifestormind.com/"):
+                days.setdefault(name[:10], []).append(p)
+    keep = set()
+    for d, ps in days.items():
+        rank = lambda p: (-sum(w in (p.get("title") or "").lower() for w in DEMAND), p["id"])
+        links, boards, got = set(), set(), []
+        for strict in (2, 1, 0):
+            for p in sorted(ps, key=rank):
+                l, b = p["link"].split("?")[0], p["board_id"]
+                if len(got) >= PER_DAY or p["id"] in got or (strict >= 1 and l in links) or (strict == 2 and b in boards):
+                    continue
+                got.append(p["id"]); links.add(l); boards.add(b)
+        keep |= set(got)
+    return keep
+
+
 def main(now=None):
     now = now or datetime.now(timezone.utc)
     start = open("state/pin-rss-start.txt").read().strip() if os.path.exists("state/pin-rss-start.txt") else "2026-12-15-pm"
@@ -60,6 +88,13 @@ def main(now=None):
                 upcoming.setdefault(b, (t + timedelta(minutes=i), p))
             else:
                 feeds[b].append((t + timedelta(minutes=i), p))
+    # owner approved 12/27/2026: at most PER_DAY pins a New York day from CAP_FROM on (about 20 a day gave 96 impressions in 30 days).
+    # Fixed choice over the whole day's plan: search-demand titles first, every pin another product page, boards spread.
+    keep_ids = day_choice()
+    for b in BOARDS:
+        feeds[b] = [x for x in feeds[b] if x[0].astimezone(NY).strftime("%Y-%m-%d") < CAP_FROM or x[1]["id"] in keep_ids]
+        if b in upcoming and upcoming[b][0].astimezone(NY).strftime("%Y-%m-%d") >= CAP_FROM and upcoming[b][1]["id"] not in keep_ids:
+            del upcoming[b]
     # keep each board's first-ever item stable: once a board got its early item, it stays (state/pin-rss-early.json)
     early = json.load(open("state/pin-rss-early.json")) if os.path.exists("state/pin-rss-early.json") else {}
     for b in BOARDS:
