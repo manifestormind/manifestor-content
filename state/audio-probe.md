@@ -1,4 +1,4 @@
-# Audio probe 12/20/2026 04:56 UTC
+# Audio probe 12/27/2026 05:05 UTC
 
 ## accounts
 - instagram | manifestor_mind | id 6b1ab22e932ea285e6e49b14
@@ -6,81 +6,80 @@
 
 ## music q=TRENDING
 count 25
-- Christmas Cheer | Mandy Madison | id 4222440554715903 | None ms | ads_ok False
-- December Lights | Peaceful Reveries | id 1157167213366996 | None ms | ads_ok False
-- All This And Heaven Too | Jackie Gleason | id 310095620054573 | None ms | ads_ok False
-- Avengers: Doomsday Theme | Vagda Music | id 1724757909231222 | None ms | ads_ok False
-- Nut Cracker (Remix) | Chase The Great | id 972926388015576 | None ms | ads_ok False
-- cigarette smoke (live from The Unraveled Tour) | Olivia Rodrigo | id 1697534478822592 | None ms | ads_ok False
-- GIVE IT ALL | BigXthaPlug | id 1984441422514692 | None ms | ads_ok False
-- Margaret (feat. Bleachers) | Lana Del Rey | id 629092835708696 | None ms | ads_ok False
-- Turn The Lights Off (Album Version) | KATO, Jon | id 9232213250155726 | None ms | ads_ok False
-- The Fate of Ophelia (Deep house) | Tony Mendiola | id 895514992802890 | None ms | ads_ok False
-- Eyes Without a Face (Instrumental) | Comme Un Coeur | id 963038759730365 | None ms | ads_ok False
-- Desert Chant (from "Dune: Part Three") | Timothée Chalamet, Hans Zimmer | id 2403619383769725 | None ms | ads_ok False
-- All Caps (Instrumental) | MF Doom, Madlib | id 153895496555595 | None ms | ads_ok False
-- That's Life | Frank Sinatra | id 1190594504442436 | None ms | ads_ok False
-- December Girl | Phkay | id 1938805010831316 | None ms | ads_ok False
-- Best Mistake X tell me what you want | NovaX, Sevven | id 1646008616992122 | None ms | ads_ok False
-- paper moon static | kourish | id 1413760490630553 | None ms | ads_ok False
-- Experience (Reimagined) | Ludovico Einaudi | id 847265360590609 | None ms | ads_ok False
-- All Caps | Madlib, MF Doom | id 1048131670701688 | None ms | ads_ok False
-- Set Adrift On Memory Bliss | P.M. Dawn | id 357937420580685 | None ms | ads_ok False
-- Bam Bam | Sister Nancy | id 2419464615093902 | None ms | ads_ok False
-- Hard in Da Paint | Waka Flocka Flame | id 154533538550550 | None ms | ads_ok False
-- Swag Surfin' | Whethan | id 1310067877446306 | None ms | ads_ok False
-- Run Rudolph Run | The Brian Setzer Orchestra | id 837172059218980 | None ms | ads_ok False
-- MSG (feat. SZA) | Don Toliver | id 1829340858361868 | None ms | ads_ok False
+- Aquel Nap ZzZz | Rauw Alejandro | id 873164670286638 | None ms | ads_ok False
+- Twin Nem (feat. Lil Durk) | King Von | id 462026407860327 | None ms | ads_ok False
+- The Good, the Bad and the Ugly | Luca Artioli, Cult Movie Orchestra | id 1402414611942108 | None ms | ads_ok False
+- T'was the Night Before Christmas (1953 Version) | Perry Como | id 3362908543881904 | None ms | ads_ok False
+- FELIZ NAVIDAD 3 | Arcángel | id 566335066375064 | None ms | ads_ok False
+- ALL I WANT THIS CHRISTMAS ITS MONEY | Meluxe | id 39914359431544111 | None ms | ads_ok False
+- We Wish You a Merry Christmas | Mercy Worship, WBM Christmas, Astris | id 994267677050442 | None ms | ads_ok False
+- Clint Eastwood | Gorillaz, Del The Funky Homosapien | id 419419575498186 | None ms | ads_ok False
+- German Flow | biz | id 1176412438110540 | None ms | ads_ok False
+- Feliz Navidad | José Feliciano | id 236247110451646 | None ms | ads_ok False
+- Merry Christmas | Vladimir Takinov | id 944456601590030 | None ms | ads_ok False
+- Have Yourself A Merry Little Christmas | Piano Seasons, The Christmas Collective | id 772760678719649 | None ms | ads_ok False
+- Navidad Sin Ti | Los Bukis | id 341999346722641 | None ms | ads_ok False
+- Have Yourself A Merry Little Christmas | Frank Sinatra | id 411529579281920 | None ms | ads_ok False
+- Magical Night Light | Masayoshi Takanaka | id 602533413420358 | None ms | ads_ok False
+- Merry Christmas (Instrumental) | Adharsh Arjun | id 2311855989235805 | None ms | ads_ok False
+- Christmas Glamour | Skyline BGM Music | id 3015346332184540 | None ms | ads_ok False
+- Play In The Snow Type Beat | Blikkwackem | id 1195493022918920 | None ms | ads_ok False
+- CHRISTmas | JVKE, Forrest Frank | id 2275208949649521 | None ms | ads_ok False
+- SIETE | Clave Especial | id 1829474154975827 | None ms | ads_ok False
+- Yenabi (Radio Edit) | Masud Khan | id 1185413090653646 | None ms | ads_ok False
+- Carol of the Bells | Cimorelli | id 1328113189531165 | None ms | ads_ok False
+- Deck the Halls with Boughs of War Pigs | Outlaws of Ravenhurst | id 6815581905203856 | None ms | ads_ok False
+- El Burrito Sabanero | La Rondallita | id 251599125466828 | None ms | ads_ok False
+- play in the snow ? | melmcflyxx | id 4744818639172940 | None ms | ads_ok False
 
 ## music q=handpan
 count 10
-- Heart & Soul (Instrumental) | Company Money | id 9121939431256694 | None ms | ads_ok None
-- Move My Body (Instrumental) | Ella Joy Meir | id 739108178545320 | None ms | ads_ok None
-- Stillness | Daria Novo | id 1011961334426779 | None ms | ads_ok None
+- The Simple Life | Dhruv Goel | id 607917953812167 | None ms | ads_ok None
+- Awakening | Ella Joy Meir | id 711816224163320 | None ms | ads_ok None
+- Glass Piano | Ella Joy Meir | id 473815599863496 | None ms | ads_ok None
 - Mantra Song - LokaH Samasta SukhinaH Bhavantu (feat. Adriana Mezzadri) | Jaya Vitali | id 1121710298602995 | None ms | ads_ok None
-- Side By Side | Giulio Cercato | id 1181805310306191 | None ms | ads_ok None
-- Om | stereogully | id 1803923983802801 | None ms | ads_ok None
-- Drift Away (Instrumental) | Giulio Cercato | id 1211414204067053 | None ms | ads_ok None
-- Breathe Again | Magnetic Sirens | id 1367487581578605 | None ms | ads_ok None
+- Soft Murmurs | Marshall Watson | id 957044555314519 | None ms | ads_ok None
 - Slow Spin | Afterlight | id 2066265554252666 | None ms | ads_ok None
-- Time Stands Still | Keith Thomas | id 476737743126197 | None ms | ads_ok None
+- The Silent One | Ross Lara | id 1133152134694217 | None ms | ads_ok None
+- Float | Ross Lara | id 1020993105834965 | None ms | ads_ok None
+- We Rise In Peace | Mignon Geli | id 256140930133248 | None ms | ads_ok None
+- Yoga Chill | Janapriyan Levine | id 347373236118976 | None ms | ads_ok None
 
 ## music q=meditation
 count 16
 - Luna | Scott Dugdale | id 2901292166597584 | None ms | ads_ok None
 - Peaceful Piano | Dr. Pheel | id 2477944699150252 | None ms | ads_ok None
+- Drift Away | Giulio Cercato | id 1945352069623138 | None ms | ads_ok None
+- Stillness | Daria Novo | id 1011961334426779 | None ms | ads_ok None
 - Cherry Blossom | Ella Joy Meir | id 388232958426545 | None ms | ads_ok None
 - Guided Meditation (Instrumental) | Ella Joy Meir | id 2009242373807814 | None ms | ads_ok None
-- With Me Now (feat. Walker Burroughs) | Ruby Amanfu | id 1321591449231577 | None ms | ads_ok None
 - Seasons | LAVLO | id 1033616122917539 | None ms | ads_ok None
-- In A Fog | Vestevent | id 1809142720268863 | None ms | ads_ok None
-- Rainbow | LAVLO | id 1580917756763183 | None ms | ads_ok None
-- Love Is Like The Wind | Ross Lara | id 1418770625449048 | None ms | ads_ok None
-- Healing | Dhruv Goel | id 1029564421002580 | None ms | ads_ok None
+- Warm Memories | Vestevent | id 1811160616915036 | None ms | ads_ok None
+- Tick Tock | Arnold & Lane | id 1480766716685385 | None ms | ads_ok None
+- Feels So Good | Giulio Cercato | id 2821317758248024 | None ms | ads_ok None
 - Meditations | Adam Griffith | id 332160099200008 | None ms | ads_ok None
+- Meditations (Reels Sound - Before And After) | Adam Griffith | id 1059114628443380 | None ms | ads_ok None
+- Meditation Retreat (Instrumental) | Vestevent | id 3864128730408174 | None ms | ads_ok None
 - Meditation From Thaïs | Mike Block | id 1611244716473942 | None ms | ads_ok None
 - Meditations | Otis McDonald | id 250441401341176 | None ms | ads_ok None
-- Meditation Retreat (Instrumental) | Vestevent | id 3864128730408174 | None ms | ads_ok None
 - Meditation Retreat | Vestevent | id 1164529152968067 | None ms | ads_ok None
-- Meditations (Reels Sound - Before And After) | Adam Griffith | id 1059114628443380 | None ms | ads_ok None
 
 ## music q=calm piano
 count 10
-- Moondust | Flow Loris | id 624522329201744 | None ms | ads_ok None
 - Luna | Scott Dugdale | id 2901292166597584 | None ms | ads_ok None
-- Moments Emotional | Scott Dugdale | id 134367083941949 | None ms | ads_ok None
-- Dif | Mike Block (Producer) | id 1146019905501527 | None ms | ads_ok None
+- Hymn For Peace | Brent Bourgeois | id 198902316154823 | None ms | ads_ok None
+- Grow For Me | Joelene Manuel | id 1046015395803358 | None ms | ads_ok None
+- Someday (Instrumental) | Cy Curnin | id 976299230340697 | None ms | ads_ok None
+- Lofi Sunset | Neko Fuzz | id 6649404295148094 | None ms | ads_ok None
 - Good Vibes | Giulio Cercato | id 423124700418880 | None ms | ads_ok None
 - Peaceful Piano | Dr. Pheel | id 2477944699150252 | None ms | ads_ok None
 - Obsession | Daria Novo | id 1955898858137826 | None ms | ads_ok None
+- Thanks | Man DeLorean | id 2026264874069825 | None ms | ads_ok None
 - The Nerve | Elad Marish | id 393903371411311 | None ms | ads_ok None
-- Hidden Beneath | Sam Marshall | id 5513486825393122 | None ms | ads_ok None
-- Landscapes (Instrumental) | Alex Blue | id 1276293710124582 | None ms | ads_ok None
 
 ## music q=affirmation
-count 5
+count 4
 - Feel Goods | Tickwanya | id 1032171746983079 | None ms | ads_ok None
-- Glow (prod. by Jayme Stone) (Instrumental) | KNOTTS | id 336015428971390 | None ms | ads_ok None
-- Guided Meditation | Ella Joy Meir | id 2173501206732494 | None ms | ads_ok None
-- Self-Care (Reels Sound - Photo Dump) | Chela Rivas | id 921631890077408 | None ms | ads_ok None
 - Born To Win | Rocky Dawuni | id 532568590482511 | None ms | ads_ok None
+- Underwater Mermaid Mantra (feat. Eli De Llaca) | Last Jerónimo | id 416786278137300 | None ms | ads_ok None
+- Guided Meditation | Ella Joy Meir | id 2173501206732494 | None ms | ads_ok None
