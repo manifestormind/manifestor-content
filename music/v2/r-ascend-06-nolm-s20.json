@@ -1,0 +1,43 @@
+{
+ "name": "r-ascend-06-nolm-s20",
+ "mood": "epic",
+ "file": "music/v2/r-ascend-06-nolm-s20.mp3",
+ "score": 5.28,
+ "metrics": {
+  "hook_db": -10.0,
+  "build_db": 9.4,
+  "peak_pos": 0.0,
+  "noise_flatness": 0.059
+ },
+ "seed": 2,
+ "all": [
+  [
+   5.28,
+   {
+    "hook_db": -10.0,
+    "build_db": 9.4,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.059
+   }
+  ],
+  [
+   4.97,
+   {
+    "hook_db": -7.6,
+    "build_db": 12.4,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.221
+   }
+  ],
+  [
+   3.57,
+   {
+    "hook_db": -9.7,
+    "build_db": 7.8,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.059
+   }
+  ]
+ ],
+ "status": "pending"
+}

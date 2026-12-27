@@ -1,0 +1,43 @@
+{
+ "name": "r-limitless-02-nolm-s20",
+ "mood": "inspiring",
+ "file": "music/v2/r-limitless-02-nolm-s20.mp3",
+ "score": 4.94,
+ "metrics": {
+  "hook_db": -10.1,
+  "build_db": 8.9,
+  "peak_pos": 0.0,
+  "noise_flatness": 0.049
+ },
+ "seed": 2,
+ "all": [
+  [
+   4.94,
+   {
+    "hook_db": -10.1,
+    "build_db": 8.9,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.049
+   }
+  ],
+  [
+   -0.37,
+   {
+    "hook_db": -3.7,
+    "build_db": 4.8,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.108
+   }
+  ],
+  [
+   -3.0,
+   {
+    "hook_db": -10.3,
+    "build_db": 4.7,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.235
+   }
+  ]
+ ],
+ "status": "pending"
+}

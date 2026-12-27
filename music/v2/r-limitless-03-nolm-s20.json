@@ -1,0 +1,43 @@
+{
+ "name": "r-limitless-03-nolm-s20",
+ "mood": "inspiring",
+ "file": "music/v2/r-limitless-03-nolm-s20.mp3",
+ "score": 16.53,
+ "metrics": {
+  "hook_db": -13.4,
+  "build_db": 18.0,
+  "peak_pos": 0.72,
+  "noise_flatness": 0.024
+ },
+ "seed": 1,
+ "all": [
+  [
+   16.53,
+   {
+    "hook_db": -13.4,
+    "build_db": 18.0,
+    "peak_pos": 0.72,
+    "noise_flatness": 0.024
+   }
+  ],
+  [
+   12.5,
+   {
+    "hook_db": -15.8,
+    "build_db": 16.4,
+    "peak_pos": 0.52,
+    "noise_flatness": 0.225
+   }
+  ],
+  [
+   6.62,
+   {
+    "hook_db": -6.7,
+    "build_db": 12.3,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.136
+   }
+  ]
+ ],
+ "status": "pending"
+}

@@ -1,0 +1,43 @@
+{
+ "name": "r-stillness-01-nolm-s20",
+ "mood": "calm",
+ "file": "music/v2/r-stillness-01-nolm-s20.mp3",
+ "score": 11.94,
+ "metrics": {
+  "hook_db": -25.1,
+  "build_db": 19.5,
+  "peak_pos": 0.86,
+  "noise_flatness": 0.18
+ },
+ "seed": 2,
+ "all": [
+  [
+   11.94,
+   {
+    "hook_db": -25.1,
+    "build_db": 19.5,
+    "peak_pos": 0.86,
+    "noise_flatness": 0.18
+   }
+  ],
+  [
+   10.08,
+   {
+    "hook_db": -17.5,
+    "build_db": 11.3,
+    "peak_pos": 0.55,
+    "noise_flatness": 0.211
+   }
+  ],
+  [
+   5.36,
+   {
+    "hook_db": -13.1,
+    "build_db": 11.1,
+    "peak_pos": 0.0,
+    "noise_flatness": 0.135
+   }
+  ]
+ ],
+ "status": "pending"
+}
