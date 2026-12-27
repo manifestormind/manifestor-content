@@ -1,4 +1,4 @@
-# Quality gate 2026-12-26 (140 posts, next 9 days)
+# Quality gate 2026-12-27 (64 posts, next 3 days)
 
 FAIL: 0  WARN: 0
 
