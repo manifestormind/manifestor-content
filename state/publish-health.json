@@ -1,22 +1,22 @@
 {
- "checked": "2026-12-27T10:12",
+ "checked": "2026-12-27T16:06",
  "summary": {
   "instagram": {
-   "due_5d": 19,
-   "published_5d": 9,
-   "last_published": "2026-12-26T20:30:00",
+   "due_5d": 18,
+   "published_5d": 8,
+   "last_published": "2026-12-27T09:30:00",
    "alarm": false
   },
   "ig-story": {
    "due_5d": 10,
    "published_5d": 3,
-   "last_published": "2026-12-26T21:15:00",
+   "last_published": "2026-12-27T09:30:00",
    "alarm": false
   },
   "tiktok": {
    "due_5d": 20,
    "published_5d": 19,
-   "last_published": "2026-12-26T13:00:00",
+   "last_published": "2026-12-27T09:00:00",
    "alarm": false
   }
  },
@@ -35,38 +35,6 @@
   }
  ],
  "posts": [
-  {
-   "id": "2026-12-22-am-01",
-   "channel": "instagram",
-   "at": "2026-12-22T07:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/reel/DhQDud7Jc-9/"
-  },
-  {
-   "id": "2026-12-22-am-08",
-   "channel": "instagram",
-   "at": "2026-12-22T09:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/p/DhQRcakFnnK/"
-  },
-  {
-   "id": "2026-12-22-am-01-story",
-   "channel": "ig-story",
-   "at": "2026-12-22T09:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/stories/manifestor_mind/4057820023766109558"
-  },
-  {
-   "id": "2026-12-22-am-c1-ig-tt",
-   "channel": "tiktok",
-   "at": "2026-12-22T10:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.tiktok.com/@manifestor_mind/video/7722151277135793447"
-  },
   {
    "id": "2026-12-22-am-c1-ig",
    "channel": "instagram",
@@ -426,6 +394,30 @@
    "status": "published",
    "error": "",
    "url": "https://www.instagram.com/stories/manifestor_mind/4061073791376201600"
+  },
+  {
+   "id": "2026-12-27-am-e07-tt-tt",
+   "channel": "tiktok",
+   "at": "2026-12-27T09:00:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7723983923369266465"
+  },
+  {
+   "id": "2026-12-27-am-01",
+   "channel": "instagram",
+   "at": "2026-12-27T09:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/reel/DhdJcY6hhmQ/"
+  },
+  {
+   "id": "2026-12-27-am-01-story",
+   "channel": "ig-story",
+   "at": "2026-12-27T09:30:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/stories/manifestor_mind/4061443975855483771"
   }
  ]
 }
