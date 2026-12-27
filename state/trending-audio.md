@@ -1,27 +1,27 @@
-# Instagram trending music (12/22/2026 14:25 UTC, live list via Zernio)
+# Instagram trending music (12/27/2026 14:12 UTC, live list via Zernio)
 
-1. Santa Mouse – T. Kyle
-2. Christmas Cheer – Mandy Madison
-3. Funny Screaming Santa Is Coming shorts – Con Ech Xanh
-4. SOMETHING LOVELY – Zuze
-5. Santa Tell Me (Naughty Version) – Ariana Grande
-6. The End Of The World (From “Avengers: Doomsday”) – SIENNA SPIRO
-7. Back In Black – AC/DC
-8. All This And Heaven Too – Jackie Gleason
-9. Yenabi (Radio Edit) – Masud Khan
-10. Avengers: Doomsday Theme – Vagda Music
-11. Play In The Snow Type Beat – Blikkwackem
-12. Margaret (feat. Bleachers) – Lana Del Rey
-13. It’s the Most Wonderful Time of the Year – Coco Jones
-14. Santa Baby – Eartha Kitt
-15. All Dressed Up for Christmas – Wendy Vale
-16. It's Been A Long, Long Time – Helen Forrest, Harry James
-17. Nut Cracker (Remix) – Chase The Great
-18. de ti – idk/idc, alezza, Robin Cause
-19. Doomsday (Instrumental) – MF DOOM
-20. That's Life – Frank Sinatra
-21. Eyes Without a Face (Instrumental) – Comme Un Coeur
-22. Rudolph, The Red-Nosed Reindeer (Remastered 2002) – Dean Martin
-23. Doomsday (feat. Pebbles The Invisible Girl) – MF DOOM
-24. Turn The Lights Off (Album Version) – KATO, Jon
-25. Grinch on That Beat – DJ Rhett
+1. We Wish You a Merry Christmas – Mercy Worship, WBM Christmas, Astris
+2. T'was the Night Before Christmas (1953 Version) – Perry Como
+3. We Wish You a Merry Christmas – StudioMaxMusic
+4. Merry Christmas – Vladimir Takinov
+5. Aquel Nap ZzZz – Rauw Alejandro
+6. Twin Nem (feat. Lil Durk) – King Von
+7. Feliz Navidad – José Feliciano
+8. FELIZ NAVIDAD 3 – Arcángel
+9. Have Yourself a Merry Little Christmas – Michael Bublé
+10. Merry Christmas (Instrumental) – Adharsh Arjun
+11. CHRISTmas – JVKE, Forrest Frank
+12. Have Yourself A Merry Little Christmas – Frank Sinatra
+13. Have Yourself A Merry Little Christmas – Piano Seasons, The Christmas Collective
+14. Give Love On Christmas Day – Jackson 5
+15. St. Brick Intro – Gucci Mane
+16. Carol of the Bells – Cimorelli
+17. last catmas – j1gggs
+18. Diciembre a Diciembre – ANGEL22
+19. Christmas Eve – Justin Bieber
+20. Twinkling Lights – Auni
+21. This Christmas – Chris Brown
+22. Christmas Glamour – Skyline BGM Music
+23. Somewhere in My Memory from Home Alone Christmas Movie (Chorus & Orchestra Version) – John Williams
+24. Have Yourself a Merry Little Christmas – Sabrina Carpenter
+25. Happy Xmas (War Is Over) (Ultimate Mix) – John Lennon, Yoko Ono
