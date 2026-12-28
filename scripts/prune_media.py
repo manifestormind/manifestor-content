@@ -1,9 +1,16 @@
 #!/usr/bin/env python3
-"""Remove media files from the GitHub Pages site 30+ days after their post date.
+"""Remove media files from the GitHub Pages site KEEP days after their post date (default 30).
+KEEP comes from state/media-keep-days.txt; change it only with the owner's yes. "--dry" only lists and sums.
+Held posts (plan-held/) and pictures still named in the Pinterest feeds (pins/*.xml) are always kept.
 Only files referenced by plan files dated older than the cutoff and by no newer plan are removed.
 The posts on Instagram, Facebook, YouTube and Pinterest are NOT affected (they keep their own copy)."""
-import datetime, glob, json, os
-cut = (datetime.date.today() - datetime.timedelta(days=30)).isoformat()
+import datetime, glob, json, os, re, sys
+DRY = "--dry" in sys.argv
+try: KEEP = max(7, int(open("state/media-keep-days.txt").read().split()[0]))
+except (OSError, ValueError, IndexError): KEEP = 30
+for a in sys.argv[1:]:
+    if DRY and a.isdigit(): KEEP = int(a)   # what-if, only together with --dry
+cut = (datetime.date.today() - datetime.timedelta(days=KEEP)).isoformat()
 old, keep = set(), set()
 for f in glob.glob("plan/*.json") + glob.glob("plan-done/*.json") + glob.glob("plan-zernio/*.json"):
     day = os.path.basename(f)[:10]
@@ -16,8 +23,12 @@ for f in glob.glob("plan/*.json") + glob.glob("plan-done/*.json") + glob.glob("p
             if "/manifestor-content/media/" in u:
                 path = "media/" + u.split("/manifestor-content/media/")[1]
                 (old if day < cut else keep).add(path)
-n = 0
+for f in glob.glob("plan-held/**/*", recursive=True) + glob.glob("pins/*.xml"):
+    if os.path.isfile(f):
+        keep.update("media/" + m for m in re.findall(r"/manifestor-content/media/([^\"\s<>?]+)", open(f, encoding="utf-8", errors="ignore").read()))
+n = size = 0
 for path in sorted(old - keep):
     if os.path.exists(path):
-        os.remove(path); n += 1; print("removed", path)
-print(n, "files removed, cutoff", cut)
+        size += os.path.getsize(path); n += 1
+        if not DRY: os.remove(path); print("removed", path)
+print(n, "files", "would be removed" if DRY else "removed", round(size / 1e6), "MB, cutoff", cut)
