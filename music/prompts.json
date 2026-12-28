@@ -737,5 +737,71 @@
   "family": "clean",
   "caption": "Celtic whistle lullaby over harp and soft strings, moonlit and calm. Crystal clear, clean studio recording, silent background, no hiss, no tape noise, no vinyl, no wind sound. Soft, tender, peaceful, with slow natural gradation: more instruments join gently, then it opens and calms. Long smooth transitions, warm lush reverb, emotional, soothing. No drums, no percussion. Instrumental.",
   "structure": "[Intro - melody from the first second, soft]\n\n[Theme - piano and strings join]\n\n[Theme - fuller, emotional, gentle rise]\n\n[Outro - calm, open ending]"
+ },
+ {
+  "name": "ws-01",
+  "mood": "calm",
+  "bpm": 60,
+  "key": "D major",
+  "duration": 180,
+  "style": "steady",
+  "family": "session",
+  "caption": "Slow felt piano melody over warm soft string pads. Crystal clear, clean studio recording, silent background, no hiss, no tape noise, no wind sound. Even, unhurried level from the first note to the last: long smooth transitions, no build-up, no climax, no drums, no beat. Warm lush reverb, soft high end. Made to write by: soothing, tender, spacious, quietly hopeful. Instrumental, no vocals, no bells, no playful sounds.",
+  "structure": "[Theme - simple tender melody from the first second]\n\n[Theme answers itself - long notes, space between phrases]\n\n[Second theme - one soft layer joins, same calm level]\n\n[Theme returns - gentle variation]\n\n[Theme - sparse, peaceful, open ending]"
+ },
+ {
+  "name": "ws-02",
+  "mood": "calm",
+  "bpm": 60,
+  "key": "F# minor",
+  "duration": 180,
+  "style": "steady",
+  "family": "session",
+  "caption": "Intimate felt piano with sparse broken chords and a long singing cello underneath. Crystal clear, clean studio recording, silent background, no hiss, no tape noise, no wind sound. Even, unhurried level from the first note to the last: long smooth transitions, no build-up, no climax, no drums, no beat. Warm lush reverb, soft high end. Made to write by: soothing, tender, spacious, quietly hopeful. Instrumental, no vocals, no bells, no playful sounds.",
+  "structure": "[Theme - simple tender melody from the first second]\n\n[Theme answers itself - long notes, space between phrases]\n\n[Second theme - one soft layer joins, same calm level]\n\n[Theme returns - gentle variation]\n\n[Theme - sparse, peaceful, open ending]"
+ },
+ {
+  "name": "ws-03",
+  "mood": "calm",
+  "bpm": 62,
+  "key": "B minor",
+  "duration": 180,
+  "style": "steady",
+  "family": "session",
+  "caption": "Soft resonant handpan played gently and slowly over a deep warm pad and quiet strings. Crystal clear, clean studio recording, silent background, no hiss, no tape noise, no wind sound. Even, unhurried level from the first note to the last: long smooth transitions, no build-up, no climax, no drums, no beat. Warm lush reverb, soft high end. Made to write by: soothing, tender, spacious, quietly hopeful. Instrumental, no vocals, no bells, no playful sounds.",
+  "structure": "[Theme - simple tender melody from the first second]\n\n[Theme answers itself - long notes, space between phrases]\n\n[Second theme - one soft layer joins, same calm level]\n\n[Theme returns - gentle variation]\n\n[Theme - sparse, peaceful, open ending]"
+ },
+ {
+  "name": "ws-04",
+  "mood": "calm",
+  "bpm": 58,
+  "key": "D major",
+  "duration": 180,
+  "style": "steady",
+  "family": "session",
+  "caption": "Native American flute with long held notes over warm strings and sparse felt piano chords. Crystal clear, clean studio recording, silent background, no hiss, no tape noise, no wind sound. Even, unhurried level from the first note to the last: long smooth transitions, no build-up, no climax, no drums, no beat. Warm lush reverb, soft high end. Made to write by: soothing, tender, spacious, quietly hopeful. Instrumental, no vocals, no bells, no playful sounds.",
+  "structure": "[Theme - simple tender melody from the first second]\n\n[Theme answers itself - long notes, space between phrases]\n\n[Second theme - one soft layer joins, same calm level]\n\n[Theme returns - gentle variation]\n\n[Theme - sparse, peaceful, open ending]"
+ },
+ {
+  "name": "ws-05",
+  "mood": "calm",
+  "bpm": 56,
+  "key": "D major",
+  "duration": 180,
+  "style": "steady",
+  "family": "session",
+  "caption": "Slow warm string orchestra and airy pads with a few single felt piano notes, night-time calm. Crystal clear, clean studio recording, silent background, no hiss, no tape noise, no wind sound. Even, unhurried level from the first note to the last: long smooth transitions, no build-up, no climax, no drums, no beat. Warm lush reverb, soft high end. Made to write by: soothing, tender, spacious, quietly hopeful. Instrumental, no vocals, no bells, no playful sounds.",
+  "structure": "[Theme - simple tender melody from the first second]\n\n[Theme answers itself - long notes, space between phrases]\n\n[Second theme - one soft layer joins, same calm level]\n\n[Theme returns - gentle variation]\n\n[Theme - sparse, peaceful, open ending]"
+ },
+ {
+  "name": "ws-06",
+  "mood": "calm",
+  "bpm": 58,
+  "key": "B minor",
+  "duration": 180,
+  "style": "steady",
+  "family": "session",
+  "caption": "Late-night felt piano, very sparse, with a tender solo violin far in the background and a warm pad. Crystal clear, clean studio recording, silent background, no hiss, no tape noise, no wind sound. Even, unhurried level from the first note to the last: long smooth transitions, no build-up, no climax, no drums, no beat. Warm lush reverb, soft high end. Made to write by: soothing, tender, spacious, quietly hopeful. Instrumental, no vocals, no bells, no playful sounds.",
+  "structure": "[Theme - simple tender melody from the first second]\n\n[Theme answers itself - long notes, space between phrases]\n\n[Second theme - one soft layer joins, same calm level]\n\n[Theme returns - gentle variation]\n\n[Theme - sparse, peaceful, open ending]"
  }
 ]
