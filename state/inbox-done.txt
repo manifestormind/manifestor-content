@@ -365,3 +365,4 @@ https://www.youtube.com/watch?v=sIfTzjJNG8c | SKIP | Muse Video 2, paid AI video
 https://www.youtube.com/watch?v=IV13LzDqxzM | SKIP | showcase of GPT builds; judged from title and description links only (12/20/2026)
 signalapp/Signal-Android | SKIP | phone messenger, AGPL, off-topic (12/20/2026)
 mvt-project/mvt | SKIP | phone forensics, off-topic (12/20/2026)
+https://vm.tiktok.com/ZN84WX7xv/ | SKIP | @denisvencel (SK creator tips: side light, sharp face, format + watch time over camera/trend music); matches STRATEGY, nothing to integrate; tool list gated behind a comment (12/28/2026)
