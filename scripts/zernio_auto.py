@@ -419,7 +419,7 @@ def schedule():
                 if ch == "instagram" and p.get("type") == "reel": psd = {"shareToFeed": True}
                 if ch == "instagram" and p.get("ai"): psd["isAiGenerated"] = True   # owner 12/28/2026: realistic AI always carries the AI label
                 # Collab invites (owner approved 12/16/2026): up to 3 usernames per IG feed post/carousel/reel from the plan field "collaborators"
-                if ch == "instagram" and p.get("type") == "carousel" and not p.get("collaborators") and not p.get("funnel") and "988" not in p.get("caption", ""):
+                if ch == "instagram" and p.get("type") == "carousel" and not p.get("collaborators") and not p.get("no_collab") and not p.get("funnel") and "988" not in p.get("caption", ""):
                     p["collaborators"] = collab_pick(day)   # auto: 3 approved niche accounts, each invited at most once per 30 days
                 if ch == "instagram" and p.get("collaborators") and p.get("type") in ("image", "carousel", "reel"):
                     psd["collaborators"] = [u.lstrip("@") for u in p["collaborators"]][:3]
@@ -470,6 +470,7 @@ def schedule():
         if acc.get("tiktok"):
             # Owner 12/18: TikTok mix = text slideshows first, then single quote slides (image posts), 4 a day, all photo mode (TikTok music)
             ig = [p for p in posts if p.get("channel") == "instagram" and not p.get("funnel") and not p.get("th")]   # Triple Hook never goes to TikTok (A-0023)
+            ig = [p for p in ig if not p.get("ai")]   # 12/28/2026: TikTok (business account) refuses photo posts with the AI label, so AI pictures never go there as photos; they get their own labelled video
             car = [p for p in ig if p.get("type") == "carousel"]
             # 12/23/2026 (E-07, director-2026-12-21 §6.2): posts with channel "tiktok" are TikTok-only (series "Read this slowly · Day N", extra slideshows, quotes) and go first
             only = [p for p in posts if p.get("channel") == "tiktok" and not p.get("film")]
@@ -575,7 +576,7 @@ def ttnow(pid, hhmm=None):
     if tid in done: print("already on TikTok:", tid); return
     acc = {x.get("platform"): (x.get("_id") or x.get("id")) for x in call("GET", "/accounts").get("accounts", [])}
     p = next((x for f in sorted(glob.glob("plan-zernio/*.json"))[-40:] for x in load(f, {"posts": []})["posts"] if x["id"] == pid), None)
-    if not (p and acc.get("tiktok")) or p.get("funnel"): print("not found / no tiktok / funnel post"); sys.exit(1)
+    if not (p and acc.get("tiktok")) or p.get("funnel") or p.get("ai"): print("not found / no tiktok / funnel post"); sys.exit(1)
     at = (now_et().replace(tzinfo=None) + datetime.timedelta(minutes=4)).strftime("%Y-%m-%dT%H:%M:00")
     if hhmm: at = now_et().strftime("%Y-%m-%d") + "T" + hhmm + ":00"
     last, cta_line = tt_offer(p, done)
