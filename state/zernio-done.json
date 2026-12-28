@@ -1192,5 +1192,17 @@
  "nora-01-the-text-fb": {
   "fb": "1947265266440950",
   "at": "2026-12-27T20:47:00"
+ },
+ "nora-02-empty-apartment-ig": {
+  "zernio": "6b32265b0d8f250ec44752c7",
+  "at": "2026-12-29T20:30:00"
+ },
+ "nora-02-empty-apartment-tt-ttf": {
+  "zernio": "6b32265d9b8c0ab4a7010395",
+  "at": "2026-12-29T19:30:00"
+ },
+ "nora-02-empty-apartment-fb": {
+  "fb": "1142747418815951",
+  "at": "2026-12-29T20:30:00"
  }
 }
