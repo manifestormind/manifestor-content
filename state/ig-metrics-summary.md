@@ -1,4 +1,4 @@
-# Instagram metrics 2026-12-27 (156 posts, last 120 days)
+# Instagram metrics 2026-12-28 (160 posts, last 120 days)
 
 score = views + 10*(saves+shares) + 3*comments
 
@@ -7,7 +7,7 @@ score = views + 10*(saves+shares) + 3*comments
 - 2026-10-14 | 179 views, 1 saves, 4 shares | What society dismisses as poor communication is usually just bad energy alignment. Even th | 
 - 2026-10-15 | 142 views, 3 saves, 0 shares | You become precisely what you think about most of the time - yet most people spend their e | 
 - 2026-10-27 | 138 views, 1 saves, 2 shares | Control Your Thoughts Right Now | 
-- 2026-10-16 | 144 views, 1 saves, 0 shares | Did you notice why having a clear goal changes everything? | 
+- 2026-10-24 | 134 views, 2 saves, 0 shares | Stop Chasing External Success Now | 
 
 ## Bottom 5
 - 2026-12-12 | 0 views | 
@@ -16,10 +16,10 @@ score = views + 10*(saves+shares) + 3*comments
 - 2026-12-11 | 0 views | 
 - 2026-12-10 | 0 views | 
 
-## Last 14 days (2026-12-11 to 2026-12-25, posts at least 2 days old)
-- video: 46 posts, median 1 views, saves+shares 3, best 150 | They haven't texted back  and your mind is already writing the ending.
-- image: 23 posts, median 5 views, saves+shares 0, best 7 | Someone asks about your job at dinner  the table goes quiet  and you start explaining your
-- carousel: 24 posts, median 5 views, saves+shares 0, best 13 | Money feels different when you stop checking it in fear.
+## Last 14 days (2026-12-12 to 2026-12-26, posts at least 2 days old)
+- video: 42 posts, median 1 views, saves+shares 3, best 150 | They haven't texted back  and your mind is already writing the ending.
+- image: 21 posts, median 5 views, saves+shares 0, best 7 | January is not a deadline. You can begin on a Tuesday.
+- carousel: 25 posts, median 5 views, saves+shares 0, best 15 | Money feels different when you stop checking it in fear.
 
 ## By music track (avg score)
 - Erik Satie - Gymnopedie No.1 - minds.in.the.water: 150 (1 reels)
@@ -29,7 +29,9 @@ score = views + 10*(saves+shares) + 3*comments
 - Cornfield Chase (Hans Zimmer) - rabanmusik: 24 (1 reels)
 - Clair de Lune - Claude Debussy - beautifuldestinations: 21 (1 reels)
 - Saturn - Sleeping At Last - academbrella: 20 (1 reels)
+- Comptine d'un autre été • Yann Tiersen - jem.wcs: 18 (1 reels)
 - Layanari - take care of yourself - aliumeart: 16 (1 reels)
+- The Beatles: Here Comes The Sun - harpistkt: 15 (1 reels)
 - I'm Happy - Sleeping Lion: 11 (1 reels)
 - Good Times Together - PiNKSHGRFNGR: 11 (1 reels)
 - Lights - Coldfront: 10 (1 reels)
@@ -46,9 +48,8 @@ score = views + 10*(saves+shares) + 3*comments
 - Feeling Good - Nina Simone x @aprilkae.nyc - aprilkae: 3 (1 reels)
 - Enya - Only time - natalie.vedeneeva: 3 (1 reels)
 - Time - Hans Zimmer - rollofcinema: 2 (1 reels)
-- The Beatles: Here Comes The Sun - harpistkt: 1 (1 reels)
 
-## Outliers (2026-11-25 to 2026-12-25): views >= 3x median of the same type
+## Outliers (2026-11-26 to 2026-12-26): views >= 3x median of the same type
 Use: turn every outlier topic into a SERIES (same moment/feeling, new angle) – Producer + Director.
 - video: median 4 views over 61 posts
   - 37.5x | 2026-12-21 | 150 views, reach 110 | They haven't texted back  and your mind is already writing the ending. | Erik Satie - Gymnopedie No.1 - minds.in.the.water
@@ -56,10 +57,11 @@ Use: turn every outlier topic into a SERIES (same moment/feeling, new angle) –
   - 11.2x | 2026-12-20 | 45 views, reach 40 | You typed it. Deleted it. Typed it again. And it's 11:40 p.m. | Mystery of Love (From CMBYN) by Sufjan Stevens - humansofcinema
   - 9.0x | 2026-12-06 | 36 views, reach 25 | Most of us wait for big proof before we believe we're changing. Try co | 
   - 7.5x | 2026-12-18 | 30 views, reach 22 | Say it once. Then live it. | Jack Johnson - Better Together - podarroz_weimaraner
-- carousel: median 5 views over 24 posts
+- carousel: median 5 views over 25 posts
+  - 3.0x | 2026-12-21 | 15 views, reach 6 | Money feels different when you stop checking it in fear. | 
 - image: median 3 views over 37 posts
 
 ## Sends per reach (same window)
-- all posts: 3 shares, 0 saves on 620 accounts reached = 4.8 shares and 0.0 saves per 1,000 reached
+- all posts: 3 shares, 0 saves on 624 accounts reached = 4.8 shares and 0.0 saves per 1,000 reached
   - 143/1k | 2026-12-19 | Don't explain your "no." A short sentence is enough.
   - 91/1k | 2026-12-18 | Say it once. Then live it.
