@@ -50,7 +50,11 @@ def commands():
             if rid: raw = ("/nie " if t.startswith("nie") else "/ano ") + rid.group(0); t = raw.lower(); arg = raw.split(None, 1)[1]
             else:
                 send("Nevidím, ku ktorému návrhu to patrí. Klikni na tlačidlo pod návrhom, alebo odpovedz priamo na správu s návrhom (Reply), alebo napíš /ano A-0001."); continue
-        if t.startswith("/pause"):
+        if t.startswith("/stop"):   # autopilot: hold back one announced piece
+            if re.fullmatch(r"[\w-]{3,80}", arg):
+                open("state/autopilot-stop.txt", "a").write(arg + "\n"); send(f"🛑 Zastavené: {arg}. Nepôjde von.")
+            else: send("Napíš /stop a názov z oznamu.")
+        elif t.startswith("/pause"):
             for p in plans("plan"): shutil.move(f"plan/{p}", f"plan-paused/{p}")
             send("⏸ Publikovanie POZASTAVENÉ. Naplánované príspevky čakajú. Spustíš ho príkazom /resume.")
         elif t.startswith("/resume"):
