@@ -1,12 +1,12 @@
 """MANIFESTOR MIND autopilot: finished, independently reviewed pieces go out by the calendar without a yes for every single one.
-OFF unless state/autopilot.txt says "on" (only the owner's own yes in chat may switch it on). Never prints secrets.
+Runs only while state/autopilot.txt says "on" (owner's yes in chat 12/29/2026; "off" the moment he says stop). Never prints secrets.
 plan-ready/<id>.json = {"id","date":"YYYY-MM-DD","kind":"video|carousel","cta":false,"summary":"slovenský popis","preview":"url",
   "critic":{"score":9,"must_fix":0,"by":"..."},"author":"...","items":[{"file":"plan-zernio/<date>-pm.json","post":{...}}]}
-Step 1: every check passes -> the owner gets one Telegram line at least NOTICE hours ahead ("/stop <id>" holds it back).
-Step 2: NOTICE hours later, no stop -> the posts are written into the plan with owner_ok "auto MM/DD/YYYY".
+Owner 12/29/2026: the first BATCHES batches are announced on Telegram NOTICE hours ahead ("/stop <id>" holds a piece back), after that everything
+that passes the checks goes out without a message. Released posts are written into the plan with owner_ok "auto MM/DD/YYYY".
 Anything that fails a check stays in plan-ready and the reason is written to state/autopilot.md."""
 import datetime, glob, json, os, re, sys
-NOTICE = 20; MIN = 9
+NOTICE = 20; MIN = 9; BATCHES = 3
 BAN = r"manifestator|\bheal(s|ed|ing)?\b|\bcures?\b|\btherapy\b|guarantee|get rich|make money fast|\bmiracle|will come true|100 ?%"
 def load(f, d):
     try: return json.load(open(f))
@@ -58,7 +58,7 @@ def problems(q, today):
             seen.append(ch)
     return bad
 def run(now=None, tell=None):
-    now = now or datetime.datetime.utcnow(); et = now - datetime.timedelta(hours=5); today = et.strftime("%Y-%m-%d"); on = txt("state/autopilot.txt").strip().lower() == "on"
+    now = now or datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None); et = now - datetime.timedelta(hours=5); today = et.strftime("%Y-%m-%d"); on = txt("state/autopilot.txt").strip().lower() == "on"
     st = load("state/autopilot.json", {}); stop = set(txt("state/autopilot-stop.txt").split()); rep = [f"# Autopilot {'ON' if on else 'OFF'} {today}", ""]; new = []
     for f in sorted(glob.glob("plan-ready/*.json")):
         q = load(f, None)
@@ -69,6 +69,7 @@ def run(now=None, tell=None):
         bad = problems(q, today)
         if bad: st.pop(i, None); rep.append(f"- {i}: WAITS: " + "; ".join(bad)); continue
         if not on: rep.append(f"- {i}: ready for {q['date']}, autopilot is off"); continue
+        if not s.get("told") and st.get("_batches", 0) >= BATCHES: s = st[i] = {"told": (now - datetime.timedelta(hours=NOTICE)).isoformat(), "silent": True}
         if not s.get("told"):
             st[i] = {"told": now.isoformat()}; new.append(q); rep.append(f"- {i}: announced for {q['date']}"); continue
         if (now - datetime.datetime.fromisoformat(s["told"])).total_seconds() < NOTICE * 3600: rep.append(f"- {i}: announced, waits {NOTICE} h"); continue
@@ -77,9 +78,11 @@ def run(now=None, tell=None):
             d["posts"].append({**it["post"], "owner_ok": "auto " + et.strftime("%m/%d/%Y"), "critic": q["critic"]["score"]}); save(it["file"], d)
         st[i]["released"] = now.isoformat(); rep.append(f"- {i}: RELEASED for {q['date']}")
     if new and tell:
-        try: tell("🎬 Pôjde von automaticky:\n\n" + "\n\n".join(f"{q['date'][5:7]}/{q['date'][8:]} {q.get('summary', q['id'])}\nKritik {q['critic']['score']}/10\n{q.get('preview', '')}\nNechceš? /stop {q['id']}" for q in new))
+        n = st.get("_batches", 0) + 1; st["_batches"] = n
+        try: tell(f"🎬 Pôjde von automaticky (oznam {n} z {BATCHES}, potom už bez oznamov):\n\n" + "\n\n".join(f"{q['date'][5:7]}/{q['date'][8:]} {q.get('summary', q['id'])}\nKritik {q['critic']['score']}/10\n{q.get('preview', '')}\nNechceš? /stop {q['id']}" for q in new))
         except Exception as e:
             print("telegram failed", type(e).__name__)
+            st["_batches"] = n - 1
             for q in new: st.pop(q["id"], None)          # nobody was told -> nothing may go out
     save("state/autopilot.json", st); open("state/autopilot.md", "w").write("\n".join(rep) + "\n"); print("\n".join(rep))
 if __name__ == "__main__":
