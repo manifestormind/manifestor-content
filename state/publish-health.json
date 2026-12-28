@@ -1,22 +1,22 @@
 {
- "checked": "2026-12-27T22:05",
+ "checked": "2026-12-28T04:40",
  "summary": {
   "instagram": {
-   "due_5d": 16,
-   "published_5d": 6,
-   "last_published": "2026-12-27T14:00:00",
+   "due_5d": 15,
+   "published_5d": 5,
+   "last_published": "2026-12-27T20:42:00",
    "alarm": false
   },
   "ig-story": {
-   "due_5d": 10,
-   "published_5d": 3,
+   "due_5d": 9,
+   "published_5d": 2,
    "last_published": "2026-12-27T09:30:00",
    "alarm": false
   },
   "tiktok": {
-   "due_5d": 19,
-   "published_5d": 18,
-   "last_published": "2026-12-27T09:00:00",
+   "due_5d": 17,
+   "published_5d": 17,
+   "last_published": "2026-12-27T21:02:00",
    "alarm": false
   }
  },
@@ -35,54 +35,6 @@
   }
  ],
  "posts": [
-  {
-   "id": "2026-12-22-pm-c1-ig-tt",
-   "channel": "tiktok",
-   "at": "2026-12-22T17:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.tiktok.com/@manifestor_mind/video/7722259613139078433"
-  },
-  {
-   "id": "2026-12-22-pm-c1-ig",
-   "channel": "instagram",
-   "at": "2026-12-22T18:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/p/DhRPVsUD6-0/"
-  },
-  {
-   "id": "2026-12-22-am-01-ttv",
-   "channel": "tiktok",
-   "at": "2026-12-22T19:30:00",
-   "status": "?",
-   "error": "HTTP 404",
-   "url": null
-  },
-  {
-   "id": "2026-12-22-pm-b1-ig",
-   "channel": "instagram",
-   "at": "2026-12-22T20:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/p/DhRc8tvjN3z/"
-  },
-  {
-   "id": "2026-12-22-pm-v1-ig-story",
-   "channel": "ig-story",
-   "at": "2026-12-22T21:15:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/stories/manifestor_mind/4058174703240561609"
-  },
-  {
-   "id": "2026-12-22-am-08-tt",
-   "channel": "tiktok",
-   "at": "2026-12-22T21:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.tiktok.com/@manifestor_mind/video/7722321298843602209"
-  },
   {
    "id": "2026-12-23-am-w1-ig",
    "channel": "instagram",
@@ -394,6 +346,22 @@
    "status": "published",
    "error": "",
    "url": "https://www.instagram.com/p/DhdocjxG1Kh/"
+  },
+  {
+   "id": "nora-01-the-text-ig",
+   "channel": "instagram",
+   "at": "2026-12-27T20:42:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.instagram.com/reel/DheWTeHqAPm/"
+  },
+  {
+   "id": "nora-01-the-text-tt-ttf",
+   "channel": "tiktok",
+   "at": "2026-12-27T21:02:00",
+   "status": "published",
+   "error": "",
+   "url": "https://www.tiktok.com/@manifestor_mind/video/7724169501914271015"
   }
  ]
 }
