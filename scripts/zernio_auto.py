@@ -144,6 +144,7 @@ LETTER_CTA = {"instagram": "Want a free printable letter from your future self? 
 def with_cta(text, ch, p):
     """Owner 12/18/2026: every post must tell people clearly what to comment. One plain line before the hashtags.
     Skipped when the post already asks for a comment keyword or is a funnel post."""
+    if p.get("no_cta"): return text   # strategy 12/28/2026: at most every third post asks for something
     if p.get("funnel") or "Comment GUIDE" in text or "Comment LETTER" in text: return text
     if ch == "instagram" and p.get("type") != "carousel": return text   # owner 12/26/2026: no comment request under every post
     lines = text.rstrip().split("\n"); i = len(lines)
@@ -201,6 +202,7 @@ def tt_desc(p, cta_line):
     return (cap + "\n\n" + TT_LETTER + " " + cta_line)[:3900]
 def tt_offer(p, done):
     """(last slides, caption line) for the next TikTok post; empty when this post does not ask"""
+    if p.get("no_cta"): return [], ""
     n = sum(1 for k in done if k.endswith("-tt"))
     if not tt_asks(n): return [], ""
     img, line = tt_cta(p, n // 3); return [{"type": "image", "url": img}], line

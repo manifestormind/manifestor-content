@@ -1,0 +1,36 @@
+{
+ "date": "2027-01-05",
+ "slot": "am",
+ "posts": [
+  {
+   "id": "car-02-secure-people-ig",
+   "channel": "instagram",
+   "type": "carousel",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-nl-secure-s01.jpg",
+   "cover_url": "",
+   "title": "",
+   "caption": "7 things secure people don't explain.\n\nNot cold, not rude. Just done writing essays about a simple no.\n\nWhich one do you still over-explain?\n\nA reflection practice, not a promise of results.\n\n#secureattachment #boundaries #peoplepleasing #manifestormind",
+   "tags": "",
+   "link": "",
+   "board_id": "",
+   "alt_text": "7 things secure people don't explain: why they need a night to think about it, why they left the party early, a no they already said, how long it takes them to text back, what they spend their money on, who they're not ready to forgive, why they changed their mind.",
+   "synthetic": "false",
+   "media_urls": [
+    "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-nl-secure-s01.jpg",
+    "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-nl-secure-s02.jpg",
+    "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-nl-secure-s03.jpg",
+    "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-nl-secure-s04.jpg",
+    "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-nl-secure-s05.jpg",
+    "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-nl-secure-s06.jpg",
+    "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-nl-secure-s07.jpg",
+    "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-nl-secure-s08.jpg",
+    "https://manifestormind.github.io/manifestor-content/media/img/2026-12-30-nl-secure-s09.jpg"
+   ],
+   "look": "secure-carousel",
+   "owner_ok": "12/28/2026",
+   "no_cta": true,
+   "time": "12:00",
+   "from_held": "2026-12-30-nl-secure-ig"
+  }
+ ]
+}
