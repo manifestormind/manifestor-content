@@ -150,6 +150,7 @@ def main():
         posts = []
         for slot in ("am", "pm"): posts += load(f"plan-zernio/{day}-{slot}.json", {"posts": []})["posts"]
         mine = [p for p in posts if p.get("channel") == "facebook"]
+        if os.path.exists("state/social-paused.txt"): mine = [p for p in mine if p.get("owner_ok")]   # owner 12/28/2026: only posts he approved
         late = 0
         for i, p in enumerate(mine):
             if p["id"] in done: continue

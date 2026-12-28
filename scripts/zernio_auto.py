@@ -394,6 +394,8 @@ def schedule():
         posts = []
         for slot in ("am", "pm"):
             posts += load(f"plan-zernio/{day}-{slot}.json", {"posts": []})["posts"]
+        # Owner 12/28/2026: while state/social-paused.txt exists only posts he approved himself ("owner_ok": "MM/DD/YYYY") go out.
+        if os.path.exists("state/social-paused.txt"): posts = [p for p in posts if p.get("owner_ok")]
         late = 0
         for ch in ("instagram", "facebook"):
             if not acc.get(ch): print("no account", ch); continue
@@ -581,8 +583,43 @@ def ttdelete(ids):
     for i in ids.split(","):
         r = call("DELETE", "/posts/" + i); print("delete", i, "ok" if "_error" not in r else r)
 
-if sys.argv[1].startswith("ttdelete:"): ttdelete(sys.argv[1].split(":", 1)[1])
+def hold_youtube():
+    """While social is paused, YouTube items without the owner's yes leave plan/ (Make publishes from there) and wait in plan-held/."""
+    if not os.path.exists("state/social-paused.txt"): return
+    t = now_et().strftime("%Y-%m-%d")
+    for f in sorted(glob.glob("plan/20*.json")):
+        if os.path.basename(f)[:10] < t: continue
+        d = load(f, {"posts": []}); out = [p for p in d["posts"] if p.get("channel") != "pinterest" and not p.get("owner_ok")]
+        if not out: continue
+        h = "plan-held/plan/" + os.path.basename(f); old = load(h, {**d, "posts": []})
+        ids = {p["id"] for p in old["posts"]}; old["posts"] += [p for p in out if p["id"] not in ids]; save(h, old)
+        d["posts"] = [p for p in d["posts"] if p not in out]; save(f, d); print("held", os.path.basename(f), len(out))
+
+def unschedule():
+    """Owner 12/28/2026 "ANO, pozastavit": take back everything still waiting (never a published post). Zernio by status, Facebook by its own scheduled list and unpublished videos."""
+    import fb_direct as F
+    done = load("state/zernio-done.json", {}); held = load("plan-held/unscheduled-2026-12-28.json", {}); now = now_et().replace(tzinfo=None).strftime("%Y-%m-%dT%H:%M:%S"); left = []
+    sched = {str(q["id"]).split("_")[-1]: q["id"] for q in F.api(f"/{F.PAGE}/scheduled_posts", {"fields": "id", "limit": "100"}, method="GET").get("data", [])}
+    print("facebook scheduled list:", len(sched))
+    for pid, v in list(done.items()):
+        if not isinstance(v, dict) or str(v.get("at", "")) <= now: continue
+        if v.get("zernio"):
+            r = call("GET", "/posts/" + v["zernio"]); st = str((r.get("post") or r).get("status", "")).lower()
+            d = call("DELETE", "/posts/" + v["zernio"]) if st in ("scheduled", "draft") else {"_error": st or r.get("_error")}
+        elif v.get("fb"):
+            x = str(v["fb"]).split("_")[-1]; g = F.api("/" + str(v["fb"]), {"fields": "published"}, method="GET")
+            ok = x in sched or g.get("published") is False
+            d = F.api("/" + (sched.get(x) or str(v["fb"])), {}, method="DELETE") if ok else {"_error": "not found as scheduled", "_body": str(g)[:160]}
+        else: continue
+        if "_error" in d: left.append(pid); print("NOT removed", pid, v.get("at"), d["_error"], str(d.get("_body", ""))[:160])
+        else: held[pid] = v; done.pop(pid); print("removed", pid, v.get("at"))
+        save("state/zernio-done.json", done); save("plan-held/unscheduled-2026-12-28.json", held)
+    rest = F.api(f"/{F.PAGE}/scheduled_posts", {"fields": "id,message,scheduled_publish_time", "limit": "100"}, method="GET").get("data", [])
+    print("LEFT", left, "| facebook still scheduled:", [(q["id"], (q.get("message") or "")[:40]) for q in rest])
+
+if sys.argv[1] == "unschedule": unschedule(); hold_youtube()
+elif sys.argv[1].startswith("ttdelete:"): ttdelete(sys.argv[1].split(":", 1)[1])
 elif sys.argv[1].startswith("ignow:"): ignow(sys.argv[1].split(":", 1)[1])
 elif sys.argv[1].startswith("ttnow:"): ttnow(sys.argv[1].split(":", 1)[1])
 elif sys.argv[1].startswith("ttretry:"): ttnow(*sys.argv[1].split(":", 1)[1].split("@"))
-else: {"sweep": sweep, "schedule": schedule, "publish": publish}[sys.argv[1]]()
+else: {"sweep": sweep, "schedule": schedule, "publish": publish}[sys.argv[1]](); hold_youtube()
