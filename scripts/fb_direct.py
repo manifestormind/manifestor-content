@@ -83,7 +83,8 @@ def publish(p, ts):
                 headers={"Authorization": "OAuth " + TOKEN, "file_url": p["media_url"]})
         if not u.get("success"): return None, u
         r = api(f"/{PAGE}/video_reels", {"upload_phase": "finish", "video_id": vid, "video_state": "SCHEDULED",
-                                          "scheduled_publish_time": ts, "description": text(p), "title": (p.get("title") or "")[:90]})
+                                          "scheduled_publish_time": ts, "description": text(p), "title": (p.get("title") or "")[:90],
+                                          **({"is_ai_generated": "true"} if p.get("ai") else {})})
         return (vid if r.get("success") else None), r
     return None, {"_error": "type", "_body": t}
 
@@ -151,6 +152,7 @@ def main():
         for slot in ("am", "pm"): posts += load(f"plan-zernio/{day}-{slot}.json", {"posts": []})["posts"]
         mine = [p for p in posts if p.get("channel") == "facebook"]
         if os.path.exists("state/social-paused.txt"): mine = [p for p in mine if p.get("owner_ok")]   # owner 12/28/2026: only posts he approved
+        mine = [p for p in mine if not (p.get("film") and not p.get("ai"))]   # a film without the AI label never goes out
         late = 0
         for i, p in enumerate(mine):
             if p["id"] in done: continue

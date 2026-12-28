@@ -396,6 +396,8 @@ def schedule():
             posts += load(f"plan-zernio/{day}-{slot}.json", {"posts": []})["posts"]
         # Owner 12/28/2026: while state/social-paused.txt exists only posts he approved himself ("owner_ok": "MM/DD/YYYY") go out.
         if os.path.exists("state/social-paused.txt"): posts = [p for p in posts if p.get("owner_ok")]
+        for p in [p for p in posts if p.get("film") and not p.get("ai")]: print("BLOCKED film without the AI label:", p["id"])
+        posts = [p for p in posts if not (p.get("film") and not p.get("ai"))]
         late = 0
         for ch in ("instagram", "facebook"):
             if not acc.get(ch): print("no account", ch); continue
@@ -413,6 +415,7 @@ def schedule():
                 psd = {}
                 if ch == "facebook" and p.get("type") == "reel": psd = {"contentType": "reel", "title": (p.get("title") or "")[:90]}
                 if ch == "instagram" and p.get("type") == "reel": psd = {"shareToFeed": True}
+                if ch == "instagram" and p.get("ai"): psd["isAiGenerated"] = True   # owner 12/28/2026: realistic AI always carries the AI label
                 # Collab invites (owner approved 12/16/2026): up to 3 usernames per IG feed post/carousel/reel from the plan field "collaborators"
                 if ch == "instagram" and p.get("type") == "carousel" and not p.get("collaborators") and not p.get("funnel") and "988" not in p.get("caption", ""):
                     p["collaborators"] = collab_pick(day)   # auto: 3 approved niche accounts, each invited at most once per 30 days
@@ -422,7 +425,8 @@ def schedule():
                 # A-0011 (owner 12/13/2026): trial reels – shown first to non-followers; only reels marked "trial": true, never FB/Stories
                 if ch == "instagram" and p.get("type") == "reel" and p.get("trial") and os.path.exists("state/trial-enabled.txt"): psd["trialParams"] = {"graduationStrategy": "SS_PERFORMANCE"}
                 tries, mood = [None], ""
-                if ch == "instagram" and p.get("type") == "reel":
+                # "own_music": true = the film was cut to our own track, it keeps its own sound (no library song)
+                if ch == "instagram" and p.get("type") == "reel" and not p.get("own_music"):
                     cands, heavy, mood = pick(acc["instagram"], p["caption"], used); tries = cands[:6] or [None]
                     # Owner 12/26/2026: the plan may name the song (audio_id/audio_title); the picker above is the fallback.
                     # Voice videos take ONLY the approved instrumental tracks in state/voice-music.json (no singing, no audio of other Reels), least recently used first.
@@ -466,7 +470,7 @@ def schedule():
             ig = [p for p in posts if p.get("channel") == "instagram" and not p.get("funnel") and not p.get("th")]   # Triple Hook never goes to TikTok (A-0023)
             car = [p for p in ig if p.get("type") == "carousel"]
             # 12/23/2026 (E-07, director-2026-12-21 §6.2): posts with channel "tiktok" are TikTok-only (series "Read this slowly · Day N", extra slideshows, quotes) and go first
-            only = [p for p in posts if p.get("channel") == "tiktok"]
+            only = [p for p in posts if p.get("channel") == "tiktok" and not p.get("film")]
             cands = only + car[:3] + [p for p in ig if p.get("type") == "image"] + car[3:]
             # weekdays 10:30/13:00/17:30/21:30 ET; Sat+Sun the first slot moves to 09:00 (Buffer 2026: weekend mornings are TikTok's strongest window)
             SL = ["09:00" if datetime.date.fromisoformat(day).weekday() >= 5 else "10:30", "13:00", "17:30", "21:30"]
@@ -491,6 +495,19 @@ def schedule():
                 if "_error" in res: print("tiktok fail", p["id"], res["_error"], res["_body"][:200]); tg(f"⚠️ TikTok {p['id']} sa nepodarilo naplánovať (skúsim pri ďalšom behu)."); continue
                 done[tid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done)
                 log.append(f"{at[5:7]}/{at[8:10]} {at[11:16]} TikTok {'slideshow' if p.get('type') == 'carousel' else 'citát'}")
+        # Owner 12/28/2026: films with Nora (channel "tiktok", type "reel", film+ai) go out as they are, own sound, AI label on.
+        if acc.get("tiktok"):
+            for p in [p for p in posts if p.get("channel") == "tiktok" and p.get("film") and p.get("type") == "reel"]:
+                vid = p["id"] + "-ttf"
+                if vid in done: continue
+                at, moved = when(day, p.get("time", "19:30"), now, late); late += moved
+                res = call("POST", "/posts", {"content": p["caption"][:2100], "mediaItems": [{"type": "video", "url": p["media_url"]}],
+                    "platforms": [{"platform": "tiktok", "accountId": acc["tiktok"]}],
+                    "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
+                        "video_made_with_ai": True, "content_preview_confirmed": True, "express_consent_given": True},
+                    "scheduledFor": at, "timezone": TZ})
+                if "_error" in res: print("tiktok film fail", p["id"], res["_error"], res["_body"][:200]); continue
+                done[vid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done); log.append(f"{at[5:7]}/{at[8:10]} {at[11:16]} TikTok film (AI)")
         # state/tt-video.txt = off: no TikTok videos until the owner has approved the new calm tracks (12/22: our epic tracks = "5 of 10")
         reels_tt = [r for r in reels if not r.get("th")]
         if acc.get("tiktok") and reels_tt and load_txt("state/tt-video.txt") != "off":   # TikTok video test: 1 a day, 19:30 ET (records/data/decisions.csv 2026-12-18)
@@ -506,6 +523,7 @@ def schedule():
                 if "_error" in res: print("tiktok video fail", p["id"], res["_error"], res["_body"][:200])
                 else: done[vid] = {"zernio": (res.get("post") or res).get("_id"), "at": at}; save("state/zernio-done.json", done); log.append(f"{at[5:7]}/{at[8:10]} {at[11:16]} TikTok video")
         for j, p in enumerate(reels):
+            if p.get("ai"): continue   # Stories have no AI label through the API -> no Story of an AI film
             sid = p["id"] + "-story"
             if sid in done or not acc.get("instagram"): continue
             at, moved = when(day, STORY_SLOTS[j], now, late); late += moved
