@@ -1,0 +1,27 @@
+{
+ "name": "ws-06-nolm-s900",
+ "mood": "calm",
+ "file": "music/v2/ws-06-nolm-s900.mp3",
+ "score": -21.61,
+ "metrics": {
+  "spread_db": 9.8,
+  "zcr": 738,
+  "hook_db": -10.0,
+  "noise_floor": -35.8,
+  "noise_flatness": 1.288
+ },
+ "seed": 0,
+ "all": [
+  [
+   -21.61,
+   {
+    "spread_db": 9.8,
+    "zcr": 738,
+    "hook_db": -10.0,
+    "noise_floor": -35.8,
+    "noise_flatness": 1.288
+   }
+  ]
+ ],
+ "status": "pending"
+}
