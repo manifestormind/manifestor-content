@@ -158,7 +158,7 @@ def main():
             if p["id"] in done: continue
             if key(text(p)) in seen:
                 done[p["id"]] = {"fb": "dup-skip", "at": day}; save("state/zernio-done.json", done); print("skip, already on page:", p["id"]); continue
-            t = datetime.datetime.strptime(f"{day} {(SLOTS4 if len(mine) <= 4 else SLOTS)[min(i, len(SLOTS) - 1)]}", "%Y-%m-%d %H:%M")
+            t = datetime.datetime.strptime(f"{day} {p.get('time') or (SLOTS4 if len(mine) <= 4 else SLOTS)[min(i, len(SLOTS) - 1)]}", "%Y-%m-%d %H:%M")
             if t < now + datetime.timedelta(minutes=15): t = now + datetime.timedelta(minutes=20 + 20 * late); late += 1
             ts = int(t.replace(tzinfo=ET).timestamp())
             pid, r = publish(p, ts)

@@ -410,7 +410,7 @@ def schedule():
             elif ch == "instagram" and len(mine) <= len(CAP_SLOTS): slots = CAP_SLOTS   # Producer 12/23: a plan written as 3 posts gets the same three times (E-08), not 07:30/09:30/11:30
             for i, p in enumerate(mine):
                 if p["id"] in done: continue
-                hhmm = slots[i] if i < len(slots) else slots[-1]
+                hhmm = p.get("time") or (slots[i] if i < len(slots) else slots[-1])   # "time": "HH:MM" ET in the plan wins (films approved for the evening, 12/28/2026)
                 at, moved = when(day, hhmm, now, late); late += moved
                 psd = {}
                 if ch == "facebook" and p.get("type") == "reel": psd = {"contentType": "reel", "title": (p.get("title") or "")[:90]}

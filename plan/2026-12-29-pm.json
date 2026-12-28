@@ -3,6 +3,24 @@
  "slot": "pm",
  "posts": [
   {
+   "type": "short",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2026-12-29-nora-the-empty-apartment.mp4",
+   "cover_url": "",
+   "title": "Then She Got Her Own Keys #shorts",
+   "caption": "She waited three years for a ring. Then she got her own keys.\n\nSend this to the friend who is building a home on her own terms.\n\nA short film by MANIFESTOR MIND. Made with AI. Original music.\n\n#manifestation #selfworth #newbeginnings",
+   "tags": "manifestation, self worth, first apartment, new beginnings, starting over, independence, short film",
+   "link": "",
+   "board_id": "",
+   "alt_text": "A short film: a woman sits with a coffee on the floor of her empty, sunny apartment, her keys resting on a leather journal, and smiles.",
+   "synthetic": "true",
+   "ai": true,
+   "film": true,
+   "own_music": true,
+   "owner_ok": "12/28/2026",
+   "id": "nora-02-empty-apartment-yt",
+   "channel": "youtube"
+  },
+  {
    "id": "2026-12-29-pm-04",
    "channel": "pinterest",
    "type": "pin",
