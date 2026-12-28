@@ -1,8 +1,12 @@
-# YouTube digest (free, YouTube Data API): 18669 videos read, 2395 mention repos or tool keywords
+# YouTube digest (free, YouTube Data API): 18691 videos read, 2399 mention repos or tool keywords
 
 Format: date | channel | title | repos in description | URL. Link Scout: pick the most promising 3-5 per run for a transcript (1 credit each, within the credit cap); everything else is judged from title + repos for free.
 
+- 2026-12-28 | IndyDevDan | GPT-Live-1.2 Builds WITH Me: VIDEO Prompts with Pi, Astra, and Herdr | disler/oai-video-agent | https://www.youtube.com/watch?v=XZcVa0TcgEE
+- 2026-12-28 | Jack Roberts | Claude Can Actually Design & Check Your Logo | kaankiziltug/logo-design-skill | https://www.youtube.com/watch?v=BjV-Nx_s_Zw
 - 2026-12-27 | Duncan Rogoff | Learn Claude Code | Claude Code + Grokbot Is So Good It Feels Illegal | - | https://www.youtube.com/watch?v=h5CjonXNOzs
+- 2026-12-27 | Beau Johnson | 25 Biggest AI Releases This Week, Ranked for Builders | 0x0funky/agent-sprite-forge, Leonxlnx/cinetic, NVIDIA/NOCA, NVlabs/nanolize | https://www.youtube.com/watch?v=NjX1n9pa5_k
+- 2026-12-27 | Jack Roberts | Turn Any Video into a Launch Video with Claude | nexu-io/openmotion | https://www.youtube.com/watch?v=HaBqbqZ30LM
 - 2026-12-27 | Jack Roberts | Anthropic Just DESTROYED Animation… Insane | cth9191/cpp-motion-guide | https://www.youtube.com/watch?v=BPRrPJpL-fA
 - 2026-12-27 | Jack Roberts | 3 Free Open Source Apps From GitHub (No Subscription Required) | AppFlowy-IO/AppFlowy, upscayl/upscayl, webadderallorg/Recordly | https://www.youtube.com/watch?v=5uaRD2Kvg-g
 - 2026-12-27 | AI LABS | Insane Claude Motion Graphics Skills That Are Blowing Up Right Now | JuneYaooo/rea-video, Leonxlnx/cinetic, Tejashmakwana/motionmaxxing, huypham85/app-3d-video-skill | https://www.youtube.com/watch?v=0ewTWJtsKiE
@@ -398,7 +402,3 @@ Format: date | channel | title | repos in description | URL. Link Scout: pick th
 - 2026-10-13 | AI LABS | Google Just Fixed AI Design By Releasing This | doodledood/claude-code-plugins | https://www.youtube.com/watch?v=au2TI8sdq8E
 - 2026-10-13 | Jack Roberts | I Replaced Adobe (100% Free Open Source) | - | https://www.youtube.com/watch?v=TVWOHkZrmIQ
 - 2026-10-13 | Claude | Coding on the go with Claude Code | - | https://www.youtube.com/watch?v=-OH1y7CjIew
-- 2026-10-12 | Danny Why | Claude Code Just Changed The Internet Forever | - | https://www.youtube.com/watch?v=bre6ZbmRgck
-- 2026-10-12 | Cole Medin | Is Learning to Build Software Still Worth It with AI? (My Honest Take) | morluto/rea | https://www.youtube.com/watch?v=PMOnd8T7Py0
-- 2026-10-12 | IndyDevDan | Pi Durable PROACTIVE Agents: Jev Triggers My ON-CALL Pi Agent | disler/durable-pi | https://www.youtube.com/watch?v=DNDYYHsypZg
-- 2026-10-12 | Jack Roberts | I Tested the Viral Reverse Engineering Repo (What You Need to Know) | - | https://www.youtube.com/watch?v=8rBiTpcoTrM

@@ -1,28 +1,28 @@
-# Watchlist feed (2026-12-27 16:42 UTC)
+# Watchlist feed (2026-12-28 16:56 UTC)
 
 ## NEW items (not processed yet)
-- [YouTube] Ask Claude This Before Your Next Pitch | https://www.youtube.com/shorts/WWBsqfzVfUo | 2026-12-27 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] Claude Code + Grokbot Is So Good It Feels Illegal | https://www.youtube.com/watch?v=h5CjonXNOzs | 2026-12-27 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
-- [YouTube] GPT-6.3 Astra Builds Insane Video Games! (i wish someone showed me this sooner) | https://www.youtube.com/watch?v=k5YXXa38w8g | 2026-12-27 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
-- [YouTube] You Can Run Your Own AI Now (Free, 8 GB Is Enough) | https://www.youtube.com/watch?v=fGTqWk502R8 | 2026-12-26 | source: https://www.youtube.com/channel/UCNopx-2tlNE1f9ovoIHub4g
-- [YouTube] Can a robot be gentle? | https://www.youtube.com/shorts/WQMj9XC1LAI | 2026-12-26 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] How to build a custom office dashboard with Claude AI #ai #tutorial #productivity | https://www.youtube.com/shorts/US2-QO3Al-E | 2026-12-27 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
-- [YouTube] Create Viral Content With AI! | https://www.youtube.com/shorts/8WgRtQoK9Ws | 2026-12-27 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
-- [YouTube] xQc accidentally taught a prompting masterclass | https://www.youtube.com/shorts/marIaGdmOlg | 2026-12-27 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] THIS Is Why Your AI Prompts Suck | https://www.youtube.com/shorts/yJy6xa4jTk4 | 2026-12-27 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] How I Keep AI Working for Hours With One Prompt | https://www.youtube.com/shorts/dcWOc0OVKZs | 2026-12-26 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] Why a Researcher Called Claude a $200 Paperweight | https://www.youtube.com/shorts/vEPrVAuMlJY | 2026-12-26 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] Claude 3D Builds Will Create 1,000 Millionaires | https://www.youtube.com/watch?v=Y3W1Es5xiMo | 2026-12-27 | source: https://youtube.com/@gregisenberg
-- [YouTube] How to Stop Typing on Your Computer (Claude's Hidden Button) | https://www.youtube.com/shorts/b-_hsjEtK5g | 2026-12-27 | source: https://youtube.com/@designwithmay
-- [YouTube] He Used Codex to Turn His Desk Into a Game. We Tried Table Wars | https://www.youtube.com/shorts/9VtuBwtToHA | 2026-12-27 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] What xQc’s “Swarm It” Actually Does in Codex | https://www.youtube.com/shorts/h31r4lKqK44 | 2026-12-27 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Why the Slower Part Takes the Lead in This AI Factory | https://www.youtube.com/shorts/YGuWTd-9KdA | 2026-12-26 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] 20 Insane Things People Built With Claude This Week | https://www.youtube.com/watch?v=S9b0t4CShTs | 2026-12-26 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Insane Claude Motion Graphics Skills That Are Blowing Up Right Now | https://www.youtube.com/watch?v=0ewTWJtsKiE | 2026-12-27 | source: https://www.youtube.com/channel/UCelfWQr9sXVMTvBzviPGlFw
-- [YouTube] 3 Free Open Source Apps From GitHub (No Subscription Required) | https://www.youtube.com/shorts/5uaRD2Kvg-g | 2026-12-27 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] Anthropic Just DESTROYED Animation… Insane | https://www.youtube.com/watch?v=BPRrPJpL-fA | 2026-12-27 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] Everyone's Wrong About This Job | https://www.youtube.com/shorts/LDRn1Nb6p9I | 2026-12-27 | source: https://youtube.com/@techwithtim
-- [YouTube] Claude Just Changed YouTube 2D Animation Forever | https://www.youtube.com/watch?v=ynNBs5AtFsQ | 2026-12-27 | source: https://youtube.com/@danny_why
+- [YouTube] Takto si nastav AI | https://www.youtube.com/shorts/pWbx1yUwt7w | 2026-12-28 | source: https://youtube.com/@kamilaujesky
+- [YouTube] Si zodpovedný za to, čo ti AI vygeneruje | https://www.youtube.com/shorts/tRHLv8waiKI | 2026-12-27 | source: https://youtube.com/@kamilaujesky
+- [YouTube] Ako ti AI klame | https://www.youtube.com/shorts/cm4KREgjQgw | 2026-12-27 | source: https://youtube.com/@kamilaujesky
+- [YouTube] Stačila jedna veta a AI úplne otočila názor | https://www.youtube.com/watch?v=ZZW12vG7Msk | 2026-12-27 | source: https://youtube.com/@kamilaujesky
+- [YouTube] How Anthropic Uses Claude to Prevent Crashes | https://www.youtube.com/shorts/UTdLYCysIFE | 2026-12-28 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] GPT-Live-1.2 Builds WITH Me: VIDEO Prompts with Pi, Astra, and Herdr | https://www.youtube.com/watch?v=XZcVa0TcgEE | 2026-12-28 | source: https://www.youtube.com/@indydevdan
+- [YouTube] I Told Claude to Make 20 Different Web Designs for the Same Website (It Was Insane) | https://www.youtube.com/watch?v=CESmSl5tGwk | 2026-12-28 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
+- [YouTube] Turn Off Your Wi-Fi. This AI Still Reads Your Lease | https://www.youtube.com/shorts/jHmVPwSw3yw | 2026-12-27 | source: https://www.youtube.com/channel/UCNopx-2tlNE1f9ovoIHub4g
+- [YouTube] A place where the little wins add up | https://www.youtube.com/shorts/mx0oTbSDXE8 | 2026-12-27 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
+- [YouTube] GENIUS Prompting Trick I Learned From xQc | https://www.youtube.com/shorts/b_qmIKZmGBE | 2026-12-28 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] He Used AI to Build a Wall With 160 Motorized Pixels | https://www.youtube.com/shorts/4TcmwfU5KGA | 2026-12-28 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] My Kids Wanted Pokémon Meets Minecraft. So We Built It. | https://www.youtube.com/shorts/DOH1IKpINYw | 2026-12-28 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Why Tablextract Read One PDF and Missed the Same Prices in Another | https://www.youtube.com/shorts/1lEf0fZTa3M | 2026-12-28 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] How a Codex Game Turned Water Into a Mirror | https://www.youtube.com/shorts/Ki9S_sb4SFo | 2026-12-27 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] 25 Biggest AI Releases This Week, Ranked for Builders | https://www.youtube.com/watch?v=NjX1n9pa5_k | 2026-12-27 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Claude Can Actually Design & Check Your Logo | https://www.youtube.com/shorts/BjV-Nx_s_Zw | 2026-12-28 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] How to Catch Claude Hallucinations in Seconds | https://www.youtube.com/shorts/gm51Nt2u7Pk | 2026-12-28 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] Turn Any Video into a Launch Video with Claude | https://www.youtube.com/shorts/HaBqbqZ30LM | 2026-12-27 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] How to Use Google Gemini Notebook – Beginner’s Tutorial | https://www.youtube.com/watch?v=sdqD3syITUc | 2026-12-28 | source: https://youtube.com/@kevinstratvert
+- [YouTube] ChatGPT Astra Guide: How to Use ChatGPT Astra 6.3 For Beginners (Become a PRO!) | https://www.youtube.com/watch?v=AeFAoHl42nQ | 2026-12-28 | source: https://youtube.com/@iamaimaster
+- [YouTube] What an AI Engineer Really Builds | https://www.youtube.com/shorts/87OaCg46U6w | 2026-12-28 | source: https://youtube.com/@techwithtim
+- [YouTube] Publish your Google AI Studio Website in 7 Minutes (Upload & Host) | https://www.youtube.com/watch?v=3Pze1s1u6N0 | 2026-12-28 | source: https://youtube.com/@meticsmedia
 
 ## Instagram profiles (no free feed – owner sends concrete reel links)
 - https://www.instagram.com/hayderdotdev
