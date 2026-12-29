@@ -1,28 +1,30 @@
-# Watchlist feed (2026-12-28 16:56 UTC)
+# Watchlist feed (2026-12-29 16:55 UTC)
 
 ## NEW items (not processed yet)
-- [YouTube] Takto si nastav AI | https://www.youtube.com/shorts/pWbx1yUwt7w | 2026-12-28 | source: https://youtube.com/@kamilaujesky
-- [YouTube] Si zodpovedný za to, čo ti AI vygeneruje | https://www.youtube.com/shorts/tRHLv8waiKI | 2026-12-27 | source: https://youtube.com/@kamilaujesky
-- [YouTube] Ako ti AI klame | https://www.youtube.com/shorts/cm4KREgjQgw | 2026-12-27 | source: https://youtube.com/@kamilaujesky
-- [YouTube] Stačila jedna veta a AI úplne otočila názor | https://www.youtube.com/watch?v=ZZW12vG7Msk | 2026-12-27 | source: https://youtube.com/@kamilaujesky
-- [YouTube] How Anthropic Uses Claude to Prevent Crashes | https://www.youtube.com/shorts/UTdLYCysIFE | 2026-12-28 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] GPT-Live-1.2 Builds WITH Me: VIDEO Prompts with Pi, Astra, and Herdr | https://www.youtube.com/watch?v=XZcVa0TcgEE | 2026-12-28 | source: https://www.youtube.com/@indydevdan
-- [YouTube] I Told Claude to Make 20 Different Web Designs for the Same Website (It Was Insane) | https://www.youtube.com/watch?v=CESmSl5tGwk | 2026-12-28 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
-- [YouTube] Turn Off Your Wi-Fi. This AI Still Reads Your Lease | https://www.youtube.com/shorts/jHmVPwSw3yw | 2026-12-27 | source: https://www.youtube.com/channel/UCNopx-2tlNE1f9ovoIHub4g
-- [YouTube] A place where the little wins add up | https://www.youtube.com/shorts/mx0oTbSDXE8 | 2026-12-27 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] GENIUS Prompting Trick I Learned From xQc | https://www.youtube.com/shorts/b_qmIKZmGBE | 2026-12-28 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
-- [YouTube] He Used AI to Build a Wall With 160 Motorized Pixels | https://www.youtube.com/shorts/4TcmwfU5KGA | 2026-12-28 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] My Kids Wanted Pokémon Meets Minecraft. So We Built It. | https://www.youtube.com/shorts/DOH1IKpINYw | 2026-12-28 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Why Tablextract Read One PDF and Missed the Same Prices in Another | https://www.youtube.com/shorts/1lEf0fZTa3M | 2026-12-28 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] How a Codex Game Turned Water Into a Mirror | https://www.youtube.com/shorts/Ki9S_sb4SFo | 2026-12-27 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] 25 Biggest AI Releases This Week, Ranked for Builders | https://www.youtube.com/watch?v=NjX1n9pa5_k | 2026-12-27 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Claude Can Actually Design & Check Your Logo | https://www.youtube.com/shorts/BjV-Nx_s_Zw | 2026-12-28 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] How to Catch Claude Hallucinations in Seconds | https://www.youtube.com/shorts/gm51Nt2u7Pk | 2026-12-28 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] Turn Any Video into a Launch Video with Claude | https://www.youtube.com/shorts/HaBqbqZ30LM | 2026-12-27 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] How to Use Google Gemini Notebook – Beginner’s Tutorial | https://www.youtube.com/watch?v=sdqD3syITUc | 2026-12-28 | source: https://youtube.com/@kevinstratvert
-- [YouTube] ChatGPT Astra Guide: How to Use ChatGPT Astra 6.3 For Beginners (Become a PRO!) | https://www.youtube.com/watch?v=AeFAoHl42nQ | 2026-12-28 | source: https://youtube.com/@iamaimaster
-- [YouTube] What an AI Engineer Really Builds | https://www.youtube.com/shorts/87OaCg46U6w | 2026-12-28 | source: https://youtube.com/@techwithtim
-- [YouTube] Publish your Google AI Studio Website in 7 Minutes (Upload & Host) | https://www.youtube.com/watch?v=3Pze1s1u6N0 | 2026-12-28 | source: https://youtube.com/@meticsmedia
+- [YouTube] People Are Using Claude to Fix Their WiFi?! | https://www.youtube.com/shorts/_f9BfYdYLFU | 2026-12-29 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+- [YouTube] Build Your Own Claude OS in 5 Steps | https://www.youtube.com/shorts/ADpgcDJ50qc | 2026-12-29 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] RIP Chrome 🪦 | https://www.youtube.com/shorts/eOpnxt91B6c | 2026-12-28 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
+- [YouTube] This Is the Most BROKEN Way to Make AI Anime With GPT-6.3 Astra + Kling 4.5 | https://www.youtube.com/watch?v=cffLpPRAmAE | 2026-12-29 | source: https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A
+- [YouTube] I Made Claude Opus 5.6 Make The Same Web Design at Every Effort Level (i didn't expect this) | https://www.youtube.com/watch?v=E-mLaxb9bOY | 2026-12-29 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
+- [YouTube] Same AI, Same Job: 4 Cents Online, 2 Hours at Home | https://www.youtube.com/shorts/URHuWQL41BQ | 2026-12-28 | source: https://www.youtube.com/channel/UCNopx-2tlNE1f9ovoIHub4g
+- [YouTube] Finding a new dwarf planet with Claude | https://www.youtube.com/shorts/vRQ1ejsllKA | 2026-12-28 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
+- [YouTube] Anthropic Has a God Complex | https://www.youtube.com/watch?v=X0w_iz7OM_o | 2026-12-29 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] The Smartest Thing xQc Does With AI | https://www.youtube.com/shorts/LwH4I7GzpX0 | 2026-12-28 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] AI Agents for Marketing FULL COURSE (2027) | https://www.youtube.com/watch?v=ITJs0RaRNEc | 2026-12-28 | source: https://youtube.com/@gregisenberg
+- [YouTube] How to Use Meta Muse: 10 Things It Can Do for You | https://www.youtube.com/shorts/hDFmUKuxjXQ | 2026-12-28 | source: https://youtube.com/@designwithmay
+- [YouTube] Why This AI-Designed Robot Can Walk on Two Legs but Gets Stuck | https://www.youtube.com/shorts/qjWbWN7Ehaw | 2026-12-29 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] We Reached Fourth Without Steering in This Codex Boat Game | https://www.youtube.com/shorts/dX6MmWdd-JQ | 2026-12-29 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Will the MAGI-2 AI Video Model Fit on a 1 TB Drive? | https://www.youtube.com/shorts/j69Pjg7qT9k | 2026-12-28 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] 5 GitHub Repos Blowing Up This Week. One Packing Test | https://www.youtube.com/watch?v=rzqRv9WlCB0 | 2026-12-28 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] He Just Gave The Greatest Advice For Using Claude Code | https://www.youtube.com/watch?v=4y21druPUZo | 2026-12-29 | source: https://www.youtube.com/channel/UCelfWQr9sXVMTvBzviPGlFw
+- [YouTube] Turn Any Job Post into a Lead with Claude + lemlist | https://www.youtube.com/shorts/XGXDpwoA9dE | 2026-12-29 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] People Are Doing INSANE Things With Opus 5.6 (21 use cases) | https://www.youtube.com/watch?v=zxVe0VIFWoA | 2026-12-29 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] This Free GitHub Repo Turns Claude into Steve Jobs | https://www.youtube.com/shorts/wTJT1_CMe7g | 2026-12-28 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] ChatGPT mi udělal celé AI anime a tohle jsem nečekal (Kling 4.5) | https://www.youtube.com/watch?v=-A8MvE_Bcrk | 2026-12-29 | source: https://youtube.com/@cr8automations
+- [YouTube] How to Use Claude Code With a Database (Claude MCP Tutorial) | https://www.youtube.com/watch?v=yqcHhbgYRlE | 2026-12-29 | source: https://youtube.com/@iamaimaster
+- [YouTube] ULTIMATE Claude Tutorial: How to Use Claude AI for Beginners in 2027 | https://www.youtube.com/watch?v=XAhF6Ahrdlk | 2026-12-29 | source: https://youtube.com/@iamaimaster
+- [YouTube] How to Run Uncensored AI Models Locally | https://www.youtube.com/watch?v=N4kxczBCJMU | 2026-12-29 | source: https://youtube.com/@techwithtim
+- [YouTube] The Python You Actually Need for AI | https://www.youtube.com/shorts/wu3UQLDf7Kk | 2026-12-29 | source: https://youtube.com/@techwithtim
 
 ## Instagram profiles (no free feed – owner sends concrete reel links)
 - https://www.instagram.com/hayderdotdev

@@ -1188,7 +1188,8 @@
  ],
  "bilawalsidhu/gods-eye-view": [
   "https://www.youtube.com/watch?v=XGyc4Q7wAVE",
-  "https://www.youtube.com/watch?v=9a6oCFbs0O8"
+  "https://www.youtube.com/watch?v=9a6oCFbs0O8",
+  "https://www.youtube.com/watch?v=zxVe0VIFWoA"
  ],
  "JuneYaooo/rea-video": [
   "https://www.youtube.com/watch?v=DDYFlad8JG8",
@@ -2201,7 +2202,8 @@
   "https://www.youtube.com/watch?v=aD9X6Lc3dVk"
  ],
  "mrdoob/three.js": [
-  "https://www.youtube.com/watch?v=aD9X6Lc3dVk"
+  "https://www.youtube.com/watch?v=aD9X6Lc3dVk",
+  "https://www.youtube.com/watch?v=rzqRv9WlCB0"
  ],
  "pmndrs/react-postprocessing": [
   "https://www.youtube.com/watch?v=aD9X6Lc3dVk"
@@ -4431,5 +4433,23 @@
  ],
  "nexu-io/openmotion": [
   "https://www.youtube.com/watch?v=HaBqbqZ30LM"
+ ],
+ "google/or-tools": [
+  "https://www.youtube.com/watch?v=rzqRv9WlCB0"
+ ],
+ "mlflow/mlflow": [
+  "https://www.youtube.com/watch?v=rzqRv9WlCB0"
+ ],
+ "pydantic/monty": [
+  "https://www.youtube.com/watch?v=rzqRv9WlCB0"
+ ],
+ "pydantic/pydantic": [
+  "https://www.youtube.com/watch?v=rzqRv9WlCB0"
+ ],
+ "alchaincyf/nuwa-skill": [
+  "https://www.youtube.com/watch?v=wTJT1_CMe7g"
+ ],
+ "alchaincyf/steve-jobs-skill": [
+  "https://www.youtube.com/watch?v=wTJT1_CMe7g"
  ]
 }

@@ -1,7 +1,12 @@
-# YouTube digest (free, YouTube Data API): 18691 videos read, 2399 mention repos or tool keywords
+# YouTube digest (free, YouTube Data API): 18715 videos read, 2404 mention repos or tool keywords
 
 Format: date | channel | title | repos in description | URL. Link Scout: pick the most promising 3-5 per run for a transcript (1 credit each, within the credit cap); everything else is judged from title + repos for free.
 
+- 2026-12-29 | Jack Roberts | People Are Doing INSANE Things With Opus 5.6 (21 use cases) | bilawalsidhu/gods-eye-view | https://www.youtube.com/watch?v=zxVe0VIFWoA
+- 2026-12-29 | AI Master | How to Use Claude Code With a Database (Claude MCP Tutorial) | - | https://www.youtube.com/watch?v=yqcHhbgYRlE
+- 2026-12-29 | AI LABS | He Just Gave The Greatest Advice For Using Claude Code | - | https://www.youtube.com/watch?v=4y21druPUZo
+- 2026-12-28 | Jack Roberts | This Free GitHub Repo Turns Claude into Steve Jobs | alchaincyf/nuwa-skill, alchaincyf/steve-jobs-skill | https://www.youtube.com/watch?v=wTJT1_CMe7g
+- 2026-12-28 | Beau Johnson | 5 GitHub Repos Blowing Up This Week. One Packing Test | google/or-tools, mlflow/mlflow, mrdoob/three.js, pydantic/monty | https://www.youtube.com/watch?v=rzqRv9WlCB0
 - 2026-12-28 | IndyDevDan | GPT-Live-1.2 Builds WITH Me: VIDEO Prompts with Pi, Astra, and Herdr | disler/oai-video-agent | https://www.youtube.com/watch?v=XZcVa0TcgEE
 - 2026-12-28 | Jack Roberts | Claude Can Actually Design & Check Your Logo | kaankiziltug/logo-design-skill | https://www.youtube.com/watch?v=BjV-Nx_s_Zw
 - 2026-12-27 | Duncan Rogoff | Learn Claude Code | Claude Code + Grokbot Is So Good It Feels Illegal | - | https://www.youtube.com/watch?v=h5CjonXNOzs
@@ -397,8 +402,3 @@ Format: date | channel | title | repos in description | URL. Link Scout: pick th
 - 2026-10-14 | Nate Herk | AI Automation | Why the Reverse Engineer Anything Repo Gained 100k Stars in a Day | - | https://www.youtube.com/watch?v=CklLenf9fNc
 - 2026-10-13 | Nate Herk | AI Automation | I Tested the Viral Reverse Engineer Anything Skill. What You Need to Know. | morluto/rea | https://www.youtube.com/watch?v=rL5tw6h78zo
 - 2026-10-13 | Nate Herk | AI Automation | This ONE Claude Skill Helps You Think Clearer Than 99% of People | - | https://www.youtube.com/watch?v=nRXHWckVxoM
-- 2026-10-13 | Nate Herk | AI Automation | The Viral "Reverse Engineer Anything" Repo Explained Clearly | - | https://www.youtube.com/watch?v=hxJDcw540IE
-- 2026-10-13 | Duncan Rogoff | Learn Claude Code | AI Can Copy Any App Now - Here's What People Will Still Pay For | morluto/rea | https://www.youtube.com/watch?v=eI0NM5hM-4o
-- 2026-10-13 | AI LABS | Google Just Fixed AI Design By Releasing This | doodledood/claude-code-plugins | https://www.youtube.com/watch?v=au2TI8sdq8E
-- 2026-10-13 | Jack Roberts | I Replaced Adobe (100% Free Open Source) | - | https://www.youtube.com/watch?v=TVWOHkZrmIQ
-- 2026-10-13 | Claude | Coding on the go with Claude Code | - | https://www.youtube.com/watch?v=-OH1y7CjIew
