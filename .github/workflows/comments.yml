@@ -2,7 +2,7 @@ name: comments
 on:
   workflow_dispatch:
   schedule:
-    - cron: "7,37 * * * *"   # every 30 min (owner 12/18: first comment and replies must be fast)
+    - cron: "7,22,37,52 * * * *"   # every 15 min asked, GitHub really starts about one an hour (owner 12/18: first comment and replies must be fast)
 concurrency: zernio-comments
 jobs:
   run:
@@ -29,3 +29,12 @@ jobs:
       - run: |
           git config user.name "manifestor-bot"; git config user.email "bot@users.noreply.github.com"
           git add state; git diff --cached --quiet || (git commit -qm "comments" && git pull -q --rebase && git push -q)
+      - name: wake the inbox agent, tell the owner when something waits over 3 h
+        env:
+          INBOX_FIRE_URL: ${{ secrets.INBOX_FIRE_URL }}
+          INBOX_FIRE_TOKEN: ${{ secrets.INBOX_FIRE_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 scripts/inbox_wake.py || echo "wake step failed"
+      - run: |
+          git add state/inbox-wait.json; git diff --cached --quiet || (git commit -qm "inbox wait" && git pull -q --rebase && git push -q)
