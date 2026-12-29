@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-29T16:24",
+ "checked": "2026-12-29T22:12",
  "summary": {
   "instagram": {
-   "due_5d": 11,
+   "due_5d": 10,
    "published_5d": 5,
    "last_published": "2026-12-27T20:42:00",
    "alarm": false
@@ -14,8 +14,8 @@
    "alarm": false
   },
   "tiktok": {
-   "due_5d": 11,
-   "published_5d": 11,
+   "due_5d": 10,
+   "published_5d": 10,
    "last_published": "2026-12-27T21:02:00",
    "alarm": false
   }
@@ -35,22 +35,6 @@
   }
  ],
  "posts": [
-  {
-   "id": "2026-12-24-am-v5-ig-tt",
-   "channel": "tiktok",
-   "at": "2026-12-24T13:00:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.tiktok.com/@manifestor_mind/video/7722932420705652007"
-  },
-  {
-   "id": "2026-12-24-am-c1-ig",
-   "channel": "instagram",
-   "at": "2026-12-24T14:00:00",
-   "status": "failed",
-   "error": "Instagram refused this post and says this connection has no permission to publish. Check that the account is still a professional account and has no warnings in the Instagram app, then reconnect it, allow every permission and retry the post.",
-   "url": null
-  },
   {
    "id": "2026-12-24-pm-c1-ig-tt",
    "channel": "tiktok",
