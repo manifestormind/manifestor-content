@@ -145,7 +145,7 @@ def with_cta(text, ch, p):
     """Owner 12/18/2026: every post must tell people clearly what to comment. One plain line before the hashtags.
     Skipped when the post already asks for a comment keyword or is a funnel post."""
     if p.get("no_cta"): return text   # strategy 12/28/2026: at most every third post asks for something
-    if p.get("funnel") or "Comment GUIDE" in text or "Comment LETTER" in text: return text
+    if p.get("funnel") or any("Comment " + k in text for k in ("GUIDE", "JOURNAL", "LETTER")): return text
     if ch == "instagram" and p.get("type") != "carousel": return text   # owner 12/26/2026: no comment request under every post
     lines = text.rstrip().split("\n"); i = len(lines)
     while i > 0 and lines[i - 1].strip().startswith("#"): i -= 1

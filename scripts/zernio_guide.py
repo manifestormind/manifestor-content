@@ -6,7 +6,7 @@ import os, json, re, urllib.request, urllib.parse, urllib.error, uuid
 KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"; DRY = os.environ.get("DRY") == "1"
 FREE = "https://manifestormind.github.io/manifestor-content/free/?utm_source=instagram&utm_medium=dm&utm_campaign=leadmagnet_7day"
 DM = ("Hi {{first_name}}! This is an automatic reply to your comment. Here's the free 7-Day Gratitude Journal "
-      "(print + tablet), instant download.\n\nStart tonight with three small thank-yous. 🤍 – MANIFESTOR MIND")
+      "(print + tablet). Tell us where to send it and it's in your inbox in a minute.\n\nStart tonight with three small thank-yous. 🤍 – MANIFESTOR MIND")
 def call(method, path, body=None, params=None):
     u = BASE + path + ("?" + urllib.parse.urlencode(params) if params else "")
     r = urllib.request.Request(u, method=method, data=json.dumps(body).encode() if body else None,
@@ -29,11 +29,13 @@ made = 0
 for p in rows:
     cap = p.get("caption") or p.get("content") or p.get("text") or ""
     mid = p.get("platformPostId") or p.get("mediaId") or p.get("id") or p.get("_id")
-    if not mid or not re.search(r"comment\s+guide", cap, re.I) or mid in done: continue
-    print("GUIDE post found:", "dry" if DRY else "creating")
+    w = re.search(r"comment\s+[\"“]?(guide|journal)\b", cap, re.I)
+    if not mid or not w or mid in done: continue
+    w = w.group(1).upper()
+    print(w, "post found:", "dry" if DRY else "creating")
     if DRY: continue
-    x = call("POST", "/comment-automations", {"profileId": pr, "accountId": aid, "name": "GUIDE " + str(mid)[-6:], "platformPostId": mid,
-        "keywords": ["GUIDE"], "matchMode": "word", "dmMessage": DM,
+    x = call("POST", "/comment-automations", {"profileId": pr, "accountId": aid, "name": w + " " + str(mid)[-6:], "platformPostId": mid,
+        "keywords": [w], "matchMode": "word", "dmMessage": DM,
         "buttons": [{"type": "url", "title": "Get the free journal", "url": FREE}], "commentReply": "Sent it to your DMs, {{first_name}} 🤍"})
     if "_error" in x: print("create error", x["_error"], x["_body"]); continue
     done[mid] = "created"; made += 1

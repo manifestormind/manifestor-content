@@ -70,7 +70,7 @@ for row in rows:
                 m = ("Hi! This is an automatic reply to your comment. Here's your free printable letter from your future self: " + LETTER +
                      "\n\nWrite it tonight, seal it, open it when you need it. 🤍 – MANIFESTOR MIND")
             else:
-                m = ("Hi! This is an automatic reply to your comment. Here's the free 7-Day Gratitude Journal (print + tablet), instant download: " + GUIDE +
+                m = ("Hi! This is an automatic reply to your comment. Here's the free 7-Day Gratitude Journal (print + tablet). Tell us where to send it and it's in your inbox in a minute: " + GUIDE +
                      "\n\nStart tonight with three small thank-yous. 🤍 – MANIFESTOR MIND")
             x = call("POST", f"/inbox/comments/{pid}/{cid}/private-reply", {"accountId": aid, "message": m})
             ok = "_error" not in x; dm += ok
