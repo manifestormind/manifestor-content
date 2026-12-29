@@ -1,27 +1,27 @@
-# Instagram trending music (12/28/2026 14:28 UTC, live list via Zernio)
+# Instagram trending music (12/29/2026 14:23 UTC, live list via Zernio)
 
-1. We Wish You a Merry Christmas – Mercy Worship, WBM Christmas, Astris
-2. T'was the Night Before Christmas (1953 Version) – Perry Como
-3. We Wish You a Merry Christmas – StudioMaxMusic
-4. Merry Christmas – Vladimir Takinov
-5. Have Yourself a Merry Little Christmas – Michael Bublé
-6. Merry Christmas (Instrumental) – Adharsh Arjun
-7. Have Yourself A Merry Little Christmas – Frank Sinatra
-8. Feliz Navidad – José Feliciano
-9. last catmas – j1gggs
-10. Twin Nem (feat. Lil Durk) – King Von
-11. Have Yourself A Merry Little Christmas – Piano Seasons, The Christmas Collective
-12. Have Yourself a Merry Little Christmas – Luther Vandross
-13. East Bound and Down – Jerry Reed
-14. St. Brick Intro – Gucci Mane
-15. Gingerbread Cookie – Godeye
-16. Christmas Eve – Justin Bieber
-17. Give Love On Christmas Day – Jackson 5
-18. Diciembre a Diciembre – ANGEL22
-19. This Christmas – Chris Brown
-20. Happy Xmas (War Is Over) (Ultimate Mix) – John Lennon, Yoko Ono
-21. Twinkling Lights – Auni
-22. Have Yourself a Merry Little Christmas – Sabrina Carpenter
-23. Magical Night Light – Masayoshi Takanaka
-24. FELIZ NAVIDAD 3 – Arcángel
-25. Somewhere in My Memory from Home Alone Christmas Movie (Chorus & Orchestra Version) – John Williams
+1. Nuestro Día (Ya Viene Llegando) – Willy Chirino
+2. Patria y Vida (feat. Maykel Osorbo, El Funky) – Yotuel, Gente de Zona, Descemer Bueno
+3. is it new years yet? – Sabrina Carpenter
+4. Close Up (Sollos Relax Mix) – Olivia Dean
+5. Por Si Acaso No Regreso – Celia Cruz
+6. Get Ready for 2027 – SVBenz
+7. Raise Your Glass – P!NK
+8. What's Up - Deep house – HARDMAX
+9. Gingerbread Cookie – Godeye
+10. End of Beginning – Djo
+11. Mirrors – Justin Timberlake
+12. I'm Leaving It All Behind – Heaven Rivers
+13. frank’s interlude (acoustic version) – blond
+14. Avengers: Doomsday End Credits (From "Avengers: Doomsday"/Score) – Alan Silvestri
+15. sweet n salty – Doja Cat
+16. Simple Joys – Lowtone Music
+17. Sunday Morning – Maroon 5
+18. Geeked – West Coast 4 Life
+19. The Boy Who Lived (from "Harry Potter and the Philosopher's Stone") – Hans Zimmer, Kara Talve, Anže Rozman
+20. My Only Vice (feat. The Weeknd) – Justice, The Weeknd
+21. Dead (feat. Summer Walker) – Cardi B
+22. Velvet Sunrise Letter – XUAN HOANG LE
+23. Coming Up Roses – Harry Styles
+24. Colder Weather – Zac Brown Band
+25. Viva La Vida – Coldplay
