@@ -1,0 +1,109 @@
+{
+ "id": "nora-two-coffees",
+ "date": "2027-01-06",
+ "kind": "video",
+ "cta": false,
+ "summary": "Two Coffees: vždy objednávala dve kávy pre istotu, dnes jednu a vypije ju horúcu (10 s)",
+ "preview": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-06-nora-two-coffees.mp4",
+ "critic": {
+  "score": 9,
+  "must_fix": 0,
+  "by": "independent critic agent (2 critics, 3 rounds: 7.5, 8, 9)",
+  "date": "2026-12-29",
+  "notes": "steam over the eye, black strips, logo zone and music level fixed"
+ },
+ "author": "autocut",
+ "items": [
+  {
+   "file": "plan-zernio/2027-01-06-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "Some habits are just waiting in disguise.\n\nSend this to someone who drinks hers hot now.\n\nA short film by MANIFESTOR MIND. Made with AI. Original music.\n\n#lettinggo #selflove #newbeginnings #manifestation",
+    "link": "",
+    "board_id": "",
+    "alt_text": "A short film: a woman waits at a rainy cafe window with two coffees, the second one stays untouched. Then she drinks one coffee in the sun and smiles.",
+    "synthetic": "true",
+    "ai": true,
+    "film": true,
+    "own_music": true,
+    "no_cta": true,
+    "no_collab": true,
+    "id": "nora-two-coffees-ig",
+    "channel": "instagram",
+    "type": "reel",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-06-nora-two-coffees.mp4",
+    "title": "She Always Ordered Two Coffees",
+    "tags": "",
+    "time": "20:30"
+   }
+  },
+  {
+   "file": "plan-zernio/2027-01-06-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "Some habits are just waiting in disguise.\n\nSend this to someone who drinks hers hot now.\n\nA short film by MANIFESTOR MIND. Made with AI. Original music.\n\n#lettinggo #selflove #newbeginnings #manifestation",
+    "link": "",
+    "board_id": "",
+    "alt_text": "A short film: a woman waits at a rainy cafe window with two coffees, the second one stays untouched. Then she drinks one coffee in the sun and smiles.",
+    "synthetic": "true",
+    "ai": true,
+    "film": true,
+    "own_music": true,
+    "no_cta": true,
+    "no_collab": true,
+    "id": "nora-two-coffees-fb",
+    "channel": "facebook",
+    "type": "reel",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-06-nora-two-coffees.mp4",
+    "title": "She Always Ordered Two Coffees",
+    "tags": "",
+    "time": "20:30"
+   }
+  },
+  {
+   "file": "plan-zernio/2027-01-06-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "Some habits are just waiting in disguise.\n\nSend this to someone who drinks hers hot now.\n\nA short film by MANIFESTOR MIND. Made with AI. Original music.\n\n#lettinggo #selflove #newbeginnings #manifestation",
+    "link": "",
+    "board_id": "",
+    "alt_text": "A short film: a woman waits at a rainy cafe window with two coffees, the second one stays untouched. Then she drinks one coffee in the sun and smiles.",
+    "synthetic": "true",
+    "ai": true,
+    "film": true,
+    "own_music": true,
+    "no_cta": true,
+    "no_collab": true,
+    "id": "nora-two-coffees-tt",
+    "channel": "tiktok",
+    "type": "reel",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-06-nora-two-coffees.mp4",
+    "title": "She Always Ordered Two Coffees",
+    "tags": "",
+    "time": "19:30"
+   }
+  },
+  {
+   "file": "plan/2027-01-06-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "Some habits are just waiting in disguise.\n\nSend this to someone who drinks hers hot now.\n\nA short film by MANIFESTOR MIND. Made with AI. Original music.\n\n#lettinggo #selflove #newbeginnings #manifestation",
+    "link": "",
+    "board_id": "",
+    "alt_text": "A short film: a woman waits at a rainy cafe window with two coffees, the second one stays untouched. Then she drinks one coffee in the sun and smiles.",
+    "synthetic": "true",
+    "ai": true,
+    "film": true,
+    "own_music": true,
+    "no_cta": true,
+    "no_collab": true,
+    "id": "nora-two-coffees-yt",
+    "channel": "youtube",
+    "type": "short",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-06-nora-two-coffees-yt.mp4",
+    "title": "She Always Ordered Two Coffees #shorts",
+    "tags": "letting go, self love, new beginnings, stop waiting, manifestation, short film"
+   }
+  }
+ ]
+}
