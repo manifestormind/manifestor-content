@@ -26,6 +26,13 @@ for f in glob.glob("plan/*.json") + glob.glob("plan-done/*.json") + glob.glob("p
 for f in glob.glob("plan-held/**/*", recursive=True) + glob.glob("pins/*.xml"):
     if os.path.isfile(f):
         keep.update("media/" + m for m in re.findall(r"/manifestor-content/media/([^\"\s<>?]+)", open(f, encoding="utf-8", errors="ignore").read()))
+# Orphans (12/29/2026): files dated before the cutoff that no plan, feed, page or state file names any more (posts taken out of the plan).
+ref = ""
+for f in [*glob.glob("plan*/**/*", recursive=True), *glob.glob("pins/*"), *glob.glob("**/*.html", recursive=True), *glob.glob("state/*"), *glob.glob("scripts/*"), *glob.glob("*.xml"), *glob.glob("*.json")]:
+    if os.path.isfile(f) and os.path.basename(f) not in ("zernio-done.json",): ref += open(f, encoding="utf-8", errors="ignore").read()
+for f in glob.glob("media/*/*"):
+    m = re.match(r"(20\d\d-\d\d-\d\d)", os.path.basename(f))
+    if os.path.isfile(f) and m and m.group(1) < cut and os.path.basename(f) not in ref and os.path.splitext(os.path.basename(f))[0] not in ref: old.add(f)
 n = size = 0
 for path in sorted(old - keep):
     if os.path.exists(path):
