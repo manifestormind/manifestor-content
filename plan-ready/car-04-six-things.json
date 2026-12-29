@@ -1,0 +1,71 @@
+{
+ "id": "car-04-six-things",
+ "date": "2027-01-11",
+ "kind": "carousel",
+ "cta": false,
+ "summary": "6 vecí, na ktoré prestala čakať: karusel na Instagram, video 28 s na TikTok",
+ "preview": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-11-six-things-tt.mp4",
+ "critic": {
+  "score": 9,
+  "must_fix": 0,
+  "by": "independent critic agent (1 critic, 4 rounds)",
+  "date": "2026-12-29"
+ },
+ "author": "claude main session",
+ "items": [
+  {
+   "file": "plan-zernio/2027-01-11-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "Which one are you still waiting for? 1 to 6.\n\nNone of these ever showed up on time. She started without them.\n\nPick one number. Do the small version of it today, on an ordinary weekday.\n\nImages created with AI.\n\n#manifestormind #selfworth #lettinggo #selftrust #newchapter",
+    "tags": "",
+    "link": "",
+    "board_id": "",
+    "alt_text": "6 things she stopped waiting for, each crossed out in gold. 1 The text back: she turned the phone over and went to sleep. 2 Motivation: she went for a run without it, it caught up around mile one. 3 The perfect plan: page one was messy, it still counted. 4 The apology: it never came, a year later she turned the page. 5 Permission to rest: this time, the list waited. 6 The right time: a Tuesday, on a bench, with twenty minutes free. End: What are you done waiting for?",
+    "synthetic": "true",
+    "ai": true,
+    "no_cta": true,
+    "no_collab": true,
+    "id": "car-04-six-things-ig",
+    "channel": "instagram",
+    "type": "carousel",
+    "title": "",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-11-pm-six-things-s01.jpg",
+    "media_urls": [
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-11-pm-six-things-s01.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-11-pm-six-things-s02.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-11-pm-six-things-s03.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-11-pm-six-things-s04.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-11-pm-six-things-s05.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-11-pm-six-things-s06.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-11-pm-six-things-s07.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-11-pm-six-things-s08.jpg"
+    ],
+    "time": "20:30"
+   }
+  },
+  {
+   "file": "plan-zernio/2027-01-11-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "Which one are you still waiting for? 1 to 6.\n\nNone of these ever showed up on time. She started without them.\n\nPick one number. Do the small version of it today, on an ordinary weekday.\n\nImages created with AI.\n\n#manifestormind #selfworth #lettinggo #selftrust #newchapter",
+    "tags": "",
+    "link": "",
+    "board_id": "",
+    "alt_text": "6 things she stopped waiting for, each crossed out in gold. 1 The text back: she turned the phone over and went to sleep. 2 Motivation: she went for a run without it, it caught up around mile one. 3 The perfect plan: page one was messy, it still counted. 4 The apology: it never came, a year later she turned the page. 5 Permission to rest: this time, the list waited. 6 The right time: a Tuesday, on a bench, with twenty minutes free. End: What are you done waiting for?",
+    "synthetic": "true",
+    "ai": true,
+    "no_cta": true,
+    "no_collab": true,
+    "id": "car-04-six-things-tt",
+    "channel": "tiktok",
+    "type": "reel",
+    "title": "6 Things She Stopped Waiting For",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-11-six-things-tt.mp4",
+    "film": true,
+    "own_music": true,
+    "time": "19:30"
+   }
+  }
+ ]
+}
