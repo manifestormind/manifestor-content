@@ -22,6 +22,7 @@ if not ig: print("no instagram account"); raise SystemExit
 aid = ig.get("_id") or ig.get("id"); pr = ig.get("profileId"); pr = pr.get("_id") if isinstance(pr, dict) else pr
 r = call("GET", "/external-posts", params={"accountId": aid, "limit": 50})
 if "_error" in r: print("external-posts error", r["_error"], r["_body"]); raise SystemExit
+if load("state/letter-native.json", {}).get("ig_journal"): print("account-wide JOURNAL automation answers every post, nothing to create"); raise SystemExit
 rows = r.get("posts") or r.get("data") or r.get("items") or []
 print("external posts:", len(rows), "keys:", sorted(rows[0].keys()) if rows and isinstance(rows[0], dict) else None)
 done = load("state/guide-native.json", {})

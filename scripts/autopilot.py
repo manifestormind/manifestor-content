@@ -47,6 +47,7 @@ def problems(q, today):
         if is_video(p) and not p.get("own_music"): bad.append(p["id"] + ": own cleared music only")
         if ch != "youtube" and not re.fullmatch(r"\d\d:\d\d", p.get("time", "")): bad.append(p["id"] + ": no time")
         if bool(q.get("cta")) == bool(p.get("no_cta")): bad.append(p["id"] + ": CTA flag does not match")
+        if q.get("cta") and ch != "youtube" and ("Comment JOURNAL" not in p.get("caption", "") or "JOURNAL" not in p.get("first_comment", "")): bad.append(p["id"] + ": asks, but caption or first comment does not say what to write (Comment JOURNAL)")
         t = " ".join(str(p.get(k, "")) for k in ("title", "caption")); m = re.search(BAN, t, re.I)
         if m: bad.append(f"{p['id']}: forbidden words '{m.group(0)}'")
         for u in p.get("media_urls") or [p.get("media_url", "")]:

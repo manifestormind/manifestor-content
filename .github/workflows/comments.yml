@@ -13,6 +13,10 @@ jobs:
       - run: python3 scripts/zernio_comments.py
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+      - run: python3 scripts/first_comments.py || echo "first comments failed"
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
       - run: python3 scripts/tt_comments.py
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}

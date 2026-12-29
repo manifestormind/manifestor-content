@@ -25,11 +25,11 @@ accs = call("GET", "/accounts").get("accounts", [])
 ours = {a.get("_id") for a in accs}
 pr = next((a.get("profileId") for a in accs if a.get("profileId")), None)
 profile = pr.get("_id") if isinstance(pr, dict) else pr
-native = load("state/guide-native.json", {}); letter_native = load("state/letter-native.json", {}).get("instagram")
+native = load("state/guide-native.json", {}); letter_native = load("state/letter-native.json", {}).get("instagram"); journal_native = load("state/letter-native.json", {}).get("ig_journal")
 seen = load("state/comments-seen.json", {}); queue = load("state/comments-queue.json", [])
 # Operator 12/21/2026: our own pinned TikTok CTA comments (tt_comments.py) came back as "new" comments; skip them by id and exact text
-own_ids = {str(v.get("comment")) for v in load("state/tt-first-comment.json", {}).values() if isinstance(v, dict) and v.get("comment")}
-OWN_TEXT = {"Want the free printable letter from your future self? Comment LETTER and we'll reply with it 🤍",
+own_ids = {str(v.get("comment")) for v in [*load("state/tt-first-comment.json", {}).values(), *load("state/first-comments.json", {}).values()] if isinstance(v, dict) and v.get("comment")}
+OWN_TEXT = {p.get("first_comment") for f in __import__("glob").glob("plan-zernio/*.json") for p in load(f, {}).get("posts", []) if p.get("first_comment")} | {"Want the free printable letter from your future self? Comment LETTER and we'll reply with it 🤍",
             "Free printable letter from your future self 🤍 Comment LETTER and we'll reply with where to get it.",
             "Comment LETTER for the free printable letter from your future self 🤍"}
 r = call("GET", "/inbox/comments", params={"profileId": profile, "limit": 50})
@@ -56,7 +56,7 @@ for row in rows:
         # 12/20/2026 owner: a real comment that only MENTIONS "letter" (e.g. a brand's comment on IG) must get a human reply, never silence.
         # Native automation is assumed only when the comment is basically just the keyword (max 3 words).
         short_kw = KW.search(text) and len(re.findall(r"[A-Za-z']+", text)) <= 3 and not re.search(r"(free will|set free|be free|break free|feel free)", text, re.I)
-        if short_kw and (row.get("platform") == "tiktok" or (letter_native and LET.search(text))):
+        if short_kw and (row.get("platform") == "tiktok" or (letter_native and LET.search(text)) or (journal_native and plat == "instagram")):
             if plat == "instagram":   # owner 12/20: the DM is invisible to others; always answer publicly too, so nobody sees silence
                 x = call("POST", f"/inbox/comments/{pid}", {"accountId": aid, "commentId": cid,
                     "message": "Just sent it to your DMs 🤍 If you don't see it, check your message requests."})
@@ -75,7 +75,7 @@ for row in rows:
             x = call("POST", f"/inbox/comments/{pid}/{cid}/private-reply", {"accountId": aid, "message": m})
             ok = "_error" not in x; dm += ok
             call("POST", f"/inbox/comments/{pid}", {"accountId": aid, "commentId": cid,
-                 "message": "Sent it to your DMs 🤍" if ok else "Our DM didn't go through. Type open.manifestormind.com/free into your browser for the free letter 🤍"}); pub += 1
+                 "message": "Sent it to your DMs 🤍" if ok else "Our DM didn't go through. Type open.manifestormind.com/journal into your browser for the free journal 🤍"}); pub += 1
             seen[cid] = "keyword-dm" if ok else "keyword-public"
         else:
             queue.append({"postId": pid, "accountId": aid, "commentId": cid, "platform": plat, "text": text[:400]}); seen[cid] = "queued"; q += 1

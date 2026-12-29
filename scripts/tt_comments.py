@@ -32,7 +32,7 @@ REPLY = ["Here you go 🤍 Type open.manifestormind.com/free into your browser. 
 # owner 12/22/2026: LETTER and FREE must both work. No typoTolerance: "better" is one letter away from "letter" and would trigger it.
 KEYS = ["letter", "letters", "leter", "lettr", "lettre", "free", "freebie", "gift", "link"]
 LKEYS = ["letter", "letters", "leter", "lettr", "lettre"]
-EXCL = ["comment letter", "feel free", "feel so free", "feels free", "set free", "set me free", "sets you free", "set you free", "be free", "being free", "free from", "i am free", "i'm free", "im free", "free myself", "break free", "free will"]
+EXCL = ["comment letter", "comment journal", "feel free", "feel so free", "feels free", "set free", "set me free", "sets you free", "set you free", "be free", "being free", "free from", "i am free", "i'm free", "im free", "free myself", "break free", "free will"]
 def sync(a, want):
     """bring an existing automation to the wanted settings"""
     diff = {k: v for k, v in want.items() if (sorted(a.get(k) or []) != sorted(v) if isinstance(v, list) else a.get(k) != v)}
@@ -53,7 +53,7 @@ if not any(a.get("name") == NAME for a in mine):
 else: print("automation", sync(next(a for a in mine if a.get("name") == NAME), {"keywords": LKEYS, "excludeKeywords": EXCL, "typoTolerance": False}))
 if not any(a.get("name") == JNAME for a in mine):
     r = call("POST", "/comment-automations", {"profileId": prof, "accountId": aid, "name": JNAME, "keywords": JKEYS, "matchMode": "word",
-        "typoTolerance": False, "excludeKeywords": EXCL + ["comment journal", "my journal", "journal every", "journaling"], "commentReply": JREPLY[0], "commentReplyVariations": JREPLY[1:], "isActive": True})
+        "typoTolerance": False, "excludeKeywords": EXCL + ["my journal", "journal every", "journaling"], "commentReply": JREPLY[0], "commentReplyVariations": JREPLY[1:], "isActive": True})
     print("journal automation created" if "_error" not in r else "journal automation FAIL %s %s" % (r["_error"], r["_body"][:200]))
 else: print("journal automation ok")
 # ---- 1b) Instagram: account-wide LETTER automation = instant DM with a button (owner 12/18: replies must not wait for the 3-hourly poll) ----
@@ -82,7 +82,15 @@ if ig:
             print("ig automation link updated" if "_error" not in r else "ig automation link update FAIL %s %s" % (r["_error"], r["_body"][:200]))
         else: print("ig automation ok")
     else: print("ig automation list error")
-    json.dump({"instagram": ok}, open("state/letter-native.json", "w"))
+    # JOURNAL on any Instagram post = instant DM with the journal button (owner 12/30/2026)
+    IJ = "IG JOURNAL -> free 7-day journal DM (instant)"; jok = any(a.get("platform") == "instagram" and a.get("name") == IJ for a in ia)
+    if not jok and "_error" not in il:
+        r = call("POST", "/comment-automations", {"profileId": ipr, "accountId": iaid, "name": IJ, "keywords": ["journal", "journals", "guide"], "excludeKeywords": EXCL + ["my journal", "journaling"], "matchMode": "word", "typoTolerance": False, "alsoMatchInDms": True,
+            "dmMessage": "Hi {{first_name}}! This is an automatic reply to your comment. Here's your free 7-day gratitude journal: two calm minutes a day.\n\nTap below, tell us where to send it, and it's in your inbox in a minute. 🤍 – MANIFESTOR MIND",
+            "buttons": [{"type": "url", "title": "Get the free journal", "url": "https://open.manifestormind.com/journal/?utm_source=instagram&utm_medium=dm&utm_campaign=journal_comment"}], "linkTracking": False,
+            "commentReply": "Sent it to your DMs, {{first_name}} 🤍", "commentReplyVariations": ["Just sent it to your DMs 🤍", "It's in your DMs, {{first_name}} 🤍"], "isActive": True})
+        jok = "_error" not in r; print("ig journal automation created" if jok else "ig journal automation FAIL %s %s" % (r["_error"], r["_body"][:220]))
+    json.dump({"instagram": ok, "ig_journal": jok}, open("state/letter-native.json", "w"))
 # ---- 2) first comment + pin ----
 JFIRST = ["Want the free 7-day gratitude journal? Comment JOURNAL and we'll reply with it 🤍",
           "Free 7-day gratitude journal 🤍 Comment JOURNAL and we'll reply with where to get it.",
