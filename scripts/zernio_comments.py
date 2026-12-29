@@ -5,7 +5,7 @@
 State: state/comments-seen.json. Only commenter text and ids are stored (public data), no other personal data."""
 import os, json, re, urllib.request, urllib.parse, urllib.error, uuid
 KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"
-GUIDE = "https://manifestormind.github.io/manifestor-content/free/?utm_source=instagram&utm_medium=dm&utm_campaign=leadmagnet_7day"
+GUIDE = "https://open.manifestormind.com/journal/?utm_source=instagram&utm_medium=dm&utm_campaign=leadmagnet_7day"
 # Director 12/14/2026: only the explicit CTA words, so ordinary comments ("I'm manifesting this") get a human reply, not a DM
 KW = re.compile(r"\b(guide|journal|letters?|leter|lettr|lettre|free|freebie|gift|link)\b", re.I)
 LET = re.compile(r"\b(letters?|leter|lettr|lettre|free|freebie|gift|link)\b", re.I)   # same words as KEYS in tt_comments.py

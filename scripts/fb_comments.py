@@ -8,6 +8,8 @@ T = os.environ.get("FB_PAGE_TOKEN"); P = os.environ.get("FB_PAGE_ID") or "138855
 G = "https://graph.facebook.com/v26.0"
 KW = re.compile(r"\b(guide|journal|free|freebie|gift|link|letters?|leter|lettr|lettre)\b", re.I)
 REPLY = "Thank you 🤍 Here's a free printable letter from your future self: type open.manifestormind.com/free into your browser."
+JREPLY = "Here you go 🤍 The free 7-day gratitude journal is at open.manifestormind.com/journal (type it into your browser)."
+LET = re.compile(r"\b(letters?|leter|lettr|lettre)\b", re.I)   # everything else gets the journal (12/29/2026)
 def api(path, data=None, method="GET"):
     q = {"access_token": T}
     if method == "GET" and data: q.update(data)
@@ -33,7 +35,7 @@ for p in posts.get("data", []):
         if key in seen: continue
         if (c.get("from") or {}).get("id") == P: seen[key] = "own"; continue
         if KW.search(text) and len(re.findall(r"[A-Za-z']+", text)) <= 3 and not re.search(r"(free will|set free|be free|break free|feel free)", text, re.I):   # "I feel so free today" is a real comment, not a request
-            r = api(f"/{cid}/comments", {"message": REPLY}, "POST")
+            r = api(f"/{cid}/comments", {"message": REPLY if LET.search(text) else JREPLY}, "POST")
             seen[key] = "keyword-public" if "_error" not in r else "keyword-fail"; pub += "_error" not in r
             if "_error" in r: print("reply fail", r["_error"], r["_msg"])
         else:

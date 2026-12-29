@@ -18,6 +18,11 @@ accs = call("GET", "/accounts").get("accounts", [])
 tt = next((a for a in accs if a.get("platform") == "tiktok"), None)
 if not tt: print("no tiktok account"); raise SystemExit
 aid = tt.get("_id"); prof = tt.get("profileId"); prof = prof if isinstance(prof, str) else (prof or {}).get("_id")
+JNAME = "TikTok JOURNAL -> free 7-day journal (public reply)"   # 12/29/2026: one free offer = the journal; LETTER keeps its letter
+JREPLY = ["Here you go 🤍 Type open.manifestormind.com/journal into your browser. The 7-day journal is free.",
+          "Yours 🤍 It's at open.manifestormind.com/journal (type it into your browser). Free, two minutes a day.",
+          "Sent with love 🤍 Free 7-day gratitude journal: open.manifestormind.com/journal – type it into your browser."]
+JKEYS = ["journal", "journals", "guide", "free", "freebie", "gift", "link"]
 NAME = "TikTok LETTER -> free letter (public reply)"
 REPLY = ["Here you go 🤍 Type open.manifestormind.com/free into your browser. The letter is free and ready to print.",
          "Yours 🤍 It's at open.manifestormind.com/free (type it into your browser). Free, printable, takes one evening.",
@@ -26,6 +31,7 @@ REPLY = ["Here you go 🤍 Type open.manifestormind.com/free into your browser. 
 # ---- 1) automation ----
 # owner 12/22/2026: LETTER and FREE must both work. No typoTolerance: "better" is one letter away from "letter" and would trigger it.
 KEYS = ["letter", "letters", "leter", "lettr", "lettre", "free", "freebie", "gift", "link"]
+LKEYS = ["letter", "letters", "leter", "lettr", "lettre"]
 EXCL = ["comment letter", "feel free", "feel so free", "feels free", "set free", "set me free", "sets you free", "set you free", "be free", "being free", "free from", "i am free", "i'm free", "im free", "free myself", "break free", "free will"]
 def sync(a, want):
     """bring an existing automation to the wanted settings"""
@@ -38,13 +44,18 @@ autos = lst.get("automations") or lst.get("data") or (lst if isinstance(lst, lis
 if "_error" in lst: print("list automations", lst["_error"], lst["_body"][:120]); autos = []
 mine = [a for a in autos if a.get("platform") == "tiktok"]
 for a in mine:
-    if a.get("name") != NAME:
+    if a.get("name") not in (NAME, JNAME):
         d = call("DELETE", "/comment-automations/%s" % (a.get("id") or a.get("_id"))); print("removed old automation", a.get("name"), d.get("_error", "ok"))
 if not any(a.get("name") == NAME for a in mine):
-    r = call("POST", "/comment-automations", {"profileId": prof, "accountId": aid, "name": NAME, "keywords": KEYS + ["guide", "journal"], "matchMode": "word",
+    r = call("POST", "/comment-automations", {"profileId": prof, "accountId": aid, "name": NAME, "keywords": LKEYS, "matchMode": "word",
         "typoTolerance": False, "excludeKeywords": EXCL, "commentReply": REPLY[0], "commentReplyVariations": REPLY[1:], "isActive": True})
     print("automation created" if "_error" not in r else "automation FAIL %s %s" % (r["_error"], r["_body"][:200]))
-else: print("automation", sync(next(a for a in mine if a.get("name") == NAME), {"keywords": KEYS + ["guide", "journal"], "excludeKeywords": EXCL, "typoTolerance": False}))
+else: print("automation", sync(next(a for a in mine if a.get("name") == NAME), {"keywords": LKEYS, "excludeKeywords": EXCL, "typoTolerance": False}))
+if not any(a.get("name") == JNAME for a in mine):
+    r = call("POST", "/comment-automations", {"profileId": prof, "accountId": aid, "name": JNAME, "keywords": JKEYS, "matchMode": "word",
+        "typoTolerance": False, "excludeKeywords": EXCL + ["comment journal", "my journal", "journal every", "journaling"], "commentReply": JREPLY[0], "commentReplyVariations": JREPLY[1:], "isActive": True})
+    print("journal automation created" if "_error" not in r else "journal automation FAIL %s %s" % (r["_error"], r["_body"][:200]))
+else: print("journal automation ok")
 # ---- 1b) Instagram: account-wide LETTER automation = instant DM with a button (owner 12/18: replies must not wait for the 3-hourly poll) ----
 ig = next((a for a in accs if a.get("platform") == "instagram"), None)
 if ig:
@@ -73,6 +84,9 @@ if ig:
     else: print("ig automation list error")
     json.dump({"instagram": ok}, open("state/letter-native.json", "w"))
 # ---- 2) first comment + pin ----
+JFIRST = ["Want the free 7-day gratitude journal? Comment JOURNAL and we'll reply with it 🤍",
+          "Free 7-day gratitude journal 🤍 Comment JOURNAL and we'll reply with where to get it.",
+          "Comment JOURNAL for the free 7-day gratitude journal 🤍"]
 FIRST = ["Want the free printable letter from your future self? Comment LETTER and we'll reply with it 🤍",
          "Free printable letter from your future self 🤍 Comment LETTER and we'll reply with where to get it.",
          "Comment LETTER for the free printable letter from your future self 🤍"]
@@ -84,9 +98,10 @@ new = quiet = 0
 for i, p in enumerate(rows):
     vid = str(p.get("id") or p.get("postId") or "")
     if not vid or vid in seen: continue
-    if "comment letter" not in json.dumps(p, ensure_ascii=False).lower(): quiet += 1; continue   # owner 12/26/2026: own pinned comment only under posts that ask for LETTER
+    low = json.dumps(p, ensure_ascii=False).lower()
+    if "comment letter" not in low and "comment journal" not in low: quiet += 1; continue   # owner 12/26/2026: own pinned comment only under posts that ask for LETTER
     if new >= 6: break                       # never a burst
-    r = call("POST", "/inbox/comments/" + vid, {"accountId": aid, "message": FIRST[(len(seen)) % len(FIRST)]})
+    r = call("POST", "/inbox/comments/" + vid, {"accountId": aid, "message": (JFIRST if "comment journal" in low else FIRST)[len(seen) % 3]})
     if "_error" in r: print("comment FAIL", vid, r["_error"], r["_body"][:200]); continue
     cid = str(r.get("commentId") or (r.get("comment") or {}).get("id") or (r.get("data") or {}).get("commentId") or (r.get("data") or {}).get("id") or "")
     pin = call("POST", "/inbox/comments/%s/%s/pin" % (vid, cid), {"accountId": aid}) if cid else {"_error": "no id", "_body": json.dumps(r)[:200]}

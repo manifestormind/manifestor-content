@@ -4,7 +4,7 @@ keyword DMs on posts that have a native automation, so nobody gets two DMs; it s
 Prints counts and key names only, never ids/tokens. DRY=1 lists what it would do."""
 import os, json, re, urllib.request, urllib.parse, urllib.error, uuid
 KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"; DRY = os.environ.get("DRY") == "1"
-FREE = "https://manifestormind.github.io/manifestor-content/free/?utm_source=instagram&utm_medium=dm&utm_campaign=leadmagnet_7day"
+FREE = "https://open.manifestormind.com/journal/?utm_source=instagram&utm_medium=dm&utm_campaign=leadmagnet_7day"
 DM = ("Hi {{first_name}}! This is an automatic reply to your comment. Here's the free 7-Day Gratitude Journal "
       "(print + tablet). Tell us where to send it and it's in your inbox in a minute.\n\nStart tonight with three small thank-yous. 🤍 – MANIFESTOR MIND")
 def call(method, path, body=None, params=None):

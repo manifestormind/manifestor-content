@@ -139,8 +139,8 @@ def pick(acc, caption, used):
         random.shuffle(top); cands += top   # niche candidates first (trending list comes last and is block-filtered)
     return cands, heavy, mood
 
-LETTER_CTA = {"instagram": "Want a free printable letter from your future self? Comment LETTER and we'll send it to you.",
-              "facebook": "Want a free printable letter from your future self? Comment LETTER and we'll reply with it."}
+LETTER_CTA = {"instagram": "Want a free 7-day gratitude journal? Comment JOURNAL and we'll DM you the link.",
+              "facebook": "Want a free 7-day gratitude journal? Comment JOURNAL and we'll reply with the link."}
 def with_cta(text, ch, p):
     """Owner 12/18/2026: every post must tell people clearly what to comment. One plain line before the hashtags.
     Skipped when the post already asks for a comment keyword or is a funnel post."""
@@ -163,7 +163,7 @@ def free_letter_link(link):
     """RUNBOOK 3 VOLUME+FUNNEL (owner 12/21): one free offer everywhere. A plain shop-homepage link on Facebook goes to the free letter
     page instead (same UTM, so GA still shows the post). Product links (E-06) stay as they are."""
     if link.startswith(HOME_LINK):
-        return "Free printable letter: https://open.manifestormind.com/free/?" + link.split("?", 1)[1]
+        return "Free 7-day gratitude journal: https://open.manifestormind.com/journal/?" + link.split("?", 1)[1]
     return link
 
 BASE_IMG = "https://manifestormind.github.io/manifestor-content/media/img/"
@@ -190,9 +190,9 @@ def tt_cta(p, n):
         mode = 2
     if mode == 2: return BASE_IMG + "tt-cta-shop.jpg", "Printable journals and kits: manifestormind.com"
     if (n // 3) % 2: return BASE_IMG + "tt-cta-letters.jpg", "Write a letter to a stranger, get one back (free, 18+): open.manifestormind.com/letters"   # E-12, owner A-0024
-    return BASE_IMG + "tt-cta-letter.jpg", "Or type open.manifestormind.com/free into your browser."
+    return BASE_IMG + "tt-cta-journal.jpg", "Or type open.manifestormind.com/journal into your browser."
 
-TT_LETTER = "Comment LETTER for a free printable letter from your future self."   # owner 12/18: keyword CTA on TikTok too (Zernio auto-replies publicly)
+TT_LETTER = "Comment JOURNAL for a free 7-day gratitude journal."   # owner 12/18: keyword CTA on TikTok too (Zernio auto-replies publicly)
 # Owner 12/26/2026 ("1. fix everything, 2. fewer TikToks"): the same request + address under every post reads as spam and can cost reach.
 # Now only every third TikTok post asks (LETTER line + address + last slide + pinned comment); the others are pure content. Metric: median views, 14 posts.
 def tt_asks(n): return n % 3 == 0
