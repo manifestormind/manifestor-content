@@ -1776,7 +1776,8 @@
   "https://www.youtube.com/watch?v=sXVbWkoCVaA",
   "https://www.youtube.com/watch?v=PS3C7QbSHk8",
   "https://www.youtube.com/watch?v=RHZLJhp-JMM",
-  "https://www.youtube.com/watch?v=fGTqWk502R8"
+  "https://www.youtube.com/watch?v=fGTqWk502R8",
+  "https://www.youtube.com/watch?v=GyQz5aR0L0I"
  ],
  "teorth/erdosproblems": [
   "https://www.youtube.com/watch?v=TbqPhoH_7TU"
@@ -2290,7 +2291,8 @@
   "https://www.youtube.com/watch?v=SRDkKg_Lneo"
  ],
  "elementalsouls/Claude-BugHunter": [
-  "https://www.youtube.com/watch?v=SRDkKg_Lneo"
+  "https://www.youtube.com/watch?v=SRDkKg_Lneo",
+  "https://www.youtube.com/watch?v=UfhxcdCrrZo"
  ],
  "google-labs-code/design.md": [
   "https://www.youtube.com/watch?v=SRDkKg_Lneo",
@@ -4451,5 +4453,20 @@
  ],
  "alchaincyf/steve-jobs-skill": [
   "https://www.youtube.com/watch?v=wTJT1_CMe7g"
+ ],
+ "deegolol/echo": [
+  "https://www.youtube.com/watch?v=UgQTnzyH2N8"
+ ],
+ "flatlogic/cadground": [
+  "https://www.youtube.com/watch?v=UgQTnzyH2N8"
+ ],
+ "huggingface/diffusers.js": [
+  "https://www.youtube.com/watch?v=UgQTnzyH2N8"
+ ],
+ "joshuaswarren/neuralsplice": [
+  "https://www.youtube.com/watch?v=UgQTnzyH2N8"
+ ],
+ "saadkamal/opensky": [
+  "https://www.youtube.com/watch?v=UgQTnzyH2N8"
  ]
 }

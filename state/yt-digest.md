@@ -1,9 +1,17 @@
-# YouTube digest (free, YouTube Data API): 18715 videos read, 2404 mention repos or tool keywords
+# YouTube digest (free, YouTube Data API): 18741 videos read, 2412 mention repos or tool keywords
 
 Format: date | channel | title | repos in description | URL. Link Scout: pick the most promising 3-5 per run for a transcript (1 credit each, within the credit cap); everything else is judged from title + repos for free.
 
+- 2026-12-30 | Tech With Tim | These AI Skills Will Come Up in Your Interview | - | https://www.youtube.com/watch?v=wLA_Xu2iZYo
+- 2026-12-30 | Teacher's Tech | How to Create Custom Gemini Skills (Stop Retyping Your Prompts) | - | https://www.youtube.com/watch?v=llbfRrwGnc0
+- 2026-12-30 | Design with May | Build a Content System with Claude Code + Muse (Full Guide) | - | https://www.youtube.com/watch?v=gTH7PoQgxXA
+- 2026-12-30 | Create With AI | This GitHub Repo (Bloodshot) Is Blowing Up Right Now! (i wish someone showed me this sooner) | - | https://www.youtube.com/watch?v=24gDkBh8lKg
 - 2026-12-29 | Jack Roberts | People Are Doing INSANE Things With Opus 5.6 (21 use cases) | bilawalsidhu/gods-eye-view | https://www.youtube.com/watch?v=zxVe0VIFWoA
 - 2026-12-29 | AI Master | How to Use Claude Code With a Database (Claude MCP Tutorial) | - | https://www.youtube.com/watch?v=yqcHhbgYRlE
+- 2026-12-29 | Nate Herk | AI Automation | These 5 Claude Skills Are the New SEO | - | https://www.youtube.com/watch?v=koGxM6asj0U
+- 2026-12-29 | Beau Johnson | 25 Biggest AI Releases Ranked by What You Can Try | deegolol/echo, flatlogic/cadground, huggingface/diffusers.js, joshuaswarren/neuralsplice | https://www.youtube.com/watch?v=UgQTnzyH2N8
+- 2026-12-29 | Jack Roberts | This Free GitHub Repo Turns Claude into a Bug Bounty Hunter | elementalsouls/Claude-BugHunter | https://www.youtube.com/watch?v=UfhxcdCrrZo
+- 2026-12-29 | Build This Next | Let an AI Work All Night. It Stops at $5 | paperclipai/paperclip | https://www.youtube.com/watch?v=GyQz5aR0L0I
 - 2026-12-29 | AI LABS | He Just Gave The Greatest Advice For Using Claude Code | - | https://www.youtube.com/watch?v=4y21druPUZo
 - 2026-12-28 | Jack Roberts | This Free GitHub Repo Turns Claude into Steve Jobs | alchaincyf/nuwa-skill, alchaincyf/steve-jobs-skill | https://www.youtube.com/watch?v=wTJT1_CMe7g
 - 2026-12-28 | Beau Johnson | 5 GitHub Repos Blowing Up This Week. One Packing Test | google/or-tools, mlflow/mlflow, mrdoob/three.js, pydantic/monty | https://www.youtube.com/watch?v=rzqRv9WlCB0
@@ -394,11 +402,3 @@ Format: date | channel | title | repos in description | URL. Link Scout: pick th
 - 2026-10-16 | Cole Medin | My AI Dark Factory Dream Is Dead (Here's What Actually Works) | coleam00/ai-software-factory | https://www.youtube.com/watch?v=GQatuTWSRqY
 - 2026-10-15 | AI LABS | GitHub's #1 Trending Skill Is Insane (5 Use Cases) | morluto/rea | https://www.youtube.com/watch?v=rw0fqnrZgNM
 - 2026-10-15 | Tech With Tim | The AI Skills Python Developers Need to Stand Out | - | https://www.youtube.com/watch?v=ImvxN0-27R0
-- 2026-10-15 | Cole Medin | How I Keep Up with AI Without Drowning in It (Free Skill) | coleam00/skills | https://www.youtube.com/watch?v=2i_ZyqDmtio
-- 2026-10-14 | Metics Media | Run Claude Code 24/7 on a VPS (Always-On AI Agent Tutorial) | - | https://www.youtube.com/watch?v=nzAdaWt6oxM
-- 2026-10-14 | Claude | Coding on the go with Claude Code | - | https://www.youtube.com/watch?v=nJMwXtD56mA
-- 2026-10-14 | Beau Johnson | THIS Repo Lets You Clone Any App With AI | morluto/rea | https://www.youtube.com/watch?v=eoYvujpFQfY
-- 2026-10-14 | Duncan Rogoff | Learn Claude Code | Higgsfield in Claude Code with no subscription | - | https://www.youtube.com/watch?v=VFWlRAQbcDY
-- 2026-10-14 | Nate Herk | AI Automation | Why the Reverse Engineer Anything Repo Gained 100k Stars in a Day | - | https://www.youtube.com/watch?v=CklLenf9fNc
-- 2026-10-13 | Nate Herk | AI Automation | I Tested the Viral Reverse Engineer Anything Skill. What You Need to Know. | morluto/rea | https://www.youtube.com/watch?v=rL5tw6h78zo
-- 2026-10-13 | Nate Herk | AI Automation | This ONE Claude Skill Helps You Think Clearer Than 99% of People | - | https://www.youtube.com/watch?v=nRXHWckVxoM
