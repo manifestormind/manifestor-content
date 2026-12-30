@@ -2,4 +2,4 @@
 
 - car-04-six-things: announced, waits 20 h
 - car-05-five-questions: announced, waits 20 h
-- nora-two-coffees: RELEASED for 2027-01-06
+- nora-green-dress: announced for 2027-01-08
