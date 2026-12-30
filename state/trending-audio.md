@@ -1,4 +1,4 @@
-# Instagram trending music (12/29/2026 14:23 UTC, live list via Zernio)
+# Instagram trending music (12/30/2026 14:26 UTC, live list via Zernio)
 
 1. Nuestro Día (Ya Viene Llegando) – Willy Chirino
 2. Patria y Vida (feat. Maykel Osorbo, El Funky) – Yotuel, Gente de Zona, Descemer Bueno
