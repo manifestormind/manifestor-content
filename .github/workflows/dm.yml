@@ -22,5 +22,4 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - run: |
           git config user.name "manifestor-bot"; git config user.email "bot@users.noreply.github.com"
-          git add state/dm-*; git diff --cached --quiet && exit 0; git commit -qm "dm (encrypted)"
-          for i in 1 2 3 4; do git pull -q --rebase && git push -q && exit 0; sleep $((i*5)); done; exit 1
+          bash scripts/save.sh "dm (encrypted)" state/dm-*

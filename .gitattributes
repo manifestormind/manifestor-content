@@ -1,0 +1,4 @@
+state/decisions.jsonl merge=union
+state/inbox-links.txt merge=union
+state/inbox-done.txt merge=union
+state/backlog-done.txt merge=union

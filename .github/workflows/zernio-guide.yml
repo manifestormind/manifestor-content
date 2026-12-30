@@ -18,4 +18,4 @@ jobs:
           DRY: ${{ github.event.inputs.dry || '0' }}
       - run: |
           git config user.name "manifestor-bot"; git config user.email "bot@users.noreply.github.com"
-          git add state; git diff --cached --quiet || (git commit -qm "guide automation" && git pull -q --rebase && git push -q)
+          bash scripts/save.sh "guide automation" state
