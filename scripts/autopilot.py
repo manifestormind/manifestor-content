@@ -60,6 +60,17 @@ def problems(q, today):
             if any(is_video(x) and x.get("channel") == ch for x in planned(q["date"])) or ch in seen: bad.append(f"{ch}: already one video that day")
             seen.append(ch)
     return bad
+def stock(today):
+    """finished films still ahead of us: approved in the plan or waiting in plan-ready with 9+ (one entry per film)"""
+    d = {}
+    for f in glob.glob("plan-zernio/20*.json") + glob.glob("plan/20*.json"):
+        if os.path.basename(f)[:10] > today:
+            for p in load(f, {"posts": []})["posts"]:
+                if p.get("owner_ok") and p.get("film") and is_video(p): d[re.sub(r"-(ig|fb|tt|yt)$", "", p["id"])] = os.path.basename(f)[:10]
+    for f in glob.glob("plan-ready/*.json"):
+        q = load(f, {})
+        if q.get("kind") == "video" and q.get("date", "") > today and not problems(q, today): d[q["id"]] = q["date"]
+    return len(d), max(d.values(), default="")
 def run(now=None, tell=None):
     now = now or datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None); et = now - datetime.timedelta(hours=5); today = et.strftime("%Y-%m-%d"); on = txt("state/autopilot.txt").strip().lower() == "on"
     st = load("state/autopilot.json", {}); stop = set(txt("state/autopilot-stop.txt").split()); rep = [f"# Autopilot {'ON' if on else 'OFF'} {today}", ""]; new = []
@@ -87,6 +98,7 @@ def run(now=None, tell=None):
             print("telegram failed", type(e).__name__)
             st["_batches"] = n - 1
             for q in new: st.pop(q["id"], None)          # nobody was told -> nothing may go out
+    n, last = stock(today); rep += ["", f"Zásoba: {n} hotových videí s dátumom po dnešku, posledné {last or 'žiadne'}" + ("" if n >= 4 else " – MÁLO, treba nové zábery")]
     save("state/autopilot.json", st); open("state/autopilot.md", "w").write("\n".join(rep) + "\n"); print("\n".join(rep))
 if __name__ == "__main__":
     def tell(t):
