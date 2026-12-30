@@ -3,7 +3,7 @@ name: film-critic-check
 # By hand with calibrate = yes: does it find defects made on purpose?
 on:
   workflow_dispatch: {inputs: {calibrate: {default: "no"}}}
-  schedule: [{cron: "17 6,18 * * *"}]
+  schedule: [{cron: "23 8,20 * * *"}]
 concurrency: film-critic-check
 jobs:
   run:
