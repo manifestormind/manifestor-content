@@ -44,6 +44,8 @@ if retry:
     for r in rows:
         if r["id"] in retry: q = get("/posts/" + done[r["id"]]["zernio"]); r["status"] = str((q.get("post") or q).get("status", r["status"]))
 HL = get("/accounts/health"); print("health", HL.get("_error", "read"), [(a.get("platform"), a.get("status"), a.get("canPost"), a.get("needsReconnect")) for a in (HL.get("accounts") or HL.get("data") or [])])
+for a in (HL.get("accounts") or HL.get("data") or []):   # reasons only: no names, ids or tokens (public log)
+    if a.get("canPost") is False or a.get("needsReconnect"): print("why", a.get("platform"), json.dumps({k: v for k, v in a.items() if k in ("status", "issues", "tokenValid", "tokenExpiresAt", "missingRequired", "missingOptional", "permissions", "error", "errorCode")}, default=str)[:1500])
 sick = [a for a in (HL.get("accounts") or HL.get("data") or []) if a.get("canPost") is False or a.get("needsReconnect") is True or str(a.get("status", "")).lower() == "error"]
 names = sorted({str(a.get("platform")) for a in sick}); lines = [f"{r['channel']} {r['at'][5:16].replace('T', ' ')} ET: " + ("po opakovaní vyšlo" if r["status"] == "published" else "opakovanie beží" if r["status"] in ("publishing", "scheduled", "pending") else "NEVYŠLO, " + (r["error"][:140] or "bez dôvodu")) for r in tell]
 if names and mem.get("_sick") != names: lines.append("spojenie hlási chybu ešte pred zverejnením: " + ", ".join(names))
