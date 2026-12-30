@@ -1,13 +1,13 @@
-# Guard 12/30/2026 16:58 UTC
+# Guard 12/30/2026 19:30 UTC
 
-- ok   odpovede na komentáre: 0.5 h
-- ok   súkromné správy: 0.5 h
-- ok   Telegram tlačidlá: 0.6 h
-- ok   zverejňovanie: 2.0 h
-- ok   kontrola, či príspevky naozaj vyšli: 0.6 h
-- ok   Pinterest: 0.8 h
-- ok   posielanie denníka v správe: 0.5 h
-- ok   druhý kritik filmov: 6.5 h
+- ok   odpovede na komentáre: 0.7 h
+- ok   súkromné správy: 1.1 h
+- ok   Telegram tlačidlá: 0.9 h
+- ok   zverejňovanie: 1.7 h
+- ok   kontrola, či príspevky naozaj vyšli: 3.1 h
+- ok   Pinterest: 0.2 h
+- ok   posielanie denníka v správe: 1.2 h
+- ok   druhý kritik filmov: 9.0 h
 - ok   open.manifestormind.com: 200
 - ok   free.manifestormind.com: 200
 - ok   manifestormind.com: 200
@@ -16,7 +16,7 @@
 - ok   denník A4
 - ok   denník tablet
 - ok   stránka so všetkými našimi účtami: 7 odkazov
-- ok   profil instagram: 200
+- ok   profil instagram: 429
 - ok   profil tiktok: 200
 - ok   profil youtube: 200
 - ok   profil facebook: 200
