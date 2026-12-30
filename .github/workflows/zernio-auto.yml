@@ -14,11 +14,6 @@ jobs:
       - uses: actions/checkout@v4
       - name: ffmpeg (TikTok slideshow videos)
         run: command -v ffmpeg || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
-      - name: second critic that watches and hears new films (off without GEMINI_API_KEY)
-        if: ${{ (inputs.mode || 'publish') == 'publish' }}
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 scripts/film_critic.py || echo "second critic failed, first critic decides"
       - name: autopilot (off unless state/autopilot.txt = on)
         if: ${{ (inputs.mode || 'publish') == 'publish' }}
         env:

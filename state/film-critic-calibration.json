@@ -54,7 +54,8 @@
    "And 3 times a day, you remember what you chose."
   ],
   "music": "Soft ambient background pad and piano melody balanced smoothly under the voiceover.",
-  "model": "models/gemini-3.6-flash"
+  "model": "models/gemini-3.6-flash",
+  "note": "true finding after all: the pen at her lips looked like lipstick; shot recut 12/30/2026"
  },
  "frozen-3-to-6s": {
   "ok": true,
@@ -77,7 +78,7 @@
   "model": "models/gemini-3.7-flash"
  },
  "music-jump-at-5s": {
-  "ok": true,
+  "ok": false,
   "score": 6,
   "serious": [
    {
@@ -98,7 +99,8 @@
   ],
   "heard": [],
   "music": "Warm acoustic instrumentation with mellow vocal humming fits the cozy, reflective aesthetic.",
-  "model": "models/gemini-3.7-flash"
+  "model": "models/gemini-3.7-flash",
+  "note": "it reported her feet, not the sound; now measured by sound()"
  },
  "voice-cut-8-to-9s": {
   "ok": false,
@@ -122,7 +124,8 @@
    "And 3 times a day, you remember what you chose."
   ],
   "music": "Calm, ambient acoustic background music plays at a low volume beneath the vocal track.",
-  "model": "models/gemini-3.6-flash"
+  "model": "models/gemini-3.6-flash",
+  "note": "missed; it even wrote down the word that is not there; now measured by sound()"
  },
  "misspelled-caption-4-to-7s": {
   "ok": true,

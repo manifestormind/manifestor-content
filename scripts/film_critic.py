@@ -4,7 +4,7 @@ For every video in plan-ready without state/film-critic/<id>.json: sends the sma
 Gemini looks at only 1 frame a second unless told otherwise (12/30/2026: it called a dancing woman "static images"), so we ask for FPS frames a second.
 Every film is watched twice; the autopilot holds it only when BOTH passes report a serious defect at the same place (NEAR seconds). The score is advice.
 python3 scripts/film_critic.py [--test | --calibrate]   --calibrate = feeds films broken on purpose and says which defects the critic finds (state/film-critic-calibration.json)"""
-import base64, glob, hashlib, json, os, re, subprocess, sys, time, urllib.error, urllib.request
+import array, base64, glob, hashlib, json, math, os, re, subprocess, sys, time, urllib.error, urllib.request
 KEY = os.environ.get("GEMINI_API_KEY", "").strip(); B = "https://generativelanguage.googleapis.com/v1beta/"; OUT = "state/film-critic/"; FPS = 12; NEAR = 2.0
 ASK = """You are a strict film critic for vertical social video. Watch AND listen to this finished short film (AI-made, for US women about 25-45 who wait for love, a text, money or the right time). Do not flatter.
 Check: every spoken word (natural, clipped, mispronounced), music level against the voice, sudden jumps in sound, motion that looks fake (hands, pen, face, hair, objects that appear or vanish), captions against the voice and spelling, the first 2 seconds, the second where most viewers would leave.
@@ -31,6 +31,15 @@ def test():
     assert parse('```json\n{"heard":[],"score":8.5,"serious":[]}\n```')["score"] == 8.5 and sec("00:07") == 7 and sec("1:02.5") == 62.5 and sec("3.5s") == 3.5 and sec("end") is None
     p = lambda *t: {"serious": [{"at": x} for x in t]}
     assert len(both(p("0:05"), p("6.5"))) == 1 and not both(p("0:05"), p("0:09")) and not both(p("0:05"), p()); print("test ok")
+def sound(path):
+    """measured, not judged: Gemini missed a music jump and a cut-out word (calibration 12/30/2026). Gap under -55 dB inside the film, or the 1 s level rises over 14 dB (our good films: 1 to 12 dB, no gaps)"""
+    r = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "8000", "-f", "s16le", "-"], capture_output=True, check=True).stdout; a = array.array("h", r[:len(r) // 2 * 2]); n = 800
+    l = [20 * math.log10(max(1, math.sqrt(sum(x * x for x in a[i:i + n]) / n)) / 32768) for i in range(0, len(a) - n, n)]; w = [sum(l[i:i + 10]) / 10 for i in range(len(l) - 9)]; out = []
+    gap = [i for i in range(10, len(l) - 15) if l[i] < -55]
+    if gap: out.append({"at": str(gap[0] / 10), "what": f"sound gap, {len(gap) / 10} s"})
+    st = [(w[i + 10] - w[i], i / 10 + 1) for i in range(10, len(w) - 20)]
+    if st and max(st)[0] > 14 and not gap: out.append({"at": str(max(st)[1]), "what": f"sound jumps up by {max(st)[0]:.0f} dB"})
+    return out
 MODELS = []
 def watch(raw, name):
     """one independent look at one film; None = no answer now"""
@@ -52,8 +61,8 @@ def main():
         raw = open(v, "rb").read(); h = hashlib.sha256(raw).hexdigest()[:16] + "-v2"
         if os.path.exists(o) and json.load(open(o)).get("sha") == h: continue
         a = watch(raw, q["id"]); b = a and watch(raw, q["id"])
-        if not b: continue
-        c = both(a, b); json.dump({"id": q["id"], "sha": h, "verdict": "hold" if c else "ok", "score": round((a["score"] + b["score"]) / 2, 1), "serious": c, "passes": [a, b]}, open(o, "w"), indent=1, ensure_ascii=False)
+        if not b: print(q["id"], "no answer now, next run"); continue
+        c = sound(v) + both(a, b); json.dump({"id": q["id"], "sha": h, "verdict": "hold" if c else "ok", "score": round((a["score"] + b["score"]) / 2, 1), "serious": c, "passes": [a, b]}, open(o, "w"), indent=1, ensure_ascii=False)
         print(q["id"], a["score"], b["score"], "hold" if c else "ok", [x.get("what") for x in c])
 def calibrate():
     """the same film untouched and broken on purpose; the critic is worth listening to only where it finds the break and leaves the clean one alone"""
@@ -68,6 +77,8 @@ def calibrate():
     for n, (src, args, at) in C.items():
         p = src
         if args: p = f"/tmp/{n}.mp4"; subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, *args, p], check=True)
+        m = sound(p); print(n, "measured sound:", m)
+        if "music" in n or "voice" in n: R[n] = {"ok": bool(m), "by": "measured", "serious": m}; continue
         d = watch(open(p, "rb").read(), n)
         if not d: R[n] = None; print(n, "no answer"); continue
         hit = [x for x in d["serious"] if at and sec(x.get("at")) is not None and at[0] - NEAR <= sec(x["at"]) <= at[1] + NEAR]
