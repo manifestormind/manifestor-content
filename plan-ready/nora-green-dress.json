@@ -3,13 +3,13 @@
  "date": "2027-01-08",
  "kind": "video",
  "cta": false,
- "summary": "The Green Dress: šaty šetrila na správny večer, stačil utorok (12 s)",
+ "summary": "The Green Dress: šaty šetrila na správny večer, stačil utorok (9 s)",
  "preview": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-08-nora-green-dress.mp4",
  "critic": {
   "score": 9,
   "must_fix": 0,
-  "by": "independent critic agent 12/30/2026",
-  "notes": "best send-to-a-friend line; nice to have: glass changes between 6.2 s and 9.0 s"
+  "by": "independent critic agent 12/30/2026 (evening rounds)",
+  "notes": "recut after the second critic: 9"
  },
  "author": "autocut",
  "items": [

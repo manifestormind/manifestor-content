@@ -36,6 +36,7 @@ def problems(q, today):
     if q.get("date", "") <= today: bad.append("date is not in the future")
     g = load(f"state/film-critic/{q.get('id')}.json", {})          # second critic that hears the film (film_critic.py); no file = it has not run, the first critic decides
     if g.get("verdict") == "hold" and g.get("passes"): bad.append("second critic, seen twice: " + "; ".join(str(x.get("at")) + " " + str(x.get("what")) for x in g.get("serious", []))[:200])
+    if q.get("kind") == "video" and not g.get("passes") and q.get("date", "") > (datetime.date.fromisoformat(today) + datetime.timedelta(days=3)).isoformat(): bad.append("second critic has not looked yet (waits until 3 days before the date)")
     if q.get("cta") and any(recent(q["date"])[-2:]): bad.append("only every third video may ask for something")
     ids = {p["id"] for p in planned(q["date"])}; seen = []
     for it in items:

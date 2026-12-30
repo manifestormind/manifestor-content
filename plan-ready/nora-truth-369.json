@@ -8,8 +8,8 @@
  "critic": {
   "score": 9,
   "must_fix": 0,
-  "by": "independent critic agent 12/30/2026 (3rd round)",
-  "notes": "7.5 -> 8 -> 9; pen swing at 0.6-1.8 s is the weakest moment"
+  "by": "independent critic agent 12/30/2026 (evening rounds)",
+  "notes": "recut after the second critic: 7.5 -> 8 -> 9"
  },
  "author": "autocut",
  "items": [
