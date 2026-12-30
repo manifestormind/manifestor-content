@@ -1,0 +1,10 @@
+name: fb-page-info
+on:
+  workflow_dispatch: {inputs: {mode: {default: "read"}}}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fb_page_info.py "${{ inputs.mode }}"
+        env: {FB_PAGE_TOKEN: "${{ secrets.FB_PAGE_TOKEN }}", FB_PAGE_ID: "${{ secrets.FB_PAGE_ID }}"}
