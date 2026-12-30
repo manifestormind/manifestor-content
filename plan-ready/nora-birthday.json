@@ -1,0 +1,108 @@
+{
+ "id": "nora-birthday",
+ "date": "2027-01-12",
+ "kind": "video",
+ "cta": false,
+ "summary": "The Birthday: tento rok si nič neželala, rozhodla sa (10 s)",
+ "preview": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-12-nora-birthday.mp4",
+ "critic": {
+  "score": 9,
+  "must_fix": 0,
+  "by": "independent critic agent 12/30/2026 (2nd round)",
+  "notes": "7.5 -> 9"
+ },
+ "author": "autocut",
+ "items": [
+  {
+   "file": "plan-zernio/2027-01-12-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "This year she skipped the wish and wrote down the first step.\n\nSend this to the friend with a birthday coming up.\n\nA short film by MANIFESTOR MIND. Made with AI. Original music.\n\n#birthday #newchapter #manifestation #decide",
+    "link": "",
+    "board_id": "",
+    "alt_text": "A short film: a woman blows out a birthday candle, then writes in her journal and smiles.",
+    "synthetic": "true",
+    "ai": true,
+    "film": true,
+    "own_music": true,
+    "no_collab": true,
+    "no_cta": true,
+    "id": "nora-birthday-ig",
+    "channel": "instagram",
+    "type": "reel",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-12-nora-birthday.mp4",
+    "title": "Every Year, the Same Wish",
+    "tags": "",
+    "time": "20:30"
+   }
+  },
+  {
+   "file": "plan-zernio/2027-01-12-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "This year she skipped the wish and wrote down the first step.\n\nSend this to the friend with a birthday coming up.\n\nA short film by MANIFESTOR MIND. Made with AI. Original music.\n\n#birthday #newchapter #manifestation #decide",
+    "link": "",
+    "board_id": "",
+    "alt_text": "A short film: a woman blows out a birthday candle, then writes in her journal and smiles.",
+    "synthetic": "true",
+    "ai": true,
+    "film": true,
+    "own_music": true,
+    "no_collab": true,
+    "no_cta": true,
+    "id": "nora-birthday-fb",
+    "channel": "facebook",
+    "type": "reel",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-12-nora-birthday.mp4",
+    "title": "Every Year, the Same Wish",
+    "tags": "",
+    "time": "20:30"
+   }
+  },
+  {
+   "file": "plan-zernio/2027-01-12-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "This year she skipped the wish and wrote down the first step.\n\nSend this to the friend with a birthday coming up.\n\nA short film by MANIFESTOR MIND. Made with AI. Original music.\n\n#birthday #newchapter #manifestation #decide",
+    "link": "",
+    "board_id": "",
+    "alt_text": "A short film: a woman blows out a birthday candle, then writes in her journal and smiles.",
+    "synthetic": "true",
+    "ai": true,
+    "film": true,
+    "own_music": true,
+    "no_collab": true,
+    "no_cta": true,
+    "id": "nora-birthday-tt",
+    "channel": "tiktok",
+    "type": "reel",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-12-nora-birthday.mp4",
+    "title": "Every Year, the Same Wish",
+    "tags": "",
+    "time": "19:30"
+   }
+  },
+  {
+   "file": "plan/2027-01-12-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "This year she skipped the wish and wrote down the first step.\n\nSend this to the friend with a birthday coming up.\n\nA short film by MANIFESTOR MIND. Made with AI. Original music.\n\n#birthday #newchapter #manifestation #decide",
+    "link": "",
+    "board_id": "",
+    "alt_text": "A short film: a woman blows out a birthday candle, then writes in her journal and smiles.",
+    "synthetic": "true",
+    "ai": true,
+    "film": true,
+    "own_music": true,
+    "no_collab": true,
+    "no_cta": true,
+    "id": "nora-birthday-yt",
+    "channel": "youtube",
+    "type": "short",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-12-nora-birthday-yt.mp4",
+    "title": "Every Year, the Same Wish #shorts",
+    "tags": "birthday, new chapter, stop waiting, manifestation, short film"
+   }
+  }
+ ]
+}

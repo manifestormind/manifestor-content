@@ -1,0 +1,108 @@
+{
+ "id": "nora-permission",
+ "date": "2027-01-04",
+ "kind": "video",
+ "cta": false,
+ "summary": "Permission: odpoveď už pozná, len čaká na dovolenie (6 s)",
+ "preview": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-04-nora-permission.mp4",
+ "critic": {
+  "score": 9,
+  "must_fix": 0,
+  "by": "independent critic agent 12/30/2026 (2nd round)",
+  "notes": "6.5 -> 9"
+ },
+ "author": "autocut",
+ "items": [
+  {
+   "file": "plan-zernio/2027-01-04-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "Save this for the next time you ask five people about something you already decided.\n\nA short film by MANIFESTOR MIND. Made with AI. Original music.\n\n#selftrust #intuition #lawofassumption",
+    "link": "",
+    "board_id": "",
+    "alt_text": "A short film: a woman looks up at the camera with a calm, knowing look.",
+    "synthetic": "true",
+    "ai": true,
+    "film": true,
+    "own_music": true,
+    "no_collab": true,
+    "no_cta": true,
+    "id": "nora-permission-ig",
+    "channel": "instagram",
+    "type": "reel",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-04-nora-permission.mp4",
+    "title": "You Already Know",
+    "tags": "",
+    "time": "20:30"
+   }
+  },
+  {
+   "file": "plan-zernio/2027-01-04-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "Save this for the next time you ask five people about something you already decided.\n\nA short film by MANIFESTOR MIND. Made with AI. Original music.\n\n#selftrust #intuition #lawofassumption",
+    "link": "",
+    "board_id": "",
+    "alt_text": "A short film: a woman looks up at the camera with a calm, knowing look.",
+    "synthetic": "true",
+    "ai": true,
+    "film": true,
+    "own_music": true,
+    "no_collab": true,
+    "no_cta": true,
+    "id": "nora-permission-fb",
+    "channel": "facebook",
+    "type": "reel",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-04-nora-permission.mp4",
+    "title": "You Already Know",
+    "tags": "",
+    "time": "20:30"
+   }
+  },
+  {
+   "file": "plan-zernio/2027-01-04-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "Save this for the next time you ask five people about something you already decided.\n\nA short film by MANIFESTOR MIND. Made with AI. Original music.\n\n#selftrust #intuition #lawofassumption",
+    "link": "",
+    "board_id": "",
+    "alt_text": "A short film: a woman looks up at the camera with a calm, knowing look.",
+    "synthetic": "true",
+    "ai": true,
+    "film": true,
+    "own_music": true,
+    "no_collab": true,
+    "no_cta": true,
+    "id": "nora-permission-tt",
+    "channel": "tiktok",
+    "type": "reel",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-04-nora-permission.mp4",
+    "title": "You Already Know",
+    "tags": "",
+    "time": "19:30"
+   }
+  },
+  {
+   "file": "plan/2027-01-04-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "Save this for the next time you ask five people about something you already decided.\n\nA short film by MANIFESTOR MIND. Made with AI. Original music.\n\n#selftrust #intuition #lawofassumption",
+    "link": "",
+    "board_id": "",
+    "alt_text": "A short film: a woman looks up at the camera with a calm, knowing look.",
+    "synthetic": "true",
+    "ai": true,
+    "film": true,
+    "own_music": true,
+    "no_collab": true,
+    "no_cta": true,
+    "id": "nora-permission-yt",
+    "channel": "youtube",
+    "type": "short",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-04-nora-permission-yt.mp4",
+    "title": "You Already Know #shorts",
+    "tags": "self trust, intuition, stop waiting, permission, self worth"
+   }
+  }
+ ]
+}
