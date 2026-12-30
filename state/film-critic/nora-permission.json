@@ -1,18 +1,43 @@
 {
- "heard": [],
- "music": "Soft acoustic guitar melody plays evenly throughout the clip.",
- "score": 6,
- "serious": [],
- "small": [
-  {
-   "at": "00:02",
-   "what": "Slightly stiff AI motion during the character's head turn."
-  }
- ],
- "leave_at": "00:03 due to static framing and text-heavy delivery.",
- "first_2s": "Establishes a calm mood using text overlay on a rooftop portrait.",
  "id": "nora-permission",
- "sha": "26dec02f3f61cd76",
- "model": "models/gemini-3.6-flash",
- "verdict": "hold"
+ "sha": "26dec02f3f61cd76-v2",
+ "verdict": "ok",
+ "score": 5.5,
+ "serious": [],
+ "passes": [
+  {
+   "heard": [],
+   "music": "Soft ambient piano melody plays consistently with no audio voiceover.",
+   "score": 6,
+   "serious": [],
+   "small": [
+    {
+     "at": "00:02.500",
+     "what": "Slight AI facial and hair morphing distortion during head movement."
+    }
+   ],
+   "leave_at": "00:03.000 due to slow pacing and static visual layout.",
+   "first_2s": "Establishes a moody rooftop portrait with text overlay over calm piano music.",
+   "model": "models/gemini-3.6-flash"
+  },
+  {
+   "heard": [],
+   "music": "Gentle, reflective piano melody plays continuously in the background.",
+   "score": 5,
+   "serious": [],
+   "small": [
+    {
+     "at": "00:02.33",
+     "what": "Abrupt head turn with subtle AI hair morphing."
+    },
+    {
+     "at": "00:04.66",
+     "what": "Slightly unnatural facial warping during head rotation."
+    }
+   ],
+   "leave_at": "00:03.00 due to slow pacing and static pose.",
+   "first_2s": "Establishes an introspective mood with a static portrait and on-screen text.",
+   "model": "models/gemini-3.6-flash"
+  }
+ ]
 }

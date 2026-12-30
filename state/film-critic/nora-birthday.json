@@ -1,18 +1,47 @@
 {
- "heard": [],
- "music": "A poignant, gentle solo piano melody that effectively carries the reflective mood without abrupt transitions.",
- "score": 6,
- "serious": [],
- "small": [
-  {
-   "at": "0:05",
-   "what": "Hand movement and pen contact on paper look slightly rigid and unnatural."
-  }
- ],
- "leave_at": "0:04 because the sudden jump from night to day journaling without narration disrupts narrative flow.",
- "first_2s": "Atmospheric, intimate candle scene establishes immediate emotional intrigue and relatability.",
  "id": "nora-birthday",
- "sha": "9ff9e736d1078e74",
- "model": "models/gemini-3.8-flash",
- "verdict": "hold"
+ "sha": "9ff9e736d1078e74-v2",
+ "verdict": "ok",
+ "score": 6.0,
+ "serious": [],
+ "passes": [
+  {
+   "heard": [],
+   "music": "Soft acoustic instrumental music playing steadily.",
+   "score": 6,
+   "serious": [],
+   "small": [
+    {
+     "at": "00:02",
+     "what": "Abrupt visual cut when her eyes open."
+    },
+    {
+     "at": "00:05",
+     "what": "Sudden lighting transition between scenes."
+    }
+   ],
+   "leave_at": "00:03 due to slow initial pacing.",
+   "first_2s": "Establishes a reflective tone with a dark room and lit candle.",
+   "model": "models/gemini-3.5-flash"
+  },
+  {
+   "heard": [],
+   "music": "Soft, reflective piano music plays continuously throughout the video.",
+   "score": 6,
+   "serious": [],
+   "small": [
+    {
+     "at": "05.41",
+     "what": "Abrupt scene transition from dark night lighting to bright daylight."
+    },
+    {
+     "at": "07.00",
+     "what": "Discontinuous cut in arm posture between writing and resting chin."
+    }
+   ],
+   "leave_at": "02.5s due to slow visual pacing before the narrative shift.",
+   "first_2s": "Establishes a somber mood with a woman sitting over a single birthday candle.",
+   "model": "models/gemini-3.5-flash"
+  }
+ ]
 }

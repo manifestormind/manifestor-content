@@ -1,28 +1,47 @@
 {
- "heard": [],
- "music": "A gentle acoustic guitar track with soft vocal humming sets a warm, reflective mood.",
- "score": 6,
- "serious": [
+ "id": "nora-green-dress",
+ "sha": "fa1110072eb6c319-v2",
+ "verdict": "ok",
+ "score": 6.0,
+ "serious": [],
+ "passes": [
   {
-   "at": "00:02",
-   "what": "The video relies entirely on static AI images rather than genuine video footage, creating an unnatural presentation.",
-   "fix": "Use realistic video generation or real filmed footage with authentic movement."
-  }
- ],
- "small": [
-  {
-   "at": "00:03",
-   "what": "Feet and toes in the kitchen frame show subtle AI anatomical irregularities."
+   "heard": [],
+   "music": "Gentle acoustic guitar and piano instrumentation plays continuously.",
+   "score": 6,
+   "serious": [],
+   "small": [
+    {
+     "at": "01.50",
+     "what": "Minor AI fabric warping on dress when touched."
+    },
+    {
+     "at": "02.33",
+     "what": "Abrupt scene transition from closet to kitchen."
+    }
+   ],
+   "leave_at": "02.33s due to the abrupt scene jump",
+   "first_2s": "Shows a woman reaching for a green dress in a closet with text overlay.",
+   "model": "models/gemini-3.6-flash"
   },
   {
-   "at": "00:08",
-   "what": "The hand holding the glass exhibits rigid, slightly distorted AI fingers."
+   "heard": [],
+   "music": "A gentle acoustic guitar melody plays continuously throughout the video.",
+   "score": 6,
+   "serious": [],
+   "small": [
+    {
+     "at": "00:02.33",
+     "what": "Abrupt scene cut from closet to kitchen."
+    },
+    {
+     "at": "00:03.50",
+     "what": "Slightly stiff AI motion rendering during dancing sequence."
+    }
+   ],
+   "leave_at": "00:02.33 during the sudden scene transition.",
+   "first_2s": "A woman looks closely at a green dress hanging in her closet.",
+   "model": "models/gemini-3.6-flash"
   }
- ],
- "leave_at": "00:03 because viewers realize it is a static AI image slideshow rather than motion video.",
- "first_2s": "Presents a warm still image with text establishing a relatable premise, though lacks immediate dynamic motion.",
- "id": "nora-green-dress",
- "sha": "fa1110072eb6c319",
- "model": "models/gemini-3.8-flash",
- "verdict": "hold"
+ ]
 }

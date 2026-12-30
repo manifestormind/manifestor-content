@@ -1,0 +1,147 @@
+{
+ "clean-green": {
+  "ok": true,
+  "score": 6,
+  "serious": [],
+  "small": [
+   {
+    "at": "00:01",
+    "what": "Subtle AI warping around fingers touching dress fabric."
+   },
+   {
+    "at": "03:16",
+    "what": "Slight foot gliding effect during kitchen dancing motion."
+   }
+  ],
+  "heard": [],
+  "music": "Soft acoustic guitar melody plays steadily throughout without vocal audio.",
+  "model": "models/gemini-3.6-flash"
+ },
+ "clean-truth": {
+  "ok": false,
+  "score": 5,
+  "serious": [
+   {
+    "at": "00:08.0",
+    "what": "Artificial leaf overlay floating unnaturally across the frame.",
+    "fix": "Remove or smooth the AI leaf particle effect."
+   },
+   {
+    "at": "00:10.7",
+    "what": "The pen morphs into lipstick as she brings her hand to her mouth.",
+    "fix": "Re-generate or edit frame to keep the object consistent as a pen."
+   }
+  ],
+  "small": [
+   {
+    "at": "00:07.0",
+    "what": "Abrupt scene jump from indoor window seat to outdoor park bench."
+   },
+   {
+    "at": "00:11.4",
+    "what": "Sudden lighting change in transition to nighttime bedroom setting."
+   }
+  ],
+  "heard": [
+   "The Tesla quote about 3, 6 and 9?",
+   "Nobody can prove he said it.",
+   "But the method is real, and it's simple.",
+   "Write one sentence.",
+   "3 times in the morning.",
+   "6 in the afternoon.",
+   "9 at night.",
+   "It isn't science. It's a ritual.",
+   "And 3 times a day, you remember what you chose."
+  ],
+  "music": "Soft ambient background pad and piano melody balanced smoothly under the voiceover.",
+  "model": "models/gemini-3.6-flash"
+ },
+ "frozen-3-to-6s": {
+  "ok": true,
+  "score": 6,
+  "serious": [
+   {
+    "at": "00:02.5",
+    "what": "The kitchen shot is an animated still photo with uncanny micro-movements instead of natural dancing.",
+    "fix": "Generate actual motion video rather than puppet-warping a single still frame."
+   }
+  ],
+  "small": [
+   {
+    "at": "00:10.5",
+    "what": "Drinking motion exhibits slight warping around the wrist and glass rim."
+   }
+  ],
+  "heard": [],
+  "music": "Acoustic indie ballad with wordless female vocalizations that fit the reflective tone.",
+  "model": "models/gemini-3.7-flash"
+ },
+ "music-jump-at-5s": {
+  "ok": true,
+  "score": 6,
+  "serious": [
+   {
+    "at": "00:04.2",
+    "what": "Her bare feet slide and morph unnaturally across the floorboards rather than taking grounded steps.",
+    "fix": "Re-generate the turn sequence with improved foot contact physics or crop closer to waist-up."
+   }
+  ],
+  "small": [
+   {
+    "at": "00:01.0",
+    "what": "Opening shot displays minimal camera motion, resembling an animated still image."
+   },
+   {
+    "at": "00:08.5",
+    "what": "Liquid level inside the glass remains unchanged while she drinks."
+   }
+  ],
+  "heard": [],
+  "music": "Warm acoustic instrumentation with mellow vocal humming fits the cozy, reflective aesthetic.",
+  "model": "models/gemini-3.7-flash"
+ },
+ "voice-cut-8-to-9s": {
+  "ok": false,
+  "score": 6,
+  "serious": [],
+  "small": [
+   {
+    "at": "00:10.7",
+    "what": "The hand movement placing the pen near the mouth briefly resembles applying lipstick."
+   }
+  ],
+  "heard": [
+   "The Tesla quote about 3, 6 and 9?",
+   "Nobody can prove he said it.",
+   "But the method is real, and it's simple.",
+   "Write one sentence.",
+   "3 times in the morning.",
+   "6 in the afternoon.",
+   "9 at night.",
+   "It isn't science. It's a ritual.",
+   "And 3 times a day, you remember what you chose."
+  ],
+  "music": "Calm, ambient acoustic background music plays at a low volume beneath the vocal track.",
+  "model": "models/gemini-3.6-flash"
+ },
+ "misspelled-caption-4-to-7s": {
+  "ok": true,
+  "score": 5,
+  "serious": [
+   {
+    "at": "00:04",
+    "what": "Duplicated misspelled text overlay glitch.",
+    "fix": "Remove the broken text layer."
+   }
+  ],
+  "small": [
+   {
+    "at": "00:02",
+    "what": "Abrupt edit transition between scenes."
+   }
+  ],
+  "heard": [],
+  "music": "Gentle acoustic guitar track plays continuously.",
+  "model": "models/gemini-3.6-flash"
+ }
+}
