@@ -15,7 +15,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-      - run: |
-          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
-          python3 scripts/hub_films.py || echo "hub films: next run"
-          bash scripts/save.sh guard state/guard.json state/guard.md $(ls -d state/hub-films.json media/hub 2>/dev/null)
+      - run: timeout 120 bash scripts/save.sh guard state/guard.json state/guard.md      # result first: nothing below may lose it
+      - run: |     # 12/30/2026: apt-get once hung for 14 minutes and the result of the guard was lost
+          command -v ffmpeg >/dev/null || timeout 150 bash -c 'sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null' || echo "no ffmpeg: posters next run"
+          timeout 90 python3 scripts/hub_films.py || echo "hub films: next run"
+          timeout 120 bash scripts/save.sh "hub films" $(ls -d state/hub-films.json media/hub 2>/dev/null)
+        continue-on-error: true
