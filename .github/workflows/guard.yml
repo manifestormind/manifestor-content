@@ -16,5 +16,6 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - run: |
-          git config user.name manifestor-bot; git config user.email bot@users.noreply.github.com
-          bash scripts/save.sh guard state/guard.json state/guard.md
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
+          python3 scripts/hub_films.py || echo "hub films: next run"
+          bash scripts/save.sh guard state/guard.json state/guard.md $(ls -d state/hub-films.json media/hub 2>/dev/null)
