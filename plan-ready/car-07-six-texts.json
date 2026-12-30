@@ -1,0 +1,66 @@
+{
+ "id": "car-07-six-texts",
+ "date": "2027-01-22",
+ "kind": "carousel",
+ "cta": false,
+ "summary": "6 správ, ktoré pošli sebe namiesto druhej správy jemu: karusel na Instagram, video 28 s na TikTok",
+ "preview": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-22-six-texts-tt.mp4",
+ "critic": {},
+ "author": "producer",
+ "items": [
+  {
+   "file": "plan-zernio/2027-01-22-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "Before you double text, send yourself one of these.\n\nNumber 1 is for the message you keep reopening. Number 4 is for dinner.\n\nWhich one are you sending yourself tonight? 1 to 6.\n\nImages created with AI.\n\n#manifestormind #doubletexting #lettinggo #selfworth #selfrespect",
+    "tags": "",
+    "link": "",
+    "board_id": "",
+    "alt_text": "6 texts to send yourself instead, before you double text. 1 You've read it nine times. It still says haha yeah. 2 Write the long message on paper. Reread it tomorrow. 3 Go outside. Your phone can wait by itself. 4 Cook the good dinner. One plate is still dinner. 5 Book your own seat. Don't hold one for a maybe. 6 Remember the day you forgot to check? More of that. End: Which one are you sending yourself?",
+    "synthetic": "true",
+    "ai": true,
+    "no_cta": true,
+    "no_collab": true,
+    "id": "car-07-six-texts-ig",
+    "channel": "instagram",
+    "type": "carousel",
+    "title": "",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-22-pm-six-texts-s01.jpg",
+    "media_urls": [
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-22-pm-six-texts-s01.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-22-pm-six-texts-s02.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-22-pm-six-texts-s03.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-22-pm-six-texts-s04.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-22-pm-six-texts-s05.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-22-pm-six-texts-s06.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-22-pm-six-texts-s07.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-22-pm-six-texts-s08.jpg"
+    ],
+    "time": "20:30"
+   }
+  },
+  {
+   "file": "plan-zernio/2027-01-22-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "Before you double text, send yourself one of these.\n\nNumber 1 is for the message you keep reopening. Number 4 is for dinner.\n\nWhich one are you sending yourself tonight? 1 to 6.\n\nImages created with AI.\n\n#manifestormind #doubletexting #lettinggo #selfworth #selfrespect",
+    "tags": "",
+    "link": "",
+    "board_id": "",
+    "alt_text": "6 texts to send yourself instead, before you double text. 1 You've read it nine times. It still says haha yeah. 2 Write the long message on paper. Reread it tomorrow. 3 Go outside. Your phone can wait by itself. 4 Cook the good dinner. One plate is still dinner. 5 Book your own seat. Don't hold one for a maybe. 6 Remember the day you forgot to check? More of that. End: Which one are you sending yourself?",
+    "synthetic": "true",
+    "ai": true,
+    "no_cta": true,
+    "no_collab": true,
+    "id": "car-07-six-texts-tt",
+    "channel": "tiktok",
+    "type": "reel",
+    "title": "6 Texts to Send Yourself Before You Double Text",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-22-six-texts-tt.mp4",
+    "film": true,
+    "own_music": true,
+    "time": "19:30"
+   }
+  }
+ ]
+}

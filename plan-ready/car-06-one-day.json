@@ -1,0 +1,66 @@
+{
+ "id": "car-06-one-day",
+ "date": "2027-01-19",
+ "kind": "carousel",
+ "cta": false,
+ "summary": "Buď ňou na jeden deň: 6 malých chvíľ podľa hodín, karusel na Instagram, video 25 s na TikTok",
+ "preview": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-19-one-day-tt.mp4",
+ "critic": {},
+ "author": "producer",
+ "items": [
+  {
+   "file": "plan-zernio/2027-01-19-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "Which hour would you take? 1 to 6.\n\nThe woman you want to be probably has an ordinary day. Coffee, one line in a journal, lunch outside, dinner in the good dress.\n\nSome people call this living in the end: you act in small ways as if it's already your life. It's a way to practice, and nobody can promise what comes of it. Worst case, you had lunch outside.\n\nImages created with AI.\n\n#manifestormind #lawofassumption #livingintheend #selfconcept #intentionalliving",
+    "tags": "",
+    "link": "",
+    "board_id": "",
+    "alt_text": "Be her for one day, six moments by the clock with the same woman. 7:00 a.m. Coffee first, phone second. 7:20 a.m. One line in her journal, something good that's already hers. 12:30 p.m. Twenty minutes outside, the desk will manage without her. 5:00 p.m. She leaves on time. 6:30 p.m. The good dress, on a weeknight. 8:00 p.m. Dinner out, the good table. End: Which hour will you take?",
+    "synthetic": "true",
+    "ai": true,
+    "no_cta": true,
+    "no_collab": true,
+    "id": "car-06-one-day-ig",
+    "channel": "instagram",
+    "type": "carousel",
+    "title": "",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/img/2027-01-19-pm-one-day-s01.jpg",
+    "media_urls": [
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-19-pm-one-day-s01.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-19-pm-one-day-s02.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-19-pm-one-day-s03.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-19-pm-one-day-s04.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-19-pm-one-day-s05.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-19-pm-one-day-s06.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-19-pm-one-day-s07.jpg",
+     "https://manifestormind.github.io/manifestor-content/media/img/2027-01-19-pm-one-day-s08.jpg"
+    ],
+    "time": "20:30"
+   }
+  },
+  {
+   "file": "plan-zernio/2027-01-19-pm.json",
+   "post": {
+    "cover_url": "",
+    "caption": "Which hour would you take? 1 to 6.\n\nThe woman you want to be probably has an ordinary day. Coffee, one line in a journal, lunch outside, dinner in the good dress.\n\nSome people call this living in the end: you act in small ways as if it's already your life. It's a way to practice, and nobody can promise what comes of it. Worst case, you had lunch outside.\n\nImages created with AI.\n\n#manifestormind #lawofassumption #livingintheend #selfconcept #intentionalliving",
+    "tags": "",
+    "link": "",
+    "board_id": "",
+    "alt_text": "Be her for one day, six moments by the clock with the same woman. 7:00 a.m. Coffee first, phone second. 7:20 a.m. One line in her journal, something good that's already hers. 12:30 p.m. Twenty minutes outside, the desk will manage without her. 5:00 p.m. She leaves on time. 6:30 p.m. The good dress, on a weeknight. 8:00 p.m. Dinner out, the good table. End: Which hour will you take?",
+    "synthetic": "true",
+    "ai": true,
+    "no_cta": true,
+    "no_collab": true,
+    "id": "car-06-one-day-tt",
+    "channel": "tiktok",
+    "type": "reel",
+    "title": "Be Her for One Day",
+    "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-19-one-day-tt.mp4",
+    "film": true,
+    "own_music": true,
+    "time": "19:30"
+   }
+  }
+ ]
+}
