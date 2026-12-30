@@ -20,6 +20,18 @@ def call(method, path, body=None, params=None):
         "Content-Type": "application/json", "User-Agent": "ManifestorMind/1.0", "Idempotency-Key": uuid.uuid4().hex})
     try: return json.load(urllib.request.urlopen(r, timeout=90))
     except urllib.error.HTTPError as e: return {"_error": e.code, "_body": e.read().decode()[:200]}
+def post_id(pid, ch):
+    """the network's own id of a published post, through the Zernio id saved at scheduling (12/30: a fresh TikTok video is missing in the comment list)"""
+    z = load("state/zernio-done.json", {}); zid = next((z[k]["zernio"] for k in (pid, pid + "-ttf") if (z.get(k) or {}).get("zernio")), None)
+    if not zid: return None
+    r = call("GET", "/posts/" + zid); r = r.get("post") or r
+    if "_error" in r: print(pid, "zernio post", r["_error"]); return None
+    x = next((x for x in r.get("platforms") or [] if x.get("platform") == ch), {})
+    i = str(x.get("platformPostId") or ""); u = str(x.get("platformPostUrl") or "")
+    v = re.search(r"/video/(\d{15,})", u)
+    if ch == "tiktok": i = v.group(1) if v else (i if re.fullmatch(r"\d{15,}", i) else "")
+    if not i: print(pid, "no post id yet | status", x.get("status"), "| fields", sorted(x))
+    return i if x.get("status") in (None, "published") else None
 def wanted(today, days=3):
     lo = (today - datetime.timedelta(days=days)).isoformat(); w = []
     for f in sorted(glob.glob("plan-zernio/*.json")):
@@ -48,9 +60,11 @@ def main():
             if ch == "instagram":     # a fresh post without comments is only in the post list
                 r = call("GET", "/external-posts", params={"accountId": aid, "limit": 30}); rows += [x for x in (r.get("posts") or r.get("data") or r.get("items") or [])]
             cache[ch] = rows
-        m = match(p["caption"], cache[ch])
-        if not m: print(p["id"], "waits: post not found yet"); continue
-        vid = str(m.get("platformPostId") or m.get("postId") or m.get("id") or m.get("_id") or "")
+        vid = post_id(p["id"], ch)
+        if not vid:
+            m = match(p["caption"], cache[ch])
+            if not m: print(p["id"], "waits: post not found yet"); continue
+            vid = str(m.get("platformPostId") or m.get("postId") or m.get("id") or m.get("_id") or "")
         r = call("POST", "/inbox/comments/" + vid, {"accountId": aid, "message": p["first_comment"]})
         if "_error" in r: print(p["id"], "FAIL", r["_error"], r["_body"][:160]); continue
         cid = str(r.get("commentId") or (r.get("comment") or {}).get("id") or (r.get("data") or {}).get("commentId") or (r.get("data") or {}).get("id") or "")
