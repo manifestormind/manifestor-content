@@ -71,6 +71,27 @@
    "board_id": "232005886993362339",
    "alt_text": "Text pin with the heading Affirmations when you're tired of being strong and the list: “I can put it down.”; “I'm allowed to be held.”; “Soft is a strength too.”; “Someone else can drive.”.",
    "synthetic": "false"
+  },
+  {
+   "cover_url": "",
+   "caption": "Save this for the next time you ask five people about something you already decided.\n\nA short film by MANIFESTOR MIND. Made with AI. Original music.\n\n#selftrust #intuition #lawofassumption",
+   "link": "",
+   "board_id": "",
+   "alt_text": "A short film: a woman looks up at the camera with a calm, knowing look.",
+   "synthetic": "true",
+   "ai": true,
+   "film": true,
+   "own_music": true,
+   "no_collab": true,
+   "no_cta": true,
+   "id": "nora-permission-yt",
+   "channel": "youtube",
+   "type": "short",
+   "media_url": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-04-nora-permission-yt.mp4",
+   "title": "You Already Know #shorts",
+   "tags": "self trust, intuition, stop waiting, permission, self worth",
+   "owner_ok": "auto 12/30/2026",
+   "critic": 9
   }
  ]
 }
