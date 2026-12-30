@@ -1,0 +1,38 @@
+{
+ "heard": [
+  "The Tesla quote about 3, 6, and 9?",
+  "Nobody can prove he said it.",
+  "But the method is real, and it's simple.",
+  "Write one sentence.",
+  "3 times in the morning.",
+  "6 in the afternoon.",
+  "9 at night.",
+  "It isn't science, it's a ritual.",
+  "And 3 times a day, you remember what you chose."
+ ],
+ "music": "Warm and gentle ambient track balanced appropriately behind the clear narration.",
+ "score": 6,
+ "serious": [
+  {
+   "at": "00:07",
+   "what": "Floating autumn leaves appear unnaturally rendered and drift with artificial physics.",
+   "fix": "Reduce leaf density and apply realistic wind motion dynamics."
+  }
+ ],
+ "small": [
+  {
+   "at": "00:02",
+   "what": "Pen grip and writing hand show slight AI fluidity."
+  },
+  {
+   "at": "00:10",
+   "what": "Pen floating motion between fingers looks momentarily unstable."
+  }
+ ],
+ "leave_at": "00:17, when the narrative concludes and transitions into a static text call-to-action.",
+ "first_2s": "Engaging hook with clear on-screen text and natural voiceover delivery.",
+ "id": "nora-truth-369",
+ "sha": "302a5bfd25ee600c",
+ "model": "models/gemini-3.8-flash",
+ "verdict": "hold"
+}

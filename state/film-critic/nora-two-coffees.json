@@ -1,0 +1,22 @@
+{
+ "heard": [],
+ "music": "A gentle, melancholic vocal hum that sets an emotional, reflective atmosphere.",
+ "score": 6,
+ "serious": [],
+ "small": [
+  {
+   "at": "00:05",
+   "what": "The rising steam from the coffee mug looks slightly synthetic and static."
+  },
+  {
+   "at": "00:04",
+   "what": "The transition feels like an animated still rather than continuous motion."
+  }
+ ],
+ "leave_at": "00:03 because the cut to a static empty table slows pacing before the resolution.",
+ "first_2s": "Strong moody hook with relatable text and atmospheric rain imagery.",
+ "id": "nora-two-coffees",
+ "sha": "18f8f2af8a9b11e0",
+ "model": "models/gemini-3.8-flash",
+ "verdict": "hold"
+}
