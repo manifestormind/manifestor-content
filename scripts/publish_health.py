@@ -1,10 +1,24 @@
 """Did the posts really go out? (12/26/2026: Instagram stopped on 12/23 while the workflow stayed green, because "accepted by Zernio" was counted as "published".)
 Reads every Zernio post of the last 5 days whose time has passed, writes state/publish-health.json + .md (status and error text only, no secrets)."""
-import os, json, datetime, urllib.request, urllib.error, collections
+import os, sys, json, time, datetime, urllib.request, urllib.error, collections
 from zoneinfo import ZoneInfo
+def plan(rows, mem, now, paused=()):
+    """12/30/2026, owner: a missing post must never go unnoticed. Returns (ids to retry now, rows to report now).
+    Retry only a post Zernio itself calls failed, at most twice, at most 5 h after its time (later the evening slot is gone). Report every failed post once, in the same run."""
+    age = lambda r: (now - datetime.datetime.fromisoformat(r["at"][:19])).total_seconds() / 3600
+    bad = [r for r in rows if r["status"] == "failed" and age(r) <= 48]
+    retry = [r["id"] for r in bad if age(r) <= 5 and mem.get(r["id"], {}).get("tries", 0) < 2 and r["channel"] not in paused and "already" not in r["error"].lower()]   # "may already be live": a repeat could post it twice
+    return retry, [r for r in bad if not mem.get(r["id"], {}).get("told")]
+def test():
+    n = datetime.datetime(2026, 12, 31, 21, 10); R = lambda i, at, st="failed", ch="instagram": {"id": i, "at": at, "status": st, "channel": ch, "error": ""}
+    rows = [R("a", "2026-12-31T20:30:00"), R("b", "2026-12-31T20:30:00", "published"), R("c", "2026-12-30T20:30:00"), R("d", "2026-12-25T20:30:00"), R("e", "2026-12-31T20:30:00", "publishing")]
+    assert plan(rows, {}, n)[0] == ["a"] and [r["id"] for r in plan(rows, {}, n)[1]] == ["a", "c"]
+    assert plan(rows, {"a": {"tries": 2, "told": 1}, "c": {"told": 1}}, n) == ([], [])
+    assert plan(rows, {}, n, ("instagram", "ig-story"))[0] == []; print("test ok")
+if "--test" in sys.argv: test(); sys.exit()
 KEY = os.environ["ZERNIO_API_KEY"]; now = datetime.datetime.now(ZoneInfo("America/New_York")).replace(tzinfo=None)
-def get(p):
-    r = urllib.request.Request("https://zernio.com/api/v1" + p, headers={"Authorization": "Bearer " + KEY, "User-Agent": "ManifestorMind/1.0"})
+def get(p, method="GET"):
+    r = urllib.request.Request("https://zernio.com/api/v1" + p, method=method, headers={"Authorization": "Bearer " + KEY, "User-Agent": "ManifestorMind/1.0"})
     try: return json.load(urllib.request.urlopen(r, timeout=60))
     except urllib.error.HTTPError as e: return {"_error": f"HTTP {e.code}"}
     except Exception as e: return {"_error": type(e).__name__}
@@ -18,6 +32,28 @@ for k, v in done.items():
     err = r.get("_error") or " ".join(str(x.get("errorMessage") or x.get("error") or "")[:900] for x in p.get("platforms", []))
     url = next((x.get("platformPostUrl") for x in p.get("platforms", []) if x.get("platformPostUrl")), None)
     rows.append({"id": k, "channel": ch, "at": v["at"], "status": str(p.get("status", "?")), "error": err.strip(), "url": url})
+MF = "state/publish-retry.json"
+try: mem = json.load(open(MF))
+except Exception: mem = {}
+paused = ("instagram", "ig-story") if os.path.exists("state/ig-paused.txt") else ()
+retry, tell = plan(rows, mem, now, paused)
+for i in retry:
+    res = get("/posts/" + done[i]["zernio"] + "/retry", "POST"); m = mem.setdefault(i, {}); m["tries"] = m.get("tries", 0) + 1; print("retry", i, res.get("_error", "sent"))
+if retry:
+    time.sleep(90)
+    for r in rows:
+        if r["id"] in retry: q = get("/posts/" + done[r["id"]]["zernio"]); r["status"] = str((q.get("post") or q).get("status", r["status"]))
+HL = get("/accounts/health"); print("health", HL.get("_error", "read"), [(a.get("platform"), a.get("status"), a.get("canPost"), a.get("needsReconnect")) for a in (HL.get("accounts") or HL.get("data") or [])])
+sick = [a for a in (HL.get("accounts") or HL.get("data") or []) if a.get("canPost") is False or a.get("needsReconnect") is True or str(a.get("status", "")).lower() == "error"]
+names = sorted({str(a.get("platform")) for a in sick}); lines = [f"{r['channel']} {r['at'][5:16].replace('T', ' ')} ET: " + ("po opakovaní vyšlo" if r["status"] == "published" else "opakovanie beží" if r["status"] in ("publishing", "scheduled", "pending") else "NEVYŠLO, " + (r["error"][:140] or "bez dôvodu")) for r in tell]
+if names and mem.get("_sick") != names: lines.append("spojenie hlási chybu ešte pred zverejnením: " + ", ".join(names))
+mem["_sick"] = names
+if lines and os.environ.get("TELEGRAM_BOT_TOKEN"):
+    try:
+        sys.path.insert(0, "scripts"); import tg; tg.send("📮 Zverejňovanie\n" + "\n".join("• " + x for x in lines))
+        for r in tell: mem.setdefault(r["id"], {})["told"] = 1
+    except Exception as e: print("telegram", type(e).__name__)
+json.dump(mem, open(MF, "w"), indent=1)
 acc = [{"platform": a.get("platform"), "active": a.get("isActive", a.get("active")), "status": a.get("status"), "error": str(a.get("error") or a.get("lastError") or "")[:200]} for a in get("/accounts").get("accounts", [])]
 s = {}
 for ch in ("instagram", "ig-story", "tiktok"):
