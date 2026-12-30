@@ -37,6 +37,13 @@ def main():
         except Exception as e: s = getattr(e, "code", type(e).__name__)
         good = s in (200, 403); row(good, f"{u}: {s}")             # 403 = shop firewall against robots, the page is up
         if not good: bad[u] = f"stránka {u} neodpovedá ({s})"
+    # the way to an e-mail: the page has its form, all three files of the journal can be downloaded
+    P = "https://manifestormind.github.io/manifestor-content/free/MANIFESTOR-MIND_7-Day-Gratitude-Journal_"
+    for name, u, need in (("stránka denníka s formulárom", "https://open.manifestormind.com/journal/", b'data-sender-form-id="3e831427eabd8ca5Qmo"'), ("denník US Letter", P + "Print-US-Letter.pdf", b"%PDF"), ("denník A4", P + "Print-A4.pdf", b"%PDF"), ("denník tablet", P + "Tablet.pdf", b"%PDF")):
+        try: good = need in urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=60).read()
+        except Exception: good = False
+        row(good, name)
+        if not good: bad[name] = f"{name}: nefunguje, ženy nedostanú darček"
     for ch, d in (load("state/publish-health.json", {}).get("summary") or {}).items():
         row(not d.get("alarm"), f"naozaj vyšlo {ch}: {d.get('published_5d')} z {d.get('due_5d')} za 5 dní")
         if d.get("alarm"): bad["health " + ch] = f"{ch}: nič nevyšlo 48 hodín"
