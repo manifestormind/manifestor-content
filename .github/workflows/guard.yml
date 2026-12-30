@@ -17,7 +17,8 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - run: timeout 120 bash scripts/save.sh guard state/guard.json state/guard.md      # result first: nothing below may lose it
       - run: |     # 12/30/2026: apt-get once hung for 14 minutes and the result of the guard was lost
-          command -v ffmpeg >/dev/null || timeout 150 bash -c 'sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null' || echo "no ffmpeg: posters next run"
+          command -v ffmpeg >/dev/null || { timeout 90 pip install -q imageio-ffmpeg && mkdir -p ~/b && ln -sf "$(python3 -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())')" ~/b/ffmpeg; }
+          export PATH="$HOME/b:$PATH"; ffmpeg -version | head -1
           timeout 90 python3 scripts/hub_films.py || echo "hub films: next run"
           timeout 120 bash scripts/save.sh "hub films" $(ls -d state/hub-films.json media/hub 2>/dev/null)
         continue-on-error: true
