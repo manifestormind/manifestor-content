@@ -67,7 +67,7 @@ def main():
 def calibrate():
     """the same film untouched and broken on purpose; the critic is worth listening to only where it finds the break and leaves the clean one alone"""
     g, t = "media/video/2027-01-08-nora-green-dress-yt.mp4", "media/video/2027-01-10-nora-truth-369-yt.mp4"; V = "-c:v libx264 -crf 20 -preset veryfast -pix_fmt yuv420p".split()
-    font = next(iter(glob.glob("/usr/share/fonts/**/*erif*egular*.ttf", recursive=True) + glob.glob("/usr/share/fonts/**/DejaVuSans.ttf", recursive=True)), "")
+    font = next(iter(glob.glob("/usr/share/fonts/**/*erif*egular*.ttf", recursive=True) + glob.glob("/usr/share/fonts/**/DejaVuSans.ttf", recursive=True)), "assets/fonts/Lora-Regular.ttf")
     C = {"clean-green": (g, None, None), "clean-truth": (t, None, None),
          "frozen-3-to-6s": (g, ["-vf", "fps=24,select='not(between(t,3,6))',setpts=PTS-STARTPTS+gte(N\\,72)*3/TB,fps=24", *V, "-c:a", "copy"], (3, 6)),
          "music-jump-at-5s": (g, ["-af", "volume='if(lt(t,5),0.15,1)':eval=frame", "-c:v", "copy"], (5, 5)),

@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: ffmpeg (TikTok slideshow videos)
-        run: command -v ffmpeg || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
+        run: bash scripts/get_ffmpeg.sh
       - name: autopilot (off unless state/autopilot.txt = on)
         if: ${{ (inputs.mode || 'publish') == 'publish' }}
         env:
