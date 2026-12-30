@@ -6,7 +6,7 @@ Never prints secrets. Stores only comment ids and text (public)."""
 import os, re, json, urllib.request, urllib.parse, urllib.error
 T = os.environ.get("FB_PAGE_TOKEN"); P = os.environ.get("FB_PAGE_ID") or "1388556527676541"
 G = "https://graph.facebook.com/v26.0"
-KW = re.compile(r"\b(guide|journal|free|freebie|gift|link|letters?|leter|lettr|lettre)\b", re.I)
+KW = re.compile(r"\b(guide|journal|free|freebie|gift|link|letters?|leter|lettr|lettre)\b|^\W*manifest\W*$", re.I)   # MANIFEST alone: older posts still ask for it (12/30/2026)
 REPLY = "Thank you 🤍 Here's a free printable letter from your future self: type open.manifestormind.com/free into your browser."
 JREPLY = "Here you go 🤍 The free 7-day gratitude journal is at open.manifestormind.com/journal (type it into your browser)."
 LET = re.compile(r"\b(letters?|leter|lettr|lettre)\b", re.I)   # everything else gets the journal (12/29/2026)

@@ -44,6 +44,17 @@ def main():
         except Exception: good = False
         row(good, name)
         if not good: bad[name] = f"{name}: nefunguje, ženy nedostanú darček"
+    # all our places: the hub must carry every official link (state/brand-links.json) and no profile may be gone
+    L = load("state/brand-links.json", {}); P7 = ("instagram", "tiktok", "youtube", "facebook", "pinterest", "shop", "etsy")
+    try: hub = urllib.request.urlopen(urllib.request.Request(L["hub"], headers={"User-Agent": "Mozilla/5.0"}), timeout=60).read().decode()
+    except Exception: hub = ""
+    miss = [k for k in P7 if L.get(k, "?") not in hub]; row(not miss, "stránka so všetkými našimi účtami" + (": chýba " + ", ".join(miss) if miss else f": {len(P7)} odkazov"))
+    if miss: bad["hub"] = "stránka so všetkými účtami: chýba " + ", ".join(miss)
+    for k in P7:
+        try: s = urllib.request.urlopen(urllib.request.Request(L[k], headers={"User-Agent": "Mozilla/5.0"}), timeout=40).status
+        except Exception as e: s = getattr(e, "code", type(e).__name__)
+        row(s not in (404, 410), f"profil {k}: {s}")             # networks often refuse robots (403, 429); only "does not exist" is an alarm
+        if s in (404, 410): bad["profile " + k] = f"profil {k}: adresa neexistuje"
     for ch, d in (load("state/publish-health.json", {}).get("summary") or {}).items():
         row(not d.get("alarm"), f"naozaj vyšlo {ch}: {d.get('published_5d')} z {d.get('due_5d')} za 5 dní")
         if d.get("alarm"): bad["health " + ch] = f"{ch}: nič nevyšlo 48 hodín"

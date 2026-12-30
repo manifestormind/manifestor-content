@@ -6,7 +6,7 @@
 import os, json, re, urllib.request, urllib.parse, urllib.error
 K = os.environ.get("YT_API_KEY", ""); CH = os.environ.get("YT_CHANNEL_ID", "UCIRJaBfMVejAxZ9pgGp91nA")
 API = "https://www.googleapis.com/youtube/v3/"
-KW = re.compile(r"\b(guide|journal|free|freebie|gift|link|letters?|leter|lettr|lettre)\b", re.I)
+KW = re.compile(r"\b(guide|journal|free|freebie|gift|link|letters?|leter|lettr|lettre)\b|^\W*manifest\W*$", re.I)   # MANIFEST alone: older posts still ask for it (12/30/2026)
 YTR = ["Here you go 🤍 The free printable letter is at open.manifestormind.com/free", "Yours 🤍 open.manifestormind.com/free. It's free, printable, and takes one evening.",
        "Of course 🤍 Your free letter from your future self: open.manifestormind.com/free"]
 YTJ = ["Here you go 🤍 The free 7-day gratitude journal is at open.manifestormind.com/journal", "Yours 🤍 open.manifestormind.com/journal. It's free and takes two minutes a day.",

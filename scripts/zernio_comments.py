@@ -7,7 +7,8 @@ import os, json, re, urllib.request, urllib.parse, urllib.error, uuid
 KEY = os.environ["ZERNIO_API_KEY"]; BASE = "https://zernio.com/api/v1"
 GUIDE = "https://open.manifestormind.com/journal/?utm_source=instagram&utm_medium=dm&utm_campaign=leadmagnet_7day"
 # Director 12/14/2026: only the explicit CTA words, so ordinary comments ("I'm manifesting this") get a human reply, not a DM
-KW = re.compile(r"\b(guide|journal|letters?|leter|lettr|lettre|free|freebie|gift|link)\b", re.I)
+KW = re.compile(r"\b(guide|journal|letters?|leter|lettr|lettre|free|freebie|gift|link)\b|^\W*manifest\W*$", re.I)
+MAN = re.compile(r"^\W*manifest\W*$", re.I)   # 12/30/2026: older posts ask "Comment MANIFEST"; only the word alone counts, the instant automations do not know it, so this script answers
 LET = re.compile(r"\b(letters?|leter|lettr|lettre)\b", re.I)   # same words as KEYS in tt_comments.py
 LETTER = "https://open.manifestormind.com/free/?utm_source=instagram&utm_medium=dm&utm_campaign=letter_comment"
 def call(method, path, body=None, params=None):
@@ -56,7 +57,11 @@ for row in rows:
         # 12/20/2026 owner: a real comment that only MENTIONS "letter" (e.g. a brand's comment on IG) must get a human reply, never silence.
         # Native automation is assumed only when the comment is basically just the keyword (max 3 words).
         short_kw = KW.search(text) and len(re.findall(r"[A-Za-z']+", text)) <= 3 and not re.search(r"(free will|set free|be free|break free|feel free)", text, re.I)
-        if short_kw and (row.get("platform") == "tiktok" or (letter_native and LET.search(text)) or (journal_native and plat == "instagram")):
+        if MAN.match(text) and plat == "tiktok":   # TikTok has no private reply
+            x = call("POST", f"/inbox/comments/{pid}", {"accountId": aid, "commentId": cid, "message": "Here you go 🤍 Type open.manifestormind.com/journal into your browser. The 7-day journal is free."})
+            if "_error" in x: print("tiktok manifest reply fail", x["_error"]); continue
+            pub += 1; seen[cid] = "keyword-public"; continue
+        if short_kw and not MAN.match(text) and (row.get("platform") == "tiktok" or (letter_native and LET.search(text)) or (journal_native and plat == "instagram")):
             if plat == "instagram":   # owner 12/20: the DM is invisible to others; always answer publicly too, so nobody sees silence
                 x = call("POST", f"/inbox/comments/{pid}", {"accountId": aid, "commentId": cid,
                     "message": "Just sent it to your DMs 🤍 If you don't see it, check your message requests."})
