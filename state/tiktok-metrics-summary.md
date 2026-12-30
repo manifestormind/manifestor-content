@@ -1,6 +1,6 @@
 # TikTok metrics 2026-12-30 (42 posts)
 
-total views 6300, median 90, likes 196, saves 34, shares 7
+total views 6336, median 90, likes 196, saves 34, shares 7
 
 ## Top 5 (make more like these)
 - 2026-12-17T15:31 | 680 views, 40 likes, 7 saves | Stop waiting for proof. Here are 7 small signs you already changed. Big proof rarely shows
@@ -10,14 +10,14 @@ total views 6300, median 90, likes 196, saves 34, shares 7
 - 2026-12-17T23:57 | 595 views, 2 likes, 0 saves | Goals tell you what to do. This question tells you who's doing it. Comment your three word
 
 ## Bottom 5
-- 2026-12-30T00:30 | 47 views | No one tells you how good quiet sounds when it's yours. Send this to someone who just star
+- 2026-12-24T15:31 | 68 views | Christmas Eve reminders for anyone with a full heart and a full to-do list. The food can b
 - 2026-12-20T00:31 | 38 views | Don't explain your "no." A short sentence is enough. "No  I can't make it." "No  that does
 - 2026-12-21T18:01 | 3 views | Money feels different when you stop checking it in fear. Four days before Christmas is a g
 - 2026-12-22T22:31 | 1 views | Thoughts to drop before the new year  so they don't come with you into 2027. "It's too lat
 - 2026-12-22T15:31 | 0 views | One journal question for each Human Design type: Manifestor  Generator  Manifesting Genera
 
 ## By posting hour (UTC, avg views)
-- 00: 162 (6)
+- 00: 168 (6)
 - 01: 85 (1)
 - 02: 87 (7)
 - 14: 92 (3)

@@ -19,7 +19,7 @@ score = views + 10*(saves+shares) + 3*comments
 ## Last 14 days (2026-12-14 to 2026-12-28, posts at least 2 days old)
 - video: 39 posts, median 2 views, saves+shares 3, best 150 | They haven't texted back  and your mind is already writing the ending.
 - image: 19 posts, median 5 views, saves+shares 0, best 7 | January is not a deadline. You can begin on a Tuesday.
-- carousel: 25 posts, median 6 views, saves+shares 0, best 15 | Money feels different when you stop checking it in fear.
+- carousel: 25 posts, median 6 views, saves+shares 0, best 18 | Money feels different when you stop checking it in fear.
 
 ## By music track (avg score)
 - Erik Satie - Gymnopedie No.1 - minds.in.the.water: 150 (1 reels)
@@ -58,9 +58,10 @@ Use: turn every outlier topic into a SERIES (same moment/feeling, new angle) –
   - 9.0x | 2026-12-06 | 36 views, reach 25 | Most of us wait for big proof before we believe we're changing. Try co | 
   - 7.5x | 2026-12-18 | 30 views, reach 22 | Say it once. Then live it. | Jack Johnson - Better Together - podarroz_weimaraner
 - carousel: median 6 views over 26 posts
+  - 3.0x | 2026-12-21 | 18 views, reach 8 | Money feels different when you stop checking it in fear. | 
 - image: median 3 views over 37 posts
 
 ## Sends per reach (same window)
-- all posts: 3 shares, 0 saves on 664 accounts reached = 4.5 shares and 0.0 saves per 1,000 reached
+- all posts: 3 shares, 0 saves on 666 accounts reached = 4.5 shares and 0.0 saves per 1,000 reached
   - 143/1k | 2026-12-19 | Don't explain your "no." A short sentence is enough.
   - 91/1k | 2026-12-18 | Say it once. Then live it.
