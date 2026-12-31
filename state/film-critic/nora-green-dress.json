@@ -1,46 +1,46 @@
 {
  "id": "nora-green-dress",
- "sha": "fa1110072eb6c319-v2",
+ "sha": "7eb2b0c8e3e45a52-v2",
  "verdict": "ok",
  "score": 6.0,
  "serious": [],
  "passes": [
   {
    "heard": [],
-   "music": "Gentle acoustic guitar and piano instrumentation plays continuously.",
+   "music": "A gentle, melodic vocal track that sets a warm, reflective tone without any audio cuts or issues.",
    "score": 6,
    "serious": [],
    "small": [
     {
-     "at": "01.50",
-     "what": "Minor AI fabric warping on dress when touched."
+     "at": "00:03.8",
+     "what": "The turning motion in the kitchen shows slight generative warping around her face and hair."
     },
     {
-     "at": "02.33",
-     "what": "Abrupt scene transition from closet to kitchen."
+     "at": "00:06.2",
+     "what": "The hand holding the drink has slightly distorted finger anatomy when paused."
     }
    ],
-   "leave_at": "02.33s due to the abrupt scene jump",
-   "first_2s": "Shows a woman reaching for a green dress in a closet with text overlay.",
-   "model": "models/gemini-3.6-flash"
+   "leave_at": "00:04.0 because the kitchen dancing shot lingers slightly longer than necessary.",
+   "first_2s": "Establishes a cozy, relatable domestic scene with clear on-screen text that sets up the emotional premise.",
+   "model": "models/gemini-3.8-flash"
   },
   {
    "heard": [],
-   "music": "A gentle acoustic guitar melody plays continuously throughout the video.",
+   "music": "Soft acoustic instrumental track with gentle vocal humming plays throughout.",
    "score": 6,
    "serious": [],
    "small": [
     {
      "at": "00:02.33",
-     "what": "Abrupt scene cut from closet to kitchen."
+     "what": "Abrupt scene cut from closet to kitchen without transition effect."
     },
     {
-     "at": "00:03.50",
-     "what": "Slightly stiff AI motion rendering during dancing sequence."
+     "at": "00:06.00",
+     "what": "Slight artificial warping artifacts around hand holding glass."
     }
    ],
-   "leave_at": "00:02.33 during the sudden scene transition.",
-   "first_2s": "A woman looks closely at a green dress hanging in her closet.",
+   "leave_at": "00:02.33 during abrupt cut to kitchen.",
+   "first_2s": "Establishes premise clearly with text overlay and warm ambient lighting.",
    "model": "models/gemini-3.6-flash"
   }
  ]

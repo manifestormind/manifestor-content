@@ -1,43 +1,50 @@
 {
  "id": "nora-permission",
- "sha": "26dec02f3f61cd76-v2",
+ "sha": "381e6e58f88f52fe-v2",
  "verdict": "ok",
- "score": 5.5,
+ "score": 6.0,
  "serious": [],
  "passes": [
   {
    "heard": [],
-   "music": "Soft ambient piano melody plays consistently with no audio voiceover.",
+   "music": "A quiet, melancholic ambient synth drone plays continuously without vocals.",
    "score": 6,
    "serious": [],
    "small": [
     {
-     "at": "00:02.500",
-     "what": "Slight AI facial and hair morphing distortion during head movement."
+     "at": "00:02.3",
+     "what": "Abrupt cut from front-facing pose to side profile creates a jarring transition."
+    },
+    {
+     "at": "00:03.5",
+     "what": "Hair strands unnaturally morph and flicker against the city background."
     }
    ],
-   "leave_at": "00:03.000 due to slow pacing and static visual layout.",
-   "first_2s": "Establishes a moody rooftop portrait with text overlay over calm piano music.",
-   "model": "models/gemini-3.6-flash"
+   "leave_at": "00:03 because of static pacing and lack of narrative hook or voiceover.",
+   "first_2s": "A static rooftop portrait with overlaid text and ambient music establishing a reflective tone.",
+   "model": "models/gemini-3.8-flash"
   },
   {
-   "heard": [],
-   "music": "Gentle, reflective piano melody plays continuously in the background.",
-   "score": 5,
+   "heard": [
+    "You already know.",
+    "You're just waiting for permission."
+   ],
+   "music": "A gentle, reflective piano track underscores the spoken message without overpowering the voice.",
+   "score": 6,
    "serious": [],
    "small": [
     {
-     "at": "00:02.33",
-     "what": "Abrupt head turn with subtle AI hair morphing."
+     "at": "00:02.333",
+     "what": "Slight AI morphing artifacts around the hair and jawline as she turns her head."
     },
     {
-     "at": "00:04.66",
-     "what": "Slightly unnatural facial warping during head rotation."
+     "at": "00:04.667",
+     "what": "Unnatural warping of facial features during the transition back to center."
     }
    ],
-   "leave_at": "00:03.00 due to slow pacing and static pose.",
-   "first_2s": "Establishes an introspective mood with a static portrait and on-screen text.",
-   "model": "models/gemini-3.6-flash"
+   "leave_at": "00:02.333 because the visual holds on a near-static portrait before a slow turn.",
+   "first_2s": "Establishes a moody urban backdrop with an expressive portrait and clear on-screen hook.",
+   "model": "models/gemini-3.8-flash"
   }
  ]
 }
