@@ -5,7 +5,13 @@
  "cta": false,
  "summary": "Buď ňou na jeden deň: 6 malých chvíľ podľa hodín, karusel na Instagram, video 25 s na TikTok",
  "preview": "https://manifestormind.github.io/manifestor-content/media/video/2027-01-19-one-day-tt.mp4",
- "critic": {},
+ "critic": {
+  "score": 8.5,
+  "must_fix": 2,
+  "by": "kritik",
+  "date": "2026-12-31",
+  "notes": "(1) 8:00 p.m. slide s07 and TikTok 18.7-22.0 s: the glass looks like a beer (pale drink, foam-like top) and carries garbled letters; use another picture. (2) Cover s01, TikTok 0-2.2 s and any thumbnail: Nora has no mole on her left cheek and smoother skin than on the other slides, she reads as another woman; use a picture that passes nora_id.py and the eye. Optional: the end slide s08 shows no mole either; autumn leaves on s04 for a January 19 post. Text, order, sound level (-15.3 LUFS) fine. After the fix empty this field for a new score."
+ },
  "author": "producer",
  "items": [
   {
