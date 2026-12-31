@@ -1,12 +1,12 @@
-# TikTok metrics 2026-12-30 (42 posts)
+# TikTok metrics 2026-12-31 (43 posts)
 
-total views 6336, median 90, likes 196, saves 34, shares 7
+total views 6425, median 89, likes 197, saves 34, shares 7
 
 ## Top 5 (make more like these)
 - 2026-12-17T15:31 | 680 views, 40 likes, 7 saves | Stop waiting for proof. Here are 7 small signs you already changed. Big proof rarely shows
 - 2026-12-19T00:30 | 622 views, 4 likes, 1 saves | Say it once. Then live it. A hundred repeats won't help if your day keeps arguing with the
 - 2026-12-17T23:37 | 614 views, 8 likes, 1 saves | You don't need more proof. You need a decision. Waiting for proof keeps the question open 
-- 2026-12-18T15:31 | 599 views, 15 likes, 6 saves | What to put on a vision board when you don't know what you want yet. Start with a feeling 
+- 2026-12-18T15:31 | 600 views, 15 likes, 6 saves | What to put on a vision board when you don't know what you want yet. Start with a feeling 
 - 2026-12-17T23:57 | 595 views, 2 likes, 0 saves | Goals tell you what to do. This question tells you who's doing it. Comment your three word
 
 ## Bottom 5
@@ -17,7 +17,7 @@ total views 6336, median 90, likes 196, saves 34, shares 7
 - 2026-12-22T15:31 | 0 views | One journal question for each Human Design type: Manifestor  Generator  Manifesting Genera
 
 ## By posting hour (UTC, avg views)
-- 00: 168 (6)
+- 00: 157 (7)
 - 01: 85 (1)
 - 02: 87 (7)
 - 14: 92 (3)

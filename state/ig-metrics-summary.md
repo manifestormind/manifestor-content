@@ -1,4 +1,4 @@
-# Instagram metrics 2026-12-30 (162 posts, last 120 days)
+# Instagram metrics 2026-12-31 (163 posts, last 120 days)
 
 score = views + 10*(saves+shares) + 3*comments
 
@@ -16,10 +16,10 @@ score = views + 10*(saves+shares) + 3*comments
 - 2026-12-11 | 0 views | 
 - 2026-12-10 | 0 views | 
 
-## Last 14 days (2026-12-14 to 2026-12-28, posts at least 2 days old)
-- video: 39 posts, median 2 views, saves+shares 3, best 150 | They haven't texted back  and your mind is already writing the ending.
-- image: 19 posts, median 5 views, saves+shares 0, best 7 | January is not a deadline. You can begin on a Tuesday.
-- carousel: 25 posts, median 6 views, saves+shares 0, best 18 | Money feels different when you stop checking it in fear.
+## Last 14 days (2026-12-15 to 2026-12-29, posts at least 2 days old)
+- video: 35 posts, median 2 views, saves+shares 3, best 150 | They haven't texted back  and your mind is already writing the ending.
+- image: 17 posts, median 5 views, saves+shares 0, best 7 | January is not a deadline. You can begin on a Tuesday.
+- carousel: 23 posts, median 6 views, saves+shares 0, best 18 | Money feels different when you stop checking it in fear.
 
 ## By music track (avg score)
 - Erik Satie - Gymnopedie No.1 - minds.in.the.water: 150 (1 reels)
@@ -28,8 +28,8 @@ score = views + 10*(saves+shares) + 3*comments
 - Mystery of Love (From CMBYN) by Sufjan Stevens - humansofcinema: 45 (1 reels)
 - Cornfield Chase (Hans Zimmer) - rabanmusik: 24 (1 reels)
 - Clair de Lune - Claude Debussy - beautifuldestinations: 21 (1 reels)
+- Comptine d'un autre été • Yann Tiersen - jem.wcs: 20 (1 reels)
 - Saturn - Sleeping At Last - academbrella: 20 (1 reels)
-- Comptine d'un autre été • Yann Tiersen - jem.wcs: 19 (1 reels)
 - Layanari - take care of yourself - aliumeart: 16 (1 reels)
 - The Beatles: Here Comes The Sun - harpistkt: 15 (1 reels)
 - I'm Happy - Sleeping Lion: 11 (1 reels)
@@ -49,7 +49,7 @@ score = views + 10*(saves+shares) + 3*comments
 - Enya - Only time - natalie.vedeneeva: 3 (1 reels)
 - Time - Hans Zimmer - rollofcinema: 2 (1 reels)
 
-## Outliers (2026-11-28 to 2026-12-28): views >= 3x median of the same type
+## Outliers (2026-11-29 to 2026-12-29): views >= 3x median of the same type
 Use: turn every outlier topic into a SERIES (same moment/feeling, new angle) – Producer + Director.
 - video: median 4 views over 66 posts
   - 37.5x | 2026-12-21 | 150 views, reach 110 | They haven't texted back  and your mind is already writing the ending. | Erik Satie - Gymnopedie No.1 - minds.in.the.water
@@ -62,6 +62,6 @@ Use: turn every outlier topic into a SERIES (same moment/feeling, new angle) –
 - image: median 3 views over 37 posts
 
 ## Sends per reach (same window)
-- all posts: 3 shares, 0 saves on 666 accounts reached = 4.5 shares and 0.0 saves per 1,000 reached
+- all posts: 3 shares, 0 saves on 669 accounts reached = 4.5 shares and 0.0 saves per 1,000 reached
   - 143/1k | 2026-12-19 | Don't explain your "no." A short sentence is enough.
   - 91/1k | 2026-12-18 | Say it once. Then live it.
