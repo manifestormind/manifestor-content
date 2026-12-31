@@ -1,10 +1,16 @@
-# YouTube digest (free, YouTube Data API): 18741 videos read, 2412 mention repos or tool keywords
+# YouTube digest (free, YouTube Data API): 18768 videos read, 2418 mention repos or tool keywords
 
 Format: date | channel | title | repos in description | URL. Link Scout: pick the most promising 3-5 per run for a transcript (1 credit each, within the credit cap); everything else is judged from title + repos for free.
 
+- 2026-12-31 | Jack Roberts | Stop Overpaying for AI: Use Free Uncensored AI Instead! | PurpleDoubleD/locally-uncensored | https://www.youtube.com/watch?v=CMwZ48K_CTM
+- 2026-12-31 | Nate Herk | AI Automation | Anthropic Just Hit the Panic Button | LiteLoaderCC/claude-risk-control-report | https://www.youtube.com/watch?v=9Fh08Al6QiA
+- 2026-12-31 | Nate Herk | AI Automation | Y Combinator CEO Explains: The New Rules of Building a Company | garrytan/gbrain, nateherkai/AIS-OS | https://www.youtube.com/watch?v=7act2C9Vwm0
 - 2026-12-30 | Tech With Tim | These AI Skills Will Come Up in Your Interview | - | https://www.youtube.com/watch?v=wLA_Xu2iZYo
+- 2026-12-30 | Jack Roberts | The Most Slept-On Claude Code Command (Prompt Audit) | - | https://www.youtube.com/watch?v=or3D0LnsPqY
 - 2026-12-30 | Teacher's Tech | How to Create Custom Gemini Skills (Stop Retyping Your Prompts) | - | https://www.youtube.com/watch?v=llbfRrwGnc0
 - 2026-12-30 | Design with May | Build a Content System with Claude Code + Muse (Full Guide) | - | https://www.youtube.com/watch?v=gTH7PoQgxXA
+- 2026-12-30 | Jack Roberts | Opus 5.6 + Bloodshot Just DESTROYED Expensive AI Video | anomalyco/blood, anomalyco/bloodshot | https://www.youtube.com/watch?v=bpJUsJ5tkkU
+- 2026-12-30 | Duncan Rogoff | Learn Claude Code | 3 Claude Skills for Dashboards That Don't Look Like AI | - | https://www.youtube.com/watch?v=Kwxd49oex_Y
 - 2026-12-30 | Create With AI | This GitHub Repo (Bloodshot) Is Blowing Up Right Now! (i wish someone showed me this sooner) | - | https://www.youtube.com/watch?v=24gDkBh8lKg
 - 2026-12-29 | Jack Roberts | People Are Doing INSANE Things With Opus 5.6 (21 use cases) | bilawalsidhu/gods-eye-view | https://www.youtube.com/watch?v=zxVe0VIFWoA
 - 2026-12-29 | AI Master | How to Use Claude Code With a Database (Claude MCP Tutorial) | - | https://www.youtube.com/watch?v=yqcHhbgYRlE
@@ -396,9 +402,3 @@ Format: date | channel | title | repos in description | URL. Link Scout: pick th
 - 2026-10-18 | Jack Roberts | Two Mods To Improve Claude Code Performance | alexknowshtml/claude-auto-handoff, anthropics/claude-code | https://www.youtube.com/watch?v=HoaFCSYCJhA
 - 2026-10-17 | AI LABS | 6 Insane Trending GitHub AI Design Repos You Need to Use | AThevon/genjutsu, INSANE0777/Awwwards-mcp, ParthJadhav/app-store-screenshots, dembrandt/dembrandt | https://www.youtube.com/watch?v=NZjjmf3I6I4
 - 2026-10-17 | Duncan Rogoff | Learn Claude Code | I Turned Claude Code Into a Game Studio (free kit) | - | https://www.youtube.com/watch?v=5D6UkmsPDPA
-- 2026-10-17 | Beau Johnson | You NEED To Try These Github Repos NOW | anthropics/claude-plugins-official, cathrynlavery/diagram-design, heygen-com/hyperframes, mattpocock/skills | https://www.youtube.com/watch?v=59grzOAqlSg
-- 2026-10-16 | Jack Roberts | This Claude Skill Replaced My App Subscriptions | Jakeschincariol/replica-skill | https://www.youtube.com/watch?v=sjkQ2fc0U08
-- 2026-10-16 | Nate Herk | AI Automation | Matt Pocock: The Most Valuable Skill to Learn in the Age of AI | - | https://www.youtube.com/watch?v=Z8lf5oWKfj0
-- 2026-10-16 | Cole Medin | My AI Dark Factory Dream Is Dead (Here's What Actually Works) | coleam00/ai-software-factory | https://www.youtube.com/watch?v=GQatuTWSRqY
-- 2026-10-15 | AI LABS | GitHub's #1 Trending Skill Is Insane (5 Use Cases) | morluto/rea | https://www.youtube.com/watch?v=rw0fqnrZgNM
-- 2026-10-15 | Tech With Tim | The AI Skills Python Developers Need to Stand Out | - | https://www.youtube.com/watch?v=ImvxN0-27R0
