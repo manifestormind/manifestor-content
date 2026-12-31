@@ -1,47 +1,47 @@
 {
  "id": "nora-birthday",
- "sha": "9ff9e736d1078e74-v2",
+ "sha": "450f1ef9659763a3-v2",
  "verdict": "ok",
  "score": 6.0,
  "serious": [],
  "passes": [
   {
    "heard": [],
-   "music": "Soft acoustic instrumental music playing steadily.",
+   "music": "A gentle, emotive acoustic melody plays consistently throughout without vocal interruption.",
    "score": 6,
    "serious": [],
    "small": [
     {
-     "at": "00:02",
-     "what": "Abrupt visual cut when her eyes open."
+     "at": "02.41",
+     "what": "Abrupt dissolve transition between the eye-closed and eye-opened poses looks like a slideshow cut."
     },
     {
-     "at": "00:05",
-     "what": "Sudden lighting transition between scenes."
+     "at": "05.41",
+     "what": "The hand holding the pen is completely motionless despite being framed in an active writing gesture."
     }
    ],
-   "leave_at": "00:03 due to slow initial pacing.",
-   "first_2s": "Establishes a reflective tone with a dark room and lit candle.",
-   "model": "models/gemini-3.5-flash"
+   "leave_at": "03.5s, when the lingering shot of the birthday cake slows down narrative momentum.",
+   "first_2s": "Atmospheric opening with warm candlelight immediately hooks the viewer emotionally.",
+   "model": "models/gemini-3.8-flash"
   },
   {
    "heard": [],
-   "music": "Soft, reflective piano music plays continuously throughout the video.",
+   "music": "A gentle, reflective ambient piano melody plays steadily throughout without abrupt shifts.",
    "score": 6,
    "serious": [],
    "small": [
     {
-     "at": "05.41",
-     "what": "Abrupt scene transition from dark night lighting to bright daylight."
+     "at": "05.40",
+     "what": "The hand holding the pen remains static rather than realistically writing on the page."
     },
     {
-     "at": "07.00",
-     "what": "Discontinuous cut in arm posture between writing and resting chin."
+     "at": "09.00",
+     "what": "Watermark text appears abruptly beneath the existing caption."
     }
    ],
-   "leave_at": "02.5s due to slow visual pacing before the narrative shift.",
-   "first_2s": "Establishes a somber mood with a woman sitting over a single birthday candle.",
-   "model": "models/gemini-3.5-flash"
+   "leave_at": "03.0s, due to slow pacing and lack of spoken hook or kinetic action.",
+   "first_2s": "A moody, intimate scene of a woman before a birthday candle creates an emotional hook.",
+   "model": "models/gemini-3.8-flash"
   }
  ]
 }

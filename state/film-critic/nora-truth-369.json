@@ -1,0 +1,79 @@
+{
+ "id": "nora-truth-369",
+ "sha": "a5bc809549e5ae88-v2",
+ "verdict": "ok",
+ "score": 5.5,
+ "serious": [],
+ "passes": [
+  {
+   "heard": [
+    "The Tesla quote about 3, 6 and 9?",
+    "Nobody can prove he said it.",
+    "But the method is real, and it's simple.",
+    "Write one sentence.",
+    "3 times in the morning.",
+    "6 in the afternoon.",
+    "9 at night.",
+    "It isn't science. It's a ritual.",
+    "And 3 times a day, you remember what you chose."
+   ],
+   "music": "Soft ambient piano pad layered cleanly behind voice.",
+   "score": 5,
+   "serious": [
+    {
+     "at": "00:08",
+     "what": "Abrupt scene transition with visual leaf overlay glitch.",
+     "fix": "Smooth cut alignment with audio phrasing."
+    }
+   ],
+   "small": [
+    {
+     "at": "00:01",
+     "what": "Minor AI hand jitter while writing."
+    },
+    {
+     "at": "00:10",
+     "what": "Unnatural floating leaf movement."
+    }
+   ],
+   "leave_at": "00:04 due to transition into standard manifestation pitch.",
+   "first_2s": "Presents a woman writing by window with Tesla quote prompt.",
+   "model": "models/gemini-3.5-flash"
+  },
+  {
+   "heard": [
+    "The Tesla quote about 3, 6, and 9?",
+    "Nobody can prove he said it.",
+    "But the method is real, and it's simple.",
+    "Write one sentence.",
+    "3 times in the morning.",
+    "6 in the afternoon.",
+    "9 at night.",
+    "It isn't science, it's a ritual.",
+    "And 3 times a day, you remember what you chose."
+   ],
+   "music": "Quiet, contemplative piano melody balanced well under clear voiceover.",
+   "score": 6,
+   "serious": [
+    {
+     "at": "00:04.2",
+     "what": "Pen briefly melts into hand and disappears when lifted.",
+     "fix": "Regenerate frames to maintain solid pen geometry."
+    }
+   ],
+   "small": [
+    {
+     "at": "00:07.8",
+     "what": "Falling autumn leaves move artificially across the frame."
+    },
+    {
+     "at": "00:16.8",
+     "what": "Fingers slightly warp while closing the journal."
+    }
+   ],
+   "leave_at": "00:18.0 when narration concludes and static promo text appears.",
+   "first_2s": "Strong intrigue hook pairing cozy window lighting with text on the Tesla 3-6-9 myth.",
+   "model": "models/gemini-3.8-flash"
+  }
+ ]
+}

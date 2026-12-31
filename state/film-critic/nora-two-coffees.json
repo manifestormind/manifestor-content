@@ -1,0 +1,48 @@
+{
+ "id": "nora-two-coffees",
+ "sha": "18f8f2af8a9b11e0-v2",
+ "verdict": "ok",
+ "score": 6.0,
+ "serious": [],
+ "passes": [
+  {
+   "heard": [],
+   "music": "A melancholic, gentle piano and vocal hum that complements the reflective tone.",
+   "score": 6,
+   "serious": [],
+   "small": [
+    {
+     "at": "00:06.500",
+     "what": "Account watermark appears abruptly beneath the text."
+    },
+    {
+     "at": "00:07.200",
+     "what": "Rising steam over the cup exhibits slightly unnatural AI morphing."
+    }
+   ],
+   "leave_at": "00:02.500 because the slow pacing and text-only delivery risk losing viewers.",
+   "first_2s": "Establishes a moody cafe scene with an intriguing text premise.",
+   "fix": "",
+   "model": "models/gemini-3.8-flash"
+  },
+  {
+   "heard": [],
+   "music": "Melancholic, wordless ambient vocal track that complements the emotional tone without overpowering.",
+   "score": 6,
+   "serious": [],
+   "small": [
+    {
+     "at": "00:04.3",
+     "what": "Wardrobe continuity shifts from a ribbed knit sweater to an ivory overcoat."
+    },
+    {
+     "at": "00:06.5",
+     "what": "Creator watermark abruptly appears beneath the text caption."
+    }
+   ],
+   "leave_at": "00:02.5 due to slow pacing and static shot transition with no voiceover hook.",
+   "first_2s": "A moody rainy cafe scene with two coffees creates an immediate emotional hook.",
+   "model": "models/gemini-3.8-flash"
+  }
+ ]
+}
