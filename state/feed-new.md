@@ -1,33 +1,31 @@
-# Watchlist feed (2026-12-31 16:54 UTC)
+# Watchlist feed (2027-01-01 22:13 UTC)
 
 ## NEW items (not processed yet)
-- [YouTube] Začni rok zdravo s appkou MOJE TELO #shorts #fitness | https://www.youtube.com/shorts/_-hiwt9-Ej4 | 2026-12-31 | source: https://youtube.com/@zaujalo-ma
-- [YouTube] Y Combinator CEO Explains: The New Rules of Building a Company | https://www.youtube.com/watch?v=7act2C9Vwm0 | 2026-12-31 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] Anthropic Just Lost $200 Billion in 2 Days | https://www.youtube.com/shorts/3OdBShBpdpE | 2026-12-31 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] Anthropic Just Hit The Panic Button | https://www.youtube.com/shorts/yqNgV3vsnsY | 2026-12-31 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] Anthropic Just Hit the Panic Button | https://www.youtube.com/watch?v=9Fh08Al6QiA | 2026-12-31 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] Stop Settling for Annoying Problems That AI Can Fix | https://www.youtube.com/shorts/xvAwwZyyz0A | 2026-12-30 | source: https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
-- [YouTube] The Free Dictation Tool Hidden in Claude's Desktop App | https://www.youtube.com/shorts/_g0GmkoMq_E | 2026-12-31 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
-- [YouTube] 3 Claude Skills for Dashboards That Don't Look Like AI | https://www.youtube.com/shorts/Kwxd49oex_Y | 2026-12-30 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
-- [YouTube] Claude is spying on your PC | https://www.youtube.com/shorts/Kgxp5VLqo3k | 2026-12-31 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
-- [YouTube] Google got hacked on Christmas Ev | https://www.youtube.com/shorts/H-xaZdr_6Cw | 2026-12-31 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
-- [YouTube] If I Started Mobile App Development In 2027, I'd do this | https://www.youtube.com/watch?v=j-Yh1_ox6pQ | 2026-12-31 | source: https://www.youtube.com/channel/UCC6nGrp8G1v_BQNwcvyXArQ
-- [YouTube] Don't Buy an AI PC Yet. Rent One for 50¢ an Hour | https://www.youtube.com/shorts/wwMki4Ee-JI | 2026-12-30 | source: https://www.youtube.com/channel/UCNopx-2tlNE1f9ovoIHub4g
-- [YouTube] Preserving Japanese woodworking with Claude | https://www.youtube.com/watch?v=zr6kxzhLTU0 | 2026-12-30 | source: https://www.youtube.com/channel/UCV03SRZXJEz-hchIAogeJOg
-- [YouTube] Turn WhatsApp Chats Into a Company Brain | https://www.youtube.com/shorts/O0qUg-lkNjU | 2026-12-31 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
-- [YouTube] The 4 Best AI Startup Ideas to Make $2,740/day in 2027 | https://www.youtube.com/watch?v=HXrD7kddf9A | 2026-12-30 | source: https://youtube.com/@gregisenberg
-- [YouTube] The Easiest Way to Make $10K/Month in AI | https://www.youtube.com/shorts/CISCFLXLxbQ | 2026-12-31 | source: https://youtube.com/@patrickdang
-- [YouTube] The New Claude AI Side Hustle Nobody is Talking About | https://www.youtube.com/shorts/9ysY7j5FzpY | 2026-12-30 | source: https://youtube.com/@patrickdang
-- [YouTube] AI Built a Bowling Elephant. Why Did 13 Models Fail the Train Test? | https://www.youtube.com/shorts/sqDWE1utj6g | 2026-12-31 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Who Owns the Videos Night Crew Makes for Your Business? | https://www.youtube.com/shorts/Y06JABnBgF8 | 2026-12-31 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Designing a Sci-Fi Horror Game LIVE | Asmongold’s AI Game Jam Day 1 | https://www.youtube.com/watch?v=JtzcsOSUrKk | 2026-12-31 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] How Did a Shadow Beat Both Pucks in This AI Video? | https://www.youtube.com/shorts/GHXYJWAY-T4 | 2026-12-31 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Xiaomi’s Robot Got Partial Credit for an Empty Plate | https://www.youtube.com/shorts/xfhSLVKRgnc | 2026-12-30 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
-- [YouTube] Stop Overpaying for AI: Use Free Uncensored AI Instead! | https://www.youtube.com/shorts/CMwZ48K_CTM | 2026-12-31 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] The Most Slept-On Claude Code Command (Prompt Audit) | https://www.youtube.com/shorts/or3D0LnsPqY | 2026-12-30 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] Opus 5.6 + Bloodshot Just DESTROYED Expensive AI Video | https://www.youtube.com/watch?v=bpJUsJ5tkkU | 2026-12-30 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
-- [YouTube] ChatGPT Dots Tutorial: How to Use ChatGPT’s AI Agent (Beginner to Pro) | https://www.youtube.com/watch?v=oUp6A0NIKYk | 2026-12-30 | source: https://youtube.com/@iamaimaster
-- [YouTube] Build This to Know You're Ready | https://www.youtube.com/shorts/Veukz4zlDhM | 2026-12-31 | source: https://youtube.com/@techwithtim
+- [YouTube] This Free Repo Turns Claude Into a Film Studio (Bloodshot) | https://www.youtube.com/watch?v=v_z59b8WRao | 2027-01-01 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] Claude's Privacy Scandal, Explained (Even If You Don't Code) | https://www.youtube.com/watch?v=oZAbub_XjZQ | 2026-12-31 | source: https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A
+- [YouTube] Your vibe-coded app might be letting strangers in 🔓 | https://www.youtube.com/shorts/-MH4HyLs44U | 2027-01-01 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
+- [YouTube] These player aren’t humans 🤯 | https://www.youtube.com/shorts/JOpwK9ws1aE | 2027-01-01 | source: https://www.youtube.com/channel/UCoch_d78Aosmp14ey1HgGSQ
+- [YouTube] How to Make VIRAL 3D "What If" Videos With Claude AI (Like TOI & Miko) | https://www.youtube.com/watch?v=5c1EY32NDFM | 2027-01-01 | source: https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A
+- [YouTube] AI Sorts 500 Customer Reviews While You Sleep (Free) | https://www.youtube.com/shorts/bLDQ7vblFPY | 2026-12-31 | source: https://www.youtube.com/channel/UCNopx-2tlNE1f9ovoIHub4g
+- [YouTube] How to Use the New Gemini Agent (It Works While You Keep Chatting) | https://www.youtube.com/watch?v=OFsUv3ZakJ8 | 2026-12-31 | source: https://www.youtube.com/channel/UCO66zvpQorlNfs_7hFCfmaw
+- [YouTube] Tesla Optimus Gen 3 by Elon Musk | https://www.youtube.com/shorts/HZmc2thiEM8 | 2027-01-01 | source: https://www.youtube.com/channel/UCZknyXD-6tETm9aN8GQCi8g
+- [YouTube] How DeepSeek Ran Nearly Twice as Fast on the Same GPUs | https://www.youtube.com/shorts/8g6MZkwrD6c | 2027-01-01 | source: https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+- [YouTube] Sell local AI to businesses | https://www.youtube.com/shorts/LMwuGYBamsE | 2026-12-31 | source: https://youtube.com/@gregisenberg
+- [YouTube] Start a data brokering businesses | https://www.youtube.com/shorts/RvuCK8t9o7Y | 2026-12-31 | source: https://youtube.com/@gregisenberg
+- [YouTube] Build apps for normal people | https://www.youtube.com/shorts/FmCkfcsKK74 | 2026-12-31 | source: https://youtube.com/@gregisenberg
+- [YouTube] How I'd Make $3,000 in 30 Days With Claude AI | https://www.youtube.com/shorts/mUnKqw3ZU6s | 2027-01-01 | source: https://youtube.com/@patrickdang
+- [YouTube] Why Microsoft’s TRELLIS.3 Kept a Broken Counter | https://www.youtube.com/shorts/s9aU11_TXpU | 2027-01-01 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] I Entered Asmongold’s $100K Game Jam With a Brand-New Mac Studio | https://www.youtube.com/shorts/b4Fu9_0zESA | 2027-01-01 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Why Grand Detour Keeps Timing a Lap That Won’t Count | https://www.youtube.com/shorts/8Vm5ktvm3fY | 2027-01-01 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] xQc Asked Grok 5 Beta for a Town He Could Blow Up | https://www.youtube.com/watch?v=mHmLKNnNk2I | 2027-01-01 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] Elon Said Grok 5 Would Win Every Test. It Came 4th | https://www.youtube.com/watch?v=C9JCOKk9rq8 | 2027-01-01 | source: https://www.youtube.com/channel/UCNJPXT4sJaQWB2ZzWM4_zPA
+- [YouTube] They Just Unveiled The Greatest Claude Code Workflow Ever | https://www.youtube.com/watch?v=tKdhFh9WP8g | 2027-01-01 | source: https://www.youtube.com/channel/UCelfWQr9sXVMTvBzviPGlFw
+- [YouTube] This Free GitHub Repo Can Scrape Almost Any Website | https://www.youtube.com/shorts/xE4gJNAsYFY | 2027-01-01 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] Claude Can Actually Audit & Fix Your Google Ads | https://www.youtube.com/shorts/YX4fLGq5_C0 | 2026-12-31 | source: https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+- [YouTube] Claude za vás teď zvládne už úplně všechno….. #ai #claude | https://www.youtube.com/shorts/t3LJWykkY3Q | 2027-01-01 | source: https://youtube.com/@cr8automations
+- [YouTube] FULL Claude Course for Beginners in 2027! (Become a PRO!) | https://www.youtube.com/watch?v=RcC6iVl9uWI | 2027-01-01 | source: https://youtube.com/@iamaimaster
+- [YouTube] The Fastest Routes Into AI Engineering | https://www.youtube.com/shorts/u51SwD1pxiM | 2027-01-01 | source: https://youtube.com/@techwithtim
+- [YouTube] monetize your channel WITHOUT wasting your time | https://www.youtube.com/watch?v=Eh8eAYWy2vU | 2027-01-01 | source: https://youtube.com/@danny_why
 
 ## Instagram profiles (no free feed – owner sends concrete reel links)
 - https://www.instagram.com/hayderdotdev

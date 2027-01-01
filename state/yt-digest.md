@@ -1,8 +1,13 @@
-# YouTube digest (free, YouTube Data API): 18768 videos read, 2418 mention repos or tool keywords
+# YouTube digest (free, YouTube Data API): 18796 videos read, 2423 mention repos or tool keywords
 
 Format: date | channel | title | repos in description | URL. Link Scout: pick the most promising 3-5 per run for a transcript (1 credit each, within the credit cap); everything else is judged from title + repos for free.
 
+- 2027-01-01 | Jack Roberts | This Free GitHub Repo Can Scrape Almost Any Website | kalil0321/reverse-api-engineer | https://www.youtube.com/watch?v=xE4gJNAsYFY
+- 2027-01-01 | Duncan Rogoff | Learn Claude Code | This Free Repo Turns Claude Into a Film Studio (Bloodshot) | - | https://www.youtube.com/watch?v=v_z59b8WRao
+- 2027-01-01 | AI LABS | They Just Unveiled The Greatest Claude Code Workflow Ever | - | https://www.youtube.com/watch?v=tKdhFh9WP8g
+- 2026-12-31 | Jack Roberts | Claude Can Actually Audit & Fix Your Google Ads | AgriciDaniel/claude-ads | https://www.youtube.com/watch?v=YX4fLGq5_C0
 - 2026-12-31 | Jack Roberts | Stop Overpaying for AI: Use Free Uncensored AI Instead! | PurpleDoubleD/locally-uncensored | https://www.youtube.com/watch?v=CMwZ48K_CTM
+- 2026-12-31 | Beau Johnson | What Is Blood? The New Programming Language AI Builders Are Using | anomalyco/blood | https://www.youtube.com/watch?v=AoZvMhNdxX8
 - 2026-12-31 | Nate Herk | AI Automation | Anthropic Just Hit the Panic Button | LiteLoaderCC/claude-risk-control-report | https://www.youtube.com/watch?v=9Fh08Al6QiA
 - 2026-12-31 | Nate Herk | AI Automation | Y Combinator CEO Explains: The New Rules of Building a Company | garrytan/gbrain, nateherkai/AIS-OS | https://www.youtube.com/watch?v=7act2C9Vwm0
 - 2026-12-30 | Tech With Tim | These AI Skills Will Come Up in Your Interview | - | https://www.youtube.com/watch?v=wLA_Xu2iZYo
@@ -397,8 +402,3 @@ Format: date | channel | title | repos in description | URL. Link Scout: pick th
 - 2026-10-20 | Nate Herk | AI Automation | This GitHub repo will automate getting you a job | - | https://www.youtube.com/watch?v=2U8jn2M7g7U
 - 2026-10-19 | IndyDevDan | My Jev Pi Durable Agent CURATES News: HYPE, FACT, or SIGNAL | disler/pi-durable-news-agent | https://www.youtube.com/watch?v=OLqP8jxJ0Wc
 - 2026-10-19 | Matěj Polívka | Claude Mods: Udělejte si z Claude Code vlastní nástroj | - | https://www.youtube.com/watch?v=Dosb40z0k_Y
-- 2026-10-19 | Beau Johnson | AI Can Now Clone Any App or Game (Here's How) | morluto/rea | https://www.youtube.com/watch?v=2XGtOHBcdRs
-- 2026-10-18 | Jack Roberts | 7 Free Repos That Make Claude So Good It Feels Illegal | NandhaKishorM/laya, cathrynlavery/diagram-design, debpalash/VoiceStudio, heygen-com/hyperframes | https://www.youtube.com/watch?v=nkg3cquwKiw
-- 2026-10-18 | Jack Roberts | Two Mods To Improve Claude Code Performance | alexknowshtml/claude-auto-handoff, anthropics/claude-code | https://www.youtube.com/watch?v=HoaFCSYCJhA
-- 2026-10-17 | AI LABS | 6 Insane Trending GitHub AI Design Repos You Need to Use | AThevon/genjutsu, INSANE0777/Awwwards-mcp, ParthJadhav/app-store-screenshots, dembrandt/dembrandt | https://www.youtube.com/watch?v=NZjjmf3I6I4
-- 2026-10-17 | Duncan Rogoff | Learn Claude Code | I Turned Claude Code Into a Game Studio (free kit) | - | https://www.youtube.com/watch?v=5D6UkmsPDPA
