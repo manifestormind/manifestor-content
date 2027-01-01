@@ -134,7 +134,7 @@
    "artist": "Chris Dupont",
    "status": "approved",
    "from": "owner approved the 12/23 list in chat (commercial library, measured: no vocals, calm)",
-   "n": 3,
+   "n": 4,
    "tier": "house",
    "m": {
     "db": -21.7,
@@ -146,7 +146,8 @@
     "calm",
     "worth",
     "love"
-   ]
+   ],
+   "last": "car-01-quiet-signs-ig-tt"
   },
   {
    "id": "7314223228346501122",
@@ -496,9 +497,10 @@
   "2026-12-27-am-c1-ig-tt": "7520203274689923088",
   "2026-12-27-am-v5-ig-tt": "7473891880482523152",
   "2026-12-27-pm-c1-ig-tt": "6928039112595212289",
-  "2026-12-28-am-e07-tt-tt": "7434902214206998544"
+  "2026-12-28-am-e07-tt-tt": "7434902214206998544",
+  "car-01-quiet-signs-ig-tt": "7436195813770430481"
  },
- "prev": "7434902214206998544",
+ "prev": "7436195813770430481",
  "moodlog": {
   "2026-12-25-am-e07-tt-tt": "calm",
   "2026-12-25-am-c1-ig-tt": "calm",
@@ -512,6 +514,7 @@
   "2026-12-27-am-c1-ig-tt": "gratitude",
   "2026-12-27-am-v5-ig-tt": "love",
   "2026-12-27-pm-c1-ig-tt": "love",
-  "2026-12-28-am-e07-tt-tt": "worth"
+  "2026-12-28-am-e07-tt-tt": "worth",
+  "car-01-quiet-signs-ig-tt": "calm"
  }
 }

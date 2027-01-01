@@ -1,4 +1,4 @@
-# Autopilot ON 2026-12-31
+# Autopilot ON 2027-01-01
 
 - car-06-one-day: WAITS: critic 8.5 < 9; open must-fix
 
