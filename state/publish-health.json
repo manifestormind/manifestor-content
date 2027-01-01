@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T01:54",
+ "checked": "2027-01-01T09:42",
  "summary": {
   "instagram": {
    "due_5d": 6,
@@ -8,8 +8,8 @@
    "alarm": false
   },
   "ig-story": {
-   "due_5d": 2,
-   "published_5d": 2,
+   "due_5d": 1,
+   "published_5d": 1,
    "last_published": "2026-12-27T09:30:00",
    "alarm": false
   },
@@ -35,14 +35,6 @@
   }
  ],
  "posts": [
-  {
-   "id": "2026-12-26-pm-th1-ig-story",
-   "channel": "ig-story",
-   "at": "2026-12-26T21:15:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/stories/manifestor_mind/4061073791376201600"
-  },
   {
    "id": "2026-12-27-am-e07-tt-tt",
    "channel": "tiktok",
