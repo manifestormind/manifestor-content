@@ -1,21 +1,21 @@
 {
- "checked": "2027-01-01T09:42",
+ "checked": "2027-01-01T20:05",
  "summary": {
   "instagram": {
-   "due_5d": 6,
-   "published_5d": 6,
+   "due_5d": 4,
+   "published_5d": 4,
    "last_published": "2026-12-31T19:00:00",
    "alarm": false
   },
   "ig-story": {
-   "due_5d": 1,
-   "published_5d": 1,
-   "last_published": "2026-12-27T09:30:00",
+   "due_5d": 0,
+   "published_5d": 0,
+   "last_published": null,
    "alarm": false
   },
   "tiktok": {
-   "due_5d": 5,
-   "published_5d": 5,
+   "due_5d": 4,
+   "published_5d": 4,
    "last_published": "2026-12-31T18:30:00",
    "alarm": false
   }
@@ -35,38 +35,6 @@
   }
  ],
  "posts": [
-  {
-   "id": "2026-12-27-am-e07-tt-tt",
-   "channel": "tiktok",
-   "at": "2026-12-27T09:00:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.tiktok.com/@manifestor_mind/video/7723983923369266465"
-  },
-  {
-   "id": "2026-12-27-am-01",
-   "channel": "instagram",
-   "at": "2026-12-27T09:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/reel/DhdJcY6hhmQ/"
-  },
-  {
-   "id": "2026-12-27-am-01-story",
-   "channel": "ig-story",
-   "at": "2026-12-27T09:30:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/stories/manifestor_mind/4061443975855483771"
-  },
-  {
-   "id": "2026-12-27-am-v5-ig",
-   "channel": "instagram",
-   "at": "2026-12-27T14:00:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/p/DhdocjxG1Kh/"
-  },
   {
    "id": "nora-01-the-text-ig",
    "channel": "instagram",
