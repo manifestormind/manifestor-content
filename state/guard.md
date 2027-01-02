@@ -1,13 +1,13 @@
-# Guard 01/02/2027 09:35 UTC
+# Guard 01/02/2027 17:05 UTC
 
-- ok   odpovede na komentáre: 0.7 h
-- ok   súkromné správy: 2.3 h
-- ok   Telegram tlačidlá: 0.7 h
-- ok   zverejňovanie: 6.2 h
-- ok   kontrola, či príspevky naozaj vyšli: 1.9 h
-- ok   Pinterest: 0.2 h
-- ok   posielanie denníka v správe: 7.4 h
-- ok   druhý kritik filmov: 8.3 h
+- ok   odpovede na komentáre: 0.1 h
+- ok   súkromné správy: 2.4 h
+- BAD  Telegram tlačidlá: 6.2 h (started again)
+- ok   zverejňovanie: 5.0 h
+- ok   kontrola, či príspevky naozaj vyšli: 0.9 h
+- ok   Pinterest: 0.6 h
+- ok   posielanie denníka v správe: 0.5 h
+- ok   druhý kritik filmov: 1.7 h
 - ok   open.manifestormind.com: 200
 - ok   free.manifestormind.com: 200
 - ok   manifestormind.com: 200
@@ -16,7 +16,7 @@
 - ok   denník A4
 - ok   denník tablet
 - ok   stránka so všetkými našimi účtami: 7 odkazov
-- ok   profil instagram: 429
+- ok   profil instagram: 200
 - ok   profil tiktok: 200
 - ok   profil youtube: 200
 - ok   profil facebook: 200
@@ -25,5 +25,5 @@
 - ok   profil etsy: 403
 - ok   naozaj vyšlo instagram: 3 z 3 za 5 dní
 - ok   naozaj vyšlo ig-story: 0 z 0 za 5 dní
-- ok   naozaj vyšlo tiktok: 3 z 3 za 5 dní
+- ok   naozaj vyšlo tiktok: 4 z 4 za 5 dní
 - ok   veľkosť verejnej stránky 941 MB, limit 1 GB
