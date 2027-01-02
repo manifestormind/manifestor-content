@@ -1,9 +1,9 @@
 {
- "checked": "2027-01-01T21:41",
+ "checked": "2027-01-02T07:42",
  "summary": {
   "instagram": {
-   "due_5d": 4,
-   "published_5d": 4,
+   "due_5d": 3,
+   "published_5d": 3,
    "last_published": "2026-12-31T19:00:00",
    "alarm": false
   },
@@ -14,8 +14,8 @@
    "alarm": false
   },
   "tiktok": {
-   "due_5d": 4,
-   "published_5d": 4,
+   "due_5d": 3,
+   "published_5d": 3,
    "last_published": "2026-12-31T18:30:00",
    "alarm": false
   }
@@ -35,22 +35,6 @@
   }
  ],
  "posts": [
-  {
-   "id": "nora-01-the-text-ig",
-   "channel": "instagram",
-   "at": "2026-12-27T20:42:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.instagram.com/reel/DheWTeHqAPm/"
-  },
-  {
-   "id": "nora-01-the-text-tt-ttf",
-   "channel": "tiktok",
-   "at": "2026-12-27T21:02:00",
-   "status": "published",
-   "error": "",
-   "url": "https://www.tiktok.com/@manifestor_mind/video/7724169501914271015"
-  },
   {
    "id": "nora-02-empty-apartment-tt-ttf",
    "channel": "tiktok",
