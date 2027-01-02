@@ -1,4 +1,4 @@
-# Instagram metrics 2027-01-01 (164 posts, last 120 days)
+# Instagram metrics 2027-01-02 (164 posts, last 120 days)
 
 score = views + 10*(saves+shares) + 3*comments
 
@@ -16,10 +16,10 @@ score = views + 10*(saves+shares) + 3*comments
 - 2026-12-11 | 0 views | 
 - 2026-12-10 | 0 views | 
 
-## Last 14 days (2026-12-16 to 2026-12-30, posts at least 2 days old)
-- video: 33 posts, median 3 views, saves+shares 3, best 150 | They haven't texted back  and your mind is already writing the ending.
-- image: 15 posts, median 5 views, saves+shares 0, best 7 | January is not a deadline. You can begin on a Tuesday.
-- carousel: 21 posts, median 7 views, saves+shares 0, best 19 | Money feels different when you stop checking it in fear.
+## Last 14 days (2026-12-17 to 2026-12-31, posts at least 2 days old)
+- video: 30 posts, median 4.5 views, saves+shares 3, best 154 | 369 Hz  639 Hz  963 Hz: three tones  three sand patterns. Which one is your favorite?
+- image: 13 posts, median 5 views, saves+shares 0, best 8 | January is not a deadline. You can begin on a Tuesday.
+- carousel: 19 posts, median 7 views, saves+shares 0, best 19 | Money feels different when you stop checking it in fear.
 
 ## By music track (avg score)
 - Erik Satie - Gymnopedie No.1 - minds.in.the.water: 150 (1 reels)
@@ -49,19 +49,19 @@ score = views + 10*(saves+shares) + 3*comments
 - Feeling Good - Nina Simone x @aprilkae.nyc - aprilkae: 3 (1 reels)
 - Enya - Only time - natalie.vedeneeva: 3 (1 reels)
 
-## Outliers (2026-11-30 to 2026-12-30): views >= 3x median of the same type
+## Outliers (2026-12-01 to 2026-12-31): views >= 3x median of the same type
 Use: turn every outlier topic into a SERIES (same moment/feeling, new angle) – Producer + Director.
-- video: median 4 views over 67 posts
-  - 37.5x | 2026-12-21 | 150 views, reach 110 | They haven't texted back  and your mind is already writing the ending. | Erik Satie - Gymnopedie No.1 - minds.in.the.water
-  - 26.2x | 2026-12-13 | 105 views, reach 100 | You said yes. You meant no. Then you spent the evening resenting it. | Pearl of Wisdom - Lyle Workman
-  - 11.2x | 2026-12-20 | 45 views, reach 40 | You typed it. Deleted it. Typed it again. And it's 11:40 p.m. | Mystery of Love (From CMBYN) by Sufjan Stevens - humansofcinema
-  - 9.0x | 2026-12-06 | 36 views, reach 25 | Most of us wait for big proof before we believe we're changing. Try co | 
-  - 7.5x | 2026-12-18 | 30 views, reach 22 | Say it once. Then live it. | Jack Johnson - Better Together - podarroz_weimaraner
+- video: median 4.5 views over 68 posts
+  - 34.2x | 2026-12-31 | 154 views, reach 125 | 369 Hz  639 Hz  963 Hz: three tones  three sand patterns. Which one is | 
+  - 33.3x | 2026-12-21 | 150 views, reach 110 | They haven't texted back  and your mind is already writing the ending. | Erik Satie - Gymnopedie No.1 - minds.in.the.water
+  - 23.3x | 2026-12-13 | 105 views, reach 100 | You said yes. You meant no. Then you spent the evening resenting it. | Pearl of Wisdom - Lyle Workman
+  - 10.0x | 2026-12-20 | 45 views, reach 40 | You typed it. Deleted it. Typed it again. And it's 11:40 p.m. | Mystery of Love (From CMBYN) by Sufjan Stevens - humansofcinema
+  - 8.0x | 2026-12-06 | 36 views, reach 25 | Most of us wait for big proof before we believe we're changing. Try co | 
 - carousel: median 6 views over 26 posts
   - 3.2x | 2026-12-21 | 19 views, reach 9 | Money feels different when you stop checking it in fear. | 
 - image: median 3 views over 37 posts
 
 ## Sends per reach (same window)
-- all posts: 3 shares, 0 saves on 678 accounts reached = 4.4 shares and 0.0 saves per 1,000 reached
+- all posts: 3 shares, 0 saves on 806 accounts reached = 3.7 shares and 0.0 saves per 1,000 reached
   - 143/1k | 2026-12-19 | Don't explain your "no." A short sentence is enough.
   - 91/1k | 2026-12-18 | Say it once. Then live it.
